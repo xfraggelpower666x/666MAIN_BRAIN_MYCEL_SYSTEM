@@ -48,6 +48,10 @@ def _validate_input(payload):
          "creator_note":review,"artifact_sha256":artifact.lower(),"device_route":surface,
          "evidence_type":"CREATOR_REPORTED_OUTCOME","creator_confirmed":True,
          "audio_measured_by_tdi":False,"causal_proof":False,"global_rule":False}
+ # R26: surprise is an independent creator observation, not a positive rating.
+ if "surprise" in payload:
+  if type(payload["surprise"]) is not bool: raise ValueError("INVALID_SURPRISE")
+  item["surprise"]=payload["surprise"]
  # A10: optional exact prompt evidence, preserving the legacy record schema.
  if "prompt_pair" in payload:
   pair=payload["prompt_pair"]

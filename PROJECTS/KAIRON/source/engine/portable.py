@@ -150,6 +150,8 @@ def analyze(track):
     out['analysis']['relations']=[{'from':'LOW','to':'MID/HIGH','reason':'Tempo/Phasenstabilität bei wahrnehmungsbezogener Bewegung','constraint':'LOW_STABLE'},
         {'from':'STORY','to':'ARRANGEMENT','reason':'Musikalische Ereignisse müssen eine nachvollziehbare Funktion haben','constraint':'NO_RANDOM_STORY_INVENTION'},
         {'from':'RENDERER','to':'INTENT','reason':'Renderer begrenzt Ausdruck, nicht musikalische Bedeutung','constraint':'NO_COMPOSITION_OVERRIDE'}]
+    from . import card_mycel
+    analysis['card_mycel']=card_mycel.review(out,CARDS,feedback=creator_learning._load(DATA,out['track_id']))
     out['analysis']['meaning_sources']=['current_input','explicit_track_fields']
     if out.get('ending')=='':out['analysis']['warnings'].append('ENDING_NOT_SPECIFIED')
     if out.get('mode')=='SOURCE':out['analysis']['warnings'].append('SOURCE_FIDELITY_REQUIRES_HUMAN_SEMANTIC_REVIEW')
@@ -170,7 +172,7 @@ def compiler(track, renderer):
     # R23: preserve advisory evidence without changing renderer prompts.
     analysis = track['analysis']
     keys = ('semantic_intelligence', 'creative_causal', 'context_preset',
-            'preanalysis', 'musical_forces', 'music_memory')
+            'preanalysis', 'musical_forces', 'music_memory', 'card_mycel')
     evidence = {k: copy.deepcopy(analysis[k]) for k in keys if k in analysis}
     result['graph_context']['musical_evidence'] = {
         'reports': evidence, 'report_keys': list(evidence),

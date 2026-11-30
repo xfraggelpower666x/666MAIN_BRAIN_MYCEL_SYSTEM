@@ -75,6 +75,10 @@ def preanalysis(payload: dict) -> dict:
     renderer = device_output.translate(intent, device, payload.get("route_context"),
                                        evidence_root=portable.DATA,
                                        historical_root=portable.ROOT / "evidence")
+    from . import card_mycel
+    cards=card_mycel.review(intent,portable.CARDS)
+    renderer['card_mycel']=cards
+    renderer['card_output_review']=card_mycel.bind_output(cards,renderer['fields'])
     # R24: bind musical review to the actual emitted fields, not a second composer.
     renderer['musical_evidence'] = {
         'semantic': semantic, 'causal': causal,

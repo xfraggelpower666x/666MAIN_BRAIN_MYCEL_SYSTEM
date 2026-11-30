@@ -1,6 +1,6 @@
 {
   "system_id": "666TDI-001",
-  "source_file_count": 124,
+  "source_file_count": 126,
   "source_files": {
     "README.md": "e19ce33fac348c8e7a3c4d6c2e2c0e9e0958f9906012025cb17ac483abcdb498",
     "START_666TDI_DAEMON.bat": "9bc36ce36725a7a6c3cc492c7ceb0b348154379f24d16fe9877870d84eb2264c",
@@ -39,8 +39,8 @@
     "engine/cli.py": "9c6e313ad25cf54e80ee55068369bf11ca1086aa09c37af35f40009809d2b31b",
     "engine/context_preset.py": "d3487c2919904e3953c55588740b8ba301143422901ad79edbcc190b8b5a16c1",
     "engine/creative_causal.py": "e0db34c3490c5ed3bdbda918ddc47fbd149db50d96fa973bd37d674e4239e796",
-    "engine/creator_learning.py": "bcb7ea969dc02622e680f38d481ebdd363e714746ca61b430d69bf95e6fe2687",
-    "engine/daemon_cli.py": "17caeb5e3a526329126d8048e15f8c89499a7cba3151b56cf0eadc6b1cdf04bb",
+    "engine/creator_learning.py": "b2c62e3fa8aea54c7c25670bf40c10ffde54090a9d4ad8841cbb0fb5b60491b6",
+    "engine/daemon_cli.py": "a64ea7729cf8b5286efd9874759c1db7886d683b9841c96a1175922d7d560465",
     "engine/daemon_static/index.html": "c1f6aa9fe69c5e08967c5d1b317f8922206c2cde0fc2cb77ca25b466807a741e",
     "engine/device_output.py": "54ef5b721c2da5f498f660bbad24cdc147b5f6abaed6931ad75ae09ff2a5e69f",
     "engine/evolution.py": "db6bd8a3ec87de2bd2c707d1e40d90ef55fa2b6d31e812ca6dc130afa2fab7f9",
@@ -53,7 +53,7 @@
     "engine/musical_forces.py": "6e9d0aa8fa8f1e177f9bc3ad4c9d6946a823b4d6dd12ba8e1407ad335726def1",
     "engine/pattern_cli.py": "3ced409958adf5d321cfdf714e456f65c125c572eb9550f5cdf4cf94ef78d3f8",
     "engine/pattern_relations.py": "ba353a67868293beedd1942ab375f82c64f1b245a6bc0038386bdb3c6272a45b",
-    "engine/portable.py": "2c5b2b497a00acb7cb54433e8dc2e7b9a0dfd0aa73c66b29d0d4f1b46f582911",
+    "engine/portable.py": "d3ae7b413876a0ad3209119be2d712e43b3cc1f16e47fb8e73677686220f60d6",
     "engine/preset_evidence.py": "d69031f23d0a57a4f4e47f3fc41bcff1bd73512781c6f003f66ba958b0a1b282",
     "engine/production_quality.py": "d50fefa0ee054e08d18c045b7387c4c9f4185ebf7796e42c9a710c46b2f7872b",
     "engine/relational.py": "1db708640cdcd4ae0a37abca43ebaeb87f00adecc44d4da00118617afb7df0d0",
@@ -125,7 +125,9 @@
     "tests/test_preset_http_r213.py": "f8f4d0a507a833112c1444d428dc4ff8917439dc229d4c98d2b8f3c342a912d3",
     "browser_acceptance/test_browser.py": "fb3c313740be9ce966611f604507918e4e6aa5090757abef56ef538aa7342b6b",
     "tests/test_r24_evolution.py": "86871f1ee616eddb3c58427188c41cc7b5e3428fd53aca2968e40cee4222ec70",
-    "tests/test_r25_fields.py": "c8b98fec8002d9267385d320356889e367afc636cd63f06afc507fb517a86957"
+    "tests/test_r25_fields.py": "c8b98fec8002d9267385d320356889e367afc636cd63f06afc507fb517a86957",
+    "engine/card_mycel.py": "c98f71769e71aa13f22a9c7f2d2c2aa9b32dd687bad8ac982ff97587155bbb15",
+    "tests/test_r26_card_mycel.py": "bda9ebdfbf4ff2d9207ba2f6626b67383634363d1b00bd8a85f732437b666e1b"
   },
   "source_git_sha1": {
     "README.md": "83577b17ef012ce50061118b5fd8382796ad2da2",
@@ -165,8 +167,8 @@
     "engine/cli.py": "b30ab81a6ac5f121d5081e7819a2c81122b3cbf9",
     "engine/context_preset.py": "ab50e28455064b8e70ed06ee5d3654135b005de0",
     "engine/creative_causal.py": "7e00a5576b34b78474e9cb6b54ff1fcb82848dae",
-    "engine/creator_learning.py": "f27bf9e7d850e861c10c48d5767f32c9a8a5c3aa",
-    "engine/daemon_cli.py": "a1ee97a104d5f68107d6f287afb3f22ae6af2930",
+    "engine/creator_learning.py": "3492d77bc032c50c9976008d63e69e3cf77fc554",
+    "engine/daemon_cli.py": "90c53d0b789eac33dff35d7b4032a51d2a2c91ce",
     "engine/daemon_static/index.html": "bffec576d9b9e4d6499a8050868e42f15b97eac0",
     "engine/device_output.py": "1f6e82c05285a9740fe09bc59c4ae2477f697804",
     "engine/evolution.py": "9af80f2baab903448b95a7c7e48e7484519742df",
@@ -179,7 +181,7 @@
     "engine/musical_forces.py": "20dc71d3f80eb8128cecd10c36530256b99327f8",
     "engine/pattern_cli.py": "b107ced6aad1662d41e72d449daa1a23c52be676",
     "engine/pattern_relations.py": "a3784ed2d865a37ce597d992c3e171b5e04a1a70",
-    "engine/portable.py": "f7e8e7c5147940332dbfee6421475c760357dc9a",
+    "engine/portable.py": "96093fb28ede98681d1d4af029b7c70fac90206b",
     "engine/preset_evidence.py": "0cca16f03f22736c295f70cb9ed09fa4e3f1be02",
     "engine/production_quality.py": "2ec63678ffe37d3216ac8e8fcc24a196d9023d7a",
     "engine/relational.py": "7f925ae98b39144aace30baad8f450b3f634741e",
@@ -251,7 +253,9 @@
     "tests/test_preset_http_r213.py": "94f944da18f39e7ffcada82db513e9fad5d2dbc2",
     "browser_acceptance/test_browser.py": "5d8b2eb45cabb93a8eef239ab984356f2058eac2",
     "tests/test_r24_evolution.py": "784b65d1dfb5e75ea2fac60478e4d54487d97951",
-    "tests/test_r25_fields.py": "ffd33493de51e13db3fe3b82979f86a2480c2c47"
+    "tests/test_r25_fields.py": "ffd33493de51e13db3fe3b82979f86a2480c2c47",
+    "engine/card_mycel.py": "2b91d9f861bd21820ccaf8b7f98f3901273ac5f1",
+    "tests/test_r26_card_mycel.py": "aa450a82ccd432c697c475a460cb1e93d5fe19f9"
   },
   "source_archive_sha256": "4f0741ef3fdf438772fda6d406baaca02eddd4262ef9681bdc2517955c1703d1",
   "source_origin": "666TDI_v2.5_ADDITIVE_R08_PORTABLE.zip",
@@ -261,10 +265,10 @@
   ],
   "scope": "PROJECTS/KAIRON/source",
   "preserve_existing": true,
-  "source_manifest_revision": "R25",
-  "source_tree_base_commit": "ab74c501936a9912a654057b319b9854f8e52a85",
-  "source_tree_base_sha": "1ecb26d52327fb2680688ed4f3c9eff137c8a93f",
+  "source_manifest_revision": "R26",
+  "source_tree_base_commit": "93d1a1e622c79d59a60f34b070e00ff78ad88b10",
+  "source_tree_base_sha": "9db4a1f5a530d5c2ffa81624727eed12c006253b",
   "source_archive_sha256_semantics": "HISTORICAL_ORIGINAL_ARCHIVE_NOT_CURRENT_TREE",
   "integrity_method": "UNCHANGED_GIT_BLOB_REUSE; CHANGED_UTF8_SHA256_AND_CI_RAW_BYTES",
-  "previous_manifest_blob": "ad6cfbcab88418800a885fa06b8bd75dcbdf83b2"
+  "previous_manifest_blob": "6d00f0d5ed052831e42b262395961149ba21d745"
 }
