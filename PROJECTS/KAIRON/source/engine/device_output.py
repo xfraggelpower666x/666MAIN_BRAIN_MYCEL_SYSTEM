@@ -116,13 +116,16 @@ def translate(intent, device, route_context=None, *, evidence_root=None, histori
    "Use Duration slider only if the creator explicitly confirms that it is visible.",
    "Do not import iPhone no-slider compensation into the PC output."]
  }[route]
+ motor_review=motor_intelligence.assess(intent,fields,production_context.get("dj_plan"))
  return {
+  "field_authority_review":motor_review["field_authority"],
+  "field_output_witnesses":motor_review["output_witnesses"],
   "schema":SCHEMA,"system_id":SYSTEM_ID,
   "route":route,"device":device,"provenance":PROVENANCE,
   "source_integrity":"CREATOR_TEXT_ONLY_NO_AUTOMATIC_TRACK_REWRITE",
   "fields":fields,"main_input":main_output,
   "semantic_reinforcement_audit":semantic_guard.review(fields,intent),
-  "motor_intelligence_audit":motor_intelligence.assess(intent,fields,production_context.get("dj_plan")),
+  "motor_intelligence_audit":motor_review,
   "production_quality_audit":production_quality.assess(fields,intent,production_context,evidence_root=evidence_root,historical_root=historical_root),
   "pc_duration_control":{"visibility":"CREATOR_CONFIRMED_VISIBLE" if visible is True
           else "CREATOR_CONFIRMED_NOT_VISIBLE" if visible is False else "NOT_CONFIRMED",

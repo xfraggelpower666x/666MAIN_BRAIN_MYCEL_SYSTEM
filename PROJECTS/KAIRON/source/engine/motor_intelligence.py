@@ -36,6 +36,34 @@ LAYER_TERMS={
 }
 FIELDS={'LOW':('motor',),'LOWER_MID':('mid','motor'),'UPPER_MID':('mid','structure'),'HIGH':('high','psychoacoustics')}
 
+# R25: funktionale Zeitautorität statt festgelegter Frequenzgrenzen.
+# Externe methodische Referenz: LYVRA 63c045fd55ada6e1511222c2eded03ff4e1079c2.
+# Keine Fremd-Authority, keine Audio-Messung, keine automatische Komposition.
+def field_authority(intent):
+    if intent.get('system_id','666TDI-001') != '666TDI-001':
+        raise ValueError('FOREIGN_INTENT')
+    def find(names, terms):
+        rows=[]
+        for name in names:
+            value=intent.get(name) or ''
+            if not isinstance(value,str): continue
+            for term in terms:
+                for a,b in occurrences(value,term):
+                    rows.append({'field':name,'span':[a,b],'text':value[a:b]})
+        return rows
+    low=find(('motor',),LAYER_TERMS['LOW']+('rolling 1/16 bass','rolling psybass','stable beatgrid','constant bpm'))
+    lower=find(('mid','motor'),LAYER_TERMS['LOWER_MID']+('rhythmic coherence','readable percussion','rhythmic interlock'))
+    upper=find(('mid','structure','voice'),LAYER_TERMS['UPPER_MID']+('goa recursion','acid motion','call and response','guitar fragments'))
+    high=find(('high','psychoacoustics'),LAYER_TERMS['HIGH']+('apparent reversal','phantom motion','granular motion','depth motion'))
+    drift=find(('motor','mid','high','psychoacoustics','structure'),('uncontrolled tempo drift','unstable sub','smeared kick','master clock drift'))
+    perceptual=find(('mid','high','psychoacoustics'),('apparent acceleration','apparent reversal','phantom motion','perceived time bending'))
+    fields={'LOW':{'role':'REAL_TIME_ANCHOR','evidence':low},'LOWER_MID':{'role':'CLOCK_ORIENTATION','evidence':lower},
+            'UPPER_MID':{'role':'MOTIF_AND_EXPRESSION','evidence':upper},'HIGH':{'role':'PERCEPTUAL_MOTION','evidence':high}}
+    return {'fields':fields,'real_time_authority':'LOW','perceived_time_authority':['UPPER_MID','HIGH'],
+            'status':'HOLD' if drift else 'CREATOR_REVIEW','drift_evidence':drift,'perceptual_evidence':perceptual,
+            'low_anchor_declared':bool(low),'low_stability_measured':None,'clock_change_authorized':False,
+            'fixed_frequency_bands':False,'fixed_instruments':False,'audio_verified':False}
+
 def assess(intent, fields, plan=None):
     if intent.get('system_id','666TDI-001')!='666TDI-001': raise ValueError('FOREIGN_INTENT')
     checks={k:front(fields[k]['text']) for k in ('style','extended')}
@@ -68,4 +96,11 @@ def assess(intent, fields, plan=None):
                          'exit_restore':any(occurrences(text,'restore')) and any(occurrences(text,'dj outro'))}
     budget_ok=all(fields[k].get('within_reference_budget',False) for k in ('style','extended'))
     status='HOLD' if not budget_ok or any(v['status']=='HOLD' for v in checks.values()) or dj=='HOLD' else 'CREATOR_REVIEW'
-    return {'revision':'R20.0','status':status,'genre_front':checks,'layers':layers,'relations':relations,'declared_dj_plan':dj,'prompt_motor':prompt_motor,'hardness_from_bpm':False,'bpm':intent.get('bpm'),'audio_verified':False,'dj_sync_verified':False,'production_authorized':False,'no_automatic_rewrite':True,'fixed_frequency_bands':False,'fixed_instruments':False}
+    authority=field_authority(intent)
+    if authority['status']=='HOLD': status='HOLD'
+    # Bind positive source witnesses to literal emitted fields without claiming sound.
+    output_witnesses={}
+    for layer,row in authority['fields'].items():
+        output_witnesses[layer]=[{'source':e,'output_fields':[k for k in ('style','extended')
+            if any(occurrences(fields[k]['text'],e['text']))]} for e in row['evidence']]
+    return {'field_authority':authority,'output_witnesses':output_witnesses,'revision':'R20.0','status':status,'genre_front':checks,'layers':layers,'relations':relations,'declared_dj_plan':dj,'prompt_motor':prompt_motor,'hardness_from_bpm':False,'bpm':intent.get('bpm'),'audio_verified':False,'dj_sync_verified':False,'production_authorized':False,'no_automatic_rewrite':True,'fixed_frequency_bands':False,'fixed_instruments':False}

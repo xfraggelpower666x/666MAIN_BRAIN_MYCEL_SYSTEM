@@ -52,7 +52,11 @@ def compare(current, previous):
     dynamic=any(axes[k]['status']=='MEANINGFULLY_DIFFERENT' for k in ('builds','drops'))
     distinctions=[k for k,v in axes.items() if v['status']=='MEANINGFULLY_DIFFERENT']
     unresolved=[k for k,v in axes.items() if v['status']=='UNKNOWN']
-    return {'distinct_axes':distinctions,'unknown_axes':unresolved,'whole_track_review_required':True,'axes':axes,'repeated_motor':repeated,'dynamic_distinction':dynamic,'status':'HOLD' if repeated and not dynamic else 'REVIEW','audio_verified':False}
+    motor_axes=('beat','bassline','groove')
+    expressive_axes=tuple(k for k in AXES if k not in motor_axes)
+    return {'field_diversity':{'motor_distinctions':[k for k in distinctions if k in motor_axes],
+                              'expression_distinctions':[k for k in distinctions if k in expressive_axes],
+                              'motor_identity_not_patch_identity':True,'audio_similarity_measured':False},'distinct_axes':distinctions,'unknown_axes':unresolved,'whole_track_review_required':True,'axes':axes,'repeated_motor':repeated,'dynamic_distinction':dynamic,'status':'HOLD' if repeated and not dynamic else 'REVIEW','audio_verified':False}
 
 def mastering(pair):
     return {field:{key:bool(witnesses({field:pair[field]},terms,key in ('clipping','limiting','artifacts'))) for key,terms in MASTER.items()} for field in ('style','extended')}

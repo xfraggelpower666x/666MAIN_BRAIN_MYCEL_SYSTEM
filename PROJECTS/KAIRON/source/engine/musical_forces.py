@@ -17,6 +17,8 @@ TERMS = {
  'microEvent': ('micro events','micro-events','micro variations','rhythmic micro accents','microereignisse'),
  'pressure': ('physical pressure','sub pressure','perceived pressure','körperlicher druck','subdruck'),
  'distance': ('near far contrast','near-far contrast','foreground background contrast','nähe distanz'),
+ 'redistribution': ('energy redistribution','redistribute energy','layer exchange','energie umverteilen'),
+ 'coPlayer': ('acid answers voice','voice answers acid','silence answers motif','guitar answers voice','percussion answers motif'),
  'emotion': ('grief','hope','defiance','longing','emotional release','trauer','hoffnung','sehnsucht'),
  'dialogue': ('call and response','answers vocal rhythm','answers acid','instrumental handoff','antwortet auf acid','antwortet auf den gesang'),
 }
@@ -106,7 +108,18 @@ def derive(intent, sem, ca):
                                'relations':[first['relation'],second['relation']],
                                'status':'HOLD' if status=='HOLD' else 'REVIEW_ONLY',
                                'evidence':[first['evidence'],second['evidence']]})
-    return {'functional_chains':chains,'functional_edges':edges,'system_id':'666TDI-001','revision':'R19.9','status':status,'evidence':evidence,'possibilities':possibilities,'flags':flags,'audio_verified':False,'automatic_promotion':False,'mandatory_sequence':False,'read_only':True}
+    from .motor_intelligence import field_authority
+    authority=field_authority(intent)
+    if authority['status']=='HOLD':
+        status='HOLD'
+        for item in possibilities+edges+chains: item['status']='HOLD'
+    # Candidate relations preserve source evidence; they never assign a fixed sound.
+    interactions=[]
+    for key,role in [('redistribution','PRESSURE_WITHOUT_GLOBAL_GAIN'),('coPlayer','CONTEXTUAL_SOUND_ACTOR')]:
+        if key in evidence:
+            interactions.append({'relation':role,'evidence':evidence[key],
+                                 'status':'HOLD' if status=='HOLD' else 'CREATOR_REVIEW_REQUIRED'})
+    return {'field_authority':authority,'field_interactions':interactions,'functional_chains':chains,'functional_edges':edges,'system_id':'666TDI-001','revision':'R19.9','status':status,'evidence':evidence,'possibilities':possibilities,'flags':flags,'audio_verified':False,'automatic_promotion':False,'mandatory_sequence':False,'read_only':True}
 
 
 def assess(intent, total_bars=None):
