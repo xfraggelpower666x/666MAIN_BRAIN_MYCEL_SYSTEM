@@ -35,6 +35,8 @@ jobs:
           python-version: '3.11'
       - name: Check Python compilation
         run: python -m compileall -q radiostreamer tests/test_resin3_control_plane.py tests/test_resin3_modules.py tests/test_resin3_runtime_boundaries.py tests/test_crossfade_audio.py tests/test_pipe_lifecycle.py tests/test_device_routing.py tests/test_windows_endpoint_ids.py
+      - name: R14 opt-in command authenticity, replay and privacy tests
+        run: python -m unittest discover -s tests -p 'test_desktop_command.py' -v
       - name: R13 desktop telemetry privacy and atomic-write tests
         run: python -m unittest discover -s tests -p 'test_desktop_status.py' -v
       - name: Resin 3 contract suite (no audio device, no provider, no credentials)
@@ -74,6 +76,17 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_windows_endpoint_ids.py' -v
       - name: Read-only IMMDevice enumeration on Windows runner
         run: python scripts/windows_hardware_probe.py --json
+      - name: R14 PowerShell build and host-acceptance parser smoke (no build)
+        shell: pwsh
+        run: |
+          $files = @('build/R14_BUILD_WINDOWS.ps1','scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1')
+          foreach ($file in $files) {
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $file), [ref]$tokens, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) { throw "PowerShell syntax error in $file" }
+          }
+
 
   electron-readonly-status:
     name: Electron R13 read-only contract tests (no broadcast)
@@ -93,5 +106,6 @@ jobs:
           node --check preload.cjs
           node --check renderer.js
           node --check status-contract.cjs
+          node --check command-gate.cjs
       - name: Security and stale-status tests
         run: node --test tests/*.test.cjs

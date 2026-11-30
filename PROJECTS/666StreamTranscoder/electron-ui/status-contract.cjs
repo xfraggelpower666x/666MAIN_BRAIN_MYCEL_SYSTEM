@@ -10,6 +10,7 @@ function validateStatus(data, now=Date.now()) {
       data.timestamp_ms>now+1000 || now-data.timestamp_ms>5000 ||
       !statuses.has(data.status) || typeof data.on_air!=='boolean' ||
       typeof data.monitor_active!=='boolean' ||
+      typeof data.control_enabled!=='boolean' ||
       !Number.isSafeInteger(data.pid) || data.pid<=0) return null;
   for (const key of ['input_dbfs','output_dbfs']) {
     if (data[key]!==null && (typeof data[key]!=='number' ||
@@ -22,7 +23,8 @@ function validateStatus(data, now=Date.now()) {
     safe[key] = data.components[key];
   }
   if (data.on_air && data.status!=='live') return null;
-  return {schema:SCHEMA, timestamp_ms:data.timestamp_ms, status:data.status,
+  return {schema:SCHEMA, timestamp_ms:data.timestamp_ms, pid:data.pid,
+    control_enabled:data.control_enabled, status:data.status,
     on_air:data.on_air, monitor_active:data.monitor_active,
     input_dbfs:data.input_dbfs, output_dbfs:data.output_dbfs, components:safe};
 }

@@ -20,7 +20,7 @@ def dbfs(value):
     return round(max(-120., min(12., float(value))), 1)
 
 def sanitized_snapshot(*, status="off", broadcaster=None, monitor=None,
-                       input_dbfs=None, output_dbfs=None, timestamp=None):
+                       input_dbfs=None, output_dbfs=None, timestamp=None, control_enabled=False):
     live = bool(broadcaster is not None and getattr(broadcaster, "live", False))
     state = status if status in STATES else "off"
     if state == "live" and not live:
@@ -32,7 +32,7 @@ def sanitized_snapshot(*, status="off", broadcaster=None, monitor=None,
         event_state = getattr(events.get(key), "state", "unknown")
         components[key] = event_state if event_state in EVENT_STATES else "unknown"
     return {"schema": SCHEMA, "timestamp_ms": int((time.time() if timestamp is None else timestamp)*1000),
-            "pid": os.getpid(), "status": state, "on_air": bool(live and state == "live"),
+            "pid": os.getpid(), "status": state, "control_enabled": bool(control_enabled), "on_air": bool(live and state == "live"),
             "monitor_active": bool(monitor is not None and getattr(monitor, "running", False)),
             "input_dbfs": dbfs(input_dbfs), "output_dbfs": dbfs(output_dbfs),
             "components": components}

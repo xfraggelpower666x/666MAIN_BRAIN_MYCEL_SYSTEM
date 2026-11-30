@@ -24,7 +24,17 @@ const outputMeter = document.querySelector('.metrics .panel:nth-child(3) .meter 
 const componentLabels = document.querySelectorAll('.status-grid span b');
 const inputNames = ['source','monitor','encoder','server','relay','error'];
 const dbText = (x) => typeof x === 'number' ? x.toFixed(1) + ' dBFS' : '— dBFS';
+const goLiveButton=document.getElementById('requestGoLive');
+const offAirButton=document.getElementById('requestOffAir');
+const skipButton=document.getElementById('requestSkip');
+function setControlState(snapshot) {
+  const enabled=!!(snapshot && snapshot.control_enabled);
+  if(goLiveButton)goLiveButton.disabled=!enabled || !!snapshot.on_air;
+  if(offAirButton)offAirButton.disabled=!enabled || !snapshot.on_air;
+  if(skipButton)skipButton.disabled=!enabled || !snapshot.on_air;
+}
 function showOffline() {
+  setControlState(null);
   if (stateBadge) stateBadge.textContent = '● NICHT VERBUNDEN';
   if (broadcastTitle) broadcastTitle.textContent = 'OFF AIR';
   if (broadcastInfo) broadcastInfo.textContent = 'Keine aktuelle Engine-Telemetrie';
@@ -39,6 +49,7 @@ async function refreshReadOnlyStatus() {
     const snapshot = statusAPI && typeof statusAPI.getStatus === 'function'
       ? await statusAPI.getStatus() : null;
     if (!snapshot) return showOffline();
+    setControlState(snapshot);
     if (stateBadge) stateBadge.textContent = '● ENGINE STATUS · ' + snapshot.status.toUpperCase();
     if (broadcastTitle) broadcastTitle.textContent = snapshot.on_air ? 'ON AIR' : 'OFF AIR';
     if (broadcastInfo) broadcastInfo.textContent = snapshot.on_air
@@ -54,3 +65,28 @@ async function refreshReadOnlyStatus() {
 showOffline();
 refreshReadOnlyStatus();
 setInterval(refreshReadOnlyStatus, 1500);
+
+
+// Actions only submit a signed request. The original Tk GUI executes or rejects it.
+for (const [id,action] of [['requestGoLive','go_live'],['requestOffAir','off_air'],['requestSkip','skip']]) {
+  const button=document.getElementById(id);
+  if(button)button.addEventListener('click',async()=>{
+    button.disabled=true;
+    try {
+      if(!statusAPI || typeof statusAPI.requestCommand!=='function')throw new Error('Host unavailable');
+      await statusAPI.requestCommand(action);
+    } catch (error) {
+      if(broadcastInfo)broadcastInfo.textContent='Steueranforderung nicht angenommen: '+String(error.message||error);
+    }
+    await refreshReadOnlyStatus();
+  });
+}
+const startEngine=document.getElementById('launchEngine');
+if(startEngine)startEngine.addEventListener('click',async()=>{
+  try{
+    if(!statusAPI || typeof statusAPI.launchEngine!=='function')throw new Error('Host unavailable');
+    await statusAPI.launchEngine();
+  }catch(error){
+    if(broadcastInfo)broadcastInfo.textContent='Engine nicht gestartet: '+String(error.message||error);
+  }
+});
