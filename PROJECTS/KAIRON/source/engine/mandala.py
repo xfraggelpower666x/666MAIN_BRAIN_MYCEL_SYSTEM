@@ -34,4 +34,4 @@ def arrange(report):
             'transformation_options':transitions,
             'causal_transitions':transitions,
             'counterevidence':causal.get('counterevidence', []),
-            'status':'REVIEW_ONLY','rings':[{'ring':name,'functions':[k for k in keys if k in active]} for name,keys in roles], 'gates':['BUILD','BREAK','RETURN'] if 'DYNAMICS' in active else [], 'low_stable':True,'audio_measured':False,'automatic_promotion':False}
+            'status':'REVIEW_ONLY','rings':[{'ring':name,'functions':[k for k in keys if k in active]} for name,keys in roles], 'gates':['BUILD','BREAK','RETURN'] if 'DYNAMICS' in active else [], 'low_stable':None,'low_stability_status':'UNMEASURED_REQUIRES_REVIEW','audio_measured':False,'automatic_promotion':False}

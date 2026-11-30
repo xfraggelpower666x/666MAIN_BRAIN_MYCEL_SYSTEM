@@ -50,7 +50,9 @@ def compare(current, previous):
         axes[axis]={'status':status,'current':left,'previous':right}
     repeated=all(axes[k]['status']=='SAME' for k in ('beat','bassline','groove'))
     dynamic=any(axes[k]['status']=='MEANINGFULLY_DIFFERENT' for k in ('builds','drops'))
-    return {'axes':axes,'repeated_motor':repeated,'dynamic_distinction':dynamic,'status':'HOLD' if repeated and not dynamic else 'REVIEW','audio_verified':False}
+    distinctions=[k for k,v in axes.items() if v['status']=='MEANINGFULLY_DIFFERENT']
+    unresolved=[k for k,v in axes.items() if v['status']=='UNKNOWN']
+    return {'distinct_axes':distinctions,'unknown_axes':unresolved,'whole_track_review_required':True,'axes':axes,'repeated_motor':repeated,'dynamic_distinction':dynamic,'status':'HOLD' if repeated and not dynamic else 'REVIEW','audio_verified':False}
 
 def mastering(pair):
     return {field:{key:bool(witnesses({field:pair[field]},terms,key in ('clipping','limiting','artifacts'))) for key,terms in MASTER.items()} for field in ('style','extended')}

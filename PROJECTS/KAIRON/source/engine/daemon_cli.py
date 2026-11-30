@@ -75,6 +75,14 @@ def preanalysis(payload: dict) -> dict:
     renderer = device_output.translate(intent, device, payload.get("route_context"),
                                        evidence_root=portable.DATA,
                                        historical_root=portable.ROOT / "evidence")
+    # R24: bind musical review to the actual emitted fields, not a second composer.
+    renderer['musical_evidence'] = {
+        'semantic': semantic, 'causal': causal,
+        'forces': preanalysis['musical_forces'], 'context_preset': context_report,
+        'output_sha256': portable.sha(renderer['fields']),
+        'production_status': renderer['production_quality_audit']['status'],
+        'creator_review_required': True, 'audio_verified': False,
+        'automatic_rewrite': False}
     device_labels = {
         "IPHONE_SUNO_APP": "iPhone · Suno App",
         "PC_SUNO_BROWSER": "PC · Suno Browser",

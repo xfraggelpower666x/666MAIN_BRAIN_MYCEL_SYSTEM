@@ -14,6 +14,9 @@ TERMS = {
  'unverifiedClaim': ('guaranteed rear localization',),
  'themeLeak': ('prior story copied without approval',),
  'guardFail': ('missing required genre root','missing mastering guard'),
+ 'microEvent': ('micro events','micro-events','micro variations','rhythmic micro accents','microereignisse'),
+ 'pressure': ('physical pressure','sub pressure','perceived pressure','körperlicher druck','subdruck'),
+ 'distance': ('near far contrast','near-far contrast','foreground background contrast','nähe distanz'),
  'emotion': ('grief','hope','defiance','longing','emotional release','trauer','hoffnung','sehnsucht'),
  'dialogue': ('call and response','answers vocal rhythm','answers acid','instrumental handoff','antwortet auf acid','antwortet auf den gesang'),
 }
@@ -85,7 +88,25 @@ def derive(intent, sem, ca):
                       'relation':'CONTRAST_SPATIAL_MOVEMENT',
                       'evidence':{'DYNAMIC_CONTRAST':active['DYNAMIC_CONTRAST'],'perceptual':evidence['perceptual']},
                       'status':'HOLD' if status=='HOLD' else 'CREATOR_REVIEW_REQUIRED','audio_measured':False})
-    return {'functional_edges':edges,'system_id':'666TDI-001','revision':'R19.9','status':status,'evidence':evidence,'possibilities':possibilities,'flags':flags,'audio_verified':False,'automatic_promotion':False,'mandatory_sequence':False,'read_only':True}
+    # R24: connect supported functions without imposing a fixed sequence.
+    for left,right,kind in [('microEvent','direction','MICRO_EVENT_TRAJECTORY'),
+                            ('pressure','lowStable','PRESSURE_ANCHOR'),
+                            ('distance','emotion','EMOTIONAL_DISTANCE'),
+                            ('pressure','perceptual','PRESSURE_SPATIAL_CONTRAST')]:
+        if left in evidence and right in evidence:
+            edges.append({'from':left,'to':right,'relation':kind,
+                          'evidence':{left:evidence[left],right:evidence[right]},
+                          'status':'HOLD' if status=='HOLD' else 'CREATOR_REVIEW_REQUIRED',
+                          'audio_measured':False})
+    chains=[]
+    for first in edges:
+        for second in edges:
+            if first['to']==second['from'] and first['from']!=second['to']:
+                chains.append({'path':[first['from'],first['to'],second['to']],
+                               'relations':[first['relation'],second['relation']],
+                               'status':'HOLD' if status=='HOLD' else 'REVIEW_ONLY',
+                               'evidence':[first['evidence'],second['evidence']]})
+    return {'functional_chains':chains,'functional_edges':edges,'system_id':'666TDI-001','revision':'R19.9','status':status,'evidence':evidence,'possibilities':possibilities,'flags':flags,'audio_verified':False,'automatic_promotion':False,'mandatory_sequence':False,'read_only':True}
 
 
 def assess(intent, total_bars=None):
