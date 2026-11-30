@@ -15,7 +15,11 @@ test('renderer is isolated from Node and main uses sandbox', () => {
   assert.match(main, /webSecurity:\s*true/);
   assert.match(main, /setWindowOpenHandler/);
   assert.match(main, /will-navigate/);
-  assert.doesNotMatch(main, /child_process|spawn\s*\(|execFile\s*\(/);
+  // R14 may start ONLY the fixed bundled original runtime, with user consent.
+  assert.match(main, /process\.resourcesPath/);
+  assert.match(main, /shell:false/);
+  assert.match(main, /dialog\.showMessageBox/);
+  assert.doesNotMatch(main, /execFile\s*\(/);
 });
 
 test('preload exposes only disconnected read-only feature flags', () => {
