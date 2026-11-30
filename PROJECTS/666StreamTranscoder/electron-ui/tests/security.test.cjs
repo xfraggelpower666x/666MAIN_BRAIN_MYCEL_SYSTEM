@@ -25,15 +25,16 @@ test('preload exposes only disconnected read-only feature flags', () => {
     assert.match(preload, new RegExp(value + ':\\s*false'));
   }
   assert.match(preload, /ipcRenderer\.invoke\('stream:status'\)/);
-  assert.doesNotMatch(preload, /execFile|spawn|stream:command/);
+  assert.match(preload, /stream:command/);
+  assert.doesNotMatch(preload, /execFile|spawn/);
 });
 
 test('all broadcast-affecting controls are disabled', () => {
   const html = read('index.html');
   assert.match(html, /GO LIVE[^<]*<\/button>/);
   assert.match(html, /SKIP[^<]*<\/button>/);
-  assert.match(html, /<button disabled>GO LIVE/);
-  assert.match(html, /<button disabled>SKIP/);
+  assert.match(html, /<button disabled id="requestGoLive">GO LIVE/);
+  assert.match(html, /<button disabled id="requestSkip">SKIP/);
   assert.match(html, /Keine Telemetrie/);
   assert.match(html, /Content-Security-Policy/);
   assert.doesNotMatch(html, /https?:\/\//);
@@ -68,7 +69,7 @@ test('local status rejects malformed, stale and injected payloads', () => {
   const now = 1000000;
   const components = Object.fromEntries(['source','monitor','encoder','server','relay','error'].map(k => [k,'off']));
   const good = {schema:'666.streamtranscoder.desktop-status.v1',timestamp_ms:now,
-    pid:123,status:'off',on_air:false,monitor_active:false,input_dbfs:null,
+    pid:123,control_enabled:false,status:'off',on_air:false,monitor_active:false,input_dbfs:null,
     output_dbfs:-15,components};
   assert.ok(validateStatus(good,now));
   assert.equal(validateStatus({...good,timestamp_ms:now-6000},now),null);
@@ -76,4 +77,19 @@ test('local status rejects malformed, stale and injected payloads', () => {
   assert.equal(validateStatus({...good,components:{...components,source:'<script>'}},now),null);
   assert.equal(validateStatus({...good,on_air:true},now),null);
   assert.equal(validateStatus({...good,providerPassword:'secret'},now).providerPassword,undefined);
+});
+
+
+test('R14 command HMAC is scoped to a verified same-user session', () => {
+  const {makeCommand} = require('../command-gate.cjs');
+  const now=100000;
+  const status={pid:123,on_air:false,control_enabled:true};
+  const token={pid:123,token:'a'.repeat(64)};
+  const request=makeCommand('go_live',status,token,now);
+  assert.equal(request.action,'go_live');
+  assert.equal(request.pid,123);
+  assert.match(request.signature,/^[0-9a-f]{64}$/);
+  assert.throws(()=>makeCommand('delete',status,token,now));
+  assert.throws(()=>makeCommand('go_live',{...status,control_enabled:false},token,now));
+  assert.throws(()=>makeCommand('go_live',status,{...token,pid:124},now));
 });

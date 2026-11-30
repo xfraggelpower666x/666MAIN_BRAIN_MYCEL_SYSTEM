@@ -1,6 +1,6 @@
 {
   "name": "666-streamtranscoder-electron-ui",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "description": "Additive, disconnected Electron interface preview for 666StreamTranscoder v3.0",
   "main": "main.cjs",
@@ -8,7 +8,8 @@
     "start": "electron .",
     "check": "node --check main.cjs && node --check preload.cjs && node --check renderer.js",
     "test": "node --test tests/*.test.cjs",
-    "build:windows-preview": "electron-builder --win portable nsis --x64"
+    "build:windows-preview": "electron-builder --win portable nsis --x64",
+    "build:windows-r14": "electron-builder --config builder-r14.json --win portable nsis --x64"
   },
   "devDependencies": {
     "electron": "^35.7.5",
@@ -25,6 +26,7 @@
       "preload.cjs",
       "renderer.js",
       "status-contract.cjs",
+      "command-gate.cjs",
       "index.html",
       "style.css",
       "neon-polish.css",

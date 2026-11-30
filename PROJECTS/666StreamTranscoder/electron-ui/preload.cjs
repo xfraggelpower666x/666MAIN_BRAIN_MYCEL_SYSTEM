@@ -7,5 +7,7 @@ contextBridge.exposeInMainWorld('streamUi', Object.freeze({
   canBroadcast: false,
   canMonitor: false,
   canChangeSettings: false,
-  getStatus: () => ipcRenderer.invoke('stream:status')
+  getStatus: () => ipcRenderer.invoke('stream:status'),
+  requestCommand: action => ipcRenderer.invoke('stream:command', action),
+  launchEngine: () => ipcRenderer.invoke('stream:launch-engine')
 }));

@@ -35,6 +35,8 @@ jobs:
           python-version: '3.11'
       - name: Check Python compilation
         run: python -m compileall -q radiostreamer tests/test_resin3_control_plane.py tests/test_resin3_modules.py tests/test_resin3_runtime_boundaries.py tests/test_crossfade_audio.py tests/test_pipe_lifecycle.py tests/test_device_routing.py tests/test_windows_endpoint_ids.py
+      - name: R14 opt-in command authenticity, replay and privacy tests
+        run: python -m unittest discover -s tests -p 'test_desktop_command.py' -v
       - name: R13 desktop telemetry privacy and atomic-write tests
         run: python -m unittest discover -s tests -p 'test_desktop_status.py' -v
       - name: Resin 3 contract suite (no audio device, no provider, no credentials)
@@ -93,5 +95,6 @@ jobs:
           node --check preload.cjs
           node --check renderer.js
           node --check status-contract.cjs
+          node --check command-gate.cjs
       - name: Security and stale-status tests
         run: node --test tests/*.test.cjs
