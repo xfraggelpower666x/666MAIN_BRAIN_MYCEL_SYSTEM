@@ -6,7 +6,7 @@ class MandalaTests(unittest.TestCase):
         return dict(system_id='666TDI-001',mandala_candidate=candidate,signal_evidence={k:['x'] for k in pos},negated_signals={k:['x'] for k in neg})
     def test_rings(self):
         r=arrange(self.report(['MANTRA','SPACE','MOTION','DYNAMICS']))
-        self.assertEqual(r['rings'][0]['functions'],['MANTRA']); self.assertEqual(r['rings'][3]['functions'],['SPACE']); self.assertTrue(r['low_stable']); self.assertFalse(r['automatic_promotion'])
+        self.assertEqual(r['rings'][0]['functions'],['MANTRA']); self.assertEqual(r['rings'][3]['functions'],['SPACE']); self.assertTrue(r['low_stability_required']); self.assertIsNone(r['low_stable']); self.assertFalse(r['audio_measured']); self.assertFalse(r['automatic_promotion'])
     def test_negative(self): self.assertIsNone(arrange(self.report(['MANTRA','SPACE'],['MANTRA'])))
     def test_no_candidate(self): self.assertIsNone(arrange(self.report(['MANTRA','SPACE'],candidate=False)))
     def test_foreign(self):
