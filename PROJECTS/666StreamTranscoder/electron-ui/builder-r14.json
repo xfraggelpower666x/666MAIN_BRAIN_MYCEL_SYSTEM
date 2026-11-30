@@ -42,7 +42,10 @@
     "oneClick": false,
     "allowToChangeInstallationDirectory": true,
     "perMachine": false,
-    "createDesktopShortcut": true
+    "createDesktopShortcut": true,
+    "artifactName": "666StreamTranscoder-R14-CANDIDATE-SETUP-${version}-${arch}.${ext}"
   },
-  "artifactName": "666StreamTranscoder-R14-CANDIDATE-${version}-${arch}.${ext}"
+  "portable": {
+    "artifactName": "666StreamTranscoder-R14-CANDIDATE-PORTABLE-${version}-${arch}.${ext}"
+  }
 }
