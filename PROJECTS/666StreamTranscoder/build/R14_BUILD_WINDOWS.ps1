@@ -30,6 +30,13 @@ if ($Action -eq "check") {
   Write-Host "Source checks passed; no EXE/Setup built."
   exit 0
 }
+# Never leak optional original-builder Last.fm environment keys into distributed files.
+if ($env:LASTFM_API_KEY -or $env:LASTFM_API_SECRET) {
+  throw "Build blocked: remove LASTFM_API_* from this build session. Secrets must never be embedded."
+}
+if (Test-Path (Join-Path $root "radiostreamer/_keys.py")) {
+  throw "Build blocked: existing private _keys.py detected. Do not copy secrets into releases."
+}
 Write-Host "Original 3DX build creates/updates venv, downloads FFmpeg/yt-dlp and may install build packages."
 $reply=Read-Host "Use preserved 3DX build/build.ps1 now? [J/N]"
 if ($reply -ne "J") { throw "Build cancelled; no runtime installation started" }

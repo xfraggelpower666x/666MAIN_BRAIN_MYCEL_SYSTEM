@@ -76,6 +76,17 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_windows_endpoint_ids.py' -v
       - name: Read-only IMMDevice enumeration on Windows runner
         run: python scripts/windows_hardware_probe.py --json
+      - name: R14 PowerShell build and host-acceptance parser smoke (no build)
+        shell: pwsh
+        run: |
+          $files = @('build/R14_BUILD_WINDOWS.ps1','scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1')
+          foreach ($file in $files) {
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $file), [ref]$tokens, [ref]$errors) | Out-Null
+            if ($errors.Count -gt 0) { throw "PowerShell syntax error in $file" }
+          }
+
 
   electron-readonly-status:
     name: Electron R13 read-only contract tests (no broadcast)
