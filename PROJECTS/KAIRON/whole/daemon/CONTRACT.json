@@ -197,5 +197,17 @@
     "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
     "revision": "R26.3",
     "mandatory": true
+  },
+  "gpt_native_chat_guidance": {
+    "revision": "R26.5",
+    "protocol": "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md",
+    "runtime": "GPT_NATIVE_CHAT",
+    "apply": "EVERY_RELEVANT_TURN",
+    "python_required": false,
+    "windows": "HOLD",
+    "no_redundant_confirmation": true,
+    "release_gates_do_not_block_creative_chat": true,
+    "automatic_dispatch": false,
+    "host_acceptance": "OPEN"
   }
 }

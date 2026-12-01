@@ -7,7 +7,7 @@
   "bindings": {
     "governance/GPT_NATIVE_ROOT_LOCK_R263.json": "fb6131d809d763e2f06135a1e928ade5cd7107df",
     "whole/KAIRON_CONTRACT.json": "bee5f746dcbb16083a07acfe3c443755508727d2",
-    "whole/daemon/CONTRACT.json": "a1e2aeda5f428e6f850c751df0c99937457cbdfe",
+    "whole/daemon/CONTRACT.json": "15cead323e306c6b93e5176d6e933afa6b9b9378",
     "triggers/TRIGGER_REGISTRY.json": "8695302d852a84dfe833bff89b9daca5c85ab98e",
     "livecircle/CURRENT_STATE.json": "bccd7258772fc97b6b7942fba49666797237b259",
     "whole/migration/R26_2_CURRENT_STATE.json": "fcda1f2d9bd8645b35e76eacb02b62be6bc6204b",
@@ -52,7 +52,8 @@
     "source/engine/mandala.py": "e3d067a972be8f7044df498815acc00ca80b7eaa",
     "source/engine/device_output.py": "1f6e82c05285a9740fe09bc59c4ae2477f697804",
     "source/engine/creative_causal.py": "7e00a5576b34b78474e9cb6b54ff1fcb82848dae",
-    "source/engine/semantic_intelligence.py": "51cbcd4cc26dd44425eccfcee1984935c624988f"
+    "source/engine/semantic_intelligence.py": "51cbcd4cc26dd44425eccfcee1984935c624988f",
+    "whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md": "4f29758806dbde5b381eb09d9eaeb80df475591a"
   },
   "historical_track_chain": "PRESERVE",
   "development_evidence": "whole/migration/R26_2_CURRENT_STATE.json",
@@ -61,5 +62,6 @@
   "windows": "HOLD",
   "production_promotion": false,
   "host_acceptance": "OPEN",
-  "trigger_installation": "NOT_INSTALLED"
+  "trigger_installation": "NOT_INSTALLED",
+  "last_binding_revision": "R26.5"
 }

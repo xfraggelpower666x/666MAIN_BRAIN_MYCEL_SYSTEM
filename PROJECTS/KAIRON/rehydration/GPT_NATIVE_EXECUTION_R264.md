@@ -7,3 +7,6 @@ Apply current creator intent to semantic function witnesses and counterrelations
 
 ## Native guidance and update
 Render the existing menu and return anchor with evidence and unresolved gates. A menu is navigation, not execution. Select only native tasks; reject Windows work unless explicitly reauthorized separately. Use GitHub and Plugin Creator directly; optional local tools are evidence helpers only. Preserve one plugin identity, check release CAS, compare complete source inventory, skip unchanged releases, reconcile unpacked backup and publish its checkpoint last. No Suno calls without approval. No production pointer until native acceptance is independently proven.
+
+## R26.5 chat guidance
+Apply `whole/daemon/GPT_NATIVE_CHAT_GUIDANCE_R265.md` on relevant turns. Release gates restrict release, not native creative conversation. Continue authorized work rather than repeating menus.

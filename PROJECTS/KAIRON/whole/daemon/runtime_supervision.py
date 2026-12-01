@@ -14,7 +14,7 @@ BASE = 'f95229f549196522142e1b59a83c7d3d9a64ae6d'
 TESTED = '2f374738359feaff564e73fd90c5b52766b26529'
 ROOT = Path(__file__).resolve().parents[2]
 PINS = {
-    'whole/daemon/CONTRACT.json': '3fcec749ec14ca90fd6992e95a4cdaec88ec3059',
+    'whole/daemon/CONTRACT.json': '15cead323e306c6b93e5176d6e933afa6b9b9378',
     'whole/daemon/supervision.mjs': '10156e77995a5b015640c6f7709399800381b9ba',
     'whole/daemon/guidance.py': '594de3184b718d49f137904ada2451dffb1569c0',
     'whole/daemon/connector_runtime.py': '4c752b6a3b8be6e604834da4d9ba32b3e1242d1c',
