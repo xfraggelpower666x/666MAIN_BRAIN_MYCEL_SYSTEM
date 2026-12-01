@@ -1,15 +1,31 @@
-# 666 Track Design Intelligenz v2.5 · 666TDI
-**System-ID:** 666TDI-001 · **Namespace:** 666TDI · **Charakter:** er/ihn/ihm/sein.
+# KAIRON · MUSIC INTELLIGENCE
+**System-ID:** 666TDI-001 · **Namespace:** KAIRON · **Status:** STAGED_CANDIDATE
 
-Dieses Verzeichnis gehört ausschließlich dem eigenständigen System 666TDI; 666MAIN BRAIN ist Repository-Container, keine Musik- oder Identitätsautorität. LYVRA bleibt eine lesende historische Erkenntnisquelle, nicht Parent oder Runtime.
+## R26.2 · Aktueller Repository- und Release-Readback
 
-## Aktueller Repository-Stand
-- Current: **v2.5 / R0.9**, Root-Pointer CURRENT_POINTER.json.
-- Die native TDI-Quelle wurde aus dem letzten gültigen TDI-Pointer-Stand wiederhergestellt.
-- Das Source-Manifest enthält 75 Quelldateien; **75/75 Git-Blob-SHAs stimmen** mit dem Manifest überein.
-- Der Root-Pointer steht auf VERIFIZIERT_REPO_SOURCE.
-- Die Wiederherstellung wurde in einem separaten Backup-Branch vorab gesichert. Der aktuelle Branch wurde nicht zurückgesetzt; ausschließlich PROJECTS/666TDI wurde wiederhergestellt.
-- Der GitHub-Quellreadback ist verifiziert. Ein erneuter lokaler Python-Rehydration-Lauf und eine native Host-Abnahme sind in dieser Sitzung nicht ausgeführt.
+- Verifizierter Candidate-Branch: `integration/kairon-r19-native-20261126`.
+- Verifizierter HEAD: `4170e8f57d8b2f07458560b43e65bef471f67d4c`.
+- Git Tree: `c0b3da17689ad905dd6438ef730d08400777c389`.
+- Native Source: **126/126 Git-Blob-SHAs** stimmen mit `transfer/SOURCE_MANIFEST.json` überein.
+- Native Regression: **358/358 PASS** am Source-Commit `5154bbf1b147431582361348f1cb9af8cae61a87`; Whole Daemon: **102/102 PASS**; GitHub Actions Run [46542761625](https://github.com/xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM/actions/runs/46542761625).
+- Der abschließende HEAD `4170e8f` ist der danach veröffentlichte Backup-Checkpoint-Commit; sein Diff aktualisiert ausschließlich `live_plugin_backup/BACKUP_CURRENT.json`.
+- Originalplugin: private bestehende Plugin-ID `plugins_6b07740c65d88191b08a593d460e6630`, Version **0.1.4**, Release `pluginrel_6b0e0fdd9cd0819186ce9efcdff6b47f`; 14 Skills und 2 Manifeste, direkter Plugin-Creator-Readback.
+- Entpacktes Live Backup: **16/16 Dateien**, Checkpoint `BACKUP_CURRENT.json`, Status `BACKUP_VERIFIED`; Backup bleibt sekundär und ist keine Authority.
+- R23–R26 native Erweiterungen sind im Source-Tree vorhanden; die R26-Dateien umfassen `engine/card_mycel.py` und `tests/test_r26_card_mycel.py`.
+
+## Authority- und Freigabestatus
+
+- KAIRON bleibt **STAGED_CANDIDATE**. Es existiert kein nativer `PROJECTS/KAIRON/CURRENT_POINTER.json`; der Legacy-Pointer unter `whole/migration/LEGACY_CURRENT_POINTER.json` bleibt historische 666TDI-Authority und wird nicht promotet.
+- `plugin/release-binding.json`: `canonical_pointer_blob=null`, `status=POINTER_PENDING`, `host_acceptance=OPEN`, `production_promotion=false`.
+- Native Plugin-Host-Abnahme und unabhängige Fresh-Host-Ausführung: **OPEN**.
+- Native Triggerinstallation und registrierter UPDATE-Trigger: **NOT_INSTALLED / false** laut Governance.
+- Windows Studio bleibt **HOLD / OPTIONAL_BONUS**. Keine Suno-Credits, keine Fremdsystem-Writes.
+- `livecircle/CURRENT_STATE.json` bleibt als unveränderte historische Track-Ereigniskette Revision 4 vom 21.11.2026 erhalten. Sie wird nicht durch einen erfundenen R26.2-Systemzustand ersetzt; ein systemweiter LiveCircle-Abgleich benötigt die native Event-/Rehydration-Vertragsprüfung.
+- Die Quell- und Plugin-Version sind aktuell verifiziert; ein produktiver KAIRON-Cutover ist ausdrücklich **nicht** erfolgt.
+
+## Kontinuitätsregel
+
+Die folgenden 666TDI v2.5 / R0.9–R1.4-Abschnitte sind erhaltene historische Herkunftsdokumentation. Sie sind weder KAIRON Current noch eine Berechtigung, historische TDI-Pointer, Trigger oder Pfade als KAIRON-Livezustand zu verwenden.
 
 ## Eigener LiveCircle und eigene Rehydration
 - livecircle/CURRENT_STATE.json: TDI-eigene Ereigniskette; Identität 666TDI-001.
@@ -68,3 +84,4 @@ Additiver Ausgabeadapter `source/engine/device_output.py` und dieselbe R1.1/R1.2
 
 ## R1.4 – Creator Evidence Learning
 Die vorhandene Engine erhält ein lokal speicherbares und ausdrücklich vom Creator bestätigtes Outcome-Learning. Bewertungen sind getrennt von Audio-Messung und nachweisbarer Kausalität; Widersprüche und Track-Isolation bleiben erhalten. Neue Dateien unter `source/engine/creator_learning.py` und `source/tests/test_creator_learning.py`; bestehender R1.1-R1.3-Daemon zeigt Feedback und Lernbericht. Siehe `source/docs/R14_CREATOR_EVIDENCE_LEARNING.md`.
+

@@ -1,0 +1,63 @@
+{
+  "schema": "KAIRON_R26_2_CURRENT_STATE_V1",
+  "system_id": "666TDI-001",
+  "namespace": "KAIRON",
+  "state": "STAGED_CANDIDATE",
+  "repository": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+  "branch": "integration/kairon-r19-native-20261126",
+  "head": "4170e8f57d8b2f07458560b43e65bef471f67d4c",
+  "tree": "c0b3da17689ad905dd6438ef730d08400777c389",
+  "pre_change_backup_branch": "backup/kairon-r262-pre-4170e8f-20261201",
+  "pre_change_backup_head": "4170e8f57d8b2f07458560b43e65bef471f67d4c",
+  "source_manifest": {
+    "revision": "R26",
+    "file_count": 126,
+    "git_blob_matches": 126,
+    "mismatches": 0,
+    "blob": "23f4a29b25de0c19a35904ca8c77d352ecf6df24"
+  },
+  "regression": {
+    "source_tests": 358,
+    "source_result": "PASS",
+    "daemon_tests": 102,
+    "daemon_result": "PASS",
+    "workflow_run": 46542761625,
+    "workflow_head": "5154bbf1b147431582361348f1cb9af8cae61a87",
+    "final_head_is_checkpoint_only": true
+  },
+  "plugin": {
+    "plugin_id": "plugins_6b07740c65d88191b08a593d460e6630",
+    "version": "0.1.4",
+    "release_id": "pluginrel_6b0e0fdd9cd0819186ce9efcdff6b47f",
+    "skill_count": 14,
+    "manifest_count": 2,
+    "direct_readback": "16_OF_16"
+  },
+  "live_backup": {
+    "file_count": 16,
+    "status": "BACKUP_VERIFIED",
+    "checkpoint": "PROJECTS/KAIRON/live_plugin_backup/BACKUP_CURRENT.json",
+    "authority": false
+  },
+  "open_gates": {
+    "native_current_pointer": "MISSING",
+    "plugin_binding": "POINTER_PENDING",
+    "canonical_pointer_blob": null,
+    "native_host_acceptance": "OPEN",
+    "fresh_plugin_host_acceptance": "OPEN",
+    "trigger_installation": "NOT_INSTALLED",
+    "registered_update_trigger": false,
+    "livecircle_system_alignment": "OPEN_HISTORICAL_TRACK_EVENT_CHAIN_PRESERVED",
+    "production_promotion": false,
+    "windows": "HOLD"
+  },
+  "constraints": {
+    "no_new_plugin_identity": true,
+    "no_foreign_writes": true,
+    "no_suno_credits": true,
+    "windows_hold": true,
+    "backup_is_not_authority": true,
+    "historical_666TDI_pointer_not_promoted": true
+  },
+  "next_step": "Independent fresh plugin-host acceptance; inspect native rehydration, trigger, LiveCircle and surface-parity contracts; resolve evidenced defects only; pointer last only after all gates pass."
+}
