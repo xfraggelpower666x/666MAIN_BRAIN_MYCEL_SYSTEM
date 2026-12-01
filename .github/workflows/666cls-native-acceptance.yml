@@ -1,0 +1,54 @@
+name: 666CLS native acceptance (read-only)
+on:
+  push:
+    branches:
+      - 'acceptance/666cls-native-*'
+permissions:
+  contents: read
+jobs:
+  cls-native:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Native current rehydration (read-only)
+        working-directory: PROJECTS/666CLS
+        run: |
+          python - <<'PY'
+          import sys
+          from pathlib import Path
+          sys.path.insert(0,str(Path("runtime").resolve()))
+          import cls_livecircle as cls
+          current=cls.rehydrate(Path("."))
+          print("NATIVE_REHYDRATION:",current)
+          assert current["system_id"] == "666CLS-CORE-001"
+          assert current["version"] == "1.24.11"
+          assert current["status"] == "VERIFIZIERT"
+          PY
+      - name: Native CLS full regression
+        working-directory: PROJECTS/666CLS
+        run: python -m unittest discover -s tests -v
+      - name: Isolated R08 invariants (no candidate execution)
+        working-directory: PROJECTS/666CLS
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          root=pathlib.Path('.')
+          p=json.loads((root/'CURRENT_POINTER.json').read_text())
+          cp=p["source_publication_checkpoint"]
+          b=json.loads((root/cp["boundary"]).read_text())
+          assert cp["autoload"] is False
+          assert cp["runtime_promotion"] is False
+          assert cp["pfs_hold_preserved"] is True
+          assert cp["host_acceptance"] is False
+          assert b["executable"] is False
+          assert b["native_promotion"] is False
+          assert b["current_owner"] == "666PFS-CURES-001"
+          assert (root/cp["source_root"]).is_dir()
+          print("R08_BOUNDARY_READ_ONLY_PASS")
+          PY
