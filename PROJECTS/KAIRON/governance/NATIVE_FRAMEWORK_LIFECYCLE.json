@@ -18,7 +18,10 @@
     "role": "OPTIONAL_BONUS",
     "native_release_gate": false,
     "source_preservation": true,
-    "independent_windows_acceptance": true
+    "independent_windows_acceptance": true,
+    "state": "HOLD",
+    "native_development_gate": false,
+    "autoactivation": false
   },
   "lifecycle": {
     "states": [
@@ -55,5 +58,10 @@
     "no_cross_system_merge": true,
     "no_production_promotion": true,
     "pointer_last": true
+  },
+  "gpt_native_root_lock": {
+    "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "revision": "R26.3",
+    "mandatory": true
   }
 }

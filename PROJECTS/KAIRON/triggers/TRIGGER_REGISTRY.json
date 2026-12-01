@@ -48,5 +48,10 @@
       "ambiguous": "NO_ACTIVATION"
     }
   },
-  "status": "CANDIDATE_NOT_INSTALLED"
+  "status": "CANDIDATE_NOT_INSTALLED",
+  "gpt_native_root_lock": {
+    "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "revision": "R26.3",
+    "mandatory": true
+  }
 }

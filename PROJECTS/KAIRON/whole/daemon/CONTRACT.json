@@ -72,7 +72,10 @@
     "larger_sets": "GREEDY_MAXIMAL_NOT_PROVEN_MAXIMUM",
     "no_auto_dispatch": true,
     "completed_ids_require_verified_evidence": true,
-    "host_acceptance": "OPEN"
+    "host_acceptance": "OPEN",
+    "native_scope_excludes": [
+      "windows_studio/"
+    ]
   },
   "active_architecture_supervision": {
     "revision": "R17",
@@ -187,6 +190,12 @@
     "checkpoint_last": true,
     "independent_source_readback": true,
     "idempotent_reconciliation": true,
-    "host_acceptance": "OPEN"
+    "host_acceptance": "OPEN",
+    "native_connector_execution": "DIRECT_CHAT_CONNECTORS_OR_OPTIONAL_ADAPTER"
+  },
+  "gpt_native_root_lock": {
+    "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "revision": "R26.3",
+    "mandatory": true
   }
 }

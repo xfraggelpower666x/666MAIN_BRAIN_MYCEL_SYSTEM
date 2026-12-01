@@ -68,5 +68,10 @@
   "windows_release_requires": [
     "Windows regression",
     "Windows packaging and host acceptance"
-  ]
+  ],
+  "gpt_native_root_lock": {
+    "path": "governance/GPT_NATIVE_ROOT_LOCK_R263.json",
+    "revision": "R26.3",
+    "mandatory": true
+  }
 }
