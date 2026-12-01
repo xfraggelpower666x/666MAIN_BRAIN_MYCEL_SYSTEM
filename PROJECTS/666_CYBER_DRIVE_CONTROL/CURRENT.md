@@ -117,4 +117,16 @@ R19_BUILDKIT_LANGUAGE_THEME: settings persisted but actual application translati
 R19_BUILDKIT_WINDOWS_CI_RUN: 45719694412; pending at latest readback
 R19_BUILDKIT_HOST_GATE: Windows CI tests/EXE artifacts and native GUI/settings/dialog acceptance READBACK_PENDING
 
+
+R19_WINDOWS_GUI_ACCEPTANCE_RECEIPT_2026_12_01: docs/WINDOWS_GUI_ACCEPTANCE_2026-12-01.json
+R19_WINDOWS_GUI_ACCEPTANCE_BUILD_SOURCE: be25a5c0d94bb767cae2ac5e21556c614359ec06
+R19_WINDOWS_GUI_ACCEPTANCE_CI_RUN: 45719694412 / job 139575390845 / artifact 15072211065
+R19_WINDOWS_GUI_ACCEPTANCE_BINARIES: Portable and NSIS Setup SHA256 + ZIP CRC + MZ/PE headers independently VERIFIED
+R19_WINDOWS_GUI_ACCEPTANCE_TESTS: 285 R18 PASS / 3 SKIPPED; R19 Node 3+5 PASS; R19 Python 3 PASS; frozen-engine --once PASS
+R19_WINDOWS_GUI_ACCEPTANCE_SOURCE_TREE: R18/R19/BUILD/tests subtrees byte-identical between build source and 2026-12-01 observed HEAD
+R19_WINDOWS_GUI_ACCEPTANCE_GUI_HOST: Linux; Windows interactive desktop, Wine and PowerShell not available; GUI execution READBACK_PENDING
+R19_WINDOWS_GUI_ACCEPTANCE_OPEN: Portable main-window startup; settings F10/F11; setup chooser/uninstall; tray; overlay; USB hotplug; full R18 Classic parity
+R19_WINDOWS_GUI_ACCEPTANCE_REPAIR: NO_CODE_REPAIR; no new native GUI runtime defect proven
+R19_WINDOWS_GUI_ACCEPTANCE_SCOPE: this project only; R18 and foreign native authorities unchanged
+
 NEXT_EXECUTABLE: run clean Windows graphical acceptance on verified CI Portable/Setup executables, test setup destination selection/uninstall, tray/overlay/USB hotplug and Classic parity; binary hashes already verified
