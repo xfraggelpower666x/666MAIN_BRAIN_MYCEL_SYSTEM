@@ -1,0 +1,33 @@
+{
+  "schema": "KAIRON_R261_RELEASE_SOURCE_BINDING_V1",
+  "system_id": "666TDI-001",
+  "source_commit": "7679707450b21ca67a925bf96f697f91450b9b57",
+  "source_tree": "1e4eb52281f3ef0e389246a0dcedec1d6578bad5",
+  "plugin_id": "plugins_6b07740c65d88191b08a593d460e6630",
+  "release_id": "pluginrel_6b0e0fdd9cd0819186ce9efcdff6b47f",
+  "version": "0.1.4",
+  "files": {
+    ".codex-plugin/plugin.json": "12e29044ea0f40a6090f4f6fa10d4c8ccd124bbe",
+    "plugin.json": "af335455c8c48c4d0ca8784e09335dc02388818f",
+    "skills/kairon-active-architecture-supervision/SKILL.md": "e000e91eeda6fc82d49560d7e818379e8877e115",
+    "skills/kairon-context-recovery/SKILL.md": "4d415659dd121c18a46a21242b89eced68fe8f53",
+    "skills/kairon-daemon/SKILL.md": "368fb931ea75a434af7e84210fb64f976f1c2adf",
+    "skills/kairon-surface-parity/SKILL.md": "f20bd1030652051109ab978d857f231903abcd26",
+    "skills/kairon-visual-intelligence/SKILL.md": "e2379efe354d73d9062eee1cf1b03591b6136ca6",
+    "skills/tdi-audio-audit/SKILL.md": "9e33f284145c3063f42056ee09ab761140e20037",
+    "skills/tdi-continuity/SKILL.md": "c74fbbd648849cd9e9337ae7968c41d0ee45f2d8",
+    "skills/tdi-creator-learning/SKILL.md": "f47079926f78a3858e58242edfdce5c4c7cc6f23",
+    "skills/tdi-musical-intelligence/SKILL.md": "9770579f774ddaff8fd95db459a81ce8b6ac692a",
+    "skills/tdi-systemstart/SKILL.md": "e3c736aa0c8a9af153c5cc1b478969c6a72ebc2d",
+    "skills/tdi-track-design/SKILL.md": "24f239ba42a1834b87257ca70d87c507015ebf97",
+    "skills/tdi-trigger-router/SKILL.md": "219b1136d50d1363257895474760fcd90cfdc39b",
+    "skills/tdi-update/SKILL.md": "ff0cbdb57b56255f3fbac595b3b6992d459a5c0b",
+    "skills/tdi-visual-intelligence/SKILL.md": "8099df8fe3d2fd304dc2c3d554452ea806c7c718"
+  },
+  "file_count": 16,
+  "skill_count": 14,
+  "pre_change_backup": "backup/kairon-r261-sync-pre-7679707",
+  "release_readback": "16_OF_16_DIRECT_CONTENT_MATCH",
+  "host_acceptance": "OPEN",
+  "production_promotion": false
+}

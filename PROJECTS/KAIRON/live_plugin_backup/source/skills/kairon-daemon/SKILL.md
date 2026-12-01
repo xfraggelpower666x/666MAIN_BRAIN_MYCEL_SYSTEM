@@ -10,3 +10,6 @@ For every relevant process, resolve independent workstreams, dependencies, read/
 
 ## R17/R18
 Apply kairon-active-architecture-supervision and kairon-context-recovery in every relevant process. Distinguish actual receipts from proposed work. Keep context recovery read-only; use authorized update flow for repairs.
+
+## R26.1 native musical evolution
+Use R23–R26 reports as contextual evidence across existing native workflows. Resolve genre and motor boundaries before card candidates; distinguish real-time drift from perceptual motion. Windows HOLD; no independent dispatch.
