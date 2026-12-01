@@ -1,0 +1,98 @@
+{
+  "schema": "666-cyber-drive.windows-acceptance.receipt.v1",
+  "date": "2026-12-01",
+  "audit_mode": "READ_ONLY_ARTIFACT_AND_SOURCE; no Windows GUI host",
+  "source": {
+    "repository": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+    "branch": "666MAIN_BRAIN",
+    "build_source_commit": "be25a5c0d94bb767cae2ac5e21556c614359ec06",
+    "observed_head_before_report": "a11d5e2efe1665fdd9dc1d2d4d1fe7d3858b57ac",
+    "unchanged_subtrees": {
+      "r18": "486793ee78c1cac61f208e1d43f84e9dae434044",
+      "r19_electron": "0d74b08a8cfd6a093756150709547265b34f2274",
+      "build": "57eeaa58c6d5c27614e310f99c8b5131eb53fc7f",
+      "tests": "7001058447a41a056e2046748dd4a340208843bc"
+    }
+  },
+  "ci": {
+    "run_id": 45719694412,
+    "job_id": 139575390845,
+    "artifact_id": 15072211065,
+    "conclusion": "success",
+    "tests": {
+      "r18": "285 passed, 3 skipped",
+      "renderer_node": "3 passed",
+      "settings_node": "5 passed",
+      "r19_python": "3 passed",
+      "frozen_engine_once": "PASS"
+    },
+    "zip_sha256": "9E1FFDDDB11B65ABF4FCA80EDC36A38A8CDBE37DD084659618E80F9C91234834"
+  },
+  "binaries": [
+    {
+      "name": "666-Cyber-Drive-Control-0.19.1-dev-x64-PORTABLE.exe",
+      "bytes": 82780503,
+      "sha256": "DDC70956F54AA0B08F62D797481B5E6735A0001FBC110A099F47DEF1AE7643C7",
+      "mz": true,
+      "pe": true,
+      "machine": "0x014C",
+      "status": "VERIFIED"
+    },
+    {
+      "name": "666-Cyber-Drive-Control-0.19.1-dev-x64-SETUP.exe",
+      "bytes": 83008323,
+      "sha256": "EB06C2203772E4E8070427B2F1A7CCFA3F193BFCEC34532DBB4DC0CFAADF2A09",
+      "mz": true,
+      "pe": true,
+      "machine": "0x014C",
+      "status": "VERIFIED"
+    }
+  ],
+  "acceptance": [
+    {
+      "gate": "Native Windows GUI launch",
+      "status": "READBACK_PENDING",
+      "reason": "No interactive Windows host"
+    },
+    {
+      "gate": "Settings dialog and F10/Ctrl+,",
+      "status": "READBACK_PENDING",
+      "reason": "Static wiring and Node persistence tests only"
+    },
+    {
+      "gate": "Fullscreen F11 and settings restore",
+      "status": "READBACK_PENDING",
+      "reason": "No BrowserWindow runtime observation"
+    },
+    {
+      "gate": "Setup directory chooser and uninstall",
+      "status": "READBACK_PENDING",
+      "reason": "NSIS config oneClick=false, allowToChangeInstallationDirectory=true only"
+    },
+    {
+      "gate": "Tray and overlay",
+      "status": "READBACK_PENDING",
+      "reason": "Source present, no desktop display"
+    },
+    {
+      "gate": "USB hotplug, volume GUID mapping",
+      "status": "READBACK_PENDING",
+      "reason": "No Windows host with removable hardware"
+    },
+    {
+      "gate": "R18 Classic feature parity",
+      "status": "PARTIAL",
+      "reason": "R19 provides read-only Classic preview; hardware control not verified"
+    },
+    {
+      "gate": "Production signing",
+      "status": "OPEN",
+      "reason": "CI stated no signing info identified"
+    }
+  ],
+  "repair": {
+    "status": "NO_CODE_REPAIR",
+    "reason": "No new defect proven from runtime evidence"
+  },
+  "provenance": "Independent local extraction/hash verification of original GitHub Actions artifact, readback of current GitHub sources and published Windows CI logs"
+}
