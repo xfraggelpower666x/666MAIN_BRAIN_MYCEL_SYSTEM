@@ -1,0 +1,103 @@
+{
+  "role": "LEGACY_RECOVERY_ONLY",
+  "source_version": "1.0.2",
+  "source_release": "pluginrel_6b08cc65c7fc8191b8230fedbf6670b4",
+  "verified_source_commit": "6b5ccb8b6160b6d1d23ea5945ad5fa1798a74138",
+  "files": [
+    {
+      "original": "skills/lyvra-suno-provider-intelligence/scripts/policy.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-provider-intelligence/scripts/policy.py",
+      "git_blob_sha": "95c151ecf782357ef87b6acc123a44ae97ea17d6",
+      "bytes": 625
+    },
+    {
+      "original": "skills/lyvra-suno-provider-intelligence/scripts/test_policy.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-provider-intelligence/scripts/test_policy.py",
+      "git_blob_sha": "a52f7b7e9ebb9f1ca543a2a1a7f62d06e8e7fca2",
+      "bytes": 1252
+    },
+    {
+      "original": "skills/lyvra-suno-track-design/scripts/checkpoint.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-track-design/scripts/checkpoint.py",
+      "git_blob_sha": "6f63e85a8b7ed919c02d74d99bd603c64bcbadfd",
+      "bytes": 8387
+    },
+    {
+      "original": "skills/lyvra-suno-track-design/scripts/evidence_bridge.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-track-design/scripts/evidence_bridge.py",
+      "git_blob_sha": "39323cb3e4d5fc997111dcba3fb7399a573e0f03",
+      "bytes": 2057
+    },
+    {
+      "original": "skills/lyvra-suno-track-design/scripts/test_checkpoint.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-track-design/scripts/test_checkpoint.py",
+      "git_blob_sha": "9e8857771a109d06f24693f1fe28923094c0cb37",
+      "bytes": 7973
+    },
+    {
+      "original": "skills/lyvra-suno-track-design/scripts/test_evidence_bridge.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-track-design/scripts/test_evidence_bridge.py",
+      "git_blob_sha": "af382535aaedabed4de0eb8c111fd4d1b680446c",
+      "bytes": 2261
+    },
+    {
+      "original": "skills/lyvra-suno-track-design/scripts/test_music_intelligence_bindings.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-track-design/scripts/test_music_intelligence_bindings.py",
+      "git_blob_sha": "056311ca9df0b85c09abf2efc1d9b546f74e4a8c",
+      "bytes": 5327
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/assets/charts.html",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/assets/charts.html",
+      "git_blob_sha": "8e16c26bab7a06756bb97e61d1f8089b09ca8e5f",
+      "bytes": 14567
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/assets/companion.js",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/assets/companion.js",
+      "git_blob_sha": "6fcc0c6dcfff0c1dd21d187c188316240f58e2cc",
+      "bytes": 12412
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/assets/ui-template.html",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/assets/ui-template.html",
+      "git_blob_sha": "a6c81cf5e1f3d623f887f5cbfd3d2c652e84d741",
+      "bytes": 10744
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/assets/visual-daemon.html",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/assets/visual-daemon.html",
+      "git_blob_sha": "2408b2eec314bc932f62c8edd3b4a808edc47cf8",
+      "bytes": 3807
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/assets/visualform-menu.html",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/assets/visualform-menu.html",
+      "git_blob_sha": "59ac869b9a22bef3a4f4ac56272139498b85da17",
+      "bytes": 24318
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/references/interactive-track-view.md",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/references/interactive-track-view.md",
+      "git_blob_sha": "ef999698505329cd413370592729602d655b1a61",
+      "bytes": 2227
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/scripts/render_track.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/scripts/render_track.py",
+      "git_blob_sha": "83ed1a53205ef954f78170ef3fdcc76792724ba2",
+      "bytes": 8965
+    },
+    {
+      "original": "skills/lyvra-suno-visual-guide/scripts/render_ui.py",
+      "backup": "PROJECTS/LYVRA_SUNO_MCP/legacy/1.0.2/skills/lyvra-suno-visual-guide/scripts/render_ui.py",
+      "git_blob_sha": "9f8417aba6c1774c9a5517e466a8a484aab6c65c",
+      "bytes": 12800
+    }
+  ],
+  "parity": "15/15 Git blob tree match",
+  "runtime": false,
+  "authority": false,
+  "autoactivation": false,
+  "removal_gate": "Every required semantic, causal, validation, safety, visual, continuity and consumer capability must be mapped and verified natively before deletion. Additional reference dependencies may be needed for historical executable restoration."
+}
