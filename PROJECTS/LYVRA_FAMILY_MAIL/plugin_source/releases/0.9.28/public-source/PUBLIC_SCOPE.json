@@ -1,0 +1,31 @@
+{
+  "version": "0.9.28",
+  "scope": "PUBLIC_SAFE_SUBSET",
+  "complete_plugin": false,
+  "source_files": 80,
+  "public_files": [
+    {
+      "path": "ASSET_SCALE_REPAIR_README.md",
+      "sha": "159da0bdcfc062df29304092114a94aa4cb093f6"
+    },
+    {
+      "path": "ICON_BINDING_REPAIR_v0.9.15.md",
+      "sha": "847fabe2c122c2a2e578c312a19096636d9418e7"
+    },
+    {
+      "path": "metadata/COPYRIGHT_CREDIT.md",
+      "sha": "b229fa47880cf03b3b139079ea1d6eb7843a9614"
+    },
+    {
+      "path": "metadata/BRAND_IDENTITY_RULES.md",
+      "sha": "4f39ad4badb2026184150b51dc682379a2381755"
+    },
+    {
+      "path": "docs/GOOGLE_CONNECTOR_GUARD_LOG_SCHEMA.json",
+      "sha": "7eb708e16687a7100c3ec719bf83935b5fe038fe"
+    }
+  ],
+  "withheld_count": 75,
+  "withheld_policy": "Private or not individually cleared; deny by default. Full operational source remains private.",
+  "license": "No new license granted"
+}

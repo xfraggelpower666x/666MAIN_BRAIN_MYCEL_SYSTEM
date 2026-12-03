@@ -1,0 +1,29 @@
+{
+  "schema": "lyvra.family-mail.google-connector-guardian.audit.v1",
+  "type": "schema-example-not-runtime-log",
+  "fields": [
+    "incident_id",
+    "timestamp",
+    "actor_scope",
+    "plugin_id",
+    "release_id",
+    "operation_class",
+    "target_document_id",
+    "source_revision",
+    "authorization_basis",
+    "attempt",
+    "provider_error_code",
+    "provider_message_sanitized",
+    "causal_class",
+    "preflight_evidence",
+    "readback_result",
+    "duplicate_check",
+    "retry_decision",
+    "final_state",
+    "next_safe_action",
+    "host_proof"
+  ],
+  "retention": "ONLY in existing approved private log storage; default ephemeral",
+  "content_policy": "NO TOKENS, LETTER BODY, PERSONAL MAIL CONTENT, CREDENTIALS",
+  "note": "Skill specification only; no daemon, scheduled task, automatic write or persistent logger is provisioned."
+}
