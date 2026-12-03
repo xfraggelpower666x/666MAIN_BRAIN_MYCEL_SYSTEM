@@ -1,0 +1,137 @@
+{
+  "framework": "666 CYBER FREAK LOVE",
+  "version": "1.4.0",
+  "freeze_id": "666CFL-1.4.0",
+  "format": "16:9",
+  "default_stack": 3,
+  "default_variation": "EXTREME",
+  "separate_images_only": true,
+  "collage": false,
+  "title_causality": true,
+  "frame": {
+    "title_slot": "TOP_FRAME_SEGMENT",
+    "reaction_text_slot": "BOTTOM_FRAME_SEGMENT",
+    "reaction_text_language": "American English",
+    "reaction_text_must_derive_from_title": true
+  },
+  "defaults": {
+    "preset": 10,
+    "title": "RANDOM",
+    "scenery": "RANDOM_CAUSAL",
+    "frame": "RANDOM_CAUSAL",
+    "font": "RANDOM_CAUSAL",
+    "holograms": "RANDOM_CAUSAL",
+    "outfit": "RANDOM_CAUSAL",
+    "pose": "RANDOM_CAUSAL",
+    "bottom_text": "RANDOM_CAUSAL"
+  },
+  "priority": [
+    "CORE_DNA",
+    "FORMAT_SAFETY",
+    "USER_HOLD",
+    "PRESET",
+    "TITLE_CAUSAL_DERIVATION",
+    "RANDOM_VARIATION"
+  ],
+  "parent_freeze": "666CFL-1.3.0",
+  "physical_frame_engine": {
+    "world_object": true,
+    "zones": [
+      "top",
+      "bottom",
+      "left",
+      "right"
+    ],
+    "occupancy_default_percent": "6-12",
+    "normal_max_percent": 15,
+    "light_coupling": true,
+    "complexity_levels": 5,
+    "title_slot": "top",
+    "causal_reaction_slot": "bottom"
+  },
+  "visual_qa": {
+    "enabled": true,
+    "repair_scope": "affected_layer_or_failed_stack_item",
+    "completion_requires_pass": true
+  },
+  "stack_recovery": {
+    "per_image_transaction": true,
+    "preserve_completed_items": true
+  },
+  "source_adaptation": {
+    "source": "PHG_3001_v2_13_0",
+    "mode": "concept_adaptation_only",
+    "source_mutation": false
+  },
+  "system_id": "666CFL-CORE-001",
+  "namespace": "666CFL",
+  "triggers": {
+    "systemstart": "666CFL SYSTEMSTART",
+    "menu": "666CFL MENÜ",
+    "next": "666CFL NEXT",
+    "exact_direct_input_only": true
+  },
+  "world_entities": {
+    "default": "RANDOM_CAUSAL",
+    "creatures": [
+      "NEON_WOLF",
+      "CYBER_RAVEN",
+      "SYNTH_PANTHER",
+      "HOLO_SERPENT",
+      "MECH_STAG",
+      "CYBER_HORSE",
+      "NEON_FOX",
+      "SYNTH_DRAGON",
+      "CREATURE_DUO",
+      "RANDOM_CAUSAL_CREATURE"
+    ],
+    "vehicles": [
+      "NEON_HYPERCAR",
+      "BLACK_CHROME_MUSCLE_CAR",
+      "GLITCH_SUPERBIKE",
+      "ANTI_GRAV_BIKE",
+      "CYBER_ROADSTER",
+      "ARMORED_LOVE_RUNNER",
+      "HOLO_DRIFT_CAR",
+      "NEON_TRUCK",
+      "FUTURE_TRAIN",
+      "RANDOM_CAUSAL_VEHICLE"
+    ],
+    "spacecraft": [
+      "NEON_INTERCEPTOR",
+      "DARK_ORBITAL_SHUTTLE",
+      "HOLOGRAPHIC_STARSHIP",
+      "CYBER_FIGHTER",
+      "BLACK_CHROME_CRUISER",
+      "DERELICT_LOVE_SHIP",
+      "ORBITAL_CITY_SHIP",
+      "SYNTHETIC_EXPLORER",
+      "MASSIVE_BACKGROUND_MOTHERSHIP",
+      "RANDOM_CAUSAL_SPACECRAFT"
+    ]
+  },
+  "central_core": {
+    "theme": "CYBER_FREAK_LOVE",
+    "locked": true,
+    "adult_characters_only": true,
+    "world_entities_supporting_only": true
+  },
+  "outfit_core": {
+    "default": "SPARSE_MINIMAL_NEON_CYBER_FASHION",
+    "explicit_nudity_default": false,
+    "neon_cyber_holo_required": true,
+    "manual_presets_supported": true
+  },
+  "cockpit_frame_presets": [
+    "CYBER_COCKPIT",
+    "CYBER_HOLO_COCKPIT",
+    "STARSHIP_LOVE_COCKPIT",
+    "BLACK_CHROME_COCKPIT",
+    "BIOMECH_COCKPIT",
+    "GLITCH_COCKPIT",
+    "FREAK_OVERLOAD_COCKPIT",
+    "LOVE_DIAGNOSTIC_COCKPIT",
+    "CREATURE_LINK_COCKPIT",
+    "RANDOM_CAUSAL_COCKPIT"
+  ]
+}

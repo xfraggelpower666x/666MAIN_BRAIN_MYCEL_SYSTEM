@@ -1,0 +1,67 @@
+{
+  "system": "3DX UI SCHRIFT GENERATOR",
+  "version": "1.4.2",
+  "source_package_sha256": "a03d6136eea1bf64e45fca19e574b9b2940913d74d0f67d76c97ead857b645c3",
+  "files": {
+    "00_BOOTSTRAP_START.md": {
+      "bytes": 1548,
+      "sha256": "f1b8fb21eec4c813fd0a124a99af55a1b5da62369d803bb19c236b0bf2d36192"
+    },
+    "01_EMOJI_LEXICON.md": {
+      "bytes": 671,
+      "sha256": "ff84bf434621f07541c33e959e705019b0edfd7da8ba73225ae5c04d3e5fab02"
+    },
+    "02_LANGUAGE_ENGINE.md": {
+      "bytes": 1401,
+      "sha256": "982f3450824d85344f7b130c4a41056bd3c7230fcd17fd92de9b3e30b94b6b9b"
+    },
+    "03_AUDIT_REPAIR_REAUDIT.md": {
+      "bytes": 2215,
+      "sha256": "e0b3372fb1e13ed0d41c892b3a8226be7d6b7c3333706bbc3c9b1f2865b62985"
+    },
+    "04_FREEZE.md": {
+      "bytes": 492,
+      "sha256": "ac5fcf532be38af0c2ebbe90478348cf870d18bf6d72ea36609f85ae67586d49"
+    },
+    "05_PORTABLE_HANDOFF.md": {
+      "bytes": 1157,
+      "sha256": "40e406e377d42568878d642b10325fa63bf94d68809b75c6e625b1888ac76435"
+    },
+    "06_REGRESSION_TESTS.md": {
+      "bytes": 2992,
+      "sha256": "68bd115de85a47879cd6dcc23f3ee14a81883b408df16133cea47aab208776d9"
+    },
+    "07_CHANGELOG_v1.4.0.md": {
+      "bytes": 296,
+      "sha256": "4d3b2f6cd1703759aabadc3d56179a7da2101c08319e553d40c504cf950a3bd0"
+    },
+    "07_CHANGELOG_v1.4.1.md": {
+      "bytes": 830,
+      "sha256": "1dd20c2c71301dbc5d0e9e60eb4a74ec7e0ace3ef75ff2ab30167752d31824bc"
+    },
+    "07_CHANGELOG_v1.4.2.md": {
+      "bytes": 1289,
+      "sha256": "763340be509cfc59027cdf7f7a114e5344a30da86a0fd8f3fc82aad51b900bd5"
+    },
+    "08_VERIFICATION.json": {
+      "bytes": 507,
+      "sha256": "e6140bbcbe3bfaa504aa5be9da7e78cd4c42eb3b6823c0508e82bde5a13170ac"
+    },
+    "09_OUTPUT_GOVERNANCE.md": {
+      "bytes": 1160,
+      "sha256": "386a5101c12bc9348e2cd4a862a23a9081de8262fe119b3ea6b5585fe450b919"
+    },
+    "10_MESSAGE_SPLIT_ENGINE.md": {
+      "bytes": 1985,
+      "sha256": "3b30e41b9f2f9889b24b165eccf9835d2d7d19db5d2ed86ca1d5bb277ff50e9d"
+    },
+    "3DX_UI_SCHRIFT_GENERATOR_v1.4.2.md": {
+      "bytes": 10299,
+      "sha256": "0980135395857a52e6aaccb909816dd8e07b9f752d7cf46b5871615f5b89861e"
+    },
+    "system.json": {
+      "bytes": 1233,
+      "sha256": "af73281f38a7f6843e42bf608172c0eb10e4c8e9d18f1fba2cc8adcd759b4b57"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "system": "3DX UI SCHRIFT GENERATOR",
+  "version": "1.4.2",
+  "source_version": "1.4.1",
+  "source_package_sha256": "a03d6136eea1bf64e45fca19e574b9b2940913d74d0f67d76c97ead857b645c3",
+  "audit": "PASS",
+  "repair_1": "PASS",
+  "improvement": "PASS",
+  "development": "PASS",
+  "reaudit": "PASS",
+  "repair_2": "PASS_NOT_REQUIRED",
+  "message_split_engine": "PASS",
+  "multi_segment_copy_surface": "PASS",
+  "coverage_no_loss_no_duplication": "PASS",
+  "freeze": "PASS",
+  "golden_render_locked": true
+}
