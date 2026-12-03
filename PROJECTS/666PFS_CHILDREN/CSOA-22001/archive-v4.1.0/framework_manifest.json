@@ -1,0 +1,28 @@
+{
+  "framework_id": "CHATGPT-SEARCH-OVER-ALL-CORE-001",
+  "entry_id": "CSOA-22001",
+  "system_id": "666PFS-CSOA-001",
+  "version": "4.1.0",
+  "state": "FROZEN",
+  "parent_system": "666PFS-CORE-001",
+  "internal_addons": [
+    {
+      "addon_id": "CSOA-UHSCRF-ADDON-001",
+      "version": "1.0.0",
+      "source_lineage": [
+        "UHSCRF-CORE-003 v3.0.0",
+        "UHSCRF-CORE-003 v3.1.0"
+      ],
+      "mode": "INTERNAL_ADDON",
+      "new_child": false,
+      "new_trigger": false,
+      "parallel_engine": false
+    }
+  ],
+  "safety": {
+    "read_only_default": true,
+    "cross_child_merge": false,
+    "auto_mutation": false,
+    "legacy_uhscrf_triggers_inert": true
+  }
+}
