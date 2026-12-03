@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "batch_id": "",
+  "mappings": [
+    {
+      "item_id": "ITEM-0001",
+      "original_name": "",
+      "original_relative_path": "",
+      "output_name": "",
+      "output_relative_path": "",
+      "status": "OPEN"
+    }
+  ]
+}

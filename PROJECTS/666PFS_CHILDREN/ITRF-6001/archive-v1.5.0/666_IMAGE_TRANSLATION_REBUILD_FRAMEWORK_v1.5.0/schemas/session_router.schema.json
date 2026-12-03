@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "666-ITRF Session Router State",
+  "type": "object",
+  "required": [
+    "master_action",
+    "processing_mode",
+    "audit_status"
+  ],
+  "properties": {
+    "master_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "master_version": {
+      "type": [
+        "string",
+        "integer",
+        "null"
+      ]
+    },
+    "master_source_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "master_action": {
+      "enum": [
+        "NEW_MASTER",
+        "CONTINUE_MASTER",
+        "CONFLICT_QUARANTINE"
+      ]
+    },
+    "active_asset_lineage": {
+      "type": [
+        "string",
+        "array",
+        "null"
+      ]
+    },
+    "continuation_source_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "processing_mode": {
+      "enum": [
+        "DIRECT_EDIT",
+        "REBUILD_FROM_TRANSCRIPTION",
+        "UNDECIDED"
+      ]
+    },
+    "mode_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "repair_rounds": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "audit_status": {
+      "enum": [
+        "OPEN",
+        "PASS",
+        "FAIL",
+        "PASS_AFTER_REPAIR",
+        "CONFLICT_QUARANTINE"
+      ]
+    },
+    "final_output_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": true
+}

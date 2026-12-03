@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "system_id": "666-ITRF-001",
+  "framework_version": "1.5.0",
+  "batch_id": "",
+  "input_shape": "",
+  "output_shape": "",
+  "created_utc": "",
+  "items": [],
+  "summary": {
+    "input_count": 0,
+    "supported_count": 0,
+    "processed_count": 0,
+    "verified_count": 0,
+    "partial_count": 0,
+    "blocked_count": 0,
+    "quarantine_count": 0,
+    "final_status": "OPEN"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "system_id": "666-ITRF-001",
+  "namespace": "666-ITRF",
+  "version": "1.5.0",
+  "previous_version": "1.4.0",
+  "created_utc": "2026-08-13T14:06:55Z",
+  "status": "FROZEN_VERIFIED_AFTER_REPAIR",
+  "freeze_id": "666-ITRF-v1.5.0-FREEZE-01",
+  "update_class": "CONTROLLED_COMPATIBLE_MINOR_UPDATE",
+  "new_system": false,
+  "child_id": "ITRF-6001",
+  "child_autoload": "FORBIDDEN",
+  "explicit_selection_only": true,
+  "cross_child_merge": "FORBIDDEN",
+  "lyvra": "EXTERNAL_UNCHANGED",
+  "real_image_rendering": "NOT_EXECUTED",
+  "files": [
+    {
+      "name": "666_IMAGE_TRANSLATION_REBUILD_FRAMEWORK_v1.5.0.md",
+      "size_bytes": 14977,
+      "sha256": "bdfba940c257944e7703efa0f06ebaaad05f11b8f0221443d459e5198fd9268d"
+    },
+    {
+      "name": "BATCH_AUDIT_TEMPLATE.md",
+      "size_bytes": 368,
+      "sha256": "045c038e8a64c8e58f67c589bdf170e9a060f4402120548faf59fcc33f286174"
+    },
+    {
+      "name": "BATCH_MANIFEST_TEMPLATE.json",
+      "size_bytes": 411,
+      "sha256": "bb80b4ea57a89564b601a64f813e8ad5cf48dfdf041faf025e373bf40d76b8bf"
+    },
+    {
+      "name": "CHANGELOG.md",
+      "size_bytes": 1259,
+      "sha256": "745794f1d5ef5c00a78101cbfd2df9c80654da1199c7c3b9e27794b921a441e2"
+    },
+    {
+      "name": "FILE_MAP_TEMPLATE.json",
+      "size_bytes": 255,
+      "sha256": "a3e84b7acab3f97189fbc9e379265c9e46a7a6e01ac4f0a175dd47dc1d465f13"
+    },
+    {
+      "name": "FREEZE_RECEIPT.md",
+      "size_bytes": 324,
+      "sha256": "987b2ae0a021d012ca1b4ae428690ffb68f636ee0b7cb29a5b759eff4e8943d4"
+    },
+    {
+      "name": "INPUT_OUTPUT_ROUTING_TESTS.md",
+      "size_bytes": 2407,
+      "sha256": "83457f2920d377d24996187ba6232fcad68ea44916687e93e59f340987eb4fc0"
+    },
+    {
+      "name": "MASTER_SESSION_ROUTER.md",
+      "size_bytes": 820,
+      "sha256": "c7721cd98413d819456c2da3dd688af3097804470124a4205dc60dc085d1362a"
+    },
+    {
+      "name": "PROCESSING_MODE_ROUTER.md",
+      "size_bytes": 671,
+      "sha256": "e5ba0c9fd338e00691a42084679c827980e01401e1531695254ab172c266e261"
+    },
+    {
+      "name": "SYSTEM_AUDIT.md",
+      "size_bytes": 1137,
+      "sha256": "5ea642f3c6ce4c0ebe8aa26faf0f6f6fcedcfd37fd48a0e2dddd5039c6aab958"
+    },
+    {
+      "name": "ZIP_SECURITY_CHECKLIST.md",
+      "size_bytes": 383,
+      "sha256": "7667ef03e7c80c0abe95cad1bbab18973b004b875348161dcb3218ddcdb6ca44"
+    },
+    {
+      "name": "schemas/session_router.schema.json",
+      "size_bytes": 1437,
+      "sha256": "078c738a20855b56492813c4e72e3847168fce324249b8bac6a64bfb06196990"
+    }
+  ]
+}
