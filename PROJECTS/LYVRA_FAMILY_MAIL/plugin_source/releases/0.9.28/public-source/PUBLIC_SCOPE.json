@@ -83,9 +83,93 @@
     {
       "path": "POST_MONITOR_RESOLUTION_CLOCK_RECOVERY_v0.9.17.md",
       "sha": "f8ce64f375d6dda575e7650b770133b39f3b2c13"
+    },
+    {
+      "path": "assets/app-icon-256.png",
+      "sha": "501d90bbb0762347a9799d99564603c103148684"
+    },
+    {
+      "path": "assets/app-icon-512.png",
+      "sha": "ad41abc652cb9bc3f4230156488eda066475554f"
+    },
+    {
+      "path": "assets/family-mail-banner-original.jpg",
+      "sha": "9499523ce15480dc7461a5d12975eef4731c0f28"
+    },
+    {
+      "path": "assets/family-mail-chat-logo-1024.png",
+      "sha": "5c7009c9b00248639991a0247f33842e9adf8b16"
+    },
+    {
+      "path": "assets/family-mail-chat-logo-256.png",
+      "sha": "ba02fe4d3e38bb322dee45367a1cd34bfb55b8a4"
+    },
+    {
+      "path": "assets/family-mail-chat-logo-512.png",
+      "sha": "6d5afcef3696fd9d5e179db0f8b6abb75ce948ca"
+    },
+    {
+      "path": "assets/family-mail-chat-logo-original.jpg",
+      "sha": "cf215352a4e30374c16f06e1a499fc13ef1ea5fd"
+    },
+    {
+      "path": "assets/family-mail-plugin-icon-1024.png",
+      "sha": "696fb4ac86decbfd023e90cd896b0b48c3d9716a"
+    },
+    {
+      "path": "assets/family-mail-plugin-icon-256.png",
+      "sha": "6f07f1259f8bfe15702e0b590fdb69a8a22e6a72"
+    },
+    {
+      "path": "assets/family-mail-plugin-icon-512.png",
+      "sha": "4ab68f92b662442ed01659882dda06b00eee7b28"
+    },
+    {
+      "path": "assets/family-mail-plugin-logo-original.jpg",
+      "sha": "b464ff865fecc2d9486878a68851962135712f0e"
+    },
+    {
+      "path": "assets/logo-full-1024.png",
+      "sha": "f5a140c2e817e0e1892af7ba0cda1646e0caa3d2"
+    },
+    {
+      "path": "assets/logo-full-256.png",
+      "sha": "794dc2f0e20f43cd32141d62cb67072fb17c93e3"
+    },
+    {
+      "path": "assets/logo-full-512.png",
+      "sha": "ccb398013e9d2267b699c98baa6e2b523f6cff92"
+    },
+    {
+      "path": "assets/premerge-app-icon-256.png",
+      "sha": "501d90bbb0762347a9799d99564603c103148684"
+    },
+    {
+      "path": "assets/premerge-app-icon-512.png",
+      "sha": "ad41abc652cb9bc3f4230156488eda066475554f"
+    },
+    {
+      "path": "assets/premerge-logo-full-1024.png",
+      "sha": "f5a140c2e817e0e1892af7ba0cda1646e0caa3d2"
+    },
+    {
+      "path": "assets/premerge-logo-full-256.png",
+      "sha": "794dc2f0e20f43cd32141d62cb67072fb17c93e3"
+    },
+    {
+      "path": "assets/premerge-logo-full-512.png",
+      "sha": "ccb398013e9d2267b699c98baa6e2b523f6cff92"
+    },
+    {
+      "path": "icon.png",
+      "sha": "4ab68f92b662442ed01659882dda06b00eee7b28"
+    },
+    {
+      "path": "logo.png",
+      "sha": "4ab68f92b662442ed01659882dda06b00eee7b28"
     }
   ],
-  "withheld_count": 60,
-  "withheld_policy": "39 operational/contextual text files retained privately; 21 graphics withheld pending visual and metadata inspection. Not an installable package.",
+  "withheld_count": 39,
+  "withheld_policy": "39 operational/contextual text files retained privately. All 21 privacy-cleared original graphics included. Not an installable package.",
   "license": "No new license granted"
 }
