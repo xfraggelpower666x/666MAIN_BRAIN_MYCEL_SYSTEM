@@ -1,0 +1,37 @@
+{
+  "created_date": "2026-10-06",
+  "scope": "STREAMCTRL-40001",
+  "backup_class": "PFS_CHILD_BODY_SYSTEMSICHERUNG",
+  "repository": "xfraggelpower666x/666PFS_CSM",
+  "branch": "main",
+  "body_head": "51440f214ffa3d6c427ce3fd55fd1c485822d041",
+  "source_live_head": "1ea309fe6c5abfaa3c6825618b79a5d99497a4ee",
+  "source_live_authority": "xfraggelpower666x/WebRadio-666SOUNDsDESIGn/666STREAM_STRUCTURE_CONTROL/",
+  "stream_5001_untouched": true,
+  "files": {
+    "children/STREAMCTRL-40001/CURRENT_STATE.md": {
+      "sha256": "ec2f7960407eb1f2bd1d94edb70a643035f99c0c3742d09349cde2e6a484b9e4",
+      "size_bytes": 715
+    },
+    "children/STREAMCTRL-40001/DASHBOARD_CARD.md": {
+      "sha256": "f00e0662dc346a2c6469ba3094106eda7cd1cb8c2b664d1d71c2820f799a8af1",
+      "size_bytes": 708
+    },
+    "children/STREAMCTRL-40001/REHYDRATION.md": {
+      "sha256": "3a0c9a137858ccafc1e2a36face47695979387435b19a7208460c71f9fecba40",
+      "size_bytes": 569
+    },
+    "children/STREAMCTRL-40001/SOURCE_BINDING.md": {
+      "sha256": "19f84a9bd5254ee0dc0d7f369fe3597f45aa7696f2ab15c3795ba37f70d2e405",
+      "size_bytes": 922
+    },
+    "children/STREAMCTRL-40001/SYSTEM_IDENTITY.md": {
+      "sha256": "c20e11f37ff7347fab078d4c3fe2e8695d3631c2a707e9eeea8d190d1cfd53dd",
+      "size_bytes": 320
+    },
+    "children/STREAMCTRL-40001/recovery/RECOVERY_CONTRACT.md": {
+      "sha256": "6ff53c08208d4ca7ae1be86082487a45bc93f4f30bea613a0b1b8eb569ddea8d",
+      "size_bytes": 457
+    }
+  }
+}
