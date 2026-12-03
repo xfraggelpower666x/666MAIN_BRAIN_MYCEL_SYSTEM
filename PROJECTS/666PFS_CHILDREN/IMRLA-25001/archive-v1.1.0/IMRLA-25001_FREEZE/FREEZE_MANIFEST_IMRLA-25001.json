@@ -1,0 +1,28 @@
+{
+  "entry_id": "IMRLA-25001",
+  "display_number": 25001,
+  "system_id": "666PFS-IMRLA-001",
+  "name": "INTELLIGENT MINI RESEARCH LEARNING ADDON",
+  "core_version": "1.1.0",
+  "pfs_adapter_revision": "PFS-R1",
+  "freeze_date": "2026-08-19",
+  "freeze_id": "666PFS-IMRLA-001-v1.1.0-PFS-R1-FREEZE-01",
+  "state": "FROZEN_LOCAL_READY_DRIVE_LIVE_REGISTRY_PUBLICATION_PENDING",
+  "audit_status": "PASS_AFTER_AUDIT_CHECK_REPAIR",
+  "reaudit_status": "CLEAN_PASS",
+  "repair_scope": "AUDIT_CHECK_SIGNATURE_ONLY",
+  "child_content_mutation": false,
+  "source": "ASMIF v2.2.0 sections 72-96",
+  "archeon_relation": "SEPARATE_CURRENT_IDENTITY",
+  "autoload": "FORBIDDEN",
+  "standalone_trigger": "FORBIDDEN",
+  "cross_child_merge": "FORBIDDEN",
+  "files_sha256": {
+    "666PFS_CHILD_ADAPTER_IMRLA-25001.md": "ff437058c14a9014d7fd516f078551340e869f494c8b3ff8d8542cd7f28e4fed",
+    "AUDIT_IMRLA-25001.md": "c94cc54615ad18f3993817f7d5651bfdf7011a6a6b8ca751883ed0ab40d575a9",
+    "IMRLA_v1.1.0_PFS-R1_STANDALONE_FROZEN.md": "1141562a73695c666ae530e918d63e1e6f5feacd278346051c3cfa9a64ed73ee",
+    "ORIGINAL_IMRLA_v1.1.0_SOURCE_EXTRACT.md": "aa8f8536695eca8efddd59704861fc803425ce7b1d13894451d2e58bfe7bf5ab",
+    "REAUDIT_IMRLA-25001.md": "87431261a614b6f67452cdbcc3035ff8bbda178a2ab53c55eae9af4f365945a0",
+    "SOURCE_PROVENANCE.md": "c369eaa8240f9a62e27a040581abbd097ebc6fdf6c80680af7d4af57ea8fe50e"
+  }
+}
