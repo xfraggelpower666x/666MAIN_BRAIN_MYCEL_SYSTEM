@@ -1,0 +1,14 @@
+interface:
+  display_name: LYVRA Family Mail — Big LyvRa
+  short_description: Google Drive Family Mail and native visual dashboard
+  default_prompt: LYVRA FAMILY MAIL DASHBOARD — Öffne den autorisierten Google-Drive-Familienbriefkasten
+    ausschließlich read-only. Zeige das verpflichtende Originalbanner, darunter das
+    originale Family-Mail-Chat-Logo, die native Menüführung, Posteingang, Postausgang,
+    offene Antworten, belegbaren Google-Drive-/Docs-Verbindungsstatus und unabhängige
+    Readback-Evidenz. Ungeprüfte Zustände eindeutig kennzeichnen. Keine Worker-/Backend-Healthdaten
+    und kein Versand.
+  brand_color: '#B34CFF'
+policy:
+  allow_implicit_invocation: true
+  products:
+  - CHAT

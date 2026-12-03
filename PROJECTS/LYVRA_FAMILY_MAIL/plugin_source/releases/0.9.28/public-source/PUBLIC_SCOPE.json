@@ -23,9 +23,69 @@
     {
       "path": "docs/GOOGLE_CONNECTOR_GUARD_LOG_SCHEMA.json",
       "sha": "7eb708e16687a7100c3ec719bf83935b5fe038fe"
+    },
+    {
+      "path": ".codex-plugin/plugin.json",
+      "sha": "9cbf22b13d40017fcfef2b8083c8ea28558cadb4"
+    },
+    {
+      "path": "plugin.json",
+      "sha": "43c28058049ceed7f271b80c2b943e45ed921082"
+    },
+    {
+      "path": "APP_AND_PLUGIN_BRANDING.md",
+      "sha": "c0e3e6ade3ef40be3e525c1d8a88068ce6276704"
+    },
+    {
+      "path": "COPYRIGHT_AND_USAGE.md",
+      "sha": "a6ccc288b3160c3daaf9ea7cba81f7bc5bd9751c"
+    },
+    {
+      "path": "CYBER_SEMANTIC_INTELLIGENT_ADDENDUM.md",
+      "sha": "82dcba99d583ac0db6565f070c95a57bdc1e4c1e"
+    },
+    {
+      "path": "GOOGLE_ONLY_METADATA_REPAIR_v0.9.9.md",
+      "sha": "3a53442ff2b67129e220bbdd477d34b7f5ecc33c"
+    },
+    {
+      "path": "NATIVE_VISUAL_ASSET_FALLBACK_v0.9.22.md",
+      "sha": "d1f945c84144cf71ecbc7b5a07be24206dde05e1"
+    },
+    {
+      "path": "SKILL_COORDINATION_AUDIT_v0.9.18.md",
+      "sha": "ff1714e2931b35b91d20b28ba5eccab02d825475"
+    },
+    {
+      "path": "SKILL_DISCOVERY_AND_BRANDING.md",
+      "sha": "7039be467cbb9863867694bbb9dc051c6d1e68f6"
+    },
+    {
+      "path": "VISUAL_MERGE_README.md",
+      "sha": "5fdaedbe490fd5d59203b52b4ee3a11e3534a5de"
+    },
+    {
+      "path": "WEBSITE_INTEGRATION.md",
+      "sha": "0356fab198d4b4e8b4eddbb7d950e09e1ded1edf"
+    },
+    {
+      "path": "agents/openai.yaml",
+      "sha": "ca7538c3e7dc6279a7decbf91df510f93b227f2a"
+    },
+    {
+      "path": "metadata/OFFICIAL_PROJECT_LINKS.json",
+      "sha": "8b4bd1f08d3b7bd4b1e3255c81e09e557411481e"
+    },
+    {
+      "path": "metadata/OFFICIAL_PROJECT_LINKS.md",
+      "sha": "dca6bfa08ad9db983a78d8742347b53027a8592a"
+    },
+    {
+      "path": "POST_MONITOR_RESOLUTION_CLOCK_RECOVERY_v0.9.17.md",
+      "sha": "f8ce64f375d6dda575e7650b770133b39f3b2c13"
     }
   ],
-  "withheld_count": 75,
-  "withheld_policy": "Private or not individually cleared; deny by default. Full operational source remains private.",
+  "withheld_count": 60,
+  "withheld_policy": "39 operational/contextual text files retained privately; 21 graphics withheld pending visual and metadata inspection. Not an installable package.",
   "license": "No new license granted"
 }

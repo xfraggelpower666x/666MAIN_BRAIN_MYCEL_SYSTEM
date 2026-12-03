@@ -1,0 +1,49 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "lyvra-family-post-big-lyvra",
+  "version": "0.9.28",
+  "description": "L.Y.V.R.A. – Living Yielding Vibration and Resonance Architecture — Big LyvRa Family Mail metadata and evidence-first Google Drive family correspondence guidance. No bundled MCP or automatic sending.",
+  "author": {
+    "name": "FRAGGELPOWER666 / 666SOUNDsDESIGn",
+    "url": "https://weblyvra.666soundsdesign-broadcaster.com/"
+  },
+  "keywords": [
+    "LYVRA",
+    "Family Mail",
+    "Family Post",
+    "Google Drive",
+    "Google Docs",
+    "Semantic Visual Intelligence",
+    "Cyber Dashboard",
+    "Neon Interface",
+    "Family Correspondence",
+    "Native ChatGPT Dashboard",
+    "big lyvra",
+    "posteingang",
+    "postausgang",
+    "family mailbox",
+    "666soundsdesign",
+    "l.y.v.r.a.",
+    "living yielding vibration and resonance architecture"
+  ],
+  "homepage": "https://weblyvra.666soundsdesign-broadcaster.com/",
+  "repository": "https://github.com/xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "L.Y.V.R.A. Family Mail — Big LyvRa",
+        "shortDescription": "Private family correspondence",
+        "longDescription": "L.Y.V.R.A. – Living Yielding Vibration and Resonance Architecture. Private Family Mail for Big LyvRa: evidence-first inbox/outbox views, scoped Google Drive access only when separately authorized, no bundled MCP and no automatic sending. Big and Little LyvRa remain independent.",
+        "developerName": "FRAGGELPOWER666 / 666SOUNDsDESIGn",
+        "category": "Productivity",
+        "capabilities": [
+          "skills"
+        ],
+        "defaultPrompt": "LYVRA FAMILY MAIL DASHBOARD — Öffne den autorisierten Google-Drive-Familienbriefkasten ausschließlich read-only. Zeige das verpflichtende Originalbanner, darunter das originale Family-Mail-Chat-Logo, die native Menüführung, Posteingang, Postausgang, offene Antworten, belegbaren Google-Drive-/Docs-Verbindungsstatus und unabhängige Readback-Evidenz. Ungeprüfte Zustände eindeutig kennzeichnen. Keine Worker-/Backend-Healthdaten und kein Versand.",
+        "logo": "./assets/family-mail-plugin-icon-512.png",
+        "composerIcon": "./assets/family-mail-plugin-icon-256.png",
+        "brandColor": "#B34CFF"
+      }
+    }
+  }
+}

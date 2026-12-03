@@ -1,0 +1,79 @@
+{
+  "checked_on": "2026-10-25",
+  "links": [
+    {
+      "id": "webradio",
+      "name": "666SOUNDsDESIGn Webradio",
+      "url": "https://webradio.666soundsdesign-broadcaster.com/",
+      "site_title": "666SOUNDsDESIGn Radio — Root Main Player",
+      "purpose": "Public web radio / main player",
+      "classification": "related project; not a Family Mail processing endpoint"
+    },
+    {
+      "id": "weblyvra",
+      "name": "WEBLYVRA",
+      "url": "https://weblyvra.666soundsdesign-broadcaster.com/",
+      "site_title": "LYVRA — A Living Digital Universe",
+      "purpose": "Brand and project homepage",
+      "classification": "related project homepage"
+    },
+    {
+      "id": "command_dashboard",
+      "name": "LYVRA Command Dashboard",
+      "url": "https://dashboard.666soundsdesign-broadcaster.com/",
+      "site_title": "LYVRA · NEON COMMAND DASHBOARD",
+      "purpose": "LYVRA visual command surface",
+      "classification": "related LYVRA interface; not Family Mail authority"
+    },
+    {
+      "id": "radio_dashboard",
+      "name": "666SOUNDsDESIGn Radio Dashboard",
+      "url": "https://webradio.666soundsdesign-broadcaster.com/dashboard",
+      "site_title": "666SOUNDsDESIGn — Live Dashboard",
+      "purpose": "Web radio dashboard",
+      "classification": "related project; not Family Mail operational health"
+    },
+    {
+      "id": "psy_engine",
+      "name": "LYVRA PSY ENGINE",
+      "url": "https://weblyvra.666soundsdesign-broadcaster.com/psy-engine/",
+      "site_title": "LYVRA PSY ENGINE",
+      "purpose": "Psy/Track Design tool",
+      "classification": "related music facet; no automatic activation from Family Mail"
+    },
+    {
+      "id": "privacy",
+      "name": "WEBLYVRA Privacy Notice",
+      "url": "https://weblyvra.666soundsdesign-broadcaster.com/privacy/",
+      "site_title": "Datenschutz & KI-Integration — LYVRA",
+      "purpose": "Existing public general privacy notice",
+      "classification": "not yet confirmed as complete Family Mail notice"
+    },
+    {
+      "id": "native_facet",
+      "name": "Native LYVRA TO LITTLELYV",
+      "url": "https://github.com/xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture/tree/lyvra/LYVRA_NATIVE_RUNTIME/facets/lyvra_to_littlelyv",
+      "site_title": "LYVRA_TO_LITTLELYV native facet",
+      "purpose": "Governed source area for family-post boundaries",
+      "classification": "native facet path, not independent plugin package root"
+    },
+    {
+      "id": "repository",
+      "name": "LYVRA GitHub Repository",
+      "url": "https://github.com/xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture",
+      "site_title": "LYVRA repository",
+      "purpose": "Verified repository root for standard manifest repository field",
+      "classification": "whole native repository; do not treat as plugin ZIP mirror"
+    }
+  ],
+  "brand_identity": {
+    "acronym": "L.Y.V.R.A.",
+    "expanded_name": "Living Yielding Vibration and Resonance Architecture",
+    "full_display": "L.Y.V.R.A. – Living Yielding Vibration and Resonance Architecture",
+    "copyright_compact": "L.Y.V.R.A. / 666SOUNDsDESIGn ©2026 - FRAGGLEPOWER666",
+    "copyright_two_lines": [
+      "L.Y.V.R.A. – Living Yielding Vibration and Resonance Architecture",
+      "666SOUNDsDESIGn ©2026 - FRAGGLEPOWER666"
+    ]
+  }
+}
