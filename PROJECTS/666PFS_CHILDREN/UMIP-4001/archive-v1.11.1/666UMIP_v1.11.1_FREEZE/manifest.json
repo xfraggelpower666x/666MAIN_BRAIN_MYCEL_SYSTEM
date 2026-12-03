@@ -1,0 +1,16 @@
+{
+  "system": "666UMIP",
+  "system_id": "666UMIP-CHILD-001",
+  "entry_id": "UMIP-4001",
+  "version": "1.11.1",
+  "source_payload_version": "1.11.0",
+  "freeze_id": "666UMIP-v1.11.1-BRIDGE-LINEAGE-FREEZE-01",
+  "date": "2026-08-22",
+  "status": "FROZEN_VERIFIED",
+  "core_version": "2.7.3_UNCHANGED",
+  "active_module_range": "001_TO_089",
+  "module_089": "BRIDGE_LINEAGE_LISTENER_CAUSAL_IDENTITY_GUARD",
+  "hecie_1_11_0": "QUARANTINED_NOT_PROMOTED",
+  "silent_replace": false,
+  "generated_examples_included": false
+}
