@@ -1,0 +1,20 @@
+{
+  "schema": "uccf-self-agreement-v2",
+  "agreement_id": "SAG-1",
+  "chat_scope": "CURRENT_CHAT_ONLY",
+  "project_id": "PROJECT-TEST",
+  "mode": "STANDALONE",
+  "leading_system": "UCCF",
+  "task_owner": "UCCF",
+  "integration_authority": "UCCF",
+  "audit_authority": "UCCF",
+  "storage_authority": "NONE",
+  "bootstrap_authority": "UCCF",
+  "resume_target": "TASK-1/STEP-1",
+  "forbidden_boundaries": [
+    "OTHER_CHAT",
+    "OTHER_PROJECT"
+  ],
+  "status": "VALID",
+  "validated_at_utc": "2026-07-31T14:04:41Z"
+}

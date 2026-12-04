@@ -1,0 +1,20 @@
+{
+  "schema": "uccf-interruption-entry-v3",
+  "interruption_id": "INT-1",
+  "sequence": 1,
+  "chat_id": "CURRENT_CHAT",
+  "project_id": "PROJECT-TEST",
+  "parent_task_id": "TASK-1",
+  "classification": "EXTENSION",
+  "original_input_preserved": true,
+  "original_input_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "affected_steps": [
+    "STEP-1"
+  ],
+  "invalidated_checkpoints": [],
+  "maturity": "RESONANT",
+  "integration_status": "PENDING",
+  "resume_target": "STEP-1",
+  "supersedes": [],
+  "created_at_utc": "2026-07-31T14:04:41Z"
+}

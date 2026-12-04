@@ -1,0 +1,27 @@
+{
+  "schema": "uccf-current-chat-state-v3",
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "chat_scope": "CURRENT_CHAT_ONLY",
+  "project_id": "PROJECT-TEST",
+  "session_id": "SESSION-TEST",
+  "active_task_id": "TASK-1",
+  "active_route": "DIRECT_TASK",
+  "state": "INTAKE",
+  "last_verified_checkpoint": "CP01",
+  "checkpoint_epoch": 1,
+  "open_tasks": [
+    "TASK-1"
+  ],
+  "pending_interruptions": [
+    "INT-1"
+  ],
+  "resume_queue_id": "RQ-1",
+  "self_agreement_status": "VALID",
+  "self_healing_status": "NOT_REQUIRED",
+  "safe_mode": false,
+  "authority": "UCCF",
+  "source_mode": "CURRENT_PROJECT_READ_ONLY",
+  "canonical_base_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "updated_at_utc": "2026-07-31T14:04:41Z"
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:interruption-ledger:3.0",
+  "title": "UCCF Interruption Ledger",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "mode",
+    "chat_scope",
+    "entries"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-interruption-ledger-v3"
+    },
+    "mode": {
+      "const": "APPEND_ONLY"
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "INTERRUPTION_ENTRY_SCHEMA.json"
+      },
+      "uniqueItems": true
+    }
+  }
+}
