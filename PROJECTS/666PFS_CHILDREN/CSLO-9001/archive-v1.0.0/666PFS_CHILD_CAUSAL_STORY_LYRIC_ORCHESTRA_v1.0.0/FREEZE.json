@@ -1,0 +1,15 @@
+{
+  "freeze_id": "PFS-CSLO-001-v1.0.0-FREEZE-01",
+  "system_id": "PFS-CSLO-001",
+  "child_entry_id": "CSLO-9001",
+  "version": "1.0.0",
+  "created_utc": "2026-07-30T19:34:15.322684+00:00",
+  "file_count": 23,
+  "source_zip_sha256": "6cafe2e3ce6c13a96452c6388832afa8b80eef3bb6520e60b70125d49f85bc54",
+  "status": "LOCAL_FREEZE_PASS",
+  "zip_crc": "PASS",
+  "drive_readback": "PENDING",
+  "zip_sha256": "9c739b245504a1c6bce84fdeb1593440b5597d33a8c549567331589b4bd9ca13",
+  "zip_size": 171850,
+  "zip_entries": 24
+}

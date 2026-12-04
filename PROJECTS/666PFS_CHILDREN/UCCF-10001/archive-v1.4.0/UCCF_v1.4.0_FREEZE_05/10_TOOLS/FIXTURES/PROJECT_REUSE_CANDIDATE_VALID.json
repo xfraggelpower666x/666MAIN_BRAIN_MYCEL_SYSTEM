@@ -1,0 +1,16 @@
+{
+  "schema": "uccf-project-reuse-candidate-v1",
+  "candidate_id": "REUSE-1",
+  "project_scope": "CURRENT_PROJECT",
+  "source_mode": "READ_ONLY",
+  "source_ref": "file:test",
+  "identity_status": "MATCH",
+  "version_status": "COMPATIBLE",
+  "compatibility_status": "PASS",
+  "decision": "ADAPT",
+  "provenance": {
+    "name": "test",
+    "version": "1.0",
+    "hash": "0000000000000000000000000000000000000000000000000000000000000000"
+  }
+}

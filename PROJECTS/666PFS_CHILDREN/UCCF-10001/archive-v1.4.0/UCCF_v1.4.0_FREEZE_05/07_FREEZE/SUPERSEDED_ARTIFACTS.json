@@ -1,0 +1,13 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "superseded_active_aliases": [
+    "06_AUDIT/SOURCE_REVIEW_REPORT.md",
+    "06_AUDIT/PRE_INTEGRATION_AUDIT.md",
+    "06_AUDIT/REPAIR_LEDGER.md",
+    "06_AUDIT/POST_INTEGRATION_REAUDIT.md",
+    "11_EVIDENCE/SOURCE_ARCHIVE_HASHES.txt",
+    "11_EVIDENCE/SOURCE_BOUNDARY.md"
+  ],
+  "preservation": "Prior content retained under history or versioned lineage files."
+}

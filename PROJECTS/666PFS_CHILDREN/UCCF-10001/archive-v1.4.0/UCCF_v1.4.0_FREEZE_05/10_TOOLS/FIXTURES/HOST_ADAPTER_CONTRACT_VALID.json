@@ -1,0 +1,18 @@
+{
+  "schema": "uccf-host-adapter-contract-v1",
+  "contract_id": "HOST-1",
+  "host_system_id": "666PFS",
+  "mode": "INTEGRATED_ADAPTER",
+  "leading_authority": "666PFS",
+  "chat_scope": "CURRENT_CHAT_ONLY",
+  "allowed_hooks": [
+    "INTERRUPTION_HOOK",
+    "RESUME_HOOK"
+  ],
+  "read_scope": "CURRENT_PROJECT_READ_ONLY",
+  "write_scope": "CONTINUITY_ADAPTER_ONLY",
+  "lock_required": true,
+  "rollback_path": "PRE_CHANGE_BACKUP",
+  "readback_required": true,
+  "status": "PROPOSED"
+}

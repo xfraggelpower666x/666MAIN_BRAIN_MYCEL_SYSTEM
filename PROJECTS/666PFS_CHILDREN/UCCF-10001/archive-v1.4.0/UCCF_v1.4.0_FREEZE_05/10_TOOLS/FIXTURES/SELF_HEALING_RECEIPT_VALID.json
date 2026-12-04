@@ -1,0 +1,16 @@
+{
+  "schema": "uccf-self-healing-receipt-v1",
+  "receipt_id": "HEAL-R-1",
+  "plan_id": "HEAL-P-1",
+  "transaction_id": "TX-1",
+  "changed_artifacts": [
+    "workcopy/a"
+  ],
+  "preserved_artifacts": [
+    "canonical/a"
+  ],
+  "readback": "PASS",
+  "reaudit_required": true,
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-07-31T14:04:41Z"
+}

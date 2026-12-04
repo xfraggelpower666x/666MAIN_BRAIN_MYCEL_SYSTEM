@@ -1,0 +1,19 @@
+{
+  "schema": "uccf-checkpoint-registry-v2",
+  "chat_scope": "CURRENT_CHAT_ONLY",
+  "project_id": "PROJECT-TEST",
+  "transaction_id": "TX-1",
+  "checkpoints": [
+    {
+      "checkpoint_id": "CP01",
+      "stage_id": "S00_HOST_TASK_INTAKE",
+      "status": "VERIFIED",
+      "valid": true,
+      "invalidated_by": null,
+      "artifact_refs": [],
+      "created_at_utc": "2026-07-31T14:04:41Z"
+    }
+  ],
+  "last_verified_checkpoint": "CP01",
+  "updated_at_utc": "2026-07-31T14:04:41Z"
+}

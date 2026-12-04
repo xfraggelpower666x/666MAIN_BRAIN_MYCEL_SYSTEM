@@ -1,0 +1,12 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "main_spec": "01_SYSTEM/UCCF_v1.4.0_FREEZE_05.md",
+  "bootstrap": "02_BOOTSTRAP/BOOT_STAGE_REGISTRY.json",
+  "module_registry": "03_REGISTRY/MODULE_REGISTRY.json",
+  "complete_audit": "06_AUDIT/COMPLETE_AUDIT_v1.4.0.md",
+  "handoff": "09_HANDOFF/HANDOFF_NEW_OR_EXISTING_CHAT.md",
+  "handoff_descriptor": "09_HANDOFF/HANDOFF_DESCRIPTOR.json",
+  "freeze_manifest": "07_FREEZE/FREEZE_MANIFEST.json"
+}
