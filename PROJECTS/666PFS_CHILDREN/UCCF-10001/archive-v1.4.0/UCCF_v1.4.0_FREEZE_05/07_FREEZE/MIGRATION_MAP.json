@@ -1,0 +1,37 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "from_version": "1.3.0",
+  "to_version": "1.4.0",
+  "changes": [
+    {
+      "from": "01_SYSTEM sections 45-54 duplicate",
+      "to": "sections 55-64",
+      "type": "HIERARCHY_RENUMBER"
+    },
+    {
+      "from": "flat MODULE_REGISTRY",
+      "to": "MODULE_REGISTRY v2 + BOOT_STAGE_REGISTRY",
+      "type": "CONTROLLED_EXTENSION"
+    },
+    {
+      "from": "informal state field lists",
+      "to": "JSON Schema 2020-12 contracts",
+      "type": "REPAIR"
+    },
+    {
+      "from": "duplicate current audit aliases",
+      "to": "history + CURRENT pointers",
+      "type": "UMORDNUNG_WITHOUT_CONTENT_LOSS"
+    },
+    {
+      "from": "embedded foreign PDF",
+      "to": "external evidence index",
+      "type": "SYSTEM_ONLY_BACKUP_REPAIR"
+    },
+    {
+      "from": "token-presence verifier",
+      "to": "semantic verifier",
+      "type": "CONTROLLED_EXTENSION"
+    }
+  ]
+}

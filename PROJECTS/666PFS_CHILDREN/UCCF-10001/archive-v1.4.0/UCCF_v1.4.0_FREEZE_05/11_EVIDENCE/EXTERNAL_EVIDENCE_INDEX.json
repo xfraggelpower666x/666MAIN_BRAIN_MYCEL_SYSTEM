@@ -1,0 +1,23 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "system_only_backup": true,
+  "external_evidence": [
+    {
+      "name": "UCCF_v1.3.0_FREEZE_04_SYSTEMSICHERUNG.zip",
+      "sha256": "6634660a662678e101fd013ebc3d516b1dc0989d41bbe264ff4f3bc2326ff6c4",
+      "size_bytes": 192964,
+      "role": "PREVIOUS_VERIFIED_BASELINE",
+      "embedded": false,
+      "availability": "CURRENT_CONVERSATION"
+    },
+    {
+      "name": "LYVRA_CREATIVE_CORE_OS_v2.0.0(3).pdf",
+      "sha256": "d0ed77ace1f36378f2834a2c8458cd20f98282f9a1db39581dac279531821467",
+      "size_bytes": 225768,
+      "role": "READ_ONLY_ARCHITECTURE_EVIDENCE",
+      "embedded": false,
+      "availability": "CURRENT_CONVERSATION"
+    }
+  ]
+}

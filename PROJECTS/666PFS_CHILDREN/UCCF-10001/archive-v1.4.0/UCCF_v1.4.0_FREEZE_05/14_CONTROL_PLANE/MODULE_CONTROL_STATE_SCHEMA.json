@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:module-control-state:1.0",
+  "type": "object",
+  "required": [
+    "module_id",
+    "desired_state",
+    "verified_runtime_state",
+    "updated_at"
+  ],
+  "properties": {
+    "module_id": {
+      "type": "string"
+    },
+    "desired_state": {
+      "enum": [
+        "READY",
+        "REQUESTED_RUNNING",
+        "STOPPED",
+        "WARNING",
+        "DEGRADED_REFERENCE_ONLY",
+        "BLOCKED"
+      ]
+    },
+    "verified_runtime_state": {
+      "enum": [
+        "VERIFIED_RUNNING",
+        "STOPPED",
+        "UNKNOWN",
+        "BLOCKED"
+      ]
+    },
+    "runtime_receipt": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "persistence_boundary": {
+      "enum": [
+        "CHAT_CONTEXT",
+        "LOCAL_BROWSER",
+        "EXTERNAL_RUNTIME",
+        "NONE"
+      ]
+    },
+    "updated_at": {
+      "type": "string"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

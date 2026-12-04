@@ -1,0 +1,25 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "current_audit_source_count": 1,
+  "inherited_evidence_source_count": 10,
+  "lineage_source_count": 11,
+  "source_originals_mutated": false,
+  "current_audit_sources": [
+    {
+      "name": "UCCF_v1.3.0_FREEZE_04_SYSTEMSICHERUNG.zip",
+      "sha256": "6634660a662678e101fd013ebc3d516b1dc0989d41bbe264ff4f3bc2326ff6c4",
+      "size_bytes": 192964,
+      "crc": "PASS",
+      "decision": "BASELINE_AUDIT_AND_REPAIR",
+      "original_mutated": false
+    }
+  ],
+  "inherited_source_summary": {
+    "source_count": 10,
+    "top_level_zip_crc_pass": 8,
+    "nested_zip_crc_pass": 17,
+    "nested_unsafe_paths": 0
+  }
+}

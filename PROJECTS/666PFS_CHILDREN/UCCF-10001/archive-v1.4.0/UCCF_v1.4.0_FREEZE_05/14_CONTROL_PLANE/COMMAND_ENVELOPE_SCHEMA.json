@@ -1,0 +1,45 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:command-envelope:1.0",
+  "type": "object",
+  "required": [
+    "command_id",
+    "action",
+    "module_id",
+    "scope",
+    "generated_at",
+    "execution_status"
+  ],
+  "properties": {
+    "command_id": {
+      "type": "string"
+    },
+    "action": {
+      "type": "string"
+    },
+    "module_id": {
+      "type": "string"
+    },
+    "scope": {
+      "const": "CURRENT_CHAT"
+    },
+    "payload": {},
+    "generated_at": {
+      "type": "string"
+    },
+    "execution_status": {
+      "enum": [
+        "GENERATED_NOT_EXECUTED",
+        "EXECUTED_WITH_RECEIPT",
+        "FAILED_WITH_RECEIPT"
+      ]
+    },
+    "receipt": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

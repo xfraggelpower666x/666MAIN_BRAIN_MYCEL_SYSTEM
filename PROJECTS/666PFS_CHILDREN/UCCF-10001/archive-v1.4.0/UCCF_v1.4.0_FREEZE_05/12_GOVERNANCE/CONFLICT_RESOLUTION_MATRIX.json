@@ -1,0 +1,46 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "rules": [
+    {
+      "conflict": "AUTHORITY_CONFLICT",
+      "action": "CONFLICT_QUARANTINE",
+      "automatic_repair": false
+    },
+    {
+      "conflict": "CHECKPOINT_MISMATCH",
+      "action": "RESTORE_LAST_VERIFIED_CHECKPOINT",
+      "automatic_repair": true
+    },
+    {
+      "conflict": "DUPLICATE_TASK_OWNER",
+      "action": "REVALIDATE_SELF_AGREEMENT",
+      "automatic_repair": true
+    },
+    {
+      "conflict": "CROSS_CHAT_QUEUE_ITEM",
+      "action": "ISOLATE_FOREIGN_ITEM",
+      "automatic_repair": true
+    },
+    {
+      "conflict": "BOOTSTRAP_ROOT_CONFLICT",
+      "action": "BLOCK_AND_AUDIT",
+      "automatic_repair": false
+    },
+    {
+      "conflict": "ARTIFACT_INVENTORY_MISMATCH",
+      "action": "PAYLOAD_REGRESSION_HOLD",
+      "automatic_repair": false
+    },
+    {
+      "conflict": "SCHEMA_INVALID",
+      "action": "BLOCK_ACTIVE_CONTRACT",
+      "automatic_repair": false
+    },
+    {
+      "conflict": "RUNTIME_CLAIM_WITHOUT_RECEIPT",
+      "action": "DOWNGRADE_TO_LOGICAL_CONTINUATION",
+      "automatic_repair": true
+    }
+  ]
+}
