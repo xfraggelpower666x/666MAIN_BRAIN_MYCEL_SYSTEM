@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCF Context Capacity",
+  "type": "object",
+  "required": [
+    "risk",
+    "confidence",
+    "repair_feasibility",
+    "exact_measurement"
+  ],
+  "properties": {
+    "risk": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH",
+        "CRITICAL"
+      ]
+    },
+    "confidence": {
+      "enum": [
+        "LOW",
+        "MEDIUM",
+        "HIGH"
+      ]
+    },
+    "repair_feasibility": {
+      "enum": [
+        "FULL",
+        "STAGED",
+        "BLOCKED",
+        "EMERGENCY_ONLY"
+      ]
+    },
+    "exact_measurement": {
+      "const": false
+    }
+  },
+  "additionalProperties": false,
+  "$id": "urn:uccf:context-capacity:2.0"
+}

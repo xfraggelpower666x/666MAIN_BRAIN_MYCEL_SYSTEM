@@ -1,0 +1,35 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "mode_selection_scope": "CURRENT_CHAT_ONLY",
+  "default_mode": "STANDALONE",
+  "modes": {
+    "STANDALONE": {
+      "authority": "UCCF",
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "host_mutation": false
+    },
+    "PARALLEL": {
+      "authority": "666PFS_WHEN_ACTIVE",
+      "shared_namespace": false,
+      "cross_system_mutation": false,
+      "duplicate_task_execution": false
+    },
+    "INTEGRATED_ADAPTER": {
+      "authority": "666PFS",
+      "full_core_merge": false,
+      "second_bootstrap": false,
+      "adapter_scope": "CURRENT_CHAT_CONTINUITY_ONLY"
+    }
+  },
+  "integration_modes": [
+    "OBSERVER",
+    "GUARD",
+    "SIDECAR",
+    "WRAPPER",
+    "TARGETED_PATCH",
+    "INTEGRATED_ADAPTER"
+  ],
+  "silent_mode_switch": false
+}

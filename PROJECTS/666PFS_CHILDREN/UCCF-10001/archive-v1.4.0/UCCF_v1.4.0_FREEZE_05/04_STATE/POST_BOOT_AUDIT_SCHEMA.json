@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCF Post-Boot Audit",
+  "type": "object",
+  "required": [
+    "authority",
+    "result",
+    "runtime_allowed",
+    "warnings"
+  ],
+  "properties": {
+    "authority": {
+      "type": "string"
+    },
+    "result": {
+      "enum": [
+        "PASS",
+        "PASS_WITH_CONTROLLED_WARNING",
+        "DEGRADED_REFERENCE_ONLY",
+        "REPAIR_REQUIRED",
+        "BLOCKED"
+      ]
+    },
+    "runtime_allowed": {
+      "type": "boolean"
+    },
+    "warnings": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false,
+  "$id": "urn:uccf:post-boot-audit:2.0"
+}

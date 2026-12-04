@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UCCF Safe Mode State",
+  "type": "object",
+  "required": [
+    "active",
+    "reasons",
+    "mutation_allowed",
+    "exit_requires_reaudit"
+  ],
+  "properties": {
+    "active": {
+      "type": "boolean"
+    },
+    "reasons": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "mutation_allowed": {
+      "const": false
+    },
+    "exit_requires_reaudit": {
+      "const": true
+    }
+  },
+  "additionalProperties": false,
+  "$id": "urn:uccf:safe-mode-state:2.0"
+}
