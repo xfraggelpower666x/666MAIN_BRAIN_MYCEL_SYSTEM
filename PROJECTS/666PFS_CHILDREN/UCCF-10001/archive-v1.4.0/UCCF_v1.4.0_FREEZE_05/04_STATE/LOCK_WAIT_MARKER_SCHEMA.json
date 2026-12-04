@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:lock-wait-marker:2.0",
+  "title": "UCCF Lock and Wait Marker",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "lock_id",
+    "scope",
+    "base_version",
+    "base_hash",
+    "lease_expires_at_utc",
+    "owner",
+    "status",
+    "release_evidence"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-lock-wait-marker-v2"
+    },
+    "lock_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_version": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "lease_expires_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "ACTIVE",
+        "WAITING",
+        "RELEASED",
+        "STALE",
+        "CONFLICT"
+      ]
+    },
+    "release_evidence": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

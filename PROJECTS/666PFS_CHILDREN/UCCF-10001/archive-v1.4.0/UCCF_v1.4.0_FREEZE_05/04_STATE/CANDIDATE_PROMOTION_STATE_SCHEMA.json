@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:candidate-promotion:1.0",
+  "type": "object",
+  "required": [
+    "baseline_version",
+    "candidate_version",
+    "state",
+    "explicit_promotion_required",
+    "canonical_pointer_updated"
+  ],
+  "properties": {
+    "baseline_version": {
+      "type": "string"
+    },
+    "baseline_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "candidate_version": {
+      "type": "string"
+    },
+    "candidate_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "state": {
+      "enum": [
+        "CANDIDATE_CREATED",
+        "CANDIDATE_AUDITED",
+        "PROMOTION_READY",
+        "PROMOTION_HOLD",
+        "PROMOTED_CANONICAL",
+        "REJECTED_ARCHIVED"
+      ]
+    },
+    "collision_audit": {
+      "type": "string"
+    },
+    "explicit_promotion_required": {
+      "const": true
+    },
+    "canonical_pointer_updated": {
+      "type": "boolean"
+    },
+    "promotion_receipt": {
+      "type": [
+        "object",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

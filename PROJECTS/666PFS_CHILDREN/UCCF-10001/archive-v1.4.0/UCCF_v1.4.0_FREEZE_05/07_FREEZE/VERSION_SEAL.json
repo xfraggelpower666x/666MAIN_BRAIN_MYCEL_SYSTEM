@@ -1,0 +1,17 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "seal_scope": "LOCAL_CANDIDATE",
+  "sealed_at_utc": "2026-07-31T14:04:41Z",
+  "canonical_host_promotion": false,
+  "key_artifacts": {
+    "01_SYSTEM/UCCF_v1.4.0_FREEZE_05.md": "0b411744c21807e6fb0a548f40ecdf46442cbb1db514acee6d69da1c18627844",
+    "02_BOOTSTRAP/BOOT_STAGE_REGISTRY.json": "965ddeb2d3d857db20d7c651798235e09fe51df6d93e1bfb3930a04e2c8ce11e",
+    "03_REGISTRY/MODULE_REGISTRY.json": "60399bf9bd080414c87423dc59bcef505610f8ff49e30962f862b15ce45868c3",
+    "12_GOVERNANCE/GLOBAL_INVARIANTS.md": "e16713752a7eb70455f08d46d8ade1aa4c64c1f315df010a15e378286808acc1",
+    "12_GOVERNANCE/MANAGER_CONTRACTS.json": "4fe08d7ec7083d23fe6f956425c2dab277c86dc186ab27b814f93441c943c8bf",
+    "12_GOVERNANCE/STATE_TRANSITION_TABLE.json": "4f3ad123ba6e7bf1db8678b71a039798d4ea01abc50bc86bcc3192310be35057"
+  },
+  "source_baseline_zip_sha256": "6634660a662678e101fd013ebc3d516b1dc0989d41bbe264ff4f3bc2326ff6c4"
+}
