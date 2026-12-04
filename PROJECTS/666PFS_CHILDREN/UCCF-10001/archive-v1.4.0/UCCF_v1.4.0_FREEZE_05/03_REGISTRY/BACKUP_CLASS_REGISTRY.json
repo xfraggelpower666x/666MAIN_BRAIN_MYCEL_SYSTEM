@@ -1,0 +1,14 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "classes": [
+    "FULL_SYSTEM_BASELINE",
+    "GOVERNANCE_DELTA_BACKUP",
+    "COMPONENT_BACKUP",
+    "ASSET_BASELINE_REFERENCE",
+    "FREEZE_SNAPSHOT",
+    "RECOVERY_HANDOFF"
+  ],
+  "current_package_class": "FULL_SYSTEM_BASELINE",
+  "canonical_host_promotion": false
+}

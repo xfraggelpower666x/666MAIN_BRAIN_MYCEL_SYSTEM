@@ -1,0 +1,11 @@
+# Reality Evidence and Backup Truth
+
+Status: ACTIVE IN UCCF v1.3.0
+
+Zustände:
+VERIFIED_CURRENT, DEFINED_IN_CURRENT_CHAT, KNOWN_REFERENCE,
+TEMPLATE_ONLY, MISSING_SOURCE, RECONSTRUCTED_MARKED,
+REDACTED_SECRET, GENERATED_INDEX, DEGRADED_REFERENCE_ONLY.
+
+Keine erfundenen ZIP-Inhalte, Dateien, Backups, Freeze-Claims,
+Readbacks oder Größen.
