@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:checkpoint-registry:2.0",
+  "title": "UCCF Checkpoint Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "chat_scope",
+    "project_id",
+    "transaction_id",
+    "checkpoints",
+    "last_verified_checkpoint",
+    "updated_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-checkpoint-registry-v2"
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transaction_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "checkpoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "checkpoint_id",
+          "stage_id",
+          "status",
+          "valid",
+          "created_at_utc"
+        ],
+        "properties": {
+          "checkpoint_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "stage_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "status": {
+            "enum": [
+              "PENDING",
+              "VERIFIED",
+              "INVALIDATED",
+              "SUPERSEDED"
+            ]
+          },
+          "valid": {
+            "type": "boolean"
+          },
+          "invalidated_by": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "artifact_refs": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "created_at_utc": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "last_verified_checkpoint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "updated_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "profile": "UCCF_SYSTEM_ONLY_FULL_BASELINE",
+  "backup_class": "FULL_SYSTEM_BASELINE",
+  "required": [
+    "00_START_HERE.md",
+    "README.md",
+    "01_SYSTEM/UCCF_v1.4.0_FREEZE_05.md",
+    "02_BOOTSTRAP/BOOTSTRAP_SYSTEM.md",
+    "02_BOOTSTRAP/BOOT_STAGE_REGISTRY.json",
+    "02_BOOTSTRAP/HOST_ADAPTER_CONTRACT.md",
+    "03_REGISTRY/MODULE_REGISTRY.json",
+    "03_REGISTRY/MODULE_REGISTRY_SCHEMA.json",
+    "03_REGISTRY/EVENT_CATALOG.json",
+    "03_REGISTRY/OPERATING_MODES.json",
+    "03_REGISTRY/REGISTER_PICKUP_ZONES.json",
+    "03_REGISTRY/CAPABILITY_MATRIX.json",
+    "04_STATE/CURRENT_CHAT_STATE_SCHEMA.json",
+    "04_STATE/CONTINUITY_TRANSACTION_SCHEMA.json",
+    "04_STATE/SELF_AGREEMENT_CONTRACT_SCHEMA.json",
+    "04_STATE/SELF_HEALING_RECEIPT_SCHEMA.json",
+    "04_STATE/RESUME_QUEUE_SCHEMA.json",
+    "04_STATE/HOST_ADAPTER_CONTRACT_SCHEMA.json",
+    "06_AUDIT/PRE_INTEGRATION_AUDIT_v1.4.0.md",
+    "06_AUDIT/REPAIR_LEDGER_v1.4.0.md",
+    "06_AUDIT/POST_INTEGRATION_REAUDIT_v1.4.0.md",
+    "06_AUDIT/COMPLETE_AUDIT_v1.4.0.md",
+    "07_FREEZE/FREEZE_MANIFEST.json",
+    "07_FREEZE/CHANGELOG.md",
+    "07_FREEZE/ARTIFACT_INVENTORY.json",
+    "07_FREEZE/VERSION_SEAL.json",
+    "07_FREEZE/CURRENT_ARTIFACT_POINTERS.json",
+    "09_HANDOFF/HANDOFF_NEW_OR_EXISTING_CHAT.md",
+    "09_HANDOFF/HANDOFF_DESCRIPTOR.json",
+    "10_TOOLS/verify_uccf.py",
+    "10_TOOLS/verification_results.json",
+    "11_EVIDENCE/EXTERNAL_EVIDENCE_INDEX.json",
+    "12_GOVERNANCE/MANAGER_CONTRACTS.json",
+    "12_GOVERNANCE/STATE_TRANSITION_TABLE.json",
+    "12_GOVERNANCE/GLOBAL_INVARIANTS.md",
+    "SHA256SUMS.txt"
+  ],
+  "mirror_rules": {
+    "main_md_required": true,
+    "zip_required": true,
+    "audit_handoff_required": true
+  },
+  "inventory_scope": {
+    "exclude": [
+      "07_FREEZE/ARTIFACT_INVENTORY.json",
+      "SHA256SUMS.txt"
+    ]
+  },
+  "checksum_scope": "package-relative; SHA256SUMS excludes itself",
+  "foreign_evidence_policy": "EXTERNAL_REFERENCE_ONLY"
+}
