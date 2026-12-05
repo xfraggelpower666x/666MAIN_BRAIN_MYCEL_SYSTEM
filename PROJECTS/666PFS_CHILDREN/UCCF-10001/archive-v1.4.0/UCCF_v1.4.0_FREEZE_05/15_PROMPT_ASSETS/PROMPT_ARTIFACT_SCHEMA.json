@@ -1,0 +1,118 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:prompt-artifact:1.0",
+  "type": "object",
+  "required": [
+    "prompt_id",
+    "title",
+    "content_type",
+    "version",
+    "status",
+    "provenance"
+  ],
+  "properties": {
+    "prompt_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "description": {
+      "type": "string"
+    },
+    "content_type": {
+      "enum": [
+        "TEXT",
+        "STRUCTURED",
+        "IMAGE",
+        "VIDEO",
+        "AUDIO",
+        "CODE",
+        "SYSTEM"
+      ]
+    },
+    "category": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "variables": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "name"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "default": {},
+          "required": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "visibility": {
+      "enum": [
+        "PRIVATE",
+        "PROJECT",
+        "PUBLIC",
+        "UNSPECIFIED"
+      ]
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "ACTIVE",
+        "CANDIDATE",
+        "DEPRECATED",
+        "QUARANTINE",
+        "REFERENCE_ONLY"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_type"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string"
+        },
+        "source_ref": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_hash": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "supersedes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:event-envelope:1.0",
+  "title": "UCCF Event Envelope",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "event_id",
+    "event_instance_id",
+    "chat_scope",
+    "project_id",
+    "transaction_id",
+    "idempotency_key",
+    "payload",
+    "created_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-event-envelope-v1"
+    },
+    "event_id": {
+      "enum": [
+        "EVENT_NEW_CHAT_STARTED",
+        "EVENT_EXISTING_SYSTEM_DETECTED",
+        "EVENT_SOURCE_REGISTERED",
+        "EVENT_SYSTEM_SCALE_CLASSIFIED",
+        "EVENT_AUTHORITY_RESOLVED",
+        "EVENT_BOOTSTRAP_DISCOVERED",
+        "EVENT_STATE_RECOVERED",
+        "EVENT_POST_BOOT_AUDIT_COMPLETED",
+        "EVENT_ROUTE_SELECTED",
+        "EVENT_USER_REQUIREMENT_ADDED",
+        "EVENT_USER_CORRECTION",
+        "EVENT_USER_INTERRUPTION",
+        "EVENT_DELTA_ANALYZED",
+        "EVENT_PROJECT_REUSE_CANDIDATE_REGISTERED",
+        "EVENT_SELF_AGREEMENT_VALIDATED",
+        "EVENT_INTEGRATION_APPLIED",
+        "EVENT_AUDIT_PASSED",
+        "EVENT_AUDIT_FAILED",
+        "EVENT_REPAIR_COMPLETED",
+        "EVENT_REAUDIT_PASSED",
+        "EVENT_RESUME_REQUESTED",
+        "EVENT_CURRENT_CHAT_RESUMED",
+        "EVENT_STATE_DIVERGENCE_DETECTED",
+        "EVENT_LOCK_CONFLICT",
+        "EVENT_ROLLBACK_REQUIRED",
+        "EVENT_SAFE_MODE_ENTERED",
+        "EVENT_SAFE_MODE_EXITED",
+        "EVENT_CAPACITY_RISK_CHANGED",
+        "EVENT_EMERGENCY_SNAPSHOT_CREATED",
+        "EVENT_GATE_SELF_FAIL",
+        "EVENT_SOURCE_SCOPE_CLASSIFIED",
+        "EVENT_ARTIFACT_PARITY_FAILED",
+        "EVENT_MISSING_ARTIFACT_DETECTED",
+        "EVENT_CANDIDATE_PROMOTION_REQUESTED",
+        "EVENT_DESIRED_STATE_CHANGED",
+        "EVENT_PROMPT_CANDIDATE_CREATED",
+        "EVENT_RUNTIME_RECEIPT_RECEIVED",
+        "EVENT_HOST_ADAPTER_MODE_REQUESTED",
+        "EVENT_MIGRATION_COMPLETED"
+      ]
+    },
+    "event_instance_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transaction_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "idempotency_key": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

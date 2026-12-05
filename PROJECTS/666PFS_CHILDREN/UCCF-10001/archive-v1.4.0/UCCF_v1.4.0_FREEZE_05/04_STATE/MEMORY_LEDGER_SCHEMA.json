@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:memory-ledger:2.0",
+  "title": "UCCF Memory Ledger",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "mode",
+    "entries"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-memory-ledger-v2"
+    },
+    "mode": {
+      "const": "APPEND_ONLY"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entry_id",
+          "timestamp_utc",
+          "project_id",
+          "chat_id",
+          "system_id",
+          "event_type",
+          "decision",
+          "validation_result",
+          "audit_result"
+        ],
+        "properties": {
+          "entry_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "timestamp_utc": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "project_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "chat_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "system_id": {
+            "const": "UCCF-CORE-001"
+          },
+          "event_type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "user_request_summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "decision": {
+            "type": "string",
+            "minLength": 1
+          },
+          "rationale_summary": {
+            "type": "string",
+            "minLength": 1
+          },
+          "affected_components": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "files_changed": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "files_preserved": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "invalidated_assumptions": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "risks": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "rollback_method": {
+            "type": "string",
+            "minLength": 1
+          },
+          "validation_result": {
+            "type": "string",
+            "minLength": 1
+          },
+          "audit_result": {
+            "type": "string",
+            "minLength": 1
+          },
+          "related_entry_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "supersedes": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        }
+      }
+    }
+  }
+}
