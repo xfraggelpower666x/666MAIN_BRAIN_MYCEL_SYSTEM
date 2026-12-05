@@ -1,0 +1,412 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "capabilities": [
+    {
+      "capability": "ENTRY_AND_MODE_CLASSIFIER",
+      "owner_module": "UCCF-ENTRY-001",
+      "stage_id": "S00_HOST_TASK_INTAKE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SYSTEM_SCALE_CLASSIFIER",
+      "owner_module": "UCCF-SCALE-001",
+      "stage_id": "S00_HOST_TASK_INTAKE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CONTEXT_CAPACITY_AND_REPAIR_FEASIBILITY_GUARD",
+      "owner_module": "UCCF-CAPACITY-001",
+      "stage_id": "S00_HOST_TASK_INTAKE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SECURE_IMPORT_AND_VERSION_SEAL",
+      "owner_module": "UCCF-IMPORT-001",
+      "stage_id": "S01_SOURCE_SAFETY_PREFLIGHT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SOURCE_QUALITY_AND_CLAIM_VALIDATOR",
+      "owner_module": "UCCF-SOURCE-002",
+      "stage_id": "S01_SOURCE_SAFETY_PREFLIGHT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "REALITY_EVIDENCE_AND_BACKUP_TRUTH_GUARD",
+      "owner_module": "UCCF-REALITY-001",
+      "stage_id": "S01_SOURCE_SAFETY_PREFLIGHT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "GLOBAL_INVARIANT_GUARD",
+      "owner_module": "UCCF-INVARIANT-001",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "EVIDENCE_AUTHORITY_AND_PROVENANCE_MANAGER",
+      "owner_module": "UCCF-EVIDENCE-001",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "scope": "CURRENT_PROJECT_READ_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "LEAST_INVASIVE_INTEGRATION_RESOLVER",
+      "owner_module": "UCCF-MODE-001",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "666PFS_INTEGRATION_FIREWALL",
+      "owner_module": "UCCF-FIREWALL-001",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "HOST_ADAPTER_CONTRACT_GUARD",
+      "owner_module": "UCCF-HOSTADAPTER-001",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "BOOTSTRAP_DISCOVERY_MANAGER",
+      "owner_module": "UCCF-BOOT-001",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "THREE_PILLAR_SELF_GOVERNANCE_AND_ASSEMBLY_GATE",
+      "owner_module": "UCCF-ASSEMBLY-001",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SCHEMA_GOVERNANCE_AND_VALIDATION_MANAGER",
+      "owner_module": "UCCF-SCHEMA-001",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "REGISTER_PICKUP_ZONE_CONTROLLER",
+      "owner_module": "UCCF-REGPICK-001",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "APPEND_ONLY_MEMORY_LEDGER",
+      "owner_module": "UCCF-LEDGER-001",
+      "stage_id": "S04_STATE_RECOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CHECKPOINT_REGISTRY_MANAGER",
+      "owner_module": "UCCF-CHECKPOINT-001",
+      "stage_id": "S04_STATE_RECOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "STALE_STATE_AND_DRIFT_GUARD",
+      "owner_module": "UCCF-DRIFT-001",
+      "stage_id": "S04_STATE_RECOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "VERIFIED_HANDOFF_IMPORT_MANAGER",
+      "owner_module": "UCCF-HANDOFF-001",
+      "stage_id": "S04_STATE_RECOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "MISSING_ARTIFACT_AND_RECOVERY_MODE_CONTROLLER",
+      "owner_module": "UCCF-MISSING-001",
+      "stage_id": "S04_STATE_RECOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SCOPED_LOCK_QUEUE_AND_WAIT_MARKER_CONTROLLER",
+      "owner_module": "UCCF-LOCK-001",
+      "stage_id": "S04_STATE_RECOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "EMERGENCY_SNAPSHOT_MANAGER",
+      "owner_module": "UCCF-EMERGENCY-001",
+      "stage_id": "S04_STATE_RECOVERY",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CONTROLLED_SAFE_MODE_MANAGER",
+      "owner_module": "UCCF-SAFE-001",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "POST_BOOT_AUTHORITY_AUDITOR",
+      "owner_module": "UCCF-POSTBOOT-001",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SINGLE_ROUTE_RESOLVER",
+      "owner_module": "UCCF-ROUTE-001",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "MANAGER_CONTRACT_VALIDATOR",
+      "owner_module": "UCCF-CONTRACT-001",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "DETERMINISTIC_EVENT_ENGINE",
+      "owner_module": "UCCF-EVENT-001",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CONTINUITY_TRANSACTION_COORDINATOR",
+      "owner_module": "UCCF-TX-001",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "INTERRUPTION_MANAGER",
+      "owner_module": "UCCF-INT-001",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CAUSAL_DELTA_ANALYZER",
+      "owner_module": "UCCF-CAUSAL-001",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SEED_MEMORY_MANAGER",
+      "owner_module": "UCCF-SEED-001",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SOURCE_SCOPE_AND_KERNEL_EXTRACTION_GATE",
+      "owner_module": "UCCF-SCOPE-001",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "scope": "CURRENT_PROJECT_READ_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "PROJECT_REUSE_MANAGER",
+      "owner_module": "UCCF-REUSE-001",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "scope": "CURRENT_PROJECT_READ_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "DEPENDENCY_AND_IMPACT_GRAPH",
+      "owner_module": "UCCF-DEPGRAPH-001",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CAUSAL_SELF_AGREEMENT_MANAGER",
+      "owner_module": "UCCF-SAG-001",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "STATE_MACHINE_AND_TRANSITION_GUARD",
+      "owner_module": "UCCF-STATE-001",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "INTEGRATION_MANAGER",
+      "owner_module": "UCCF-INTEGRATE-001",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "ADDITIVE_HOOK_CONTROLLER",
+      "owner_module": "UCCF-HOOK-001",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "EXACT_PATCH_AND_WRITE_GATE",
+      "owner_module": "UCCF-PATCH-001",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "AUDIT_MANAGER",
+      "owner_module": "UCCF-AUDIT-001",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CAUSAL_SELF_HEALING_MANAGER",
+      "owner_module": "UCCF-HEAL-001",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "DEFECT_GATE_SELF_FAIL_CONTROLLER",
+      "owner_module": "UCCF-DEFECT-001",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "REAUDIT_MANAGER",
+      "owner_module": "UCCF-REAUDIT-001",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "RESUME_QUEUE_MANAGER",
+      "owner_module": "UCCF-RESUMEQ-001",
+      "stage_id": "S10_CHECKPOINT_RESUME",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "RUNTIME_RECEIPT_VALIDATOR",
+      "owner_module": "UCCF-RUNTIME-001",
+      "stage_id": "S10_CHECKPOINT_RESUME",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CURRENT_CHAT_RESUME_MANAGER",
+      "owner_module": "UCCF-RESUME-001",
+      "stage_id": "S10_CHECKPOINT_RESUME",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "ARTIFACT_PARITY_AND_PAYLOAD_REGRESSION_GATE",
+      "owner_module": "UCCF-ARTIFACT-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "SYSTEM_ONLY_BACKUP_PROFILE",
+      "owner_module": "UCCF-PRIVACY-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CHECKSUM_MANIFEST_SCOPE_GUARD",
+      "owner_module": "UCCF-CHECKSUM-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "FREEZE_AND_BACKUP_RELEASE_GATE",
+      "owner_module": "UCCF-RELEASE-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "CANDIDATE_PROMOTION_AND_BASELINE_OVERLAY_GATE",
+      "owner_module": "UCCF-PROMOTE-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "ARCHITECTURE_DECISION_RECORD_CONTROLLER",
+      "owner_module": "UCCF-ADR-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "FREEZE_MIGRATION_MANAGER",
+      "owner_module": "UCCF-MIGRATION-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "CURRENT_ARTIFACT_POINTER_MANAGER",
+      "owner_module": "UCCF-POINTER-001",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "HELP_AND_TRUTHFUL_STATUS_RENDERER",
+      "owner_module": "UCCF-HELP-001",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "FUNCTIONAL_VISUAL_OUTPUT_GOVERNANCE",
+      "owner_module": "UCCF-VISUAL-001",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    },
+    {
+      "capability": "DESIRED_STATE_MODULE_CONTROL_PLANE",
+      "owner_module": "UCCF-CONTROL-001",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL"
+    },
+    {
+      "capability": "PROMPT_ARTIFACT_REGISTRY",
+      "owner_module": "UCCF-PROMPT-001",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY"
+    }
+  ]
+}

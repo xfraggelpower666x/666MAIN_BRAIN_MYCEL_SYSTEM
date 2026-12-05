@@ -1,0 +1,106 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:verified-handoff:3.0",
+  "title": "UCCF Verified Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "handoff_id",
+    "source_chat_id",
+    "source_chat_id_state",
+    "source_task_id",
+    "system_id",
+    "namespace",
+    "source_version",
+    "source_hash",
+    "source_freeze",
+    "project_id",
+    "last_verified_checkpoint",
+    "completed_actions",
+    "pending_actions",
+    "unresolved_conflicts",
+    "changed_artifacts",
+    "next_safe_action",
+    "created_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-verified-handoff-v3"
+    },
+    "handoff_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_chat_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_chat_id_state": {
+      "enum": [
+        "VERIFIED",
+        "UNAVAILABLE_IN_HOST"
+      ]
+    },
+    "source_task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "system_id": {
+      "const": "UCCF-CORE-001"
+    },
+    "namespace": {
+      "const": "UCCF"
+    },
+    "source_version": {
+      "const": "1.4.0"
+    },
+    "source_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "source_freeze": {
+      "const": "FREEZE_05"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "last_verified_checkpoint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "completed_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "pending_actions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "unresolved_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "changed_artifacts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "next_safe_action": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

@@ -1,0 +1,482 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "nodes": [
+    "UCCF-ENTRY-001",
+    "UCCF-SCALE-001",
+    "UCCF-CAPACITY-001",
+    "UCCF-IMPORT-001",
+    "UCCF-SOURCE-002",
+    "UCCF-REALITY-001",
+    "UCCF-INVARIANT-001",
+    "UCCF-EVIDENCE-001",
+    "UCCF-MODE-001",
+    "UCCF-FIREWALL-001",
+    "UCCF-HOSTADAPTER-001",
+    "UCCF-BOOT-001",
+    "UCCF-ASSEMBLY-001",
+    "UCCF-SCHEMA-001",
+    "UCCF-REGPICK-001",
+    "UCCF-LEDGER-001",
+    "UCCF-CHECKPOINT-001",
+    "UCCF-DRIFT-001",
+    "UCCF-HANDOFF-001",
+    "UCCF-MISSING-001",
+    "UCCF-LOCK-001",
+    "UCCF-EMERGENCY-001",
+    "UCCF-SAFE-001",
+    "UCCF-POSTBOOT-001",
+    "UCCF-ROUTE-001",
+    "UCCF-CONTRACT-001",
+    "UCCF-EVENT-001",
+    "UCCF-TX-001",
+    "UCCF-INT-001",
+    "UCCF-CAUSAL-001",
+    "UCCF-SEED-001",
+    "UCCF-SCOPE-001",
+    "UCCF-REUSE-001",
+    "UCCF-DEPGRAPH-001",
+    "UCCF-SAG-001",
+    "UCCF-STATE-001",
+    "UCCF-INTEGRATE-001",
+    "UCCF-HOOK-001",
+    "UCCF-PATCH-001",
+    "UCCF-AUDIT-001",
+    "UCCF-HEAL-001",
+    "UCCF-DEFECT-001",
+    "UCCF-REAUDIT-001",
+    "UCCF-RESUMEQ-001",
+    "UCCF-RUNTIME-001",
+    "UCCF-RESUME-001",
+    "UCCF-ARTIFACT-001",
+    "UCCF-PRIVACY-001",
+    "UCCF-CHECKSUM-001",
+    "UCCF-RELEASE-001",
+    "UCCF-PROMOTE-001",
+    "UCCF-ADR-001",
+    "UCCF-MIGRATION-001",
+    "UCCF-POINTER-001",
+    "UCCF-HELP-001",
+    "UCCF-VISUAL-001",
+    "UCCF-CONTROL-001",
+    "UCCF-PROMPT-001"
+  ],
+  "edges": [
+    {
+      "from": "UCCF-ENTRY-001",
+      "to": "UCCF-SCALE-001"
+    },
+    {
+      "from": "UCCF-ENTRY-001",
+      "to": "UCCF-CAPACITY-001"
+    },
+    {
+      "from": "UCCF-SCALE-001",
+      "to": "UCCF-CAPACITY-001"
+    },
+    {
+      "from": "UCCF-ENTRY-001",
+      "to": "UCCF-IMPORT-001"
+    },
+    {
+      "from": "UCCF-IMPORT-001",
+      "to": "UCCF-SOURCE-002"
+    },
+    {
+      "from": "UCCF-SOURCE-002",
+      "to": "UCCF-REALITY-001"
+    },
+    {
+      "from": "UCCF-ENTRY-001",
+      "to": "UCCF-INVARIANT-001"
+    },
+    {
+      "from": "UCCF-SOURCE-002",
+      "to": "UCCF-EVIDENCE-001"
+    },
+    {
+      "from": "UCCF-REALITY-001",
+      "to": "UCCF-EVIDENCE-001"
+    },
+    {
+      "from": "UCCF-EVIDENCE-001",
+      "to": "UCCF-MODE-001"
+    },
+    {
+      "from": "UCCF-INVARIANT-001",
+      "to": "UCCF-MODE-001"
+    },
+    {
+      "from": "UCCF-MODE-001",
+      "to": "UCCF-FIREWALL-001"
+    },
+    {
+      "from": "UCCF-MODE-001",
+      "to": "UCCF-HOSTADAPTER-001"
+    },
+    {
+      "from": "UCCF-FIREWALL-001",
+      "to": "UCCF-HOSTADAPTER-001"
+    },
+    {
+      "from": "UCCF-MODE-001",
+      "to": "UCCF-BOOT-001"
+    },
+    {
+      "from": "UCCF-INVARIANT-001",
+      "to": "UCCF-BOOT-001"
+    },
+    {
+      "from": "UCCF-BOOT-001",
+      "to": "UCCF-ASSEMBLY-001"
+    },
+    {
+      "from": "UCCF-BOOT-001",
+      "to": "UCCF-SCHEMA-001"
+    },
+    {
+      "from": "UCCF-BOOT-001",
+      "to": "UCCF-REGPICK-001"
+    },
+    {
+      "from": "UCCF-SCHEMA-001",
+      "to": "UCCF-REGPICK-001"
+    },
+    {
+      "from": "UCCF-BOOT-001",
+      "to": "UCCF-LEDGER-001"
+    },
+    {
+      "from": "UCCF-LEDGER-001",
+      "to": "UCCF-CHECKPOINT-001"
+    },
+    {
+      "from": "UCCF-SCHEMA-001",
+      "to": "UCCF-CHECKPOINT-001"
+    },
+    {
+      "from": "UCCF-EVIDENCE-001",
+      "to": "UCCF-DRIFT-001"
+    },
+    {
+      "from": "UCCF-CHECKPOINT-001",
+      "to": "UCCF-DRIFT-001"
+    },
+    {
+      "from": "UCCF-IMPORT-001",
+      "to": "UCCF-HANDOFF-001"
+    },
+    {
+      "from": "UCCF-DRIFT-001",
+      "to": "UCCF-HANDOFF-001"
+    },
+    {
+      "from": "UCCF-ASSEMBLY-001",
+      "to": "UCCF-MISSING-001"
+    },
+    {
+      "from": "UCCF-REGPICK-001",
+      "to": "UCCF-MISSING-001"
+    },
+    {
+      "from": "UCCF-MODE-001",
+      "to": "UCCF-LOCK-001"
+    },
+    {
+      "from": "UCCF-CHECKPOINT-001",
+      "to": "UCCF-LOCK-001"
+    },
+    {
+      "from": "UCCF-CAPACITY-001",
+      "to": "UCCF-EMERGENCY-001"
+    },
+    {
+      "from": "UCCF-CHECKPOINT-001",
+      "to": "UCCF-EMERGENCY-001"
+    },
+    {
+      "from": "UCCF-MISSING-001",
+      "to": "UCCF-SAFE-001"
+    },
+    {
+      "from": "UCCF-DRIFT-001",
+      "to": "UCCF-SAFE-001"
+    },
+    {
+      "from": "UCCF-CAPACITY-001",
+      "to": "UCCF-SAFE-001"
+    },
+    {
+      "from": "UCCF-BOOT-001",
+      "to": "UCCF-POSTBOOT-001"
+    },
+    {
+      "from": "UCCF-SAFE-001",
+      "to": "UCCF-POSTBOOT-001"
+    },
+    {
+      "from": "UCCF-ASSEMBLY-001",
+      "to": "UCCF-POSTBOOT-001"
+    },
+    {
+      "from": "UCCF-POSTBOOT-001",
+      "to": "UCCF-ROUTE-001"
+    },
+    {
+      "from": "UCCF-MODE-001",
+      "to": "UCCF-ROUTE-001"
+    },
+    {
+      "from": "UCCF-ROUTE-001",
+      "to": "UCCF-CONTRACT-001"
+    },
+    {
+      "from": "UCCF-INVARIANT-001",
+      "to": "UCCF-CONTRACT-001"
+    },
+    {
+      "from": "UCCF-CONTRACT-001",
+      "to": "UCCF-EVENT-001"
+    },
+    {
+      "from": "UCCF-EVENT-001",
+      "to": "UCCF-TX-001"
+    },
+    {
+      "from": "UCCF-CHECKPOINT-001",
+      "to": "UCCF-TX-001"
+    },
+    {
+      "from": "UCCF-TX-001",
+      "to": "UCCF-INT-001"
+    },
+    {
+      "from": "UCCF-INT-001",
+      "to": "UCCF-CAUSAL-001"
+    },
+    {
+      "from": "UCCF-EVIDENCE-001",
+      "to": "UCCF-CAUSAL-001"
+    },
+    {
+      "from": "UCCF-CAUSAL-001",
+      "to": "UCCF-SEED-001"
+    },
+    {
+      "from": "UCCF-LEDGER-001",
+      "to": "UCCF-SEED-001"
+    },
+    {
+      "from": "UCCF-CAUSAL-001",
+      "to": "UCCF-SCOPE-001"
+    },
+    {
+      "from": "UCCF-EVIDENCE-001",
+      "to": "UCCF-SCOPE-001"
+    },
+    {
+      "from": "UCCF-SCOPE-001",
+      "to": "UCCF-REUSE-001"
+    },
+    {
+      "from": "UCCF-EVIDENCE-001",
+      "to": "UCCF-REUSE-001"
+    },
+    {
+      "from": "UCCF-REUSE-001",
+      "to": "UCCF-DEPGRAPH-001"
+    },
+    {
+      "from": "UCCF-SCOPE-001",
+      "to": "UCCF-DEPGRAPH-001"
+    },
+    {
+      "from": "UCCF-DEPGRAPH-001",
+      "to": "UCCF-SAG-001"
+    },
+    {
+      "from": "UCCF-MODE-001",
+      "to": "UCCF-SAG-001"
+    },
+    {
+      "from": "UCCF-CONTRACT-001",
+      "to": "UCCF-SAG-001"
+    },
+    {
+      "from": "UCCF-SAG-001",
+      "to": "UCCF-STATE-001"
+    },
+    {
+      "from": "UCCF-TX-001",
+      "to": "UCCF-STATE-001"
+    },
+    {
+      "from": "UCCF-INVARIANT-001",
+      "to": "UCCF-STATE-001"
+    },
+    {
+      "from": "UCCF-STATE-001",
+      "to": "UCCF-INTEGRATE-001"
+    },
+    {
+      "from": "UCCF-SAG-001",
+      "to": "UCCF-INTEGRATE-001"
+    },
+    {
+      "from": "UCCF-INTEGRATE-001",
+      "to": "UCCF-HOOK-001"
+    },
+    {
+      "from": "UCCF-HOSTADAPTER-001",
+      "to": "UCCF-HOOK-001"
+    },
+    {
+      "from": "UCCF-INTEGRATE-001",
+      "to": "UCCF-PATCH-001"
+    },
+    {
+      "from": "UCCF-DEPGRAPH-001",
+      "to": "UCCF-PATCH-001"
+    },
+    {
+      "from": "UCCF-LOCK-001",
+      "to": "UCCF-PATCH-001"
+    },
+    {
+      "from": "UCCF-INTEGRATE-001",
+      "to": "UCCF-AUDIT-001"
+    },
+    {
+      "from": "UCCF-STATE-001",
+      "to": "UCCF-AUDIT-001"
+    },
+    {
+      "from": "UCCF-AUDIT-001",
+      "to": "UCCF-HEAL-001"
+    },
+    {
+      "from": "UCCF-DEPGRAPH-001",
+      "to": "UCCF-HEAL-001"
+    },
+    {
+      "from": "UCCF-AUDIT-001",
+      "to": "UCCF-DEFECT-001"
+    },
+    {
+      "from": "UCCF-HEAL-001",
+      "to": "UCCF-DEFECT-001"
+    },
+    {
+      "from": "UCCF-HEAL-001",
+      "to": "UCCF-REAUDIT-001"
+    },
+    {
+      "from": "UCCF-AUDIT-001",
+      "to": "UCCF-REAUDIT-001"
+    },
+    {
+      "from": "UCCF-REAUDIT-001",
+      "to": "UCCF-RESUMEQ-001"
+    },
+    {
+      "from": "UCCF-SAG-001",
+      "to": "UCCF-RESUMEQ-001"
+    },
+    {
+      "from": "UCCF-CHECKPOINT-001",
+      "to": "UCCF-RESUMEQ-001"
+    },
+    {
+      "from": "UCCF-ROUTE-001",
+      "to": "UCCF-RUNTIME-001"
+    },
+    {
+      "from": "UCCF-RESUMEQ-001",
+      "to": "UCCF-RESUME-001"
+    },
+    {
+      "from": "UCCF-INVARIANT-001",
+      "to": "UCCF-RESUME-001"
+    },
+    {
+      "from": "UCCF-REAUDIT-001",
+      "to": "UCCF-ARTIFACT-001"
+    },
+    {
+      "from": "UCCF-REALITY-001",
+      "to": "UCCF-ARTIFACT-001"
+    },
+    {
+      "from": "UCCF-ARTIFACT-001",
+      "to": "UCCF-PRIVACY-001"
+    },
+    {
+      "from": "UCCF-ARTIFACT-001",
+      "to": "UCCF-CHECKSUM-001"
+    },
+    {
+      "from": "UCCF-SCHEMA-001",
+      "to": "UCCF-CHECKSUM-001"
+    },
+    {
+      "from": "UCCF-CHECKSUM-001",
+      "to": "UCCF-RELEASE-001"
+    },
+    {
+      "from": "UCCF-PRIVACY-001",
+      "to": "UCCF-RELEASE-001"
+    },
+    {
+      "from": "UCCF-REAUDIT-001",
+      "to": "UCCF-RELEASE-001"
+    },
+    {
+      "from": "UCCF-RELEASE-001",
+      "to": "UCCF-PROMOTE-001"
+    },
+    {
+      "from": "UCCF-HOSTADAPTER-001",
+      "to": "UCCF-PROMOTE-001"
+    },
+    {
+      "from": "UCCF-SAG-001",
+      "to": "UCCF-ADR-001"
+    },
+    {
+      "from": "UCCF-ARTIFACT-001",
+      "to": "UCCF-MIGRATION-001"
+    },
+    {
+      "from": "UCCF-ADR-001",
+      "to": "UCCF-MIGRATION-001"
+    },
+    {
+      "from": "UCCF-RELEASE-001",
+      "to": "UCCF-POINTER-001"
+    },
+    {
+      "from": "UCCF-MIGRATION-001",
+      "to": "UCCF-POINTER-001"
+    },
+    {
+      "from": "UCCF-ENTRY-001",
+      "to": "UCCF-HELP-001"
+    },
+    {
+      "from": "UCCF-AUDIT-001",
+      "to": "UCCF-VISUAL-001"
+    },
+    {
+      "from": "UCCF-HOSTADAPTER-001",
+      "to": "UCCF-CONTROL-001"
+    },
+    {
+      "from": "UCCF-RUNTIME-001",
+      "to": "UCCF-CONTROL-001"
+    },
+    {
+      "from": "UCCF-LEDGER-001",
+      "to": "UCCF-PROMPT-001"
+    }
+  ]
+}

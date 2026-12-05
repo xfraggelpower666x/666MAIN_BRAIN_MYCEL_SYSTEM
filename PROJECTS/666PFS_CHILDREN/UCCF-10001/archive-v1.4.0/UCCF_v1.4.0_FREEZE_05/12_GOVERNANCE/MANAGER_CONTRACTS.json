@@ -1,0 +1,114 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "contracts": [
+    {
+      "module_id": "UCCF-INT-001",
+      "may": [
+        "CAPTURE",
+        "CLASSIFY",
+        "APPEND_INTERRUPTION"
+      ],
+      "must_not": [
+        "INTEGRATE",
+        "WRITE_HOST",
+        "RESUME"
+      ],
+      "output": "INTERRUPTION_ENTRY"
+    },
+    {
+      "module_id": "UCCF-CAUSAL-001",
+      "may": [
+        "ANALYZE_CAUSALITY",
+        "ASSESS_MATURITY"
+      ],
+      "must_not": [
+        "WRITE_HOST",
+        "ASSIGN_AUTHORITY"
+      ],
+      "output": "CAUSAL_DELTA_RECEIPT"
+    },
+    {
+      "module_id": "UCCF-SAG-001",
+      "may": [
+        "ASSIGN_TASK_OWNER",
+        "RESOLVE_AUTHORITY",
+        "VALIDATE_MODE"
+      ],
+      "must_not": [
+        "APPLY_PATCH",
+        "WRITE_HOST"
+      ],
+      "output": "SELF_AGREEMENT_CONTRACT"
+    },
+    {
+      "module_id": "UCCF-INTEGRATE-001",
+      "may": [
+        "UPDATE_WORK_COPY",
+        "CREATE_CHANGESET"
+      ],
+      "must_not": [
+        "BYPASS_AUDIT",
+        "PROMOTE_CANONICAL"
+      ],
+      "output": "WORKING_COPY_CHANGESET"
+    },
+    {
+      "module_id": "UCCF-AUDIT-001",
+      "may": [
+        "VALIDATE",
+        "FAIL_GATE"
+      ],
+      "must_not": [
+        "REPAIR",
+        "PROMOTE_CANONICAL"
+      ],
+      "output": "AUDIT_RECEIPT"
+    },
+    {
+      "module_id": "UCCF-HEAL-001",
+      "may": [
+        "REPAIR_VERIFIED_LOCAL_DEFECT",
+        "ROLLBACK"
+      ],
+      "must_not": [
+        "EXPAND_SCOPE",
+        "SKIP_REAUDIT"
+      ],
+      "output": "SELF_HEALING_RECEIPT"
+    },
+    {
+      "module_id": "UCCF-REAUDIT-001",
+      "may": [
+        "INDEPENDENT_REVALIDATION"
+      ],
+      "must_not": [
+        "CHANGE_TARGET"
+      ],
+      "output": "REAUDIT_RECEIPT"
+    },
+    {
+      "module_id": "UCCF-RESUME-001",
+      "may": [
+        "RESUME_CURRENT_CHAT_QUEUE"
+      ],
+      "must_not": [
+        "START_OTHER_CHAT",
+        "START_OTHER_PROJECT",
+        "BYPASS_GATES"
+      ],
+      "output": "RESUME_RECEIPT"
+    }
+  ],
+  "causal_chain": [
+    "UCCF-INT-001",
+    "UCCF-CAUSAL-001",
+    "UCCF-SAG-001",
+    "UCCF-INTEGRATE-001",
+    "UCCF-AUDIT-001",
+    "UCCF-HEAL-001",
+    "UCCF-REAUDIT-001",
+    "UCCF-SAG-001",
+    "UCCF-RESUME-001"
+  ]
+}

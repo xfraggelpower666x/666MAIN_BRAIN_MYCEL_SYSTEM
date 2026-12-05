@@ -1,0 +1,2370 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "total": 472,
+  "passed": 472,
+  "failed": 0,
+  "results": [
+    {
+      "name": "required:00_START_HERE.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:README.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:01_SYSTEM/UCCF_v1.4.0_FREEZE_05.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:02_BOOTSTRAP/BOOTSTRAP_SYSTEM.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:02_BOOTSTRAP/BOOT_STAGE_REGISTRY.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:02_BOOTSTRAP/HOST_ADAPTER_CONTRACT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:03_REGISTRY/MODULE_REGISTRY.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:03_REGISTRY/MODULE_REGISTRY_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:03_REGISTRY/EVENT_CATALOG.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:03_REGISTRY/OPERATING_MODES.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:03_REGISTRY/REGISTER_PICKUP_ZONES.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:03_REGISTRY/CAPABILITY_MATRIX.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:04_STATE/CURRENT_CHAT_STATE_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:04_STATE/CONTINUITY_TRANSACTION_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:04_STATE/SELF_AGREEMENT_CONTRACT_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:04_STATE/SELF_HEALING_RECEIPT_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:04_STATE/RESUME_QUEUE_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:04_STATE/HOST_ADAPTER_CONTRACT_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:06_AUDIT/PRE_INTEGRATION_AUDIT_v1.4.0.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:06_AUDIT/REPAIR_LEDGER_v1.4.0.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:06_AUDIT/POST_INTEGRATION_REAUDIT_v1.4.0.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:06_AUDIT/COMPLETE_AUDIT_v1.4.0.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:07_FREEZE/FREEZE_MANIFEST.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:07_FREEZE/CHANGELOG.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:07_FREEZE/ARTIFACT_INVENTORY.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:07_FREEZE/VERSION_SEAL.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:07_FREEZE/CURRENT_ARTIFACT_POINTERS.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:09_HANDOFF/HANDOFF_NEW_OR_EXISTING_CHAT.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:09_HANDOFF/HANDOFF_DESCRIPTOR.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:10_TOOLS/verify_uccf.py",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:10_TOOLS/verification_results.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:11_EVIDENCE/EXTERNAL_EVIDENCE_INDEX.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:12_GOVERNANCE/MANAGER_CONTRACTS.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:12_GOVERNANCE/STATE_TRANSITION_TABLE.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:12_GOVERNANCE/GLOBAL_INVARIANTS.md",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "required:SHA256SUMS.txt",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all json parse",
+      "passed": true,
+      "detail": "65"
+    },
+    {
+      "name": "all active schemas are JSON Schema 2020-12",
+      "passed": true,
+      "detail": "26"
+    },
+    {
+      "name": "fixture:CURRENT_CHAT_STATE_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:CONTINUITY_TRANSACTION_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:INTERRUPTION_ENTRY_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:SELF_AGREEMENT_CONTRACT_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:SELF_HEALING_RECEIPT_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:RESUME_QUEUE_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:HANDOFF_DESCRIPTOR_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:RUNTIME_JOB_RECEIPT_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:HOST_ADAPTER_CONTRACT_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:CHECKPOINT_REGISTRY_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixture:PROJECT_REUSE_CANDIDATE_SCHEMA.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "version:03_REGISTRY/MODULE_REGISTRY.json",
+      "passed": true,
+      "detail": "1.4.0"
+    },
+    {
+      "name": "version:03_REGISTRY/OPERATING_MODES.json",
+      "passed": true,
+      "detail": "1.4.0"
+    },
+    {
+      "name": "version:03_REGISTRY/EVENT_CATALOG.json",
+      "passed": true,
+      "detail": "1.4.0"
+    },
+    {
+      "name": "version:03_REGISTRY/REGISTER_PICKUP_ZONES.json",
+      "passed": true,
+      "detail": "1.4.0"
+    },
+    {
+      "name": "version:03_REGISTRY/STATUS_MODEL.json",
+      "passed": true,
+      "detail": "1.4.0"
+    },
+    {
+      "name": "version:07_FREEZE/FREEZE_MANIFEST.json",
+      "passed": true,
+      "detail": "1.4.0"
+    },
+    {
+      "name": "active title version:02_BOOTSTRAP/BOOTSTRAP_SYSTEM.md",
+      "passed": true,
+      "detail": "# UCCF Bootstrap-System v1.4.0"
+    },
+    {
+      "name": "active title version:08_DEPLOYMENT/GPT_INSTRUCTIONS.md",
+      "passed": true,
+      "detail": "# GPT Instructions — Universal Chat Continuity Framework v1.4.0"
+    },
+    {
+      "name": "active title version:00_START_HERE.md",
+      "passed": true,
+      "detail": "# START HERE — UCCF 1.4.0 FREEZE_05"
+    },
+    {
+      "name": "active title version:README.md",
+      "passed": true,
+      "detail": "# Universal Chat Continuity Framework 1.4.0 FREEZE_05"
+    },
+    {
+      "name": "master section numbers unique",
+      "passed": true,
+      "detail": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75]"
+    },
+    {
+      "name": "master section sequence 0..75",
+      "passed": true,
+      "detail": "[66, 67, 68, 69, 70, 71, 72, 73, 74, 75]"
+    },
+    {
+      "name": "module ids unique",
+      "passed": true,
+      "detail": "58"
+    },
+    {
+      "name": "stage ids unique",
+      "passed": true,
+      "detail": "13"
+    },
+    {
+      "name": "stage order continuous",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "module stage:UCCF-ENTRY-001",
+      "passed": true,
+      "detail": "S00_HOST_TASK_INTAKE"
+    },
+    {
+      "name": "module deps exist:UCCF-ENTRY-001",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "module deps not later:UCCF-ENTRY-001",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "module stage:UCCF-SCALE-001",
+      "passed": true,
+      "detail": "S00_HOST_TASK_INTAKE"
+    },
+    {
+      "name": "module deps exist:UCCF-SCALE-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-SCALE-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module stage:UCCF-CAPACITY-001",
+      "passed": true,
+      "detail": "S00_HOST_TASK_INTAKE"
+    },
+    {
+      "name": "module deps exist:UCCF-CAPACITY-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001', 'UCCF-SCALE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-CAPACITY-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001', 'UCCF-SCALE-001']"
+    },
+    {
+      "name": "module stage:UCCF-IMPORT-001",
+      "passed": true,
+      "detail": "S01_SOURCE_SAFETY_PREFLIGHT"
+    },
+    {
+      "name": "module deps exist:UCCF-IMPORT-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-IMPORT-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module stage:UCCF-SOURCE-002",
+      "passed": true,
+      "detail": "S01_SOURCE_SAFETY_PREFLIGHT"
+    },
+    {
+      "name": "module deps exist:UCCF-SOURCE-002",
+      "passed": true,
+      "detail": "['UCCF-IMPORT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-SOURCE-002",
+      "passed": true,
+      "detail": "['UCCF-IMPORT-001']"
+    },
+    {
+      "name": "module stage:UCCF-REALITY-001",
+      "passed": true,
+      "detail": "S01_SOURCE_SAFETY_PREFLIGHT"
+    },
+    {
+      "name": "module deps exist:UCCF-REALITY-001",
+      "passed": true,
+      "detail": "['UCCF-SOURCE-002']"
+    },
+    {
+      "name": "module deps not later:UCCF-REALITY-001",
+      "passed": true,
+      "detail": "['UCCF-SOURCE-002']"
+    },
+    {
+      "name": "module stage:UCCF-INVARIANT-001",
+      "passed": true,
+      "detail": "S02_IDENTITY_AUTHORITY_SCOPE"
+    },
+    {
+      "name": "module deps exist:UCCF-INVARIANT-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-INVARIANT-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module stage:UCCF-EVIDENCE-001",
+      "passed": true,
+      "detail": "S02_IDENTITY_AUTHORITY_SCOPE"
+    },
+    {
+      "name": "module deps exist:UCCF-EVIDENCE-001",
+      "passed": true,
+      "detail": "['UCCF-SOURCE-002', 'UCCF-REALITY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-EVIDENCE-001",
+      "passed": true,
+      "detail": "['UCCF-SOURCE-002', 'UCCF-REALITY-001']"
+    },
+    {
+      "name": "module stage:UCCF-MODE-001",
+      "passed": true,
+      "detail": "S02_IDENTITY_AUTHORITY_SCOPE"
+    },
+    {
+      "name": "module deps exist:UCCF-MODE-001",
+      "passed": true,
+      "detail": "['UCCF-EVIDENCE-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-MODE-001",
+      "passed": true,
+      "detail": "['UCCF-EVIDENCE-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module stage:UCCF-FIREWALL-001",
+      "passed": true,
+      "detail": "S02_IDENTITY_AUTHORITY_SCOPE"
+    },
+    {
+      "name": "module deps exist:UCCF-FIREWALL-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-FIREWALL-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001']"
+    },
+    {
+      "name": "module stage:UCCF-HOSTADAPTER-001",
+      "passed": true,
+      "detail": "S02_IDENTITY_AUTHORITY_SCOPE"
+    },
+    {
+      "name": "module deps exist:UCCF-HOSTADAPTER-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001', 'UCCF-FIREWALL-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-HOSTADAPTER-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001', 'UCCF-FIREWALL-001']"
+    },
+    {
+      "name": "module stage:UCCF-BOOT-001",
+      "passed": true,
+      "detail": "S03_BOOTSTRAP_DISCOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-BOOT-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-BOOT-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module stage:UCCF-ASSEMBLY-001",
+      "passed": true,
+      "detail": "S03_BOOTSTRAP_DISCOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-ASSEMBLY-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-ASSEMBLY-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001']"
+    },
+    {
+      "name": "module stage:UCCF-SCHEMA-001",
+      "passed": true,
+      "detail": "S03_BOOTSTRAP_DISCOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-SCHEMA-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-SCHEMA-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001']"
+    },
+    {
+      "name": "module stage:UCCF-REGPICK-001",
+      "passed": true,
+      "detail": "S03_BOOTSTRAP_DISCOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-REGPICK-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001', 'UCCF-SCHEMA-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-REGPICK-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001', 'UCCF-SCHEMA-001']"
+    },
+    {
+      "name": "module stage:UCCF-LEDGER-001",
+      "passed": true,
+      "detail": "S04_STATE_RECOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-LEDGER-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-LEDGER-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001']"
+    },
+    {
+      "name": "module stage:UCCF-CHECKPOINT-001",
+      "passed": true,
+      "detail": "S04_STATE_RECOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-CHECKPOINT-001",
+      "passed": true,
+      "detail": "['UCCF-LEDGER-001', 'UCCF-SCHEMA-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-CHECKPOINT-001",
+      "passed": true,
+      "detail": "['UCCF-LEDGER-001', 'UCCF-SCHEMA-001']"
+    },
+    {
+      "name": "module stage:UCCF-DRIFT-001",
+      "passed": true,
+      "detail": "S04_STATE_RECOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-DRIFT-001",
+      "passed": true,
+      "detail": "['UCCF-EVIDENCE-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-DRIFT-001",
+      "passed": true,
+      "detail": "['UCCF-EVIDENCE-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module stage:UCCF-HANDOFF-001",
+      "passed": true,
+      "detail": "S04_STATE_RECOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-HANDOFF-001",
+      "passed": true,
+      "detail": "['UCCF-IMPORT-001', 'UCCF-DRIFT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-HANDOFF-001",
+      "passed": true,
+      "detail": "['UCCF-IMPORT-001', 'UCCF-DRIFT-001']"
+    },
+    {
+      "name": "module stage:UCCF-MISSING-001",
+      "passed": true,
+      "detail": "S04_STATE_RECOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-MISSING-001",
+      "passed": true,
+      "detail": "['UCCF-ASSEMBLY-001', 'UCCF-REGPICK-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-MISSING-001",
+      "passed": true,
+      "detail": "['UCCF-ASSEMBLY-001', 'UCCF-REGPICK-001']"
+    },
+    {
+      "name": "module stage:UCCF-LOCK-001",
+      "passed": true,
+      "detail": "S04_STATE_RECOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-LOCK-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-LOCK-001",
+      "passed": true,
+      "detail": "['UCCF-MODE-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module stage:UCCF-EMERGENCY-001",
+      "passed": true,
+      "detail": "S04_STATE_RECOVERY"
+    },
+    {
+      "name": "module deps exist:UCCF-EMERGENCY-001",
+      "passed": true,
+      "detail": "['UCCF-CAPACITY-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-EMERGENCY-001",
+      "passed": true,
+      "detail": "['UCCF-CAPACITY-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module stage:UCCF-SAFE-001",
+      "passed": true,
+      "detail": "S05_POST_BOOT_ROUTE"
+    },
+    {
+      "name": "module deps exist:UCCF-SAFE-001",
+      "passed": true,
+      "detail": "['UCCF-MISSING-001', 'UCCF-DRIFT-001', 'UCCF-CAPACITY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-SAFE-001",
+      "passed": true,
+      "detail": "['UCCF-MISSING-001', 'UCCF-DRIFT-001', 'UCCF-CAPACITY-001']"
+    },
+    {
+      "name": "module stage:UCCF-POSTBOOT-001",
+      "passed": true,
+      "detail": "S05_POST_BOOT_ROUTE"
+    },
+    {
+      "name": "module deps exist:UCCF-POSTBOOT-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001', 'UCCF-SAFE-001', 'UCCF-ASSEMBLY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-POSTBOOT-001",
+      "passed": true,
+      "detail": "['UCCF-BOOT-001', 'UCCF-SAFE-001', 'UCCF-ASSEMBLY-001']"
+    },
+    {
+      "name": "module stage:UCCF-ROUTE-001",
+      "passed": true,
+      "detail": "S05_POST_BOOT_ROUTE"
+    },
+    {
+      "name": "module deps exist:UCCF-ROUTE-001",
+      "passed": true,
+      "detail": "['UCCF-POSTBOOT-001', 'UCCF-MODE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-ROUTE-001",
+      "passed": true,
+      "detail": "['UCCF-POSTBOOT-001', 'UCCF-MODE-001']"
+    },
+    {
+      "name": "module stage:UCCF-CONTRACT-001",
+      "passed": true,
+      "detail": "S05_POST_BOOT_ROUTE"
+    },
+    {
+      "name": "module deps exist:UCCF-CONTRACT-001",
+      "passed": true,
+      "detail": "['UCCF-ROUTE-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-CONTRACT-001",
+      "passed": true,
+      "detail": "['UCCF-ROUTE-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module stage:UCCF-EVENT-001",
+      "passed": true,
+      "detail": "S06_CONTINUITY_CAPTURE"
+    },
+    {
+      "name": "module deps exist:UCCF-EVENT-001",
+      "passed": true,
+      "detail": "['UCCF-CONTRACT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-EVENT-001",
+      "passed": true,
+      "detail": "['UCCF-CONTRACT-001']"
+    },
+    {
+      "name": "module stage:UCCF-TX-001",
+      "passed": true,
+      "detail": "S06_CONTINUITY_CAPTURE"
+    },
+    {
+      "name": "module deps exist:UCCF-TX-001",
+      "passed": true,
+      "detail": "['UCCF-EVENT-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-TX-001",
+      "passed": true,
+      "detail": "['UCCF-EVENT-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module stage:UCCF-INT-001",
+      "passed": true,
+      "detail": "S06_CONTINUITY_CAPTURE"
+    },
+    {
+      "name": "module deps exist:UCCF-INT-001",
+      "passed": true,
+      "detail": "['UCCF-TX-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-INT-001",
+      "passed": true,
+      "detail": "['UCCF-TX-001']"
+    },
+    {
+      "name": "module stage:UCCF-CAUSAL-001",
+      "passed": true,
+      "detail": "S06_CONTINUITY_CAPTURE"
+    },
+    {
+      "name": "module deps exist:UCCF-CAUSAL-001",
+      "passed": true,
+      "detail": "['UCCF-INT-001', 'UCCF-EVIDENCE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-CAUSAL-001",
+      "passed": true,
+      "detail": "['UCCF-INT-001', 'UCCF-EVIDENCE-001']"
+    },
+    {
+      "name": "module stage:UCCF-SEED-001",
+      "passed": true,
+      "detail": "S06_CONTINUITY_CAPTURE"
+    },
+    {
+      "name": "module deps exist:UCCF-SEED-001",
+      "passed": true,
+      "detail": "['UCCF-CAUSAL-001', 'UCCF-LEDGER-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-SEED-001",
+      "passed": true,
+      "detail": "['UCCF-CAUSAL-001', 'UCCF-LEDGER-001']"
+    },
+    {
+      "name": "module stage:UCCF-SCOPE-001",
+      "passed": true,
+      "detail": "S07_CAUSAL_REUSE_AGREEMENT"
+    },
+    {
+      "name": "module deps exist:UCCF-SCOPE-001",
+      "passed": true,
+      "detail": "['UCCF-CAUSAL-001', 'UCCF-EVIDENCE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-SCOPE-001",
+      "passed": true,
+      "detail": "['UCCF-CAUSAL-001', 'UCCF-EVIDENCE-001']"
+    },
+    {
+      "name": "module stage:UCCF-REUSE-001",
+      "passed": true,
+      "detail": "S07_CAUSAL_REUSE_AGREEMENT"
+    },
+    {
+      "name": "module deps exist:UCCF-REUSE-001",
+      "passed": true,
+      "detail": "['UCCF-SCOPE-001', 'UCCF-EVIDENCE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-REUSE-001",
+      "passed": true,
+      "detail": "['UCCF-SCOPE-001', 'UCCF-EVIDENCE-001']"
+    },
+    {
+      "name": "module stage:UCCF-DEPGRAPH-001",
+      "passed": true,
+      "detail": "S07_CAUSAL_REUSE_AGREEMENT"
+    },
+    {
+      "name": "module deps exist:UCCF-DEPGRAPH-001",
+      "passed": true,
+      "detail": "['UCCF-REUSE-001', 'UCCF-SCOPE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-DEPGRAPH-001",
+      "passed": true,
+      "detail": "['UCCF-REUSE-001', 'UCCF-SCOPE-001']"
+    },
+    {
+      "name": "module stage:UCCF-SAG-001",
+      "passed": true,
+      "detail": "S07_CAUSAL_REUSE_AGREEMENT"
+    },
+    {
+      "name": "module deps exist:UCCF-SAG-001",
+      "passed": true,
+      "detail": "['UCCF-DEPGRAPH-001', 'UCCF-MODE-001', 'UCCF-CONTRACT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-SAG-001",
+      "passed": true,
+      "detail": "['UCCF-DEPGRAPH-001', 'UCCF-MODE-001', 'UCCF-CONTRACT-001']"
+    },
+    {
+      "name": "module stage:UCCF-STATE-001",
+      "passed": true,
+      "detail": "S08_CONTROLLED_INTEGRATION"
+    },
+    {
+      "name": "module deps exist:UCCF-STATE-001",
+      "passed": true,
+      "detail": "['UCCF-SAG-001', 'UCCF-TX-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-STATE-001",
+      "passed": true,
+      "detail": "['UCCF-SAG-001', 'UCCF-TX-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module stage:UCCF-INTEGRATE-001",
+      "passed": true,
+      "detail": "S08_CONTROLLED_INTEGRATION"
+    },
+    {
+      "name": "module deps exist:UCCF-INTEGRATE-001",
+      "passed": true,
+      "detail": "['UCCF-STATE-001', 'UCCF-SAG-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-INTEGRATE-001",
+      "passed": true,
+      "detail": "['UCCF-STATE-001', 'UCCF-SAG-001']"
+    },
+    {
+      "name": "module stage:UCCF-HOOK-001",
+      "passed": true,
+      "detail": "S08_CONTROLLED_INTEGRATION"
+    },
+    {
+      "name": "module deps exist:UCCF-HOOK-001",
+      "passed": true,
+      "detail": "['UCCF-INTEGRATE-001', 'UCCF-HOSTADAPTER-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-HOOK-001",
+      "passed": true,
+      "detail": "['UCCF-INTEGRATE-001', 'UCCF-HOSTADAPTER-001']"
+    },
+    {
+      "name": "module stage:UCCF-PATCH-001",
+      "passed": true,
+      "detail": "S08_CONTROLLED_INTEGRATION"
+    },
+    {
+      "name": "module deps exist:UCCF-PATCH-001",
+      "passed": true,
+      "detail": "['UCCF-INTEGRATE-001', 'UCCF-DEPGRAPH-001', 'UCCF-LOCK-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-PATCH-001",
+      "passed": true,
+      "detail": "['UCCF-INTEGRATE-001', 'UCCF-DEPGRAPH-001', 'UCCF-LOCK-001']"
+    },
+    {
+      "name": "module stage:UCCF-AUDIT-001",
+      "passed": true,
+      "detail": "S09_AUDIT_HEAL_REAUDIT"
+    },
+    {
+      "name": "module deps exist:UCCF-AUDIT-001",
+      "passed": true,
+      "detail": "['UCCF-INTEGRATE-001', 'UCCF-STATE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-AUDIT-001",
+      "passed": true,
+      "detail": "['UCCF-INTEGRATE-001', 'UCCF-STATE-001']"
+    },
+    {
+      "name": "module stage:UCCF-HEAL-001",
+      "passed": true,
+      "detail": "S09_AUDIT_HEAL_REAUDIT"
+    },
+    {
+      "name": "module deps exist:UCCF-HEAL-001",
+      "passed": true,
+      "detail": "['UCCF-AUDIT-001', 'UCCF-DEPGRAPH-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-HEAL-001",
+      "passed": true,
+      "detail": "['UCCF-AUDIT-001', 'UCCF-DEPGRAPH-001']"
+    },
+    {
+      "name": "module stage:UCCF-DEFECT-001",
+      "passed": true,
+      "detail": "S09_AUDIT_HEAL_REAUDIT"
+    },
+    {
+      "name": "module deps exist:UCCF-DEFECT-001",
+      "passed": true,
+      "detail": "['UCCF-AUDIT-001', 'UCCF-HEAL-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-DEFECT-001",
+      "passed": true,
+      "detail": "['UCCF-AUDIT-001', 'UCCF-HEAL-001']"
+    },
+    {
+      "name": "module stage:UCCF-REAUDIT-001",
+      "passed": true,
+      "detail": "S09_AUDIT_HEAL_REAUDIT"
+    },
+    {
+      "name": "module deps exist:UCCF-REAUDIT-001",
+      "passed": true,
+      "detail": "['UCCF-HEAL-001', 'UCCF-AUDIT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-REAUDIT-001",
+      "passed": true,
+      "detail": "['UCCF-HEAL-001', 'UCCF-AUDIT-001']"
+    },
+    {
+      "name": "module stage:UCCF-RESUMEQ-001",
+      "passed": true,
+      "detail": "S10_CHECKPOINT_RESUME"
+    },
+    {
+      "name": "module deps exist:UCCF-RESUMEQ-001",
+      "passed": true,
+      "detail": "['UCCF-REAUDIT-001', 'UCCF-SAG-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-RESUMEQ-001",
+      "passed": true,
+      "detail": "['UCCF-REAUDIT-001', 'UCCF-SAG-001', 'UCCF-CHECKPOINT-001']"
+    },
+    {
+      "name": "module stage:UCCF-RUNTIME-001",
+      "passed": true,
+      "detail": "S10_CHECKPOINT_RESUME"
+    },
+    {
+      "name": "module deps exist:UCCF-RUNTIME-001",
+      "passed": true,
+      "detail": "['UCCF-ROUTE-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-RUNTIME-001",
+      "passed": true,
+      "detail": "['UCCF-ROUTE-001']"
+    },
+    {
+      "name": "module stage:UCCF-RESUME-001",
+      "passed": true,
+      "detail": "S10_CHECKPOINT_RESUME"
+    },
+    {
+      "name": "module deps exist:UCCF-RESUME-001",
+      "passed": true,
+      "detail": "['UCCF-RESUMEQ-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-RESUME-001",
+      "passed": true,
+      "detail": "['UCCF-RESUMEQ-001', 'UCCF-INVARIANT-001']"
+    },
+    {
+      "name": "module stage:UCCF-ARTIFACT-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-ARTIFACT-001",
+      "passed": true,
+      "detail": "['UCCF-REAUDIT-001', 'UCCF-REALITY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-ARTIFACT-001",
+      "passed": true,
+      "detail": "['UCCF-REAUDIT-001', 'UCCF-REALITY-001']"
+    },
+    {
+      "name": "module stage:UCCF-PRIVACY-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-PRIVACY-001",
+      "passed": true,
+      "detail": "['UCCF-ARTIFACT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-PRIVACY-001",
+      "passed": true,
+      "detail": "['UCCF-ARTIFACT-001']"
+    },
+    {
+      "name": "module stage:UCCF-CHECKSUM-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-CHECKSUM-001",
+      "passed": true,
+      "detail": "['UCCF-ARTIFACT-001', 'UCCF-SCHEMA-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-CHECKSUM-001",
+      "passed": true,
+      "detail": "['UCCF-ARTIFACT-001', 'UCCF-SCHEMA-001']"
+    },
+    {
+      "name": "module stage:UCCF-RELEASE-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-RELEASE-001",
+      "passed": true,
+      "detail": "['UCCF-CHECKSUM-001', 'UCCF-PRIVACY-001', 'UCCF-REAUDIT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-RELEASE-001",
+      "passed": true,
+      "detail": "['UCCF-CHECKSUM-001', 'UCCF-PRIVACY-001', 'UCCF-REAUDIT-001']"
+    },
+    {
+      "name": "module stage:UCCF-PROMOTE-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-PROMOTE-001",
+      "passed": true,
+      "detail": "['UCCF-RELEASE-001', 'UCCF-HOSTADAPTER-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-PROMOTE-001",
+      "passed": true,
+      "detail": "['UCCF-RELEASE-001', 'UCCF-HOSTADAPTER-001']"
+    },
+    {
+      "name": "module stage:UCCF-ADR-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-ADR-001",
+      "passed": true,
+      "detail": "['UCCF-SAG-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-ADR-001",
+      "passed": true,
+      "detail": "['UCCF-SAG-001']"
+    },
+    {
+      "name": "module stage:UCCF-MIGRATION-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-MIGRATION-001",
+      "passed": true,
+      "detail": "['UCCF-ARTIFACT-001', 'UCCF-ADR-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-MIGRATION-001",
+      "passed": true,
+      "detail": "['UCCF-ARTIFACT-001', 'UCCF-ADR-001']"
+    },
+    {
+      "name": "module stage:UCCF-POINTER-001",
+      "passed": true,
+      "detail": "S11_RELEASE_FREEZE_BACKUP"
+    },
+    {
+      "name": "module deps exist:UCCF-POINTER-001",
+      "passed": true,
+      "detail": "['UCCF-RELEASE-001', 'UCCF-MIGRATION-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-POINTER-001",
+      "passed": true,
+      "detail": "['UCCF-RELEASE-001', 'UCCF-MIGRATION-001']"
+    },
+    {
+      "name": "module stage:UCCF-HELP-001",
+      "passed": true,
+      "detail": "S12_OPTIONAL_OUTPUT_CONTROL"
+    },
+    {
+      "name": "module deps exist:UCCF-HELP-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-HELP-001",
+      "passed": true,
+      "detail": "['UCCF-ENTRY-001']"
+    },
+    {
+      "name": "module stage:UCCF-VISUAL-001",
+      "passed": true,
+      "detail": "S12_OPTIONAL_OUTPUT_CONTROL"
+    },
+    {
+      "name": "module deps exist:UCCF-VISUAL-001",
+      "passed": true,
+      "detail": "['UCCF-AUDIT-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-VISUAL-001",
+      "passed": true,
+      "detail": "['UCCF-AUDIT-001']"
+    },
+    {
+      "name": "module stage:UCCF-CONTROL-001",
+      "passed": true,
+      "detail": "S12_OPTIONAL_OUTPUT_CONTROL"
+    },
+    {
+      "name": "module deps exist:UCCF-CONTROL-001",
+      "passed": true,
+      "detail": "['UCCF-HOSTADAPTER-001', 'UCCF-RUNTIME-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-CONTROL-001",
+      "passed": true,
+      "detail": "['UCCF-HOSTADAPTER-001', 'UCCF-RUNTIME-001']"
+    },
+    {
+      "name": "module stage:UCCF-PROMPT-001",
+      "passed": true,
+      "detail": "S12_OPTIONAL_OUTPUT_CONTROL"
+    },
+    {
+      "name": "module deps exist:UCCF-PROMPT-001",
+      "passed": true,
+      "detail": "['UCCF-LEDGER-001']"
+    },
+    {
+      "name": "module deps not later:UCCF-PROMPT-001",
+      "passed": true,
+      "detail": "['UCCF-LEDGER-001']"
+    },
+    {
+      "name": "module dependency DAG acyclic",
+      "passed": true,
+      "detail": "58/58"
+    },
+    {
+      "name": "stage registry modules complete",
+      "passed": true,
+      "detail": "58/58"
+    },
+    {
+      "name": "event ids unique",
+      "passed": true,
+      "detail": "39"
+    },
+    {
+      "name": "event handler:EVENT_NEW_CHAT_STARTED",
+      "passed": true,
+      "detail": "UCCF-ENTRY-001"
+    },
+    {
+      "name": "event validator:EVENT_NEW_CHAT_STARTED",
+      "passed": true,
+      "detail": "UCCF-INVARIANT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_NEW_CHAT_STARTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_EXISTING_SYSTEM_DETECTED",
+      "passed": true,
+      "detail": "UCCF-ENTRY-001"
+    },
+    {
+      "name": "event validator:EVENT_EXISTING_SYSTEM_DETECTED",
+      "passed": true,
+      "detail": "UCCF-MODE-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_EXISTING_SYSTEM_DETECTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_SOURCE_REGISTERED",
+      "passed": true,
+      "detail": "UCCF-IMPORT-001"
+    },
+    {
+      "name": "event validator:EVENT_SOURCE_REGISTERED",
+      "passed": true,
+      "detail": "UCCF-SOURCE-002"
+    },
+    {
+      "name": "write event idempotency:EVENT_SOURCE_REGISTERED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_SYSTEM_SCALE_CLASSIFIED",
+      "passed": true,
+      "detail": "UCCF-SCALE-001"
+    },
+    {
+      "name": "event validator:EVENT_SYSTEM_SCALE_CLASSIFIED",
+      "passed": true,
+      "detail": "UCCF-INVARIANT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_SYSTEM_SCALE_CLASSIFIED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_AUTHORITY_RESOLVED",
+      "passed": true,
+      "detail": "UCCF-MODE-001"
+    },
+    {
+      "name": "event validator:EVENT_AUTHORITY_RESOLVED",
+      "passed": true,
+      "detail": "UCCF-INVARIANT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_AUTHORITY_RESOLVED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_BOOTSTRAP_DISCOVERED",
+      "passed": true,
+      "detail": "UCCF-BOOT-001"
+    },
+    {
+      "name": "event validator:EVENT_BOOTSTRAP_DISCOVERED",
+      "passed": true,
+      "detail": "UCCF-ASSEMBLY-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_BOOTSTRAP_DISCOVERED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_STATE_RECOVERED",
+      "passed": true,
+      "detail": "UCCF-CHECKPOINT-001"
+    },
+    {
+      "name": "event validator:EVENT_STATE_RECOVERED",
+      "passed": true,
+      "detail": "UCCF-DRIFT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_STATE_RECOVERED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_POST_BOOT_AUDIT_COMPLETED",
+      "passed": true,
+      "detail": "UCCF-POSTBOOT-001"
+    },
+    {
+      "name": "event validator:EVENT_POST_BOOT_AUDIT_COMPLETED",
+      "passed": true,
+      "detail": "UCCF-ROUTE-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_POST_BOOT_AUDIT_COMPLETED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_ROUTE_SELECTED",
+      "passed": true,
+      "detail": "UCCF-ROUTE-001"
+    },
+    {
+      "name": "event validator:EVENT_ROUTE_SELECTED",
+      "passed": true,
+      "detail": "UCCF-CONTRACT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_ROUTE_SELECTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_USER_REQUIREMENT_ADDED",
+      "passed": true,
+      "detail": "UCCF-INT-001"
+    },
+    {
+      "name": "event validator:EVENT_USER_REQUIREMENT_ADDED",
+      "passed": true,
+      "detail": "UCCF-CAUSAL-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_USER_REQUIREMENT_ADDED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_USER_CORRECTION",
+      "passed": true,
+      "detail": "UCCF-INT-001"
+    },
+    {
+      "name": "event validator:EVENT_USER_CORRECTION",
+      "passed": true,
+      "detail": "UCCF-CAUSAL-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_USER_CORRECTION",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_USER_INTERRUPTION",
+      "passed": true,
+      "detail": "UCCF-INT-001"
+    },
+    {
+      "name": "event validator:EVENT_USER_INTERRUPTION",
+      "passed": true,
+      "detail": "UCCF-TX-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_USER_INTERRUPTION",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_DELTA_ANALYZED",
+      "passed": true,
+      "detail": "UCCF-CAUSAL-001"
+    },
+    {
+      "name": "event validator:EVENT_DELTA_ANALYZED",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_DELTA_ANALYZED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_PROJECT_REUSE_CANDIDATE_REGISTERED",
+      "passed": true,
+      "detail": "UCCF-REUSE-001"
+    },
+    {
+      "name": "event validator:EVENT_PROJECT_REUSE_CANDIDATE_REGISTERED",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_PROJECT_REUSE_CANDIDATE_REGISTERED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_SELF_AGREEMENT_VALIDATED",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "event validator:EVENT_SELF_AGREEMENT_VALIDATED",
+      "passed": true,
+      "detail": "UCCF-CONTRACT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_SELF_AGREEMENT_VALIDATED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_INTEGRATION_APPLIED",
+      "passed": true,
+      "detail": "UCCF-INTEGRATE-001"
+    },
+    {
+      "name": "event validator:EVENT_INTEGRATION_APPLIED",
+      "passed": true,
+      "detail": "UCCF-AUDIT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_INTEGRATION_APPLIED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_AUDIT_PASSED",
+      "passed": true,
+      "detail": "UCCF-AUDIT-001"
+    },
+    {
+      "name": "event validator:EVENT_AUDIT_PASSED",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_AUDIT_PASSED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_AUDIT_FAILED",
+      "passed": true,
+      "detail": "UCCF-AUDIT-001"
+    },
+    {
+      "name": "event validator:EVENT_AUDIT_FAILED",
+      "passed": true,
+      "detail": "UCCF-HEAL-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_AUDIT_FAILED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_REPAIR_COMPLETED",
+      "passed": true,
+      "detail": "UCCF-HEAL-001"
+    },
+    {
+      "name": "event validator:EVENT_REPAIR_COMPLETED",
+      "passed": true,
+      "detail": "UCCF-REAUDIT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_REPAIR_COMPLETED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_REAUDIT_PASSED",
+      "passed": true,
+      "detail": "UCCF-REAUDIT-001"
+    },
+    {
+      "name": "event validator:EVENT_REAUDIT_PASSED",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_REAUDIT_PASSED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_RESUME_REQUESTED",
+      "passed": true,
+      "detail": "UCCF-RESUMEQ-001"
+    },
+    {
+      "name": "event validator:EVENT_RESUME_REQUESTED",
+      "passed": true,
+      "detail": "UCCF-RESUME-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_RESUME_REQUESTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_CURRENT_CHAT_RESUMED",
+      "passed": true,
+      "detail": "UCCF-RESUME-001"
+    },
+    {
+      "name": "event validator:EVENT_CURRENT_CHAT_RESUMED",
+      "passed": true,
+      "detail": "UCCF-CHECKPOINT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_CURRENT_CHAT_RESUMED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_STATE_DIVERGENCE_DETECTED",
+      "passed": true,
+      "detail": "UCCF-DRIFT-001"
+    },
+    {
+      "name": "event validator:EVENT_STATE_DIVERGENCE_DETECTED",
+      "passed": true,
+      "detail": "UCCF-SAFE-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_STATE_DIVERGENCE_DETECTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_LOCK_CONFLICT",
+      "passed": true,
+      "detail": "UCCF-LOCK-001"
+    },
+    {
+      "name": "event validator:EVENT_LOCK_CONFLICT",
+      "passed": true,
+      "detail": "UCCF-SAFE-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_LOCK_CONFLICT",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_ROLLBACK_REQUIRED",
+      "passed": true,
+      "detail": "UCCF-STATE-001"
+    },
+    {
+      "name": "event validator:EVENT_ROLLBACK_REQUIRED",
+      "passed": true,
+      "detail": "UCCF-AUDIT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_ROLLBACK_REQUIRED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_SAFE_MODE_ENTERED",
+      "passed": true,
+      "detail": "UCCF-SAFE-001"
+    },
+    {
+      "name": "event validator:EVENT_SAFE_MODE_ENTERED",
+      "passed": true,
+      "detail": "UCCF-INVARIANT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_SAFE_MODE_ENTERED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_SAFE_MODE_EXITED",
+      "passed": true,
+      "detail": "UCCF-SAFE-001"
+    },
+    {
+      "name": "event validator:EVENT_SAFE_MODE_EXITED",
+      "passed": true,
+      "detail": "UCCF-POSTBOOT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_SAFE_MODE_EXITED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_CAPACITY_RISK_CHANGED",
+      "passed": true,
+      "detail": "UCCF-CAPACITY-001"
+    },
+    {
+      "name": "event validator:EVENT_CAPACITY_RISK_CHANGED",
+      "passed": true,
+      "detail": "UCCF-EMERGENCY-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_CAPACITY_RISK_CHANGED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_EMERGENCY_SNAPSHOT_CREATED",
+      "passed": true,
+      "detail": "UCCF-EMERGENCY-001"
+    },
+    {
+      "name": "event validator:EVENT_EMERGENCY_SNAPSHOT_CREATED",
+      "passed": true,
+      "detail": "UCCF-CHECKPOINT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_EMERGENCY_SNAPSHOT_CREATED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_GATE_SELF_FAIL",
+      "passed": true,
+      "detail": "UCCF-DEFECT-001"
+    },
+    {
+      "name": "event validator:EVENT_GATE_SELF_FAIL",
+      "passed": true,
+      "detail": "UCCF-REAUDIT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_GATE_SELF_FAIL",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_SOURCE_SCOPE_CLASSIFIED",
+      "passed": true,
+      "detail": "UCCF-SCOPE-001"
+    },
+    {
+      "name": "event validator:EVENT_SOURCE_SCOPE_CLASSIFIED",
+      "passed": true,
+      "detail": "UCCF-EVIDENCE-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_SOURCE_SCOPE_CLASSIFIED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_ARTIFACT_PARITY_FAILED",
+      "passed": true,
+      "detail": "UCCF-ARTIFACT-001"
+    },
+    {
+      "name": "event validator:EVENT_ARTIFACT_PARITY_FAILED",
+      "passed": true,
+      "detail": "UCCF-MISSING-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_ARTIFACT_PARITY_FAILED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_MISSING_ARTIFACT_DETECTED",
+      "passed": true,
+      "detail": "UCCF-MISSING-001"
+    },
+    {
+      "name": "event validator:EVENT_MISSING_ARTIFACT_DETECTED",
+      "passed": true,
+      "detail": "UCCF-SAFE-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_MISSING_ARTIFACT_DETECTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_CANDIDATE_PROMOTION_REQUESTED",
+      "passed": true,
+      "detail": "UCCF-PROMOTE-001"
+    },
+    {
+      "name": "event validator:EVENT_CANDIDATE_PROMOTION_REQUESTED",
+      "passed": true,
+      "detail": "UCCF-HOSTADAPTER-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_CANDIDATE_PROMOTION_REQUESTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_DESIRED_STATE_CHANGED",
+      "passed": true,
+      "detail": "UCCF-CONTROL-001"
+    },
+    {
+      "name": "event validator:EVENT_DESIRED_STATE_CHANGED",
+      "passed": true,
+      "detail": "UCCF-RUNTIME-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_DESIRED_STATE_CHANGED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_PROMPT_CANDIDATE_CREATED",
+      "passed": true,
+      "detail": "UCCF-PROMPT-001"
+    },
+    {
+      "name": "event validator:EVENT_PROMPT_CANDIDATE_CREATED",
+      "passed": true,
+      "detail": "UCCF-LEDGER-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_PROMPT_CANDIDATE_CREATED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_RUNTIME_RECEIPT_RECEIVED",
+      "passed": true,
+      "detail": "UCCF-RUNTIME-001"
+    },
+    {
+      "name": "event validator:EVENT_RUNTIME_RECEIPT_RECEIVED",
+      "passed": true,
+      "detail": "UCCF-INVARIANT-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_RUNTIME_RECEIPT_RECEIVED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_HOST_ADAPTER_MODE_REQUESTED",
+      "passed": true,
+      "detail": "UCCF-HOSTADAPTER-001"
+    },
+    {
+      "name": "event validator:EVENT_HOST_ADAPTER_MODE_REQUESTED",
+      "passed": true,
+      "detail": "UCCF-FIREWALL-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_HOST_ADAPTER_MODE_REQUESTED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "event handler:EVENT_MIGRATION_COMPLETED",
+      "passed": true,
+      "detail": "UCCF-MIGRATION-001"
+    },
+    {
+      "name": "event validator:EVENT_MIGRATION_COMPLETED",
+      "passed": true,
+      "detail": "UCCF-POINTER-001"
+    },
+    {
+      "name": "write event idempotency:EVENT_MIGRATION_COMPLETED",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "transition states:0",
+      "passed": true,
+      "detail": "IDLE->INTAKE"
+    },
+    {
+      "name": "transition event:0",
+      "passed": true,
+      "detail": "EVENT_NEW_CHAT_STARTED"
+    },
+    {
+      "name": "transition owner:0",
+      "passed": true,
+      "detail": "UCCF-ENTRY-001"
+    },
+    {
+      "name": "transition states:1",
+      "passed": true,
+      "detail": "INTAKE->SOURCE_PREFLIGHT"
+    },
+    {
+      "name": "transition event:1",
+      "passed": true,
+      "detail": "EVENT_SOURCE_REGISTERED"
+    },
+    {
+      "name": "transition owner:1",
+      "passed": true,
+      "detail": "UCCF-IMPORT-001"
+    },
+    {
+      "name": "transition states:2",
+      "passed": true,
+      "detail": "SOURCE_PREFLIGHT->AUTHORITY_RESOLVED"
+    },
+    {
+      "name": "transition event:2",
+      "passed": true,
+      "detail": "EVENT_AUTHORITY_RESOLVED"
+    },
+    {
+      "name": "transition owner:2",
+      "passed": true,
+      "detail": "UCCF-MODE-001"
+    },
+    {
+      "name": "transition states:3",
+      "passed": true,
+      "detail": "AUTHORITY_RESOLVED->BOOTSTRAP_READY"
+    },
+    {
+      "name": "transition event:3",
+      "passed": true,
+      "detail": "EVENT_BOOTSTRAP_DISCOVERED"
+    },
+    {
+      "name": "transition owner:3",
+      "passed": true,
+      "detail": "UCCF-BOOT-001"
+    },
+    {
+      "name": "transition states:4",
+      "passed": true,
+      "detail": "BOOTSTRAP_READY->STATE_RECOVERED"
+    },
+    {
+      "name": "transition event:4",
+      "passed": true,
+      "detail": "EVENT_STATE_RECOVERED"
+    },
+    {
+      "name": "transition owner:4",
+      "passed": true,
+      "detail": "UCCF-CHECKPOINT-001"
+    },
+    {
+      "name": "transition states:5",
+      "passed": true,
+      "detail": "STATE_RECOVERED->POST_BOOT_VERIFIED"
+    },
+    {
+      "name": "transition event:5",
+      "passed": true,
+      "detail": "EVENT_POST_BOOT_AUDIT_COMPLETED"
+    },
+    {
+      "name": "transition owner:5",
+      "passed": true,
+      "detail": "UCCF-POSTBOOT-001"
+    },
+    {
+      "name": "transition states:6",
+      "passed": true,
+      "detail": "POST_BOOT_VERIFIED->ROUTE_SELECTED"
+    },
+    {
+      "name": "transition event:6",
+      "passed": true,
+      "detail": "EVENT_ROUTE_SELECTED"
+    },
+    {
+      "name": "transition owner:6",
+      "passed": true,
+      "detail": "UCCF-ROUTE-001"
+    },
+    {
+      "name": "transition states:7",
+      "passed": true,
+      "detail": "ROUTE_SELECTED->INTERRUPTION_CAPTURED"
+    },
+    {
+      "name": "transition event:7",
+      "passed": true,
+      "detail": "EVENT_USER_INTERRUPTION"
+    },
+    {
+      "name": "transition owner:7",
+      "passed": true,
+      "detail": "UCCF-INT-001"
+    },
+    {
+      "name": "transition states:8",
+      "passed": true,
+      "detail": "INTERRUPTION_CAPTURED->DELTA_ANALYZED"
+    },
+    {
+      "name": "transition event:8",
+      "passed": true,
+      "detail": "EVENT_DELTA_ANALYZED"
+    },
+    {
+      "name": "transition owner:8",
+      "passed": true,
+      "detail": "UCCF-CAUSAL-001"
+    },
+    {
+      "name": "transition states:9",
+      "passed": true,
+      "detail": "DELTA_ANALYZED->AGREEMENT_VALID"
+    },
+    {
+      "name": "transition event:9",
+      "passed": true,
+      "detail": "EVENT_SELF_AGREEMENT_VALIDATED"
+    },
+    {
+      "name": "transition owner:9",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "transition states:10",
+      "passed": true,
+      "detail": "AGREEMENT_VALID->WORKING_COPY_UPDATED"
+    },
+    {
+      "name": "transition event:10",
+      "passed": true,
+      "detail": "EVENT_INTEGRATION_APPLIED"
+    },
+    {
+      "name": "transition owner:10",
+      "passed": true,
+      "detail": "UCCF-INTEGRATE-001"
+    },
+    {
+      "name": "transition states:11",
+      "passed": true,
+      "detail": "WORKING_COPY_UPDATED->AUDIT_PASSED"
+    },
+    {
+      "name": "transition event:11",
+      "passed": true,
+      "detail": "EVENT_AUDIT_PASSED"
+    },
+    {
+      "name": "transition owner:11",
+      "passed": true,
+      "detail": "UCCF-AUDIT-001"
+    },
+    {
+      "name": "transition states:12",
+      "passed": true,
+      "detail": "WORKING_COPY_UPDATED->AUDIT_FAILED"
+    },
+    {
+      "name": "transition event:12",
+      "passed": true,
+      "detail": "EVENT_AUDIT_FAILED"
+    },
+    {
+      "name": "transition owner:12",
+      "passed": true,
+      "detail": "UCCF-AUDIT-001"
+    },
+    {
+      "name": "transition states:13",
+      "passed": true,
+      "detail": "AUDIT_FAILED->REPAIRING"
+    },
+    {
+      "name": "transition event:13",
+      "passed": true,
+      "detail": "EVENT_REPAIR_COMPLETED"
+    },
+    {
+      "name": "transition owner:13",
+      "passed": true,
+      "detail": "UCCF-HEAL-001"
+    },
+    {
+      "name": "transition states:14",
+      "passed": true,
+      "detail": "REPAIRING->REAUDIT_PASSED"
+    },
+    {
+      "name": "transition event:14",
+      "passed": true,
+      "detail": "EVENT_REAUDIT_PASSED"
+    },
+    {
+      "name": "transition owner:14",
+      "passed": true,
+      "detail": "UCCF-REAUDIT-001"
+    },
+    {
+      "name": "transition states:15",
+      "passed": true,
+      "detail": "AUDIT_PASSED->AGREEMENT_REVALIDATED"
+    },
+    {
+      "name": "transition event:15",
+      "passed": true,
+      "detail": "EVENT_SELF_AGREEMENT_VALIDATED"
+    },
+    {
+      "name": "transition owner:15",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "transition states:16",
+      "passed": true,
+      "detail": "REAUDIT_PASSED->AGREEMENT_REVALIDATED"
+    },
+    {
+      "name": "transition event:16",
+      "passed": true,
+      "detail": "EVENT_SELF_AGREEMENT_VALIDATED"
+    },
+    {
+      "name": "transition owner:16",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "transition states:17",
+      "passed": true,
+      "detail": "AGREEMENT_REVALIDATED->RESUME_READY"
+    },
+    {
+      "name": "transition event:17",
+      "passed": true,
+      "detail": "EVENT_RESUME_REQUESTED"
+    },
+    {
+      "name": "transition owner:17",
+      "passed": true,
+      "detail": "UCCF-RESUMEQ-001"
+    },
+    {
+      "name": "transition states:18",
+      "passed": true,
+      "detail": "RESUME_READY->RESUMED"
+    },
+    {
+      "name": "transition event:18",
+      "passed": true,
+      "detail": "EVENT_CURRENT_CHAT_RESUMED"
+    },
+    {
+      "name": "transition owner:18",
+      "passed": true,
+      "detail": "UCCF-RESUME-001"
+    },
+    {
+      "name": "transition states:19",
+      "passed": true,
+      "detail": "AUDIT_FAILED->ROLLBACK_REQUIRED"
+    },
+    {
+      "name": "transition event:19",
+      "passed": true,
+      "detail": "EVENT_ROLLBACK_REQUIRED"
+    },
+    {
+      "name": "transition owner:19",
+      "passed": true,
+      "detail": "UCCF-STATE-001"
+    },
+    {
+      "name": "transition states:20",
+      "passed": true,
+      "detail": "ROLLBACK_REQUIRED->ROLLED_BACK"
+    },
+    {
+      "name": "transition event:20",
+      "passed": true,
+      "detail": "EVENT_STATE_RECOVERED"
+    },
+    {
+      "name": "transition owner:20",
+      "passed": true,
+      "detail": "UCCF-CHECKPOINT-001"
+    },
+    {
+      "name": "transition states:21",
+      "passed": true,
+      "detail": "POST_BOOT_VERIFIED->SAFE_MODE"
+    },
+    {
+      "name": "transition event:21",
+      "passed": true,
+      "detail": "EVENT_SAFE_MODE_ENTERED"
+    },
+    {
+      "name": "transition owner:21",
+      "passed": true,
+      "detail": "UCCF-SAFE-001"
+    },
+    {
+      "name": "transition states:22",
+      "passed": true,
+      "detail": "SAFE_MODE->POST_BOOT_VERIFIED"
+    },
+    {
+      "name": "transition event:22",
+      "passed": true,
+      "detail": "EVENT_SAFE_MODE_EXITED"
+    },
+    {
+      "name": "transition owner:22",
+      "passed": true,
+      "detail": "UCCF-SAFE-001"
+    },
+    {
+      "name": "transition states:23",
+      "passed": true,
+      "detail": "RESUMED->RELEASE_CANDIDATE"
+    },
+    {
+      "name": "transition event:23",
+      "passed": true,
+      "detail": "EVENT_CANDIDATE_PROMOTION_REQUESTED"
+    },
+    {
+      "name": "transition owner:23",
+      "passed": true,
+      "detail": "UCCF-PROMOTE-001"
+    },
+    {
+      "name": "transition states:24",
+      "passed": true,
+      "detail": "RELEASE_CANDIDATE->FROZEN_LOCAL_CANDIDATE"
+    },
+    {
+      "name": "transition event:24",
+      "passed": true,
+      "detail": "EVENT_MIGRATION_COMPLETED"
+    },
+    {
+      "name": "transition owner:24",
+      "passed": true,
+      "detail": "UCCF-MIGRATION-001"
+    },
+    {
+      "name": "manager contract:UCCF-INT-001",
+      "passed": true,
+      "detail": "UCCF-INT-001"
+    },
+    {
+      "name": "manager contract:UCCF-CAUSAL-001",
+      "passed": true,
+      "detail": "UCCF-CAUSAL-001"
+    },
+    {
+      "name": "manager contract:UCCF-SAG-001",
+      "passed": true,
+      "detail": "UCCF-SAG-001"
+    },
+    {
+      "name": "manager contract:UCCF-INTEGRATE-001",
+      "passed": true,
+      "detail": "UCCF-INTEGRATE-001"
+    },
+    {
+      "name": "manager contract:UCCF-AUDIT-001",
+      "passed": true,
+      "detail": "UCCF-AUDIT-001"
+    },
+    {
+      "name": "manager contract:UCCF-HEAL-001",
+      "passed": true,
+      "detail": "UCCF-HEAL-001"
+    },
+    {
+      "name": "manager contract:UCCF-REAUDIT-001",
+      "passed": true,
+      "detail": "UCCF-REAUDIT-001"
+    },
+    {
+      "name": "manager contract:UCCF-RESUME-001",
+      "passed": true,
+      "detail": "UCCF-RESUME-001"
+    },
+    {
+      "name": "causal manager chain complete",
+      "passed": true,
+      "detail": "['UCCF-INT-001', 'UCCF-CAUSAL-001', 'UCCF-SAG-001', 'UCCF-INTEGRATE-001', 'UCCF-AUDIT-001', 'UCCF-HEAL-001', 'UCCF-REAUDIT-001', 'UCCF-SAG-001', 'UCCF-RESUME-001']"
+    },
+    {
+      "name": "invariant:EXECUTION_SCOPE=CURRENT_CHAT_ONLY",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invariant:OTHER_CHAT_AUTOSTART=FORBIDDEN",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invariant:ONE_BOOTSTRAP_ROOT=true",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invariant:ONE_ACTIVE_ROUTE=true",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invariant:ONE_TASK_ONE_OWNER=true",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invariant:666PFS_LEADING_AUTHORITY_WHEN_ACTIVE=true",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "invariant:NO_REAUDIT→NO_RESUME",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no active byte-identical artifact aliases",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "artifact inventory path parity",
+      "passed": true,
+      "detail": "{'missing': [], 'extra': []}"
+    },
+    {
+      "name": "artifact inventory hash and size parity",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "checksum manifest scope",
+      "passed": true,
+      "detail": "{'missing': [], 'extra': []}"
+    },
+    {
+      "name": "checksum hashes pass",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "checksum excludes itself",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "checksum paths package-relative",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "foreign PDFs externalized",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "external evidence not embedded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pointer:main_spec",
+      "passed": true,
+      "detail": "01_SYSTEM/UCCF_v1.4.0_FREEZE_05.md"
+    },
+    {
+      "name": "pointer:bootstrap",
+      "passed": true,
+      "detail": "02_BOOTSTRAP/BOOT_STAGE_REGISTRY.json"
+    },
+    {
+      "name": "pointer:module_registry",
+      "passed": true,
+      "detail": "03_REGISTRY/MODULE_REGISTRY.json"
+    },
+    {
+      "name": "pointer:complete_audit",
+      "passed": true,
+      "detail": "06_AUDIT/COMPLETE_AUDIT_v1.4.0.md"
+    },
+    {
+      "name": "pointer:handoff",
+      "passed": true,
+      "detail": "09_HANDOFF/HANDOFF_NEW_OR_EXISTING_CHAT.md"
+    },
+    {
+      "name": "pointer:handoff_descriptor",
+      "passed": true,
+      "detail": "09_HANDOFF/HANDOFF_DESCRIPTOR.json"
+    },
+    {
+      "name": "pointer:freeze_manifest",
+      "passed": true,
+      "detail": "07_FREEZE/FREEZE_MANIFEST.json"
+    },
+    {
+      "name": "actual handoff validates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "candidate not host promoted",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no runtime claim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no pfs mutation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no lyvra mutation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no empty files",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "secret scan",
+      "passed": true,
+      "detail": "[]"
+    }
+  ]
+}

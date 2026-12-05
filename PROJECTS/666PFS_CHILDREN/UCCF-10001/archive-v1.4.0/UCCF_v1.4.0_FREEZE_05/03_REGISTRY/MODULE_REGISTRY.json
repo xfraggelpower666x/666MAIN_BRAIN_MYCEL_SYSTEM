@@ -1,0 +1,985 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "schema_version": "uccf-module-registry-v2",
+  "one_bootstrap_root": true,
+  "one_active_route": true,
+  "modules": [
+    {
+      "id": "UCCF-ENTRY-001",
+      "name": "Entry and Mode Classifier",
+      "stage_id": "S00_HOST_TASK_INTAKE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "ENTRY_AND_MODE_CLASSIFIER"
+      ]
+    },
+    {
+      "id": "UCCF-SCALE-001",
+      "name": "System Scale Classifier",
+      "stage_id": "S00_HOST_TASK_INTAKE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ENTRY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SYSTEM_SCALE_CLASSIFIER"
+      ]
+    },
+    {
+      "id": "UCCF-CAPACITY-001",
+      "name": "Context Capacity and Repair Feasibility Guard",
+      "stage_id": "S00_HOST_TASK_INTAKE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ENTRY-001",
+        "UCCF-SCALE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CONTEXT_CAPACITY_AND_REPAIR_FEASIBILITY_GUARD"
+      ]
+    },
+    {
+      "id": "UCCF-IMPORT-001",
+      "name": "Secure Import and Version Seal",
+      "stage_id": "S01_SOURCE_SAFETY_PREFLIGHT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ENTRY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SECURE_IMPORT_AND_VERSION_SEAL"
+      ]
+    },
+    {
+      "id": "UCCF-SOURCE-002",
+      "name": "Source Quality and Claim Validator",
+      "stage_id": "S01_SOURCE_SAFETY_PREFLIGHT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-IMPORT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SOURCE_QUALITY_AND_CLAIM_VALIDATOR"
+      ]
+    },
+    {
+      "id": "UCCF-REALITY-001",
+      "name": "Reality Evidence and Backup Truth Guard",
+      "stage_id": "S01_SOURCE_SAFETY_PREFLIGHT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-SOURCE-002"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "REALITY_EVIDENCE_AND_BACKUP_TRUTH_GUARD"
+      ]
+    },
+    {
+      "id": "UCCF-INVARIANT-001",
+      "name": "Global Invariant Guard",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ENTRY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "GLOBAL_INVARIANT_GUARD"
+      ]
+    },
+    {
+      "id": "UCCF-EVIDENCE-001",
+      "name": "Evidence Authority and Provenance Manager",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-SOURCE-002",
+        "UCCF-REALITY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_PROJECT_READ_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "EVIDENCE_AUTHORITY_AND_PROVENANCE_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-MODE-001",
+      "name": "Least-Invasive Integration Resolver",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-EVIDENCE-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "LEAST_INVASIVE_INTEGRATION_RESOLVER"
+      ]
+    },
+    {
+      "id": "UCCF-FIREWALL-001",
+      "name": "666PFS Integration Firewall",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-MODE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "666PFS_WHEN_ACTIVE",
+      "provides": [
+        "666PFS_INTEGRATION_FIREWALL"
+      ]
+    },
+    {
+      "id": "UCCF-HOSTADAPTER-001",
+      "name": "Host Adapter Contract Guard",
+      "stage_id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-MODE-001",
+        "UCCF-FIREWALL-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "666PFS_WHEN_ACTIVE",
+      "provides": [
+        "HOST_ADAPTER_CONTRACT_GUARD"
+      ]
+    },
+    {
+      "id": "UCCF-BOOT-001",
+      "name": "Bootstrap Discovery Manager",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-MODE-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "BOOTSTRAP_DISCOVERY_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-ASSEMBLY-001",
+      "name": "Three-Pillar Self-Governance and Assembly Gate",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-BOOT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "THREE_PILLAR_SELF_GOVERNANCE_AND_ASSEMBLY_GATE"
+      ]
+    },
+    {
+      "id": "UCCF-SCHEMA-001",
+      "name": "Schema Governance and Validation Manager",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-BOOT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SCHEMA_GOVERNANCE_AND_VALIDATION_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-REGPICK-001",
+      "name": "Register Pickup Zone Controller",
+      "stage_id": "S03_BOOTSTRAP_DISCOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-BOOT-001",
+        "UCCF-SCHEMA-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "REGISTER_PICKUP_ZONE_CONTROLLER"
+      ]
+    },
+    {
+      "id": "UCCF-LEDGER-001",
+      "name": "Append-only Memory Ledger",
+      "stage_id": "S04_STATE_RECOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-BOOT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "APPEND_ONLY_MEMORY_LEDGER"
+      ]
+    },
+    {
+      "id": "UCCF-CHECKPOINT-001",
+      "name": "Checkpoint Registry Manager",
+      "stage_id": "S04_STATE_RECOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-LEDGER-001",
+        "UCCF-SCHEMA-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CHECKPOINT_REGISTRY_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-DRIFT-001",
+      "name": "Stale State and Drift Guard",
+      "stage_id": "S04_STATE_RECOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-EVIDENCE-001",
+        "UCCF-CHECKPOINT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "STALE_STATE_AND_DRIFT_GUARD"
+      ]
+    },
+    {
+      "id": "UCCF-HANDOFF-001",
+      "name": "Verified Handoff Import Manager",
+      "stage_id": "S04_STATE_RECOVERY",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-IMPORT-001",
+        "UCCF-DRIFT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "VERIFIED_HANDOFF_IMPORT_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-MISSING-001",
+      "name": "Missing Artifact and Recovery Mode Controller",
+      "stage_id": "S04_STATE_RECOVERY",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ASSEMBLY-001",
+        "UCCF-REGPICK-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "MISSING_ARTIFACT_AND_RECOVERY_MODE_CONTROLLER"
+      ]
+    },
+    {
+      "id": "UCCF-LOCK-001",
+      "name": "Scoped Lock Queue and Wait Marker Controller",
+      "stage_id": "S04_STATE_RECOVERY",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-MODE-001",
+        "UCCF-CHECKPOINT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SCOPED_LOCK_QUEUE_AND_WAIT_MARKER_CONTROLLER"
+      ]
+    },
+    {
+      "id": "UCCF-EMERGENCY-001",
+      "name": "Emergency Snapshot Manager",
+      "stage_id": "S04_STATE_RECOVERY",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-CAPACITY-001",
+        "UCCF-CHECKPOINT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "EMERGENCY_SNAPSHOT_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-SAFE-001",
+      "name": "Controlled Safe Mode Manager",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-MISSING-001",
+        "UCCF-DRIFT-001",
+        "UCCF-CAPACITY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CONTROLLED_SAFE_MODE_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-POSTBOOT-001",
+      "name": "Post-Boot Authority Auditor",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-BOOT-001",
+        "UCCF-SAFE-001",
+        "UCCF-ASSEMBLY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "POST_BOOT_AUTHORITY_AUDITOR"
+      ]
+    },
+    {
+      "id": "UCCF-ROUTE-001",
+      "name": "Single Route Resolver",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-POSTBOOT-001",
+        "UCCF-MODE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SINGLE_ROUTE_RESOLVER"
+      ]
+    },
+    {
+      "id": "UCCF-CONTRACT-001",
+      "name": "Manager Contract Validator",
+      "stage_id": "S05_POST_BOOT_ROUTE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ROUTE-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "MANAGER_CONTRACT_VALIDATOR"
+      ]
+    },
+    {
+      "id": "UCCF-EVENT-001",
+      "name": "Deterministic Event Engine",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-CONTRACT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "DETERMINISTIC_EVENT_ENGINE"
+      ]
+    },
+    {
+      "id": "UCCF-TX-001",
+      "name": "Continuity Transaction Coordinator",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-EVENT-001",
+        "UCCF-CHECKPOINT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CONTINUITY_TRANSACTION_COORDINATOR"
+      ]
+    },
+    {
+      "id": "UCCF-INT-001",
+      "name": "Interruption Manager",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-TX-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "INTERRUPTION_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-CAUSAL-001",
+      "name": "Causal Delta Analyzer",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-INT-001",
+        "UCCF-EVIDENCE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CAUSAL_DELTA_ANALYZER"
+      ]
+    },
+    {
+      "id": "UCCF-SEED-001",
+      "name": "Seed Memory Manager",
+      "stage_id": "S06_CONTINUITY_CAPTURE",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-CAUSAL-001",
+        "UCCF-LEDGER-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SEED_MEMORY_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-SCOPE-001",
+      "name": "Source Scope and Kernel Extraction Gate",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-CAUSAL-001",
+        "UCCF-EVIDENCE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_PROJECT_READ_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SOURCE_SCOPE_AND_KERNEL_EXTRACTION_GATE"
+      ]
+    },
+    {
+      "id": "UCCF-REUSE-001",
+      "name": "Project Reuse Manager",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-SCOPE-001",
+        "UCCF-EVIDENCE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_PROJECT_READ_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "PROJECT_REUSE_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-DEPGRAPH-001",
+      "name": "Dependency and Impact Graph",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-REUSE-001",
+        "UCCF-SCOPE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "DEPENDENCY_AND_IMPACT_GRAPH"
+      ]
+    },
+    {
+      "id": "UCCF-SAG-001",
+      "name": "Causal Self-Agreement Manager",
+      "stage_id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-DEPGRAPH-001",
+        "UCCF-MODE-001",
+        "UCCF-CONTRACT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CAUSAL_SELF_AGREEMENT_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-STATE-001",
+      "name": "State Machine and Transition Guard",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-SAG-001",
+        "UCCF-TX-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "STATE_MACHINE_AND_TRANSITION_GUARD"
+      ]
+    },
+    {
+      "id": "UCCF-INTEGRATE-001",
+      "name": "Integration Manager",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-STATE-001",
+        "UCCF-SAG-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "INTEGRATION_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-HOOK-001",
+      "name": "Additive Hook Controller",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-INTEGRATE-001",
+        "UCCF-HOSTADAPTER-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "ADDITIVE_HOOK_CONTROLLER"
+      ]
+    },
+    {
+      "id": "UCCF-PATCH-001",
+      "name": "Exact Patch and Write Gate",
+      "stage_id": "S08_CONTROLLED_INTEGRATION",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-INTEGRATE-001",
+        "UCCF-DEPGRAPH-001",
+        "UCCF-LOCK-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "EXACT_PATCH_AND_WRITE_GATE"
+      ]
+    },
+    {
+      "id": "UCCF-AUDIT-001",
+      "name": "Audit Manager",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-INTEGRATE-001",
+        "UCCF-STATE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "AUDIT_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-HEAL-001",
+      "name": "Causal Self-Healing Manager",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-AUDIT-001",
+        "UCCF-DEPGRAPH-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CAUSAL_SELF_HEALING_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-DEFECT-001",
+      "name": "Defect Gate Self-Fail Controller",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-AUDIT-001",
+        "UCCF-HEAL-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "DEFECT_GATE_SELF_FAIL_CONTROLLER"
+      ]
+    },
+    {
+      "id": "UCCF-REAUDIT-001",
+      "name": "ReAudit Manager",
+      "stage_id": "S09_AUDIT_HEAL_REAUDIT",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-HEAL-001",
+        "UCCF-AUDIT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "REAUDIT_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-RESUMEQ-001",
+      "name": "Resume Queue Manager",
+      "stage_id": "S10_CHECKPOINT_RESUME",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-REAUDIT-001",
+        "UCCF-SAG-001",
+        "UCCF-CHECKPOINT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "RESUME_QUEUE_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-RUNTIME-001",
+      "name": "Runtime Receipt Validator",
+      "stage_id": "S10_CHECKPOINT_RESUME",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-ROUTE-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "RUNTIME_RECEIPT_VALIDATOR"
+      ]
+    },
+    {
+      "id": "UCCF-RESUME-001",
+      "name": "Current Chat Resume Manager",
+      "stage_id": "S10_CHECKPOINT_RESUME",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-RESUMEQ-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "optional_dependencies": [
+        "UCCF-RUNTIME-001"
+      ],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CURRENT_CHAT_RESUME_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-ARTIFACT-001",
+      "name": "Artifact Parity and Payload Regression Gate",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-REAUDIT-001",
+        "UCCF-REALITY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "ARTIFACT_PARITY_AND_PAYLOAD_REGRESSION_GATE"
+      ]
+    },
+    {
+      "id": "UCCF-PRIVACY-001",
+      "name": "System-only Backup Profile",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ARTIFACT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "SYSTEM_ONLY_BACKUP_PROFILE"
+      ]
+    },
+    {
+      "id": "UCCF-CHECKSUM-001",
+      "name": "Checksum Manifest Scope Guard",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-ARTIFACT-001",
+        "UCCF-SCHEMA-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CHECKSUM_MANIFEST_SCOPE_GUARD"
+      ]
+    },
+    {
+      "id": "UCCF-RELEASE-001",
+      "name": "Freeze and Backup Release Gate",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-CHECKSUM-001",
+        "UCCF-PRIVACY-001",
+        "UCCF-REAUDIT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "FREEZE_AND_BACKUP_RELEASE_GATE"
+      ]
+    },
+    {
+      "id": "UCCF-PROMOTE-001",
+      "name": "Candidate Promotion and Baseline Overlay Gate",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-RELEASE-001",
+        "UCCF-HOSTADAPTER-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "666PFS_WHEN_ACTIVE",
+      "provides": [
+        "CANDIDATE_PROMOTION_AND_BASELINE_OVERLAY_GATE"
+      ]
+    },
+    {
+      "id": "UCCF-ADR-001",
+      "name": "Architecture Decision Record Controller",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-SAG-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "ARCHITECTURE_DECISION_RECORD_CONTROLLER"
+      ]
+    },
+    {
+      "id": "UCCF-MIGRATION-001",
+      "name": "Freeze Migration Manager",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "CONDITIONAL",
+      "depends_on": [
+        "UCCF-ARTIFACT-001",
+        "UCCF-ADR-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "FREEZE_MIGRATION_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-POINTER-001",
+      "name": "Current Artifact Pointer Manager",
+      "stage_id": "S11_RELEASE_FREEZE_BACKUP",
+      "boot_policy": "BOOT_REQUIRED",
+      "depends_on": [
+        "UCCF-RELEASE-001",
+        "UCCF-MIGRATION-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "CURRENT_ARTIFACT_POINTER_MANAGER"
+      ]
+    },
+    {
+      "id": "UCCF-HELP-001",
+      "name": "Help and Truthful Status Renderer",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "boot_policy": "LAZY_LOAD",
+      "depends_on": [
+        "UCCF-ENTRY-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "HELP_AND_TRUTHFUL_STATUS_RENDERER"
+      ]
+    },
+    {
+      "id": "UCCF-VISUAL-001",
+      "name": "Functional Visual Output Governance",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "boot_policy": "LAZY_LOAD",
+      "depends_on": [
+        "UCCF-AUDIT-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "FUNCTIONAL_VISUAL_OUTPUT_GOVERNANCE"
+      ]
+    },
+    {
+      "id": "UCCF-CONTROL-001",
+      "name": "Desired-State Module Control Plane",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "boot_policy": "LAZY_LOAD",
+      "depends_on": [
+        "UCCF-HOSTADAPTER-001",
+        "UCCF-RUNTIME-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "HOST_WRITE_CONDITIONAL",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "DESIRED_STATE_MODULE_CONTROL_PLANE"
+      ]
+    },
+    {
+      "id": "UCCF-PROMPT-001",
+      "name": "Prompt Artifact Registry",
+      "stage_id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "boot_policy": "LAZY_LOAD",
+      "depends_on": [
+        "UCCF-LEDGER-001"
+      ],
+      "optional_dependencies": [],
+      "execution_scope": "CURRENT_CHAT_ONLY",
+      "mutability": "READ_ONLY",
+      "authority": "UCCF_WITHIN_GRANTED_SCOPE",
+      "provides": [
+        "PROMPT_ARTIFACT_REGISTRY"
+      ]
+    }
+  ]
+}

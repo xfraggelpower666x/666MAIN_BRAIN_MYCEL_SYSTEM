@@ -1,0 +1,113 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "baseline": "1.3.0/FREEZE_04",
+  "candidate": "1.4.0/FREEZE_05",
+  "findings": [
+    {
+      "id": "F01",
+      "severity": "MAJOR",
+      "finding": "Duplicate section numbers 45-54 in the active master specification.",
+      "repair": "Renumber second block to 55-64 and enforce continuous 0-75 headings.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F02",
+      "severity": "MAJOR",
+      "finding": "Textual bootstrap chains placed source classification at conflicting positions.",
+      "repair": "Split source safety preflight from post-authority relevance classification and add canonical stage registry.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F03",
+      "severity": "MAJOR",
+      "finding": "Module registry was flat and lacked dependencies, stages, mutability and authority.",
+      "repair": "Rebuild registry v2 with a validated DAG and stage ownership.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F04",
+      "severity": "MAJOR",
+      "finding": "Four active state files were field lists rather than JSON Schema contracts.",
+      "repair": "Convert all active state contracts to JSON Schema 2020-12 and validate fixtures.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F05",
+      "severity": "MAJOR",
+      "finding": "No machine-readable continuity transaction or state-transition contract existed.",
+      "repair": "Add transaction, manager contract and transition table.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F06",
+      "severity": "MAJOR",
+      "finding": "Artifact inventory declared 75 files but actual package had 77 files excluding SHA256SUMS; two generated reports were omitted.",
+      "repair": "Redefine inventory scope and validate exact parity.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F07",
+      "severity": "MODERATE",
+      "finding": "Active Bootstrap, GPT Instructions and Operating Modes carried stale v1.1.0 metadata.",
+      "repair": "Update all active metadata to 1.4.0 and test version consistency.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F08",
+      "severity": "MODERATE",
+      "finding": "Byte-identical active audit and evidence aliases created ambiguous current truth.",
+      "repair": "Move prior copies to history and use explicit current pointers.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F09",
+      "severity": "MODERATE",
+      "finding": "System-only backup embedded a foreign LYVRA PDF despite its own exclusion policy.",
+      "repair": "Externalize foreign evidence and retain hash/size/provenance only.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F10",
+      "severity": "MODERATE",
+      "finding": "Verifier checked mostly file presence and token existence, not semantic hierarchy.",
+      "repair": "Add schema, DAG, stage, event, transition, inventory, duplicate and evidence-policy tests.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F11",
+      "severity": "MODERATE",
+      "finding": "Handoff Markdown lacked a complete machine descriptor.",
+      "repair": "Add validated handoff descriptor with checkpoint, actions, conflicts and source hash.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F12",
+      "severity": "MODERATE",
+      "finding": "Event catalog had no handler/validator ownership and omitted newer governance events.",
+      "repair": "Add one primary handler, one final validator and expanded event set.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F13",
+      "severity": "MODERATE",
+      "finding": "Register pickup zones lacked providers and consumers.",
+      "repair": "Add ownership and scope validation.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F14",
+      "severity": "MODERATE",
+      "finding": "Background execution truth rule lacked a receipt schema.",
+      "repair": "Add Runtime Job Receipt contract.",
+      "status": "REPAIRED"
+    },
+    {
+      "id": "F15",
+      "severity": "MODERATE",
+      "finding": "666PFS/host integration lacked a machine host-adapter contract.",
+      "repair": "Add host adapter schema and firewall-coupled contract.",
+      "status": "REPAIRED"
+    }
+  ],
+  "critical_blockers_after_repair": 0
+}

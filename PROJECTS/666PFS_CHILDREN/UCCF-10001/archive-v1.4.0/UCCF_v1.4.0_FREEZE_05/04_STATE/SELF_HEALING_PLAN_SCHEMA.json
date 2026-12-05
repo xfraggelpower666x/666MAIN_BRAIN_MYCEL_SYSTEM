@@ -1,0 +1,97 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:self-healing-plan:1.0",
+  "title": "UCCF Self Healing Plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "plan_id",
+    "transaction_id",
+    "chat_scope",
+    "defects",
+    "repair_scope",
+    "rollback_path",
+    "authorization",
+    "status",
+    "created_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-self-healing-plan-v1"
+    },
+    "plan_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "transaction_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "defects": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "defect_id",
+          "class",
+          "cause_evidence",
+          "affected_components"
+        ],
+        "properties": {
+          "defect_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "class": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cause_evidence": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "affected_components": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "repair_scope": {
+      "const": "LOCAL_MINIMAL_INVASIVE"
+    },
+    "rollback_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authorization": {
+      "type": "string",
+      "minLength": 1
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "APPROVED",
+        "BLOCKED",
+        "EXECUTING",
+        "COMPLETED",
+        "FAILED"
+      ]
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

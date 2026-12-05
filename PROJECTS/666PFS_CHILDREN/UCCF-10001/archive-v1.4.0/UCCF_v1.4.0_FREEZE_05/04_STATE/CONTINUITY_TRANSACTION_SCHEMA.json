@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:continuity-transaction:1.0",
+  "title": "UCCF Continuity Transaction",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "transaction_id",
+    "chat_scope",
+    "project_id",
+    "parent_task_id",
+    "base_checkpoint",
+    "base_hash",
+    "interruption_ids",
+    "state",
+    "stage_history",
+    "idempotency_key",
+    "created_at_utc",
+    "updated_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-continuity-transaction-v1"
+    },
+    "transaction_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_checkpoint": {
+      "type": "string",
+      "minLength": 1
+    },
+    "base_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "interruption_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "state": {
+      "enum": [
+        "CAPTURED",
+        "ANALYZED",
+        "AGREEMENT_VALID",
+        "WORKING_COPY_UPDATED",
+        "AUDITED",
+        "HEALING_REQUIRED",
+        "HEALED",
+        "REAUDITED",
+        "AGREEMENT_REVALIDATED",
+        "CHECKPOINT_COMMITTED",
+        "RESUME_READY",
+        "CURRENT_CHAT_RESUMED",
+        "SAFE_MODE",
+        "CONFLICT_QUARANTINE",
+        "ROLLBACK_REQUIRED",
+        "ROLLED_BACK"
+      ]
+    },
+    "stage_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "state",
+          "event_id",
+          "at_utc"
+        ],
+        "properties": {
+          "state": {
+            "type": "string",
+            "minLength": 1
+          },
+          "event_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "receipt_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "at_utc": {
+            "type": "string",
+            "format": "date-time"
+          }
+        }
+      },
+      "minItems": 1
+    },
+    "agreement_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "working_copy_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "audit_receipt_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "healing_receipt_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "reaudit_receipt_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "resume_queue_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "idempotency_key": {
+      "type": "string",
+      "minLength": 1
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "updated_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

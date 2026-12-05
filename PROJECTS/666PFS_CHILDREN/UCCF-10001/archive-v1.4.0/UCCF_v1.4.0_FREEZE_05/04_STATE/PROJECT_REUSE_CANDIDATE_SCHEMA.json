@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:project-reuse-candidate:1.0",
+  "title": "UCCF Project Reuse Candidate",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "candidate_id",
+    "project_scope",
+    "source_mode",
+    "source_ref",
+    "identity_status",
+    "version_status",
+    "compatibility_status",
+    "decision",
+    "provenance"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-project-reuse-candidate-v1"
+    },
+    "candidate_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_scope": {
+      "const": "CURRENT_PROJECT"
+    },
+    "source_mode": {
+      "const": "READ_ONLY"
+    },
+    "source_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "identity_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "compatibility_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "decision": {
+      "enum": [
+        "REUSE",
+        "ADAPT",
+        "REFERENCE_ONLY",
+        "QUARANTINE",
+        "REJECT"
+      ]
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "name",
+        "version",
+        "hash"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hash": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}

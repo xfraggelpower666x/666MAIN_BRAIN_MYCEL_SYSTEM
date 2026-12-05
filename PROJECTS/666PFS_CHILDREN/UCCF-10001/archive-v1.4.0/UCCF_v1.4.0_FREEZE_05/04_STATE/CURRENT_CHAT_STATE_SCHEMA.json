@@ -1,0 +1,129 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:current-chat-state:3.0",
+  "title": "UCCF Current Chat State",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "system_id",
+    "version",
+    "chat_scope",
+    "project_id",
+    "session_id",
+    "active_task_id",
+    "active_route",
+    "state",
+    "last_verified_checkpoint",
+    "checkpoint_epoch",
+    "open_tasks",
+    "pending_interruptions",
+    "resume_queue_id",
+    "self_agreement_status",
+    "self_healing_status",
+    "safe_mode",
+    "authority",
+    "source_mode",
+    "updated_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-current-chat-state-v3"
+    },
+    "system_id": {
+      "const": "UCCF-CORE-001"
+    },
+    "version": {
+      "const": "1.4.0"
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "session_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "active_task_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "active_route": {
+      "enum": [
+        "DIRECT_TASK",
+        "RECOVERY_DIAGNOSTIC",
+        "INTEGRATION_REPAIR",
+        "VERIFIED_RUNTIME",
+        "NONE"
+      ]
+    },
+    "state": {
+      "type": "string",
+      "minLength": 1
+    },
+    "last_verified_checkpoint": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "checkpoint_epoch": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "open_tasks": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "pending_interruptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "resume_queue_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "self_agreement_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "self_healing_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "safe_mode": {
+      "type": "boolean"
+    },
+    "authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_mode": {
+      "const": "CURRENT_PROJECT_READ_ONLY"
+    },
+    "canonical_base_hash": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "updated_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

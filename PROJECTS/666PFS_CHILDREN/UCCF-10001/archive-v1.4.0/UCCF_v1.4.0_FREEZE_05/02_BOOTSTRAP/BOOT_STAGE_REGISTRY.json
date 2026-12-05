@@ -1,0 +1,260 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "canonical": true,
+  "source_preflight_split": {
+    "safety_stage": "S01_SOURCE_SAFETY_PREFLIGHT",
+    "relevance_stage": "S07_CAUSAL_REUSE_AGREEMENT"
+  },
+  "stages": [
+    {
+      "id": "S00_HOST_TASK_INTAKE",
+      "order": 0,
+      "name": "Host task intake and feasibility",
+      "entry_gate": "UCCF-ENTRY-001",
+      "modules": [
+        "UCCF-ENTRY-001",
+        "UCCF-SCALE-001",
+        "UCCF-CAPACITY-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S01_SOURCE_SAFETY_PREFLIGHT",
+      "order": 1,
+      "name": "Read-only source safety preflight",
+      "entry_gate": "UCCF-IMPORT-001",
+      "modules": [
+        "UCCF-IMPORT-001",
+        "UCCF-SOURCE-002",
+        "UCCF-REALITY-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S02_IDENTITY_AUTHORITY_SCOPE",
+      "order": 2,
+      "name": "Identity, authority, scope and host boundary",
+      "entry_gate": "UCCF-INVARIANT-001",
+      "modules": [
+        "UCCF-INVARIANT-001",
+        "UCCF-EVIDENCE-001",
+        "UCCF-MODE-001",
+        "UCCF-FIREWALL-001",
+        "UCCF-HOSTADAPTER-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S03_BOOTSTRAP_DISCOVERY",
+      "order": 3,
+      "name": "Bootstrap, assembly, schema and register discovery",
+      "entry_gate": "UCCF-BOOT-001",
+      "modules": [
+        "UCCF-BOOT-001",
+        "UCCF-ASSEMBLY-001",
+        "UCCF-SCHEMA-001",
+        "UCCF-REGPICK-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S04_STATE_RECOVERY",
+      "order": 4,
+      "name": "Ledger, checkpoint, handoff and recovery state",
+      "entry_gate": "UCCF-CHECKPOINT-001",
+      "modules": [
+        "UCCF-LEDGER-001",
+        "UCCF-CHECKPOINT-001",
+        "UCCF-DRIFT-001",
+        "UCCF-HANDOFF-001",
+        "UCCF-MISSING-001",
+        "UCCF-LOCK-001",
+        "UCCF-EMERGENCY-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S05_POST_BOOT_ROUTE",
+      "order": 5,
+      "name": "Post-boot authority audit and single route",
+      "entry_gate": "UCCF-POSTBOOT-001",
+      "modules": [
+        "UCCF-SAFE-001",
+        "UCCF-POSTBOOT-001",
+        "UCCF-ROUTE-001",
+        "UCCF-CONTRACT-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S06_CONTINUITY_CAPTURE",
+      "order": 6,
+      "name": "Event, transaction and interruption capture",
+      "entry_gate": "UCCF-TX-001",
+      "modules": [
+        "UCCF-EVENT-001",
+        "UCCF-TX-001",
+        "UCCF-INT-001",
+        "UCCF-CAUSAL-001",
+        "UCCF-SEED-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S07_CAUSAL_REUSE_AGREEMENT",
+      "order": 7,
+      "name": "Causal analysis, reuse and self-agreement",
+      "entry_gate": "UCCF-SAG-001",
+      "modules": [
+        "UCCF-SCOPE-001",
+        "UCCF-REUSE-001",
+        "UCCF-DEPGRAPH-001",
+        "UCCF-SAG-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S08_CONTROLLED_INTEGRATION",
+      "order": 8,
+      "name": "State transition and working-copy integration",
+      "entry_gate": "UCCF-STATE-001",
+      "modules": [
+        "UCCF-STATE-001",
+        "UCCF-INTEGRATE-001",
+        "UCCF-HOOK-001",
+        "UCCF-PATCH-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S09_AUDIT_HEAL_REAUDIT",
+      "order": 9,
+      "name": "Audit, repair and independent ReAudit",
+      "entry_gate": "UCCF-AUDIT-001",
+      "modules": [
+        "UCCF-AUDIT-001",
+        "UCCF-HEAL-001",
+        "UCCF-DEFECT-001",
+        "UCCF-REAUDIT-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S10_CHECKPOINT_RESUME",
+      "order": 10,
+      "name": "Resume queue, runtime receipt and current-chat resume",
+      "entry_gate": "UCCF-RESUMEQ-001",
+      "modules": [
+        "UCCF-RESUMEQ-001",
+        "UCCF-RUNTIME-001",
+        "UCCF-RESUME-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S11_RELEASE_FREEZE_BACKUP",
+      "order": 11,
+      "name": "Artifact, release, freeze, migration and pointers",
+      "entry_gate": "UCCF-RELEASE-001",
+      "modules": [
+        "UCCF-ARTIFACT-001",
+        "UCCF-PRIVACY-001",
+        "UCCF-CHECKSUM-001",
+        "UCCF-RELEASE-001",
+        "UCCF-PROMOTE-001",
+        "UCCF-ADR-001",
+        "UCCF-MIGRATION-001",
+        "UCCF-POINTER-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    },
+    {
+      "id": "S12_OPTIONAL_OUTPUT_CONTROL",
+      "order": 12,
+      "name": "Optional visual, control-plane and prompt assets",
+      "entry_gate": "UCCF-HELP-001",
+      "modules": [
+        "UCCF-HELP-001",
+        "UCCF-VISUAL-001",
+        "UCCF-CONTROL-001",
+        "UCCF-PROMPT-001"
+      ],
+      "exit_condition": "ALL_REQUIRED_MODULE_GATES_PASS",
+      "failure_route": "SAFE_MODE_OR_CONFLICT_QUARANTINE"
+    }
+  ],
+  "load_order": [
+    "UCCF-ENTRY-001",
+    "UCCF-SCALE-001",
+    "UCCF-CAPACITY-001",
+    "UCCF-IMPORT-001",
+    "UCCF-SOURCE-002",
+    "UCCF-REALITY-001",
+    "UCCF-INVARIANT-001",
+    "UCCF-EVIDENCE-001",
+    "UCCF-MODE-001",
+    "UCCF-FIREWALL-001",
+    "UCCF-HOSTADAPTER-001",
+    "UCCF-BOOT-001",
+    "UCCF-ASSEMBLY-001",
+    "UCCF-SCHEMA-001",
+    "UCCF-REGPICK-001",
+    "UCCF-LEDGER-001",
+    "UCCF-CHECKPOINT-001",
+    "UCCF-DRIFT-001",
+    "UCCF-HANDOFF-001",
+    "UCCF-MISSING-001",
+    "UCCF-LOCK-001",
+    "UCCF-EMERGENCY-001",
+    "UCCF-SAFE-001",
+    "UCCF-POSTBOOT-001",
+    "UCCF-ROUTE-001",
+    "UCCF-CONTRACT-001",
+    "UCCF-EVENT-001",
+    "UCCF-TX-001",
+    "UCCF-INT-001",
+    "UCCF-CAUSAL-001",
+    "UCCF-SEED-001",
+    "UCCF-SCOPE-001",
+    "UCCF-REUSE-001",
+    "UCCF-DEPGRAPH-001",
+    "UCCF-SAG-001",
+    "UCCF-STATE-001",
+    "UCCF-INTEGRATE-001",
+    "UCCF-HOOK-001",
+    "UCCF-PATCH-001",
+    "UCCF-AUDIT-001",
+    "UCCF-HEAL-001",
+    "UCCF-DEFECT-001",
+    "UCCF-REAUDIT-001",
+    "UCCF-RESUMEQ-001",
+    "UCCF-RUNTIME-001",
+    "UCCF-RESUME-001",
+    "UCCF-ARTIFACT-001",
+    "UCCF-PRIVACY-001",
+    "UCCF-CHECKSUM-001",
+    "UCCF-RELEASE-001",
+    "UCCF-PROMOTE-001",
+    "UCCF-ADR-001",
+    "UCCF-MIGRATION-001",
+    "UCCF-POINTER-001",
+    "UCCF-HELP-001",
+    "UCCF-VISUAL-001",
+    "UCCF-CONTROL-001",
+    "UCCF-PROMPT-001"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:self-agreement:2.0",
+  "title": "UCCF Self Agreement Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "agreement_id",
+    "chat_scope",
+    "project_id",
+    "mode",
+    "leading_system",
+    "task_owner",
+    "integration_authority",
+    "audit_authority",
+    "storage_authority",
+    "bootstrap_authority",
+    "resume_target",
+    "forbidden_boundaries",
+    "status",
+    "validated_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-self-agreement-v2"
+    },
+    "agreement_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "STANDALONE",
+        "PARALLEL",
+        "INTEGRATED_ADAPTER"
+      ]
+    },
+    "leading_system": {
+      "type": "string",
+      "minLength": 1
+    },
+    "task_owner": {
+      "type": "string",
+      "minLength": 1
+    },
+    "integration_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "audit_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "storage_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "bootstrap_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resume_target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "forbidden_boundaries": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "status": {
+      "enum": [
+        "PENDING",
+        "VALID",
+        "CONFLICT_QUARANTINE",
+        "SUPERSEDED"
+      ]
+    },
+    "validated_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}

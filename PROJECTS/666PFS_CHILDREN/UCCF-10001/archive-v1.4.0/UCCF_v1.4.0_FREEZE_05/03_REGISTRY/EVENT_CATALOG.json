@@ -1,0 +1,282 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "one_primary_handler": true,
+  "one_final_validator": true,
+  "events": [
+    {
+      "id": "EVENT_NEW_CHAT_STARTED",
+      "primary_handler": "UCCF-ENTRY-001",
+      "final_validator": "UCCF-INVARIANT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_EXISTING_SYSTEM_DETECTED",
+      "primary_handler": "UCCF-ENTRY-001",
+      "final_validator": "UCCF-MODE-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_SOURCE_REGISTERED",
+      "primary_handler": "UCCF-IMPORT-001",
+      "final_validator": "UCCF-SOURCE-002",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_SYSTEM_SCALE_CLASSIFIED",
+      "primary_handler": "UCCF-SCALE-001",
+      "final_validator": "UCCF-INVARIANT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_AUTHORITY_RESOLVED",
+      "primary_handler": "UCCF-MODE-001",
+      "final_validator": "UCCF-INVARIANT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_BOOTSTRAP_DISCOVERED",
+      "primary_handler": "UCCF-BOOT-001",
+      "final_validator": "UCCF-ASSEMBLY-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_STATE_RECOVERED",
+      "primary_handler": "UCCF-CHECKPOINT-001",
+      "final_validator": "UCCF-DRIFT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_POST_BOOT_AUDIT_COMPLETED",
+      "primary_handler": "UCCF-POSTBOOT-001",
+      "final_validator": "UCCF-ROUTE-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_ROUTE_SELECTED",
+      "primary_handler": "UCCF-ROUTE-001",
+      "final_validator": "UCCF-CONTRACT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_USER_REQUIREMENT_ADDED",
+      "primary_handler": "UCCF-INT-001",
+      "final_validator": "UCCF-CAUSAL-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_USER_CORRECTION",
+      "primary_handler": "UCCF-INT-001",
+      "final_validator": "UCCF-CAUSAL-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_USER_INTERRUPTION",
+      "primary_handler": "UCCF-INT-001",
+      "final_validator": "UCCF-TX-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_DELTA_ANALYZED",
+      "primary_handler": "UCCF-CAUSAL-001",
+      "final_validator": "UCCF-SAG-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_PROJECT_REUSE_CANDIDATE_REGISTERED",
+      "primary_handler": "UCCF-REUSE-001",
+      "final_validator": "UCCF-SAG-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_SELF_AGREEMENT_VALIDATED",
+      "primary_handler": "UCCF-SAG-001",
+      "final_validator": "UCCF-CONTRACT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_INTEGRATION_APPLIED",
+      "primary_handler": "UCCF-INTEGRATE-001",
+      "final_validator": "UCCF-AUDIT-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_AUDIT_PASSED",
+      "primary_handler": "UCCF-AUDIT-001",
+      "final_validator": "UCCF-SAG-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_AUDIT_FAILED",
+      "primary_handler": "UCCF-AUDIT-001",
+      "final_validator": "UCCF-HEAL-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_REPAIR_COMPLETED",
+      "primary_handler": "UCCF-HEAL-001",
+      "final_validator": "UCCF-REAUDIT-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_REAUDIT_PASSED",
+      "primary_handler": "UCCF-REAUDIT-001",
+      "final_validator": "UCCF-SAG-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_RESUME_REQUESTED",
+      "primary_handler": "UCCF-RESUMEQ-001",
+      "final_validator": "UCCF-RESUME-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_CURRENT_CHAT_RESUMED",
+      "primary_handler": "UCCF-RESUME-001",
+      "final_validator": "UCCF-CHECKPOINT-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_STATE_DIVERGENCE_DETECTED",
+      "primary_handler": "UCCF-DRIFT-001",
+      "final_validator": "UCCF-SAFE-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_LOCK_CONFLICT",
+      "primary_handler": "UCCF-LOCK-001",
+      "final_validator": "UCCF-SAFE-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_ROLLBACK_REQUIRED",
+      "primary_handler": "UCCF-STATE-001",
+      "final_validator": "UCCF-AUDIT-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_SAFE_MODE_ENTERED",
+      "primary_handler": "UCCF-SAFE-001",
+      "final_validator": "UCCF-INVARIANT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_SAFE_MODE_EXITED",
+      "primary_handler": "UCCF-SAFE-001",
+      "final_validator": "UCCF-POSTBOOT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_CAPACITY_RISK_CHANGED",
+      "primary_handler": "UCCF-CAPACITY-001",
+      "final_validator": "UCCF-EMERGENCY-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_EMERGENCY_SNAPSHOT_CREATED",
+      "primary_handler": "UCCF-EMERGENCY-001",
+      "final_validator": "UCCF-CHECKPOINT-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_GATE_SELF_FAIL",
+      "primary_handler": "UCCF-DEFECT-001",
+      "final_validator": "UCCF-REAUDIT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_SOURCE_SCOPE_CLASSIFIED",
+      "primary_handler": "UCCF-SCOPE-001",
+      "final_validator": "UCCF-EVIDENCE-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_ARTIFACT_PARITY_FAILED",
+      "primary_handler": "UCCF-ARTIFACT-001",
+      "final_validator": "UCCF-MISSING-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_MISSING_ARTIFACT_DETECTED",
+      "primary_handler": "UCCF-MISSING-001",
+      "final_validator": "UCCF-SAFE-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_CANDIDATE_PROMOTION_REQUESTED",
+      "primary_handler": "UCCF-PROMOTE-001",
+      "final_validator": "UCCF-HOSTADAPTER-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_DESIRED_STATE_CHANGED",
+      "primary_handler": "UCCF-CONTROL-001",
+      "final_validator": "UCCF-RUNTIME-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_PROMPT_CANDIDATE_CREATED",
+      "primary_handler": "UCCF-PROMPT-001",
+      "final_validator": "UCCF-LEDGER-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    },
+    {
+      "id": "EVENT_RUNTIME_RECEIPT_RECEIVED",
+      "primary_handler": "UCCF-RUNTIME-001",
+      "final_validator": "UCCF-INVARIANT-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_HOST_ADAPTER_MODE_REQUESTED",
+      "primary_handler": "UCCF-HOSTADAPTER-001",
+      "final_validator": "UCCF-FIREWALL-001",
+      "write_event": false,
+      "idempotency_key_required": false
+    },
+    {
+      "id": "EVENT_MIGRATION_COMPLETED",
+      "primary_handler": "UCCF-MIGRATION-001",
+      "final_validator": "UCCF-POINTER-001",
+      "write_event": true,
+      "idempotency_key_required": true
+    }
+  ]
+}

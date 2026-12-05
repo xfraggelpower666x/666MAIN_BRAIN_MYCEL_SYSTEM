@@ -1,0 +1,147 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "freeze": "FREEZE_05",
+  "zones": {
+    "BOOT_PICKUP": {
+      "fields": [
+        "SYSTEM_IDENTITY",
+        "BOOT_ORDER",
+        "ACTIVE_MODULES",
+        "GUARDS",
+        "CHECKPOINT_SOURCE"
+      ],
+      "providers": [
+        "UCCF-BOOT-001",
+        "UCCF-ASSEMBLY-001",
+        "UCCF-REGPICK-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    },
+    "RECOVERY_PICKUP": {
+      "fields": [
+        "RECOVERY_RULES",
+        "MISSING_ARTIFACTS",
+        "ROLLBACK_PATHS",
+        "LAST_VERIFIED_CHECKPOINT"
+      ],
+      "providers": [
+        "UCCF-CHECKPOINT-001",
+        "UCCF-MISSING-001",
+        "UCCF-DRIFT-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    },
+    "FREEZE_PICKUP": {
+      "fields": [
+        "BLOCKERS",
+        "AUDIT_RESULTS",
+        "PROMOTION_STATE",
+        "ARTIFACT_PROFILE"
+      ],
+      "providers": [
+        "UCCF-ARTIFACT-001",
+        "UCCF-RELEASE-001",
+        "UCCF-PROMOTE-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    },
+    "OUTPUT_PICKUP": {
+      "fields": [
+        "OUTPUT_CONTRACTS",
+        "FILE_REQUIREMENTS",
+        "VISUAL_PROFILE"
+      ],
+      "providers": [
+        "UCCF-VISUAL-001",
+        "UCCF-HELP-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    },
+    "MULTI_SYSTEM_PICKUP": {
+      "fields": [
+        "SYSTEM_OWNER",
+        "RELATION_MODE",
+        "AUTHORITY",
+        "MUTATION_BOUNDARIES"
+      ],
+      "providers": [
+        "UCCF-MODE-001",
+        "UCCF-FIREWALL-001",
+        "UCCF-HOSTADAPTER-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    },
+    "MASTER_CORE_PICKUP": {
+      "fields": [
+        "SYSTEM_ID",
+        "CORE_RULES",
+        "REQUIRED_MODULES",
+        "VERSION_LINEAGE"
+      ],
+      "providers": [
+        "UCCF-INVARIANT-001",
+        "UCCF-SCHEMA-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    },
+    "PROJECT_REUSE_PICKUP": {
+      "fields": [
+        "REUSABLE_KERNELS",
+        "SOURCE_PROVENANCE",
+        "COMPATIBILITY_DECISIONS"
+      ],
+      "providers": [
+        "UCCF-SCOPE-001",
+        "UCCF-REUSE-001",
+        "UCCF-EVIDENCE-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    },
+    "PROMPT_ASSET_PICKUP": {
+      "fields": [
+        "PROMPT_IDS",
+        "VARIABLE_SCHEMAS",
+        "VERSIONS",
+        "VISIBILITY"
+      ],
+      "providers": [
+        "UCCF-PROMPT-001"
+      ],
+      "consumers": [
+        "UCCF-CONTRACT-001",
+        "UCCF-INVARIANT-001"
+      ],
+      "validation": "PROVIDER_EXISTS_AND_SCOPE_COMPATIBLE"
+    }
+  },
+  "child_or_adapter_rule": "Expose only the local validated subset; never copy the master register wholesale."
+}

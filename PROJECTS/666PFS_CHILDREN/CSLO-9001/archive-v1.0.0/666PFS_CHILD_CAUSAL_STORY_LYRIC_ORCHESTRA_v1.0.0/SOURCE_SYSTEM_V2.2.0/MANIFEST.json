@@ -1,0 +1,48 @@
+{
+  "system": "VOLLTEXT STORY & LYRIC ENGINE",
+  "short_name": "VSL ENGINE",
+  "version": "v2.2.0",
+  "release": "MULTILINGUAL LENGTH & RESUME",
+  "source_system": "VOLLTEXT STORY & LYRIC ENGINE v2.1.0 CYBER-NEON CAUSAL FUSION",
+  "source_zip_sha256": "45c1cd55ef0004042fb3572ba99c5d5b0b599804f0b77878b8412769d9665710",
+  "main_file": "VOLLTEXT_STORY_LYRIC_ENGINE_v2.2.0.md",
+  "main_file_sha256": "a172bcdae0d44be28b9892c005061065dc93978b70eb64f6f4db01e573172139",
+  "audit": "PASS",
+  "repair": "PASS",
+  "reaudit": "PASS",
+  "freeze": "PASS",
+  "language_setup_required": true,
+  "length_setup_required": true,
+  "length_profiles": [
+    "ULTRA_SHORT",
+    "SHORT_STORY",
+    "NORMAL_10_A4",
+    "LONG_30_A4",
+    "AUTOMATIC",
+    "CUSTOM"
+  ],
+  "a4_reference_words": 450,
+  "pending_input_buffer": true,
+  "bidirectional_input_translation": [
+    "DE_TO_EN",
+    "EN_TO_DE"
+  ],
+  "target_language_lock": true,
+  "interruption_exact_resume": true,
+  "story_resume_hardlock": true,
+  "long_form_chapter_handoff": true,
+  "standard_output": "FULLTEXT",
+  "causal_story_mode": true,
+  "cyber_neon_causal_profile": true,
+  "adult_tattoo_mode": true,
+  "maximum_allowed_dark_erotic": true,
+  "generated_texts_included": false,
+  "generated_images_included": false,
+  "secrets_included": false,
+  "created_utc": "2026-07-30T19:20:24.696556+00:00",
+  "repair_notes": [
+    "removed stale language-preservation conflict",
+    "migrated compact audit fields to length profiles",
+    "added final multilingual resume guard"
+  ]
+}

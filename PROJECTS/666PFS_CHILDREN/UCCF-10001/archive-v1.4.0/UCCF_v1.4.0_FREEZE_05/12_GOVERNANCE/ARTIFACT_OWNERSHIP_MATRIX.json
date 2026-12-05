@@ -1,0 +1,81 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "owners": [
+    {
+      "path_prefix": "01_SYSTEM/",
+      "owner_module": "UCCF-INVARIANT-001",
+      "role": "CANONICAL_SPEC"
+    },
+    {
+      "path_prefix": "02_BOOTSTRAP/",
+      "owner_module": "UCCF-BOOT-001",
+      "role": "BOOT_HIERARCHY"
+    },
+    {
+      "path_prefix": "03_REGISTRY/",
+      "owner_module": "UCCF-REGPICK-001",
+      "role": "REGISTRIES"
+    },
+    {
+      "path_prefix": "04_STATE/",
+      "owner_module": "UCCF-SCHEMA-001",
+      "role": "STATE_CONTRACTS"
+    },
+    {
+      "path_prefix": "05_SECURITY/",
+      "owner_module": "UCCF-IMPORT-001",
+      "role": "SECURITY"
+    },
+    {
+      "path_prefix": "06_AUDIT/",
+      "owner_module": "UCCF-AUDIT-001",
+      "role": "AUDIT_EVIDENCE"
+    },
+    {
+      "path_prefix": "07_FREEZE/",
+      "owner_module": "UCCF-RELEASE-001",
+      "role": "FREEZE"
+    },
+    {
+      "path_prefix": "08_DEPLOYMENT/",
+      "owner_module": "UCCF-HOSTADAPTER-001",
+      "role": "DEPLOYMENT_CONTRACT"
+    },
+    {
+      "path_prefix": "09_HANDOFF/",
+      "owner_module": "UCCF-HANDOFF-001",
+      "role": "HANDOFF"
+    },
+    {
+      "path_prefix": "10_TOOLS/",
+      "owner_module": "UCCF-SCHEMA-001",
+      "role": "VERIFICATION_TOOLS"
+    },
+    {
+      "path_prefix": "11_EVIDENCE/",
+      "owner_module": "UCCF-EVIDENCE-001",
+      "role": "EXTERNAL_EVIDENCE_REFERENCES"
+    },
+    {
+      "path_prefix": "12_GOVERNANCE/",
+      "owner_module": "UCCF-CONTRACT-001",
+      "role": "GOVERNANCE"
+    },
+    {
+      "path_prefix": "13_RECOVERY/",
+      "owner_module": "UCCF-MISSING-001",
+      "role": "RECOVERY"
+    },
+    {
+      "path_prefix": "14_CONTROL_PLANE/",
+      "owner_module": "UCCF-CONTROL-001",
+      "role": "OPTIONAL_CONTROL"
+    },
+    {
+      "path_prefix": "15_PROMPT_ASSETS/",
+      "owner_module": "UCCF-PROMPT-001",
+      "role": "OPTIONAL_PROMPT_ASSETS"
+    }
+  ]
+}

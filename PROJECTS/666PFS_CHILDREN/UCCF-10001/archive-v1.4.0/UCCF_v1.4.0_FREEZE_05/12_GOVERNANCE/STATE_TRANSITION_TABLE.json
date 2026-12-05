@@ -1,0 +1,315 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "states": [
+    "IDLE",
+    "INTAKE",
+    "SOURCE_PREFLIGHT",
+    "AUTHORITY_RESOLVED",
+    "BOOTSTRAP_READY",
+    "STATE_RECOVERED",
+    "POST_BOOT_VERIFIED",
+    "ROUTE_SELECTED",
+    "INTERRUPTION_CAPTURED",
+    "DELTA_ANALYZED",
+    "AGREEMENT_VALID",
+    "WORKING_COPY_UPDATED",
+    "AUDIT_PASSED",
+    "AUDIT_FAILED",
+    "REPAIRING",
+    "REAUDIT_PASSED",
+    "AGREEMENT_REVALIDATED",
+    "RESUME_READY",
+    "RESUMED",
+    "SAFE_MODE",
+    "CONFLICT_QUARANTINE",
+    "ROLLBACK_REQUIRED",
+    "ROLLED_BACK",
+    "RELEASE_CANDIDATE",
+    "FROZEN_LOCAL_CANDIDATE"
+  ],
+  "initial_state": "IDLE",
+  "terminal_states": [
+    "RESUMED",
+    "CONFLICT_QUARANTINE",
+    "ROLLED_BACK",
+    "FROZEN_LOCAL_CANDIDATE"
+  ],
+  "transitions": [
+    {
+      "from": "IDLE",
+      "event": "EVENT_NEW_CHAT_STARTED",
+      "to": "INTAKE",
+      "owner": "UCCF-ENTRY-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "INTAKE",
+      "event": "EVENT_SOURCE_REGISTERED",
+      "to": "SOURCE_PREFLIGHT",
+      "owner": "UCCF-IMPORT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "SOURCE_PREFLIGHT",
+      "event": "EVENT_AUTHORITY_RESOLVED",
+      "to": "AUTHORITY_RESOLVED",
+      "owner": "UCCF-MODE-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "AUTHORITY_RESOLVED",
+      "event": "EVENT_BOOTSTRAP_DISCOVERED",
+      "to": "BOOTSTRAP_READY",
+      "owner": "UCCF-BOOT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "BOOTSTRAP_READY",
+      "event": "EVENT_STATE_RECOVERED",
+      "to": "STATE_RECOVERED",
+      "owner": "UCCF-CHECKPOINT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "STATE_RECOVERED",
+      "event": "EVENT_POST_BOOT_AUDIT_COMPLETED",
+      "to": "POST_BOOT_VERIFIED",
+      "owner": "UCCF-POSTBOOT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "POST_BOOT_VERIFIED",
+      "event": "EVENT_ROUTE_SELECTED",
+      "to": "ROUTE_SELECTED",
+      "owner": "UCCF-ROUTE-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "ROUTE_SELECTED",
+      "event": "EVENT_USER_INTERRUPTION",
+      "to": "INTERRUPTION_CAPTURED",
+      "owner": "UCCF-INT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "INTERRUPTION_CAPTURED",
+      "event": "EVENT_DELTA_ANALYZED",
+      "to": "DELTA_ANALYZED",
+      "owner": "UCCF-CAUSAL-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "DELTA_ANALYZED",
+      "event": "EVENT_SELF_AGREEMENT_VALIDATED",
+      "to": "AGREEMENT_VALID",
+      "owner": "UCCF-SAG-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "AGREEMENT_VALID",
+      "event": "EVENT_INTEGRATION_APPLIED",
+      "to": "WORKING_COPY_UPDATED",
+      "owner": "UCCF-INTEGRATE-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "WORKING_COPY_UPDATED",
+      "event": "EVENT_AUDIT_PASSED",
+      "to": "AUDIT_PASSED",
+      "owner": "UCCF-AUDIT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "WORKING_COPY_UPDATED",
+      "event": "EVENT_AUDIT_FAILED",
+      "to": "AUDIT_FAILED",
+      "owner": "UCCF-AUDIT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "AUDIT_FAILED",
+      "event": "EVENT_REPAIR_COMPLETED",
+      "to": "REPAIRING",
+      "owner": "UCCF-HEAL-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "REPAIRING",
+      "event": "EVENT_REAUDIT_PASSED",
+      "to": "REAUDIT_PASSED",
+      "owner": "UCCF-REAUDIT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "AUDIT_PASSED",
+      "event": "EVENT_SELF_AGREEMENT_VALIDATED",
+      "to": "AGREEMENT_REVALIDATED",
+      "owner": "UCCF-SAG-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "REAUDIT_PASSED",
+      "event": "EVENT_SELF_AGREEMENT_VALIDATED",
+      "to": "AGREEMENT_REVALIDATED",
+      "owner": "UCCF-SAG-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "AGREEMENT_REVALIDATED",
+      "event": "EVENT_RESUME_REQUESTED",
+      "to": "RESUME_READY",
+      "owner": "UCCF-RESUMEQ-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "RESUME_READY",
+      "event": "EVENT_CURRENT_CHAT_RESUMED",
+      "to": "RESUMED",
+      "owner": "UCCF-RESUME-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "AUDIT_FAILED",
+      "event": "EVENT_ROLLBACK_REQUIRED",
+      "to": "ROLLBACK_REQUIRED",
+      "owner": "UCCF-STATE-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "ROLLBACK_REQUIRED",
+      "event": "EVENT_STATE_RECOVERED",
+      "to": "ROLLED_BACK",
+      "owner": "UCCF-CHECKPOINT-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "POST_BOOT_VERIFIED",
+      "event": "EVENT_SAFE_MODE_ENTERED",
+      "to": "SAFE_MODE",
+      "owner": "UCCF-SAFE-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "SAFE_MODE",
+      "event": "EVENT_SAFE_MODE_EXITED",
+      "to": "POST_BOOT_VERIFIED",
+      "owner": "UCCF-SAFE-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "RESUMED",
+      "event": "EVENT_CANDIDATE_PROMOTION_REQUESTED",
+      "to": "RELEASE_CANDIDATE",
+      "owner": "UCCF-PROMOTE-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    },
+    {
+      "from": "RELEASE_CANDIDATE",
+      "event": "EVENT_MIGRATION_COMPLETED",
+      "to": "FROZEN_LOCAL_CANDIDATE",
+      "owner": "UCCF-MIGRATION-001",
+      "invariants": [
+        "CURRENT_CHAT_ONLY",
+        "ONE_TASK_ONE_OWNER",
+        "ONE_ACTIVE_ROUTE"
+      ]
+    }
+  ]
+}

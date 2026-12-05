@@ -1,0 +1,105 @@
+{
+  "system_id": "UCCF-CORE-001",
+  "version": "1.4.0",
+  "adrs": [
+    {
+      "adr_id": "ADR-001",
+      "title": "Current-chat execution with project-wide read-only reuse",
+      "status": "ACCEPTED",
+      "decision": "Search may be project-wide; execution and resume remain current-chat-only.",
+      "rollback_path": "Restore FREEZE_01 semantics."
+    },
+    {
+      "adr_id": "ADR-002",
+      "title": "Verified handoff as inert evidence",
+      "status": "ACCEPTED",
+      "decision": "A handoff may initialize the current chat after validation but never activates its source chat.",
+      "rollback_path": "Disable handoff importer."
+    },
+    {
+      "adr_id": "ADR-003",
+      "title": "Least-invasive host integration",
+      "status": "ACCEPTED",
+      "decision": "Use Observer/Guard/Sidecar/Wrapper/Targeted Patch; full core merge forbidden.",
+      "rollback_path": "Observer mode only."
+    },
+    {
+      "adr_id": "ADR-004",
+      "title": "666PFS authority firewall",
+      "status": "ACCEPTED",
+      "decision": "666PFS remains leading authority whenever active.",
+      "rollback_path": "Standalone UCCF outside 666PFS."
+    },
+    {
+      "adr_id": "ADR-005",
+      "title": "Secure exact patch contract",
+      "status": "ACCEPTED",
+      "decision": "Expected base hash and exactly one anchor match before existing-file patch.",
+      "rollback_path": "No write; report proposed diff only."
+    },
+    {
+      "adr_id": "ADR-006",
+      "title": "System-only backup profile",
+      "status": "ACCEPTED",
+      "decision": "Exclude chat/runtime/user data; retain source provenance by hashes and ledgers.",
+      "rollback_path": "Build a separately authorized full-data backup profile."
+    },
+    {
+      "adr_id": "ADR-UCCF-140-001",
+      "title": "Canonical boot stage registry",
+      "status": "ACCEPTED",
+      "decision": "Machine stage registry is authoritative over prose chains."
+    },
+    {
+      "adr_id": "ADR-UCCF-140-002",
+      "title": "Two-stage source processing",
+      "status": "ACCEPTED",
+      "decision": "Safety preflight precedes authority; relevance classification follows authority and state recovery."
+    },
+    {
+      "adr_id": "ADR-UCCF-140-003",
+      "title": "External evidence in system-only backups",
+      "status": "ACCEPTED",
+      "decision": "Foreign files are referenced by hash and not embedded."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "ADR-012",
+      "decision": "Post-Boot-Autoritätsprüfung vor Verified Runtime",
+      "status": "ACCEPTED",
+      "reason": "Boot-Erfolg beweist nicht automatisch gültige aktive Authority oder Payload-Integrität."
+    },
+    {
+      "id": "ADR-013",
+      "decision": "Safe Mode als kontrollierter read-only Hold",
+      "status": "ACCEPTED",
+      "reason": "Unklare Authority, Placeholder-Flood oder Claim-Konflikte dürfen keine Mutation auslösen."
+    },
+    {
+      "id": "ADR-014",
+      "decision": "Semantische Vollständigkeit vor Größen-Hardlock",
+      "status": "ACCEPTED",
+      "reason": "Dateigröße ist ein Warnsignal, aber kein Funktions- oder Vollständigkeitsbeweis."
+    },
+    {
+      "id": "ADR-015",
+      "decision": "No-Habituation Guard",
+      "status": "ACCEPTED",
+      "reason": "Stabile ältere Regeln bleiben strukturell aktiv, bis Entfernung auditiert und freigegeben ist."
+    },
+    {
+      "id": "ADR-016",
+      "decision": "Qualitative Capacity/Repair-Feasibility statt erfundener Chat-Prozente",
+      "status": "ACCEPTED",
+      "reason": "Exakte verbleibende Chatkapazität ist technisch nicht verifizierbar."
+    },
+    {
+      "id": "ADR-017",
+      "decision": "Functional Visual Governance ohne erzwungene Dekoration",
+      "status": "ACCEPTED",
+      "reason": "Statusdarstellung muss Evidenz unterstützen und Maschinenlesbarkeit erhalten."
+    }
+  ],
+  "freeze": "FREEZE_05"
+}

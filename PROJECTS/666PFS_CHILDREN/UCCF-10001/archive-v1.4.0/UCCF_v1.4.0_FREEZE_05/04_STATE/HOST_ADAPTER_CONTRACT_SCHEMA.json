@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:host-adapter-contract:1.0",
+  "title": "UCCF Host Adapter Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "contract_id",
+    "host_system_id",
+    "mode",
+    "leading_authority",
+    "chat_scope",
+    "allowed_hooks",
+    "read_scope",
+    "write_scope",
+    "lock_required",
+    "rollback_path",
+    "readback_required",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-host-adapter-contract-v1"
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "host_system_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "mode": {
+      "enum": [
+        "PARALLEL",
+        "INTEGRATED_ADAPTER"
+      ]
+    },
+    "leading_authority": {
+      "type": "string",
+      "minLength": 1
+    },
+    "chat_scope": {
+      "const": "CURRENT_CHAT_ONLY"
+    },
+    "allowed_hooks": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "PRE_INPUT_HOOK",
+          "PRE_EXECUTION_HOOK",
+          "ROUTING_HOOK",
+          "PRE_WRITE_HOOK",
+          "POST_EXECUTION_HOOK",
+          "VALIDATION_HOOK",
+          "ERROR_HOOK",
+          "ROLLBACK_HOOK",
+          "BACKUP_HOOK",
+          "HANDOFF_HOOK",
+          "INTERRUPTION_HOOK",
+          "RESUME_HOOK"
+        ]
+      }
+    },
+    "read_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "write_scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "lock_required": {
+      "type": "boolean"
+    },
+    "rollback_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "readback_required": {
+      "const": true
+    },
+    "status": {
+      "enum": [
+        "PROPOSED",
+        "AUTHORIZED",
+        "ACTIVE",
+        "BLOCKED",
+        "REVOKED"
+      ]
+    }
+  }
+}

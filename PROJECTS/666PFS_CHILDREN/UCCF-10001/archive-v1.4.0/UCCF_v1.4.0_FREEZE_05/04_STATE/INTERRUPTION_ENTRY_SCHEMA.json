@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:uccf:interruption-entry:3.0",
+  "title": "UCCF Interruption Entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "interruption_id",
+    "sequence",
+    "chat_id",
+    "project_id",
+    "parent_task_id",
+    "classification",
+    "original_input_preserved",
+    "affected_steps",
+    "invalidated_checkpoints",
+    "maturity",
+    "integration_status",
+    "resume_target",
+    "created_at_utc"
+  ],
+  "properties": {
+    "schema": {
+      "const": "uccf-interruption-entry-v3"
+    },
+    "interruption_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sequence": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "chat_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "project_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_task_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "classification": {
+      "enum": [
+        "CORRECTION",
+        "EXTENSION",
+        "CONSTRAINT",
+        "PRIORITY_CHANGE",
+        "PROJECT_REFERENCE",
+        "CANCEL_REQUEST",
+        "STATUS_REQUEST",
+        "AMBIGUOUS_DELTA"
+      ]
+    },
+    "original_input_preserved": {
+      "const": true
+    },
+    "original_input_hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "affected_steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "invalidated_checkpoints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "maturity": {
+      "enum": [
+        "DORMANT",
+        "MATURING",
+        "RESONANT",
+        "GROWING",
+        "INTEGRATED",
+        "CONFLICT",
+        "ARCHIVED"
+      ]
+    },
+    "integration_status": {
+      "type": "string",
+      "minLength": 1
+    },
+    "resume_target": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supersedes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "created_at_utc": {
+      "type": "string",
+      "format": "date-time"
+    }
+  }
+}
