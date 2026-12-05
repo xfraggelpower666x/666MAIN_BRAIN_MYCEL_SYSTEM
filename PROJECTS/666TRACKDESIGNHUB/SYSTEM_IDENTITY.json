@@ -1,0 +1,19 @@
+{
+  "display_name": "666TRACKDESIGNHUB",
+  "system_id": "666TRACKHUB-001",
+  "child_entry_id": "TRACKHUB-32001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": "1.11.0",
+  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
+  "source_current_version_observed": "1.15.0",
+  "role": "BACKUP_RECOVERY_ONLY",
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/TRACKHUB-32001/SYSTEM_IDENTITY.md",
+    "blob": "211d264a3ab02621e5d61ed05f3c485a78672395"
+  }
+}

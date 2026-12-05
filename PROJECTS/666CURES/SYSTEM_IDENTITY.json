@@ -1,0 +1,19 @@
+{
+  "display_name": "666CURES",
+  "system_id": "666PFS-CURES-001",
+  "child_entry_id": "CURES-16001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": null,
+  "version_status": "OPEN_NATIVE_VERSION_NOT_RESOLVED",
+  "candidate": "R08",
+  "candidate_promotion": false,
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/CURES-16001/SYSTEM_IDENTITY.md",
+    "blob": "3f6c38fbff54709e511bace3a0962c03853d53cb"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "display_name": "666PFS PLUGIN BACKUP",
+  "system_id": "666PFS-PLUGIN-BACKUP-001",
+  "child_entry_id": "PFSPLUGIN-44001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": "1.0.0",
+  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
+  "snapshot_version": "0.1.11",
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/PFSPLUGIN-44001/SYSTEM_IDENTITY.md",
+    "blob": "ffa3278b91bd3731a0cf562c4f16dc8cb4faaccd"
+  }
+}

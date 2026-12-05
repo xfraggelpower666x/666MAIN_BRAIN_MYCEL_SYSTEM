@@ -1,0 +1,17 @@
+{
+  "display_name": "666 CYBER INTRO WEB HQ",
+  "system_id": "CYBERINTROHQ-39001",
+  "child_entry_id": "CYBERINTROHQ-39001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": "1.2.0",
+  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/CYBERINTROHQ-39001/SYSTEM_IDENTITY.md",
+    "blob": "c317f72197bb4dbb00b941fc2c764746e80e23e4"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "display_name": "666STREAM STRUCTURE CONTROL",
+  "system_id": "666PFS-666STREAM-STRUCTURE-CONTROL-001",
+  "child_entry_id": "STREAMCTRL-40001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": "1.0.0",
+  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/STREAMCTRL-40001/SYSTEM_IDENTITY.md",
+    "blob": "6255ce6f70607e02164b3af52dd27acd888e6c0e"
+  }
+}

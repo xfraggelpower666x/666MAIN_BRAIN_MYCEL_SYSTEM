@@ -1,0 +1,206 @@
+{
+  "role": "non-authoritative storage relocation index",
+  "parent_system_id": "666PFS-CORE-001",
+  "source_commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+  "previous_head": "2d6c98b3309e3e05200df3ffed90daeb1a58e832",
+  "children": [
+    {
+      "child_id": "MP3MANAGER-45001",
+      "system_id": "666PFS-MP3MANAGER-001",
+      "display_name": "L.Y.V.R.A. - MP3 MANAGER",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/MP3MANAGER-45001",
+      "storage_root": "PROJECTS/L.Y.V.R.A._-_MP3_MANAGER"
+    },
+    {
+      "child_id": "PFSPLUGIN-44001",
+      "system_id": "666PFS-PLUGIN-BACKUP-001",
+      "display_name": "666PFS PLUGIN BACKUP",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/PFSPLUGIN-44001",
+      "storage_root": "PROJECTS/666PFS_PLUGIN_BACKUP"
+    },
+    {
+      "child_id": "STREAMCTRL-40001",
+      "system_id": "666PFS-666STREAM-STRUCTURE-CONTROL-001",
+      "display_name": "666STREAM STRUCTURE CONTROL",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/STREAMCTRL-40001",
+      "storage_root": "PROJECTS/666STREAM_STRUCTURE_CONTROL"
+    },
+    {
+      "child_id": "PHG-3001",
+      "system_id": "666-PRG-001",
+      "display_name": "666 PHOTOREALISMUS GENERATOR",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/PHG-3001",
+      "storage_root": "PROJECTS/666_PHOTOREALISMUS_GENERATOR"
+    },
+    {
+      "child_id": "UMIP-4001",
+      "system_id": "666UMIP-CHILD-001",
+      "display_name": "666 UNIVERSAL MULTIMEDIA INTELLIGENCE PLATFORM",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/UMIP-4001",
+      "storage_root": "PROJECTS/666_UNIVERSAL_MULTIMEDIA_INTELLIGENCE_PLATFORM"
+    },
+    {
+      "child_id": "STREAM-5001",
+      "system_id": "666PFS-666STREAM-DEPLOYMENT-001",
+      "display_name": "666STREAM DEPLOYMENT",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/STREAM-5001",
+      "storage_root": "PROJECTS/666STREAM_DEPLOYMENT"
+    },
+    {
+      "child_id": "ITRF-6001",
+      "system_id": "666-ITRF-001",
+      "display_name": "666 IMAGE TRANSLATION REBUILD FRAMEWORK",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/ITRF-6001",
+      "storage_root": "PROJECTS/666_IMAGE_TRANSLATION_REBUILD_FRAMEWORK"
+    },
+    {
+      "child_id": "CSLO-9001",
+      "system_id": "PFS-CSLO-001",
+      "display_name": "CAUSAL STORY & LYRIC ORCHESTRA",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CSLO-9001",
+      "storage_root": "PROJECTS/CAUSAL_STORY_AND_LYRIC_ORCHESTRA"
+    },
+    {
+      "child_id": "UCCF-10001",
+      "system_id": "UCCF-CORE-001",
+      "display_name": "UNIVERSAL CHAT CONTINUITY FRAMEWORK",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/UCCF-10001",
+      "storage_root": "PROJECTS/UNIVERSAL_CHAT_CONTINUITY_FRAMEWORK"
+    },
+    {
+      "child_id": "CODEFORGE-11001",
+      "system_id": "PFS-CODEFORGE-UNIVERSAL-001",
+      "display_name": "CODEFORGE UNIVERSAL CODING AGENT",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CODEFORGE-11001",
+      "storage_root": "PROJECTS/CODEFORGE_UNIVERSAL_CODING_AGENT"
+    },
+    {
+      "child_id": "DISCORD-14001",
+      "system_id": "666PFS-DISCORD-FRAMEWORK-001",
+      "display_name": "666SOUNDsDESIGn DISCORD SERVER FRAMEWORK",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/DISCORD-14001",
+      "storage_root": "PROJECTS/666SOUNDsDESIGn_DISCORD_SERVER_FRAMEWORK"
+    },
+    {
+      "child_id": "CURES-16001",
+      "system_id": "666PFS-CURES-001",
+      "display_name": "666CURES",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CURES-16001",
+      "storage_root": "PROJECTS/666CURES"
+    },
+    {
+      "child_id": "CLINT-17001",
+      "system_id": "666PFS-CLINT-001",
+      "display_name": "666 CAUSAL LINGUISTIC INTELLIGENCE",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CLINT-17001",
+      "storage_root": "PROJECTS/666_CAUSAL_LINGUISTIC_INTELLIGENCE"
+    },
+    {
+      "child_id": "MITF-18001",
+      "system_id": "666PFS-MITF-001",
+      "display_name": "666PFS MASTER IMAGE TRANSLATION FRAMEWORK",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/MITF-18001",
+      "storage_root": "PROJECTS/666PFS_MASTER_IMAGE_TRANSLATION_FRAMEWORK"
+    },
+    {
+      "child_id": "CSOA-22001",
+      "system_id": "666PFS-CSOA-001",
+      "display_name": "ChatGPT Search over all",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CSOA-22001",
+      "storage_root": "PROJECTS/ChatGPT_Search_over_all"
+    },
+    {
+      "child_id": "3DXINFO-23001",
+      "system_id": "666PFS-3DXINFO-001",
+      "display_name": "3DX INFORMATION & COMMAND INTELLIGENCE FRAMEWORK",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/3DXINFO-23001",
+      "storage_root": "PROJECTS/3DX_INFORMATION_AND_COMMAND_INTELLIGENCE_FRAMEWORK"
+    },
+    {
+      "child_id": "IMRLA-25001",
+      "system_id": "666PFS-IMRLA-001",
+      "display_name": "INTELLIGENT MINI RESEARCH LEARNING ADDON",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/IMRLA-25001",
+      "storage_root": "PROJECTS/INTELLIGENT_MINI_RESEARCH_LEARNING_ADDON"
+    },
+    {
+      "child_id": "GTCF-26001",
+      "system_id": "666PFS-GTCF-001",
+      "display_name": "GLOBAL TIMEZONE CONVERSION FRAMEWORK",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/GTCF-26001",
+      "storage_root": "PROJECTS/GLOBAL_TIMEZONE_CONVERSION_FRAMEWORK"
+    },
+    {
+      "child_id": "CFL-28001",
+      "system_id": "666CFL-CORE-001",
+      "display_name": "666 CYBER FREAK LOVE",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CFL-28001",
+      "storage_root": "PROJECTS/666_CYBER_FREAK_LOVE"
+    },
+    {
+      "child_id": "IG-29001",
+      "system_id": "666PFS-666IG-001",
+      "display_name": "666 ICON GENERATOR",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/IG-29001",
+      "storage_root": "PROJECTS/666_ICON_GENERATOR"
+    },
+    {
+      "child_id": "3DXUI-30001",
+      "system_id": "666PFS-3DXUI-001",
+      "display_name": "3DX UI SCHRIFT GENERATOR",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/3DXUI-30001",
+      "storage_root": "PROJECTS/3DX_UI_SCHRIFT_GENERATOR"
+    },
+    {
+      "child_id": "TRACKHUB-32001",
+      "system_id": "666TRACKHUB-001",
+      "display_name": "666TRACKDESIGNHUB",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/TRACKHUB-32001",
+      "storage_root": "PROJECTS/666TRACKDESIGNHUB"
+    },
+    {
+      "child_id": "CYBERINTRO-38001",
+      "system_id": "CYBERINTRO-38001",
+      "display_name": "666 CYBER BOOTSCREEN & INTRO TEMPLATE",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CYBERINTRO-38001",
+      "storage_root": "PROJECTS/666_CYBER_BOOTSCREEN_AND_INTRO_TEMPLATE"
+    },
+    {
+      "child_id": "CYBERINTROHQ-39001",
+      "system_id": "CYBERINTROHQ-39001",
+      "display_name": "666 CYBER INTRO WEB HQ",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CYBERINTROHQ-39001",
+      "storage_root": "PROJECTS/666_CYBER_INTRO_WEB_HQ"
+    },
+    {
+      "child_id": "LYVRADASH-39001",
+      "system_id": "LYVRADASH-39001",
+      "display_name": "LYVRA Dashboard Visual Integration",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/LYVRADASH-39001",
+      "storage_root": "PROJECTS/LYVRA_Dashboard_Visual_Integration"
+    },
+    {
+      "child_id": "CURSORGEN-41001",
+      "system_id": "666PFS-CURSORGEN-001",
+      "display_name": "666 WINDOWS CURSOR GENERATOR",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CURSORGEN-41001",
+      "storage_root": "PROJECTS/666_WINDOWS_CURSOR_GENERATOR"
+    },
+    {
+      "child_id": "CURSORFRAME-42001",
+      "system_id": "666PFS-CURSORFRAME-001",
+      "display_name": "666 OFFLINE CURSOR GENERATOR FRAMEWORK",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/CURSORFRAME-42001",
+      "storage_root": "PROJECTS/666_OFFLINE_CURSOR_GENERATOR_FRAMEWORK"
+    },
+    {
+      "child_id": "BRIDGEGEN-43001",
+      "system_id": "666PFS-BRIDGEGEN-001",
+      "display_name": "666 BINARY REPOSITORY BRIDGE GENERATOR",
+      "previous_root": "PROJECTS/666PFS_CHILDREN/BRIDGEGEN-43001",
+      "storage_root": "PROJECTS/666_BINARY_REPOSITORY_BRIDGE_GENERATOR"
+    }
+  ],
+  "archive_internal_paths_preserved": true,
+  "native_pointer_changed": false
+}

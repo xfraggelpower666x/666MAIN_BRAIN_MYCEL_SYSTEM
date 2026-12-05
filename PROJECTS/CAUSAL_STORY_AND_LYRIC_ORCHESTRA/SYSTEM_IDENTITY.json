@@ -1,0 +1,17 @@
+{
+  "display_name": "CAUSAL STORY & LYRIC ORCHESTRA",
+  "system_id": "PFS-CSLO-001",
+  "child_entry_id": "CSLO-9001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": "1.0.0",
+  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/CSLO-9001/SYSTEM_IDENTITY.md",
+    "blob": "a7c780e73af573733475bcbf7cf68fe9c656df44"
+  }
+}

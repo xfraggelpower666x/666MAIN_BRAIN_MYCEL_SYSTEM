@@ -1,0 +1,17 @@
+{
+  "display_name": "666STREAM DEPLOYMENT",
+  "system_id": "666PFS-666STREAM-DEPLOYMENT-001",
+  "child_entry_id": "STREAM-5001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": "1.0.3",
+  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/STREAM-5001/SYSTEM_IDENTITY.md",
+    "blob": "2f534cf7173452432981c307eb0d576dde4e8933"
+  }
+}

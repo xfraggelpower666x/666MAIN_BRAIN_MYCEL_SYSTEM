@@ -1,0 +1,17 @@
+{
+  "display_name": "666 IMAGE TRANSLATION REBUILD FRAMEWORK",
+  "system_id": "666-ITRF-001",
+  "child_entry_id": "ITRF-6001",
+  "parent_system_id": "666PFS-CORE-001",
+  "version": "1.5.0",
+  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
+  "autoload": false,
+  "storage_role": "SOURCE_MIRROR_ONLY",
+  "native_authority_unchanged": true,
+  "identity_source": {
+    "repository": "xfraggelpower666x/666PFS_CSM",
+    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+    "path": "children/ITRF-6001/SYSTEM_IDENTITY.md",
+    "blob": "dc1ab6ec70554ee9870bced6a6bcc18aeeccb04e"
+  }
+}
