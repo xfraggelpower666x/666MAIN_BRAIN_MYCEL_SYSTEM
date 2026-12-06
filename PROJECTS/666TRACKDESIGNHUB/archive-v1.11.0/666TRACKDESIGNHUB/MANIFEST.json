@@ -1,0 +1,175 @@
+{
+  "system_id": "666TRACKHUB-001",
+  "version": "v1.11.0",
+  "td_version": "v2.9.0",
+  "lcts_version": "v1.1.0",
+  "dtste_version": "v1.0.0",
+  "fse_version": "v1.0.0",
+  "files": [
+    {
+      "path": "AUDIT_REPORT.md",
+      "size": 466,
+      "sha256": "36649c4e6212c0deccc476841ef7f9a37992ed0a8cd08cdd5b88460a22aa77ed"
+    },
+    {
+      "path": "BACKUP_POLICY.md",
+      "size": 619,
+      "sha256": "7b50b17fd92fc95be6b9aefd04e01ad627bebd9a336f86aabff439efeaeee9d6"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 6216,
+      "sha256": "bbe3e1e028df1dd211b71297954a0453f2066b72054b13e816571b286eecef13"
+    },
+    {
+      "path": "CHECKPOINT.md",
+      "size": 212,
+      "sha256": "e192aa01996df985d601737ddc4bcb1638f2d34413a116c75445d6f4f3894503"
+    },
+    {
+      "path": "COMPONENT_REGISTRY.md",
+      "size": 1045,
+      "sha256": "fe73a58732fde2657e63ddb98add6d432a4faad1dd8c3c5ce3bd2d29124639d5"
+    },
+    {
+      "path": "CURRENT_POINTER.md",
+      "size": 500,
+      "sha256": "ec0f67c505de55c352d234965229cbe32d0440868e8175cda56c3f8b69bed8ed"
+    },
+    {
+      "path": "FORCE_INTELLIGENCE.md",
+      "size": 2040,
+      "sha256": "b38b862983a35fbf43ed819a72f74146692864eaa23b00c3fd6bc3d11347fa0a"
+    },
+    {
+      "path": "HELP.md",
+      "size": 2053,
+      "sha256": "8caeb7b6edea1d59dc55749628e2228ec040cb67a38d97ebbbb019e9334c3833"
+    },
+    {
+      "path": "HOST_RECOVERY.md",
+      "size": 399,
+      "sha256": "33642c9bad44f6634faec37ab7b87897a2ab9d68466d9566178c3973674e8f4a"
+    },
+    {
+      "path": "LIVE_SYNC_POLICY.md",
+      "size": 470,
+      "sha256": "08eda6be09e37276aada50e01d747731f70fa995cda254653c51e0383375a975"
+    },
+    {
+      "path": "NEW_CHAT_HANDOFF.md",
+      "size": 1080,
+      "sha256": "5474c5bba81a97529b047c12b71cb05d1b46ceb6f5953a390b7fff3d699796cb"
+    },
+    {
+      "path": "PFS_CHILD_PREPARATION.md",
+      "size": 450,
+      "sha256": "f5b0148cd45a3d1be3fd151a7cd3d3b8de8ab0c24e48016f3e3747f1df37e35b"
+    },
+    {
+      "path": "README.md",
+      "size": 408,
+      "sha256": "b6cfcd9aeb3d3c7f2dc9f25b22102f9eba35594f5f89b48c4efbd50cf3d1c399"
+    },
+    {
+      "path": "ROUTING.md",
+      "size": 1178,
+      "sha256": "05d41995b5bc21bdd5fddb70362f58deceeb8464406be8e59b94f98dceef2e30"
+    },
+    {
+      "path": "START_MENU.md",
+      "size": 1049,
+      "sha256": "60978a775e9463a137c7948780d7bb3608545ca1fe81528cd0acf2202529d9ff"
+    },
+    {
+      "path": "STATE_STORAGE_ARCHITECTURE.md",
+      "size": 1781,
+      "sha256": "a15e7263fa6f8bfed8ceedfe071404c6dc1121c613babdcf6a39000f34a27ffc"
+    },
+    {
+      "path": "SYSTEM_ARCHITECTURE.md",
+      "size": 1190,
+      "sha256": "a6645acf234773c1bfd5c25cc51ec49f1c87ba5c35f069326adf9d0147807bb7"
+    },
+    {
+      "path": "SYSTEM_IDENTITY.md",
+      "size": 250,
+      "sha256": "5a7a5bcd4c74d54b80cd50c335f2876de2673e23f2e8c2ea058ec9650049804c"
+    },
+    {
+      "path": "SYSTEM_WIDE_STATE_FORCE_CONTRACT.md",
+      "size": 1860,
+      "sha256": "5b69ba17cd2b9bc348a1f4e35371eaa460a84473aac856963833d9fba48b472d"
+    },
+    {
+      "path": "TRIGGER_NAMESPACE.md",
+      "size": 707,
+      "sha256": "718302c97d4a8666eb3d943b7dcabfbbd9e999829e0e0400a295fff45ad244f4"
+    },
+    {
+      "path": "UNIVERSAL_UPDATE_SAVE.md",
+      "size": 723,
+      "sha256": "5d2b6991cf6ae8d2c7e92c7df79c774e1cea0c1d108c74aff188a930b56ad881"
+    },
+    {
+      "path": "UNIVERSAL_VISUAL_OUTPUT_DAEMON_HANDOFF_CONTRACT.md",
+      "size": 3387,
+      "sha256": "fbacb2b72252e36c13dee7237026bade21d64cbe26a6cc522fcd0adfcd412ef3"
+    },
+    {
+      "path": "UPDATE_LIFECYCLE.md",
+      "size": 1036,
+      "sha256": "4d2e1f824f33424add7703bd95d83ff0464b2e1e07e7b1b75aa375e7823e809c"
+    },
+    {
+      "path": "VERSION.txt",
+      "size": 8,
+      "sha256": "a6bc7b3029e8fce019c216def75e3b84307c90081d3ffeca654fd3d507878ff2"
+    },
+    {
+      "path": "VISUAL_OUTPUT_CONTRACT.md",
+      "size": 1312,
+      "sha256": "40105ed3e2256ae245cbfc30ff10af19c0d9d8a4f5552fd494d85d2a71654f1d"
+    },
+    {
+      "path": "daemon/DAEMON_BOUNDARIES.md",
+      "size": 540,
+      "sha256": "aa065c77db78d23c3724410a06ceca1f87b4d6c7060a10da2bcc6b75b4db43d4"
+    },
+    {
+      "path": "daemon/DAEMON_FORCE_INTELLIGENCE.md",
+      "size": 2460,
+      "sha256": "deb91c0a28c3d197bb89be0f128e473b7b9fb4b9faebb3feb98a198f7465e8af"
+    },
+    {
+      "path": "daemon/DAEMON_IDENTITY.md",
+      "size": 399,
+      "sha256": "4165658c5ada2459e93c4baccb0c848ae2cf8e5c6938959fc5ea5ef3a98b5ccb"
+    },
+    {
+      "path": "daemon/DAEMON_LONGFORM_FLOW.md",
+      "size": 559,
+      "sha256": "e31d5cb0c4aadeecd79693071e2eff57a3d2bf53c2151dcbc1de29605f9da035"
+    },
+    {
+      "path": "daemon/DAEMON_MENU.md",
+      "size": 962,
+      "sha256": "febda4265d9e2b81734992ba85f029a6f69e79cb214b730664946b8f58ab950c"
+    },
+    {
+      "path": "daemon/DAEMON_NORMAL_FLOW.md",
+      "size": 528,
+      "sha256": "d6e8124df81c0f8303debf24225c783d045c2c6751e9ec189b5f7f55719af4d9"
+    },
+    {
+      "path": "daemon/DAEMON_STATE_SCHEMA.md",
+      "size": 855,
+      "sha256": "ed104be65d82389621f5095603ec609460e54ff14bdd5dc9b795a0e6111be10b"
+    },
+    {
+      "path": "recovery/RECOVERY_GUIDE.md",
+      "size": 399,
+      "sha256": "33642c9bad44f6634faec37ab7b87897a2ab9d68466d9566178c3973674e8f4a"
+    }
+  ]
+}

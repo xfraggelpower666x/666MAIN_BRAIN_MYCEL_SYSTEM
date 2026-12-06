@@ -1,0 +1,77 @@
+{
+  "test_id": "REGRESSION_3DX_SCRIPT_2026_08_28",
+  "request": "ich brauche ein 3DX SCRIPT ICON",
+  "expected_terminal_artifact": "3DX_SCRIPT.ico",
+  "format": "ICO",
+  "required_sizes": [
+    [
+      16,
+      16
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      96,
+      96
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "actual_sizes": [
+    [
+      16,
+      16
+    ],
+    [
+      24,
+      24
+    ],
+    [
+      32,
+      32
+    ],
+    [
+      48,
+      48
+    ],
+    [
+      64,
+      64
+    ],
+    [
+      96,
+      96
+    ],
+    [
+      128,
+      128
+    ],
+    [
+      256,
+      256
+    ]
+  ],
+  "size_bytes": 161765,
+  "sha256": "d996a37372b283771c3fab5f6ea20303c3b4597bcbdbc49964981dda3b865114",
+  "status": "PASS"
+}

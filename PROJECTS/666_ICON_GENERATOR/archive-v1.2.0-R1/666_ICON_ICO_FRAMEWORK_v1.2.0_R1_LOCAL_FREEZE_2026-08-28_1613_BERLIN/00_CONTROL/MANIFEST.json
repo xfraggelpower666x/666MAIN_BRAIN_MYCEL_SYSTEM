@@ -1,0 +1,129 @@
+{
+  "schema": "666-icon-ico-framework-local-recovery-v1",
+  "package": "666_ICON_ICO_FRAMEWORK_v1.2.0_R1_LOCAL_FREEZE_2026-08-28_1613_BERLIN",
+  "source_baseline": "historical-v1.1.0",
+  "local_candidate_version": "1.2.0-R1",
+  "freeze_id": "ICON-ICO-FRAMEWORK-v1.2.0-R1-LOCAL-FREEZE-01",
+  "status": "LOCAL_FREEZE_COMPLETE",
+  "drive_publication": false,
+  "live_identity_resolved": false,
+  "audit": "PASS",
+  "functional_regression": "PASS",
+  "files": [
+    {
+      "path": "00_CONTROL/00_START_HERE.md",
+      "size": 1284,
+      "sha256": "52ebe95030ee8dabd2c73da632b89f7ddc35704c15f2c0946cda5b5d8a8db821"
+    },
+    {
+      "path": "01_CANONICAL/01_MASTER_FRAMEWORK.md",
+      "size": 4489,
+      "sha256": "5eb0446336e8c277ab0155286a7ead1fd0136883d04ab90e2060255b44ce57e8"
+    },
+    {
+      "path": "01_CANONICAL/02_INTENT_ROUTER.md",
+      "size": 804,
+      "sha256": "1fa543926c37a73555e41f62d6584933e7da00b7d7c520b23e452b1748258fa0"
+    },
+    {
+      "path": "01_CANONICAL/03_PROMPT_SCHEMA.md",
+      "size": 746,
+      "sha256": "a32f89f57f9a143c75ae07bfbe2701af59c846e436c35c7be8f1ddfb7a4482c8"
+    },
+    {
+      "path": "01_CANONICAL/04_ICO_EXPORT_SPEC.md",
+      "size": 1017,
+      "sha256": "88b31b35b617947c5e1ee3df4c98b75951883c53940bdbee6e289c2633b3e558"
+    },
+    {
+      "path": "01_CANONICAL/05_COMPLETION_GUARD.md",
+      "size": 724,
+      "sha256": "4120512c3696887bf0653891190dbb5b92e771e2a7fe421d72acb2798426375f"
+    },
+    {
+      "path": "01_CANONICAL/06_IDENTITY_PROTECTION.md",
+      "size": 538,
+      "sha256": "619eb0fdee0131a3fbda12aee072328f7804a35cf0f63a55a9b06819882c9035"
+    },
+    {
+      "path": "02_AUDIT_REPAIR/01_PRE_REPAIR_AUDIT.md",
+      "size": 1576,
+      "sha256": "12a5883216d14497a293a98cbaa01054863c43fe13af2c5edd40391ba9b0bbfc"
+    },
+    {
+      "path": "02_AUDIT_REPAIR/02_REPAIR_LOG.md",
+      "size": 1145,
+      "sha256": "59373de570efaa0d1ee9353e9c702f70e488edcf2873a6dc850d3233ffdb49fe"
+    },
+    {
+      "path": "02_AUDIT_REPAIR/03_DEVELOPMENT_DELTA.md",
+      "size": 904,
+      "sha256": "ac5952722fbb226604053545dd469921af8d494f37e9141ccf4049dd59eb1e7d"
+    },
+    {
+      "path": "02_AUDIT_REPAIR/04_REAUDIT.md",
+      "size": 319,
+      "sha256": "9fcb12fec09e4d5a16952b29d62ce6e796c7b2c5141eada5ade49700c5279ad6"
+    },
+    {
+      "path": "02_AUDIT_REPAIR/05_REPAIR_PASS_2.md",
+      "size": 233,
+      "sha256": "4fdb4d13a0c7fd915f3857123d27b5889eb15d0293c226930fdf45fdd85bcc63"
+    },
+    {
+      "path": "02_AUDIT_REPAIR/06_FINAL_AUDIT.md",
+      "size": 405,
+      "sha256": "333eac2d1c09a32bb119bf88d38d66a0a30aa092b85e6d41b4cc02a7e148adde"
+    },
+    {
+      "path": "03_TESTS/3DX_SCRIPT.ico",
+      "size": 161765,
+      "sha256": "d996a37372b283771c3fab5f6ea20303c3b4597bcbdbc49964981dda3b865114"
+    },
+    {
+      "path": "03_TESTS/3DX_SCRIPT_REGRESSION.json",
+      "size": 863,
+      "sha256": "8a0ca934d9e9694a4260a097cd7088eee07437e7054546bdb23837b5d5aa26ca"
+    },
+    {
+      "path": "03_TESTS/3DX_SCRIPT_SOURCE.png",
+      "size": 2029988,
+      "sha256": "43c963e392cfb53e1d29426dc99f10fddffdc8577e800d7fea2db23b319945fe"
+    },
+    {
+      "path": "04_FREEZE/01_FREEZE_RECORD.md",
+      "size": 534,
+      "sha256": "77dbee5634834a13c6ee4df3af8837338a22d90d0e535b164b72754533b3ae71"
+    },
+    {
+      "path": "04_FREEZE/02_SYSTEMSICHERUNG_666_BACKUP.md",
+      "size": 1546,
+      "sha256": "e623dda08871aa5f094497a30968da1872c381355746239b47880a27d30fa5e1"
+    },
+    {
+      "path": "05_HANDOFF/NEW_CHAT_HANDOFF.md",
+      "size": 2088,
+      "sha256": "6ffe5ed17c081428de0069d7c18eae011a45e5f2d68dcab3852209a66254a709"
+    },
+    {
+      "path": "06_HISTORY/666PFS_COLLECTION_FREEZE_2026-08-10.md",
+      "size": 1200,
+      "sha256": "3ee12ab19939ba9bb0893aa7dfd8aebeab2d024fc82ff5d9a7b7b38b87cb204a"
+    },
+    {
+      "path": "06_HISTORY/HISTORICAL_TIICO_v1.1.0_SOURCE.zip",
+      "size": 199002,
+      "sha256": "8a2bfedb87565b57bb9ae0da4ff39bea7037d8b7f08e14b326f40a239bedd8c1"
+    },
+    {
+      "path": "06_HISTORY/README_HISTORY.md",
+      "size": 289,
+      "sha256": "1aeb78396d026149337b294eccca66b984a2027c4ebaace56d5d3337fc349d71"
+    },
+    {
+      "path": "06_HISTORY/TIICO_11001_CONFLICT_QUARANTINE_RECEIPT.md",
+      "size": 1081,
+      "sha256": "25e9af2789afc9856b92b0076a0621ac5442334874db0b883048de7dd16989a1"
+    }
+  ]
+}
