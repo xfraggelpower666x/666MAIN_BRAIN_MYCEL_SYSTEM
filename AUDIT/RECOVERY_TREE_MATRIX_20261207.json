@@ -1,0 +1,403 @@
+{
+  "schema": "mainbrain.recovery.tree-matrix.1",
+  "source_commit": "abfda9eaff45f8390bb765cac179fe20e1650384",
+  "source_tree": "1e8ea7aada8e3eb75cb0f08cb551222febc0e25c",
+  "base_candidate": "26e548ed82b753626473267b402d3987c85316f7",
+  "production_promotion": false,
+  "latest_valid_verified": false,
+  "records": [
+    {
+      "path": "3dx-chat-profile-gift-enhancer-main",
+      "sha": "571810f9446af9cdb448130006715c55c3171519",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "3dx-profile-studio-main",
+      "sha": "45fbac6da99fb8442302030b48bbb10d404a901a",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "3dx-radio-streamer-1.3.0",
+      "sha": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "3dx-remote-play-main",
+      "sha": "999b62fd876a84057747f5fd62bfc350af762b3b",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "3dx-world-editor-releases-main",
+      "sha": "32f885c6affb2fd737a7cc312384c93e4252cee7",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "3dx_lock_generator-master",
+      "sha": "aeb2d1fe3f5b0c6aa2f7e429d821a57afb197043",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "666CLS",
+      "sha": "45ed79741bfb6b3ae3787158f963ebad5c0bffaa",
+      "mode": "040000",
+      "candidate_before": "1f5713fb60d8316975ae543d436c45fa747bdb23",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666LINGUA-Desktop",
+      "sha": "082b575eafae64bdc1b9e95964a52752e68c9adc",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666LINGUA",
+      "sha": "ef3acc7a8819f718117383e432c4ea642e2bc75b",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666MAIN-BRAIN-Desktop",
+      "sha": "2e6bacc39f1eda3d182e28d034ef49f0b90aa16b",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666MIRA",
+      "sha": "7862825755fa0895b8be2c903a5c8ed126b48563",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666TDH",
+      "sha": "174081645e0432c0f46b7f48368d17f02f240757",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666TDI",
+      "sha": "12606d0e50e91711c32e7f5ac57b4ad6d3bf74bf",
+      "mode": "040000",
+      "candidate_before": "4164bf041f29515f085d1441a04e2f97107a64a8",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666_AUTO_DJ_STUDIO",
+      "sha": "6b01a876f726d48f6248f80343138a0f749724f2",
+      "mode": "040000",
+      "candidate_before": "d56a867bd5993109f34842aabc642a72438a7a6b",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666_CYBER_DRIVE_CONTROL",
+      "sha": "d57f5a44f862afd8f6bd1e2a35155909a832fea6",
+      "mode": "040000",
+      "candidate_before": "dfc9a62b4b371fd88a849672f7f5662c6cbcd62f",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666_FULL_LYRICS_INTELLIGENCE",
+      "sha": "f127626bfd54da609da9027b5b3448cd6650d507",
+      "mode": "040000",
+      "candidate_before": "98a423f8014b0c7a8ecce2151d692f5f13980010",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "666_RESEARCH_MD_DATABASE_ORCHESTRA",
+      "sha": "a44599d05176e1e5762f4a0306e614adb5f65ad9",
+      "mode": "040000",
+      "candidate_before": "edb786c1bbc17a5be3f2bc9f3f48475fcbbbb205",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "ACE-Step-1.5-main",
+      "sha": "1c053691f04da485b164355df123e58283c4af04",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "ACE-Step-ComfyUI-main",
+      "sha": "fc63e324d97c011660464c138d4074048d7fa37b",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "ACE-Step-DAW-main",
+      "sha": "fc98da07cd8d7373a6f438f87f41a0b911502901",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "ACE-Step-main",
+      "sha": "9c0f86cf5b9e781a1a9cc8ec5c18d43fcc7c07be",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "Anwendungsintro_Python",
+      "sha": "727d13b01195e4666fbac86ad3dc4a043e9a609a",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "BATCH",
+      "sha": "a76bc4359f5efbf9bc8b5e769a0d0063cf0b2329",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "BLISTER_TOY_DESIGNER",
+      "sha": "0a75473ce005b9d55e99b8ec4512eef88943552c",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "ChatBackup PC Tool",
+      "sha": "c45ce005cd82a2d6d6cbadb73ba03f1fab882e4f",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "GHelper-Windows-Installer",
+      "sha": "7628bbfcdfcf6844c1bc262834d7b8b044a09604",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "L.Y.V.R.A._MP3_MANAGER",
+      "sha": "e2706615e02df7162dafc76b388c31ce7660829f",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "LYVRA_CODING_PROFI",
+      "sha": "77f0ab83a55c8a94cd4bc748fab2c70f988565f9",
+      "mode": "040000",
+      "candidate_before": "8e64c0d0609f681e462b364894d5da2103796037",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "RADIO_WAVE_v6.66",
+      "sha": "9a874617bb6c49a2b8f0eb8efe78eadb1fe52c07",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "Restoration-Lab-main",
+      "sha": "57489297ea42c621cf2632e9cab10c54df8dc0f5",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "SCC-12001-SOUNDCLOUD-CONTROL-CENTER",
+      "sha": "e06c6328e4919c24636cb2daa0b625ac5ba061e6",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "Suno-Song-Remaster-main",
+      "sha": "b0c1f783d5ef85a0944d831930a99e022d4901b2",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "SunoApiManager-main",
+      "sha": "48e848e2e8c367c4ef93e19657b1d6e8a8669178",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "SunoCleanser-0.2.1",
+      "sha": "be161eba38175891d98b4a2be0b0d2536c4429b3",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "Wav2mp3-master",
+      "sha": "5064cef01d3e93ec4f24885d008c925798527a02",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "ace-step-skills-main",
+      "sha": "22fa597d70cf852c7f411a5234d2e901fd770abd",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "awesome-ace-step-main",
+      "sha": "f8b2c3050413d6b83b924e788aeeb766a12d9f65",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "double-take-main",
+      "sha": "d10d80bbd65485c386a40e4dfce40652de8c4b84",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "dream-main",
+      "sha": "c7617096df58a803dbe804902b76b1f24f1c5076",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "hyperreal-main",
+      "sha": "6adb329ea4ca41b2518466ae965a27364bd9afcc",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "issrc-is-7_1_1",
+      "sha": "f3d643a4b07173326853e32c5b65c5219ad16841",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "issrc-main",
+      "sha": "25fe5172aa78fff1a40a377dc7efc5c8aa3e77c7",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "light_wave_tech-0.1.2",
+      "sha": "de9e02778ecc0ff8953206b04cd10892969742e0",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "light_wave_tech-main",
+      "sha": "39eec995504dfbf44d1545ca3736d8920fc86de9",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "mp3gain-win-gui-1_3_4-src",
+      "sha": "f76dc408a4a822049d3cc99576a0c8dcf4b8c72c",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "mp3gain.js-master",
+      "sha": "7b4c154cff72a3e15b168029fe6f5bc215a08877",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "psychopathcode-master",
+      "sha": "13108c72e6c7562e2b02bfee84698736a4319641",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "soundwave-visualizer",
+      "sha": "648a26a6b4f48dbd084462d972c93599e808b18e",
+      "mode": "160000",
+      "candidate_before": null,
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "path": "suno-mcp-master",
+      "sha": "9baf5b41dccc3bb1d2f5214bf139f76ed1723a15",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "sunscreen-main",
+      "sha": "b8ac642825b86b77d0520858601bc3dcf46d5a84",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "tau-master",
+      "sha": "ca2eef4dc1f6e7c75ec4655e8d8ad0c1dbef5ced",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "theDAW-Pinokio-main",
+      "sha": "495b845d79970b24521f742a3a1374c7ef5b50af",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "theDAW-main",
+      "sha": "eb995cb0a889683c2256c62b3b2949f842e851d3",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "theDAW-soundbank-orchestra-1.0.0",
+      "sha": "e57a123c1543203c8b7015cadba0eb0c2c834a0c",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "tomp3-main",
+      "sha": "48697e1f1b21f03578311c4d9a3eb692fdc55b84",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    },
+    {
+      "path": "worldofaroka-main",
+      "sha": "f56c86c187dde228edf3587ae2cfaf846e6af9ed",
+      "mode": "040000",
+      "candidate_before": null,
+      "decision": "HISTORICAL_SOURCE_RESTORED_CANDIDATE_ONLY"
+    }
+  ],
+  "notes": "49 missing paths in this comparison are not proof of identity with the earlier 49-source cumulative matrix. Held objects remain reachable via source commit. No historical pointer is promoted."
+}
