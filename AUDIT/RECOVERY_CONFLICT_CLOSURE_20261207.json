@@ -1,0 +1,19 @@
+{
+  "status": "PRODUCTION_HOLD",
+  "source": "abfda9eaff45f8390bb765cac179fe20e1650384",
+  "historical_workflows_tree": "c4c765e8c67dcd47e0140f9d951d054358edf154",
+  "historical_github_tree": "165a837f1229850419e50b52fcadab498a7199e1",
+  "original_workflows": "INACTIVE_REFERENCE_ONLY",
+  "candidate_mycel_workflow": "READ_ONLY_CANDIDATE_ONLY",
+  "conflicts": {
+    "research": "STRUCTURAL_SUPERSET_VERIFIED_R01_R02_R03",
+    "coding_profi": "PRESERVE_EXISTING_EXTENDED_TREE",
+    "mp3": "DISTINCT_SOURCE_AND_IDENTITY; NO_MERGE",
+    "radio": "OWNER_AUTHORITY_REQUIRED",
+    "scc": "OWNER_AUTHORITY_REQUIRED",
+    "soundwave": "GITLINK_WITHOUT_VERIFIED_SUBMODULE_BINDING",
+    "batch": "IDENTICAL_BLOB_CASE_COLLISION; NO_DELETE",
+    "chatbackup": "CONFLICT_QUARANTINE"
+  },
+  "notes": "No foreign project modification. Original historical trees remain addressable. No latest-valid or current promotion claim."
+}
