@@ -1,0 +1,20 @@
+name: Storage Guardian candidate regression
+on:
+  push:
+    branches:
+      - recovery/main-brain-candidate-20261207
+permissions:
+  contents: read
+jobs:
+  guardian:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch exact candidate
+        run: |
+          git init .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git fetch --depth=1 origin "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Run Klarcode tests
+        working-directory: INTEGRATIONS/MAIN_BRAIN_KLARCODE_R01
+        run: python3 -m unittest discover -s tests -v
