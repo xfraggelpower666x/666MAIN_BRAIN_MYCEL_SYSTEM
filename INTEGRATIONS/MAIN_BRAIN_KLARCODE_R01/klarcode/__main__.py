@@ -39,6 +39,10 @@ def parser() -> argparse.ArgumentParser:
     a = sub.add_parser('validate-git', help='Read-only R02 Git candidate gate; does not publish')
     for arg in ('base','candidate','project','owner','expected-head'):
         a.add_argument('--'+arg, required=True)
+    a = sub.add_parser('publish-candidate', help='Isolated local Git publication only; never push')
+    for arg in ('base','branch','project','owner','expected-pointer'):
+        a.add_argument('--'+arg, required=True)
+    a.add_argument('--source', type=Path, required=True)
     return p
 
 
@@ -46,7 +50,10 @@ def main(argv=None) -> int:
     args = parser().parse_args(argv)
     man = Manager(args.workspace)
     try:
-        if args.command == 'validate-git':
+        if args.command == 'publish-candidate':
+            from .publication import publish
+            result = publish(args.workspace,args.base,args.branch,args.project,args.owner,args.source,args.expected_pointer)
+        elif args.command == 'validate-git':
             from .storage_guardian_r02 import validate
             result = {'status':'PASS', 'paths':validate(str(args.workspace),args.base,args.candidate,args.project,args.owner,args.expected_head), 'published':False}
         elif args.command == 'register':
