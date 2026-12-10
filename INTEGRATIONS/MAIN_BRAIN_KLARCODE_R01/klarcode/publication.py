@@ -12,6 +12,13 @@ from .storage_guardian_r02 import validate
 def run(repo, *args):
     return git(str(repo), *args).decode().strip()
 
+def publish_ref(repo, base, base_ref, target, candidate):
+    """Atomically verify the original branch revision and create the new ref."""
+    if run(repo,"symbolic-ref","-q","HEAD")!=base_ref:
+        raise GateError("Checked out branch changed")
+    payload=("start\nverify "+base_ref+" "+base+"\ncreate "+target+" "+candidate+"\nprepare\ncommit\n").encode()
+    subprocess.run(["git","-c","core.hooksPath=/dev/null","-C",str(repo),"update-ref","--stdin"],input=payload,check=True,capture_output=True)
+
 def publish(repo, base, branch, project, owner, source, expected_pointer):
     repo=Path(repo).resolve()
     source=Path(source).resolve()
@@ -24,8 +31,11 @@ def publish(repo, base, branch, project, owner, source, expected_pointer):
         raise GateError("Repository root required")
     if run(repo,"rev-parse","HEAD")!=base or run(repo,"status","--porcelain","--untracked-files=all"):
         raise GateError("Stale or dirty base")
+    base_ref=run(repo,"symbolic-ref","-q","HEAD")
+    if not base_ref.startswith("refs/heads/"):
+        raise GateError("Named source branch required")
     target="refs/heads/"+branch
-    if subprocess.run(["git","-C",str(repo),"show-ref","--verify","--quiet",target]).returncode!=1:
+    if subprocess.run(["git","-c","core.hooksPath=/dev/null","-C",str(repo),"show-ref","--verify","--quiet",target]).returncode!=1:
         raise GateError("Candidate ref already exists or cannot be checked")
     with tempfile.TemporaryDirectory(prefix="klarcode-candidate-") as tmp:
         stage=Path(tmp)/"stage"
@@ -70,7 +80,7 @@ def publish(repo, base, branch, project, owner, source, expected_pointer):
         run(repo,"fetch","--no-tags","--no-write-fetch-head",str(stage),candidate)
         if run(repo,"rev-parse","HEAD")!=base:
             raise GateError("Base moved during staging")
-        run(repo,"update-ref",target,candidate,"0"*40)
+        publish_ref(repo,base,base_ref,target,candidate)
         if run(repo,"rev-parse",target)!=candidate:
             raise GateError("Candidate ref readback mismatch")
         return {"status":"CANDIDATE_VERIFIED","base":base,"body":body,"candidate":candidate,"ref":target,"paths":paths,"production_published":False}

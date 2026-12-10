@@ -3,7 +3,7 @@ import json, re, subprocess, sys
 from pathlib import PurePosixPath
 
 def git(repo, *args):
-    return subprocess.check_output(["git","-C",repo,*args])
+    return subprocess.check_output(["git","-c","core.hooksPath=/dev/null","-C",repo,*args])
 
 def validate(repo, base, candidate, project, owner, expected_head):
     for sha in (base,candidate,expected_head):

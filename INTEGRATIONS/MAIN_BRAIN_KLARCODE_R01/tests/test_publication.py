@@ -39,3 +39,32 @@ class PublicationTests(unittest.TestCase):
     def test_ref_reuse_denied(self):
         self.call()
         with self.assertRaises(GateError): self.call()
+
+    def test_ref_transaction_rejects_moved_base(self):
+        from klarcode.publication import publish_ref
+        branch=self.g("symbolic-ref","HEAD")
+        self.g("commit","--allow-empty","-qm","concurrent change")
+        moved=self.g("rev-parse","HEAD")
+        target="refs/heads/recovery/klarcode-race"
+        with self.assertRaises(subprocess.CalledProcessError):
+            publish_ref(self.root,self.base,branch,target,moved)
+        self.assertNotIn(target,self.g("for-each-ref","--format=%(refname)"))
+        self.assertEqual(self.g("rev-parse","HEAD"),moved)
+
+    def test_ref_hook_isolated(self):
+        import os
+        if os.name!="posix":
+            self.skipTest("POSIX executable hook fixture")
+        hooks=self.root.parent/"hooks"
+        hooks.mkdir()
+        marker=self.root.parent/"hook-marker"
+        hook=hooks/"reference-transaction"
+        hook.write_text("#!/bin/sh\nprintf invoked > '"+str(marker)+"'\nexit 0\n")
+        hook.chmod(0o755)
+        self.g("config","core.hooksPath",str(hooks))
+        # Control: a harmless ref creation executes the configured hook.
+        self.g("update-ref","refs/heads/hook-control",self.base)
+        self.assertTrue(marker.exists())
+        marker.unlink()
+        self.call()
+        self.assertFalse(marker.exists())
