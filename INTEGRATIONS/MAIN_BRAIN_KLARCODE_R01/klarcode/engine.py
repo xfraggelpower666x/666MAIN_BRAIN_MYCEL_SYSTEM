@@ -122,6 +122,8 @@ class Manager:
     def register(self, project: str, owner: str, kind: str, *, root: str | None = None,
                  native_pointer: str | None = None) -> dict:
         valid_project(project)
+        if (self.workspace / '.git').exists():
+            raise GateError('Git workspace registration blocked: isolated staging required')
         if not owner.strip() or kind not in ('LOCAL_MINI', 'NATIVE_DELEGATED'):
             raise GateError('Missing owner or invalid project kind')
         reg = self._registry()
@@ -131,6 +133,7 @@ class Manager:
         relroot = f'PROJECTS/{project}' if root is None else str(safe_relative(root)).replace('\\','/')
         if not (relroot.startswith('PROJECTS/') and len(relroot.split('/')) == 2):
             raise GateError('Project root must be PROJECTS/<one-folder>')
+        self._root_lock(project, relroot, kind, reg['projects'])
         project_root = safe_subpath(self.workspace, relroot)
         # Native systems never receive a second manager-owned pointer.
         if kind == 'NATIVE_DELEGATED':
@@ -179,12 +182,25 @@ class Manager:
             write_exclusive(pointer_path, canonical(pointer))
         return {'project': project, 'registered': True, 'record': record}
 
+    @staticmethod
+    def _root_lock(project, root, kind, records):
+        parts = root.split('/')
+        if len(parts) != 2 or parts[0] != 'PROJECTS' or not parts[1] or parts[1] in ('.', '..') or '\\' in root or ':' in root:
+            raise GateError('Invalid registry root')
+        if kind == 'LOCAL_MINI' and root != 'PROJECTS/' + project:
+            raise GateError('Registry identity/root mismatch')
+        if any(key != project and value['root'].casefold() == root.casefold() for key, value in records.items()):
+            raise GateError('Registry root alias')
+
     def record(self, project: str) -> tuple[dict, Path]:
         valid_project(project)
         reg = self._registry()
         if project not in reg['projects']:
             raise GateError('Unregistered project')
         record = reg['projects'][project]
+        self._root_lock(project, record['root'], record['kind'], reg['projects'])
+        if record['kind'] == 'LOCAL_MINI' and (record.get('write_policy') != 'LOCAL_MINI_ONLY' or record.get('native_pointer') != 'CURRENT.json'):
+            raise GateError('Invalid local write authority')
         root = safe_subpath(self.workspace, record['root'])
         if record['root'].split('/')[-1] != project and record['kind']=='LOCAL_MINI':
             raise GateError('Registry identity mismatch')
@@ -240,6 +256,8 @@ class Manager:
     def save(self, project: str, source: Path, *, owner: str, expected_pointer: str,
              whole_impact: dict | None = None) -> dict:
         record, root = self.record(project)
+        if (self.workspace / '.git').exists():
+            raise GateError('Git workspace save blocked: use isolated local staging and validate-git before publication')
         if record['kind'] != 'LOCAL_MINI':
             raise GateError('Delegated native system: owner update trigger required')
         if owner != record['owner']:

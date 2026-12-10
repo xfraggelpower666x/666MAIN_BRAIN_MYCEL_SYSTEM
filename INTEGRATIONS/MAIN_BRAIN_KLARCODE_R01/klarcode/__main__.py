@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
+import subprocess
 from pathlib import Path
 from .engine import GateError, Manager
 
@@ -35,6 +36,9 @@ def parser() -> argparse.ArgumentParser:
     a.add_argument('--observed-head', required=True)
     a.add_argument('--current-head', required=True)
     a.add_argument('--whole-pointer-present', action='store_true')
+    a = sub.add_parser('validate-git', help='Read-only R02 Git candidate gate; does not publish')
+    for arg in ('base','candidate','project','owner','expected-head'):
+        a.add_argument('--'+arg, required=True)
     return p
 
 
@@ -42,7 +46,10 @@ def main(argv=None) -> int:
     args = parser().parse_args(argv)
     man = Manager(args.workspace)
     try:
-        if args.command == 'register':
+        if args.command == 'validate-git':
+            from .storage_guardian_r02 import validate
+            result = {'status':'PASS', 'paths':validate(str(args.workspace),args.base,args.candidate,args.project,args.owner,args.expected_head), 'published':False}
+        elif args.command == 'register':
             result = man.register(args.project, args.owner, args.kind, root=args.root, native_pointer=args.native_pointer)
         elif args.command in ('status','rehydrate'):
             result = man.status(args.project)
@@ -67,7 +74,7 @@ def main(argv=None) -> int:
             result = man.whole_delta(args.observed_head,args.current_head,whole_pointer_present=args.whole_pointer_present)
         print(json.dumps(result, ensure_ascii=False, indent=2, sort_keys=True))
         return 0
-    except (GateError, OSError, ValueError, KeyError) as exc:
+    except (GateError, OSError, ValueError, KeyError, subprocess.CalledProcessError) as exc:
         print(json.dumps({'status':'BLOCKIERT','reason':str(exc)},ensure_ascii=False),file=sys.stderr)
         return 2
 

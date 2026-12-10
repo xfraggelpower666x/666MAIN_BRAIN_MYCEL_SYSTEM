@@ -28,7 +28,15 @@ jobs:
         with:
           python-version: '3.12'
       - name: MYCEL R03 + R05 regression and CLI-to-HTML suite
-        run: python -m unittest discover -s INTEGRATIONS/PSYLLO_CODING/workbench/tests -p 'test_mycel*.py' -v
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -e CURRENT_POINTER.md
+          test "$(git hash-object AUDIT/RECOVERY_FIXTURES/HISTORICAL_CURRENT_POINTER.md)" = "444b0c4283af4de3fd0bd5fc4bb050ae8d7a76e2"
+          trap 'rm -f CURRENT_POINTER.md' EXIT
+          cp AUDIT/RECOVERY_FIXTURES/HISTORICAL_CURRENT_POINTER.md CURRENT_POINTER.md
+          echo "Historical migration fixture only; not a published Current"
+          python -m unittest discover -s INTEGRATIONS/PSYLLO_CODING/workbench/tests -p 'test_mycel*.py' -v
       - name: MYCEL registry and file integrity (no writes)
         shell: bash
         run: |
