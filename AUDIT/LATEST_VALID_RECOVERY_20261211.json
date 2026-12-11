@@ -1,0 +1,75 @@
+{
+  "schema": "mainbrain.latest-valid-recovery.1",
+  "base_candidate": "b749554e9ed0fd1d045639b1fe63eca20c963da0",
+  "production_hold": true,
+  "source_commits": [
+    "abfda9eaff45f8390bb765cac179fe20e1650384",
+    "ce022014d6fd2ad30a55213710f13e826b3d210d",
+    "049a07c281d706187eb6860fa8bea388cce98ee5",
+    "c3922f87c236edbd0d1dc98e2c67d55ac63fe2d0"
+  ],
+  "records": [
+    {
+      "project": "666MIRA",
+      "preferred": "7862825755fa0895b8be2c903a5c8ed126b48563",
+      "alternate": "5301dcf4e770a60d3cfb15809eacf3968f0761a0",
+      "evidence": "27 vs 26 blobs; only CURRENT_POINTER.json missing in alternative",
+      "decision": "HISTORICAL_PREFERRED_REFERENCE_ONLY_NATIVE_AUTHORITY_OPEN"
+    },
+    {
+      "project": "666LINGUA-Desktop",
+      "preferred": "082b575eafae64bdc1b9e95964a52752e68c9adc",
+      "alternate": "fbf88b887a9d0202f5cb2df5fe24ee2a06d03bb0",
+      "evidence": "62 vs 56 blobs; 6 removals and 16 changed blobs; no added paths",
+      "decision": "ORIGINAL_TREE_RESTORED_CANDIDATE_ONLY_NO_HOST_ACCEPTANCE"
+    },
+    {
+      "project": "666LINGUA",
+      "preferred": "ef3acc7a8819f718117383e432c4ea642e2bc75b",
+      "decision": "REFERENCE_ONLY_NATIVE_CURRENT_NOT_PROMOTED"
+    },
+    {
+      "project": "L.Y.V.R.A._MP3_MANAGER",
+      "variants": [
+        "e2706615e02df7162dafc76b388c31ce7660829f",
+        "4557aab87a8fdf3be3bc4077b751847869aba277",
+        "7ccca96ca0a8a9c6ef83484c5a76baea05c5d52c"
+      ],
+      "decision": "REFERENCE_ONLY_FULL_VARIANT_AND_DEPENDENCY_CLOSURE_OPEN"
+    },
+    {
+      "project": "RADIO_WAVE_v6.66",
+      "variants": [
+        "9a874617bb6c49a2b8f0eb8efe78eadb1fe52c07",
+        "b7bcd0d86f8152bab68b55ae3aabbff1bd91d742",
+        "d4c6a8b4e4aadd6f715b520d625ac350fd51af32"
+      ],
+      "decision": "REFERENCE_ONLY_RELEASE_DELTA_OPEN"
+    },
+    {
+      "project": "SCC-12001-SOUNDCLOUD-CONTROL-CENTER",
+      "preferred": "e06c6328e4919c24636cb2daa0b625ac5ba061e6",
+      "decision": "REFERENCE_ONLY_NATIVE_CURRENT_NOT_PROMOTED"
+    },
+    {
+      "project": "BATCH",
+      "variants": [
+        "a76bc4359f5efbf9bc8b5e769a0d0063cf0b2329",
+        "e0aeca105e29b304d57da3f043fbe89ad8eb35ec"
+      ],
+      "evidence": "41 blobs each; only README.MD changed; distinct Batch path not resolved",
+      "decision": "CONFLICT_QUARANTINE_REFERENCE_ONLY"
+    },
+    {
+      "project": "666TDH",
+      "variants": [
+        "174081645e0432c0f46b7f48368d17f02f240757",
+        "d3af41e04974e4b3017e038ca8ae1e2acf949caf",
+        "756ebcc7e76ef7387e6f7f8126020f95996bf850"
+      ],
+      "decision": "REFERENCE_ONLY_NO_PARENT_CHILD_MERGE"
+    }
+  ],
+  "chatbackup": "UNCHANGED_CONFLICT_QUARANTINE",
+  "latest_valid_global": false
+}
