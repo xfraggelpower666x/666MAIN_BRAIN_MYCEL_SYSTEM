@@ -1,0 +1,90 @@
+{
+  "schema": "mainbrain.recovery.remaining-variants.1",
+  "base_candidate": "502c85504b91b1fb1f2e7ecffbaebde759aa9445",
+  "production_hold": true,
+  "previous_matrices_preserved": true,
+  "records": [
+    {
+      "project": "L.Y.V.R.A._MP3_MANAGER",
+      "preferred_tree": "e2706615e02df7162dafc76b388c31ce7660829f",
+      "blobs": 84,
+      "alternatives": [
+        {
+          "tree": "4557aab87a8fdf3be3bc4077b751847869aba277",
+          "blobs": 78,
+          "missing": 6,
+          "changed": 4
+        },
+        {
+          "tree": "7ccca96ca0a8a9c6ef83484c5a76baea05c5d52c",
+          "blobs": 67,
+          "missing": 17,
+          "changed": 11
+        }
+      ],
+      "decision": "ADDITIVE_SOURCE_RECOVERY_ONLY_DEPENDENCY_ACCEPTANCE_OPEN",
+      "identity_mirror_preserved": "cdd2edcec0b0b7796947fcb9e497ae38932045c2",
+      "restoration": {
+        "required": "7b82c1c09a6b2a7bedc7af20390911dd4fa6cfad",
+        "candidate": "57489297ea42c621cf2632e9cab10c54df8dc0f5",
+        "blobs_each": 68,
+        "changed": [
+          "app.py",
+          "legacy_app.py",
+          "metal_ui.py",
+          "studio_ui.py"
+        ],
+        "decision": "PRESERVE_BOTH_REFERENCE_ONLY_NO_OVERRIDE"
+      }
+    },
+    {
+      "project": "RADIO_WAVE_v6.66",
+      "variants": [
+        "9a874617bb6c49a2b8f0eb8efe78eadb1fe52c07",
+        "b7bcd0d86f8152bab68b55ae3aabbff1bd91d742",
+        "d4c6a8b4e4aadd6f715b520d625ac350fd51af32",
+        "3534dd356ef1e5afb4e43addbe6c2ce5902c0986"
+      ],
+      "blobs_each": 236,
+      "preloss_package_json": "INVALID_UNRESOLVED_MERGE_MARKERS",
+      "audit_variant": "VALID_PACKAGE_JSON_1.19.3",
+      "additional_repair_delta": 18,
+      "decision": "REFERENCE_ONLY_RELEASE_ACCEPTANCE_OPEN"
+    },
+    {
+      "project": "BATCH/Batch",
+      "trees": [
+        "a76bc4359f5efbf9bc8b5e769a0d0063cf0b2329",
+        "e0aeca105e29b304d57da3f043fbe89ad8eb35ec",
+        "5b3065fb92adb0d061d180f7eeef1f54929845ab"
+      ],
+      "blobs": [
+        41,
+        41,
+        13
+      ],
+      "common_relative_paths_between_BATCH_and_Batch": 0,
+      "decision": "CONFLICT_QUARANTINE_NO_MERGE_OR_RENAME"
+    },
+    {
+      "project": "666TDH",
+      "system_id": "666TRACKHUB-001",
+      "native_root": "PROJECTS/666TDH",
+      "historical_pre_r3": "756ebcc7e76ef7387e6f7f8126020f95996bf850",
+      "extended_r3": "174081645e0432c0f46b7f48368d17f02f240757",
+      "other": "d3af41e04974e4b3017e038ca8ae1e2acf949caf",
+      "delta": {
+        "added": 15,
+        "removed": 0,
+        "changed": [
+          "CURRENT_POINTER.json"
+        ]
+      },
+      "registry_blob": "672bcc9b1f58c247494e1f94ff404cf4bbf94b31",
+      "mirror": "025cd2fdae0ecde187fdfe5a3f49b14526a98fac",
+      "decision": "REFERENCE_ONLY_NATIVE_UPDATE_REQUIRED"
+    }
+  ],
+  "chatbackup": "UNCHANGED_CONFLICT_QUARANTINE",
+  "latest_valid_global": false
+}
