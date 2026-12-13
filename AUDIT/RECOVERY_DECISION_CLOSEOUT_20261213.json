@@ -1,0 +1,138 @@
+{
+  "schema": "mainbrain.recovery.decision-closeout.1",
+  "base_candidate": "9f5f308b884d90795d6c19dec5914c2e29227568",
+  "production_hold": true,
+  "latest_valid_global": false,
+  "ci": {
+    "head": "9f5f308b884d90795d6c19dec5914c2e29227568",
+    "guardian": {
+      "run": 49087554563,
+      "job": 150996459550,
+      "passed": 48
+    },
+    "mycel": {
+      "run": 49087554545,
+      "job": 150996459605,
+      "passed": 41
+    },
+    "runtime_references": 37,
+    "native_facets": 15,
+    "case_collisions": 0
+  },
+  "preserved": {
+    "projects_tree": "0a6d160e094dff73dfc0c86991c9f9f6c27a3766",
+    "projects_entries": 82,
+    "mp3_original_tree": "e2706615e02df7162dafc76b388c31ce7660829f",
+    "mp3_blobs": 84,
+    "matrices": [
+      "AUDIT/RECOVERY_TREE_MATRIX_20261207.json",
+      "AUDIT/LATEST_VALID_RECOVERY_20261211.json",
+      "AUDIT/REMAINING_SOURCE_VARIANTS_20261213.json"
+    ],
+    "chatbackup": "CONFLICT_QUARANTINE"
+  },
+  "restoration_lab": {
+    "required_tree": "7b82c1c09a6b2a7bedc7af20390911dd4fa6cfad",
+    "retained_tree": "57489297ea42c621cf2632e9cab10c54df8dc0f5",
+    "unchanged_blobs": 64,
+    "changed_files": [
+      {
+        "path": "app.py",
+        "old": "7af2caafdabe51556e9177fa90dd32eae02f6977",
+        "new": "2b87bddefb9e5a9ed4512abec3318764d89d6113",
+        "changed_lines": 3
+      },
+      {
+        "path": "legacy_app.py",
+        "old": "3e89c33c11d34b6655dac2618c824b4d6329fe82",
+        "new": "feb0c7f1ff1837515aeea38c37bb5c7a0bf8e939",
+        "changed_lines": 4
+      },
+      {
+        "path": "metal_ui.py",
+        "old": "d7d6f78eb289563bc32c663690c40aa03c89c975",
+        "new": "7925c6f6a2fa4f121821a0b36092cf6922ddc9e9",
+        "changed_lines": 32,
+        "non_hex_delta": "line 398 legend TEAL/AMBER to CYAN/PINK"
+      },
+      {
+        "path": "studio_ui.py",
+        "old": "6518e41368bbcc4acddf69b110835fdc95b62d06",
+        "new": "fbc50a64d4666cae884d52a09da708af76a01c69",
+        "changed_lines": 24
+      }
+    ],
+    "decision": "RETAIN_CYBERPUNK_PALETTE_STATIC_DELTA_EXPLAINED",
+    "runtime_acceptance": "OPEN"
+  },
+  "radio_wave": {
+    "preloss_tree": "9a874617bb6c49a2b8f0eb8efe78eadb1fe52c07",
+    "preloss_package": "INVALID_MERGE_MARKERS",
+    "variants": [
+      {
+        "version": "1.19.2",
+        "commit": "8ed35c4afc6c8f8c99f6a4e7a24d8967e220ea6e",
+        "tree": "3534dd356ef1e5afb4e43addbe6c2ce5902c0986",
+        "date": "2026-11-14T15:26:24Z",
+        "manifest": "043bb7a382841f3474d58d7cd9fe811762ae64d8"
+      },
+      {
+        "version": "1.19.3",
+        "commit": "049a07c281d706187eb6860fa8bea388cce98ee5",
+        "tree": "b7bcd0d86f8152bab68b55ae3aabbff1bd91d742",
+        "date": "2026-11-20T18:15:54Z",
+        "manifest": "150d7bc8c82a8963aeda01fc6a39ef13519a70f5"
+      }
+    ],
+    "blobs_each": 236,
+    "changed": 18,
+    "manifest_entries_each": 27,
+    "changed_manifest_covered_paths": [
+      "docs/SOUNDCLOUD_SETUP.md",
+      "docs/VJ_STUDIO.md",
+      "main.js",
+      "package-lock.json",
+      "package.json",
+      "src/app.js",
+      "src/integration/666-integration.js",
+      "src/overlay-window.js",
+      "src/vj-studio.js"
+    ],
+    "lock_consistency": "BOTH_PASS_VERSION_AND_ELECTRON_45.3.2",
+    "exact_commit_ci_runs_found": 0,
+    "manifest_hash_verification": "OPEN",
+    "decision": "PREFER_1.19.3_FOR_NATIVE_RELEASE_REVIEW_ONLY_NO_PROMOTION"
+  },
+  "batch": {
+    "toolstarter_tree": "a76bc4359f5efbf9bc8b5e769a0d0063cf0b2329",
+    "starter_tree": "5b3065fb92adb0d061d180f7eeef1f54929845ab",
+    "common_paths": 0,
+    "starter_files": 13,
+    "inspected": [
+      "BUILD_PYTHON_HOST_EXE.bat",
+      "BUILD_RADIO_WAVE_v6.66_NSIS.bat",
+      "BUILD_SOUNDWAVE_666_PORTABLE.bat",
+      "CHECK_RADIO_WAVE_SYSTEM.bat",
+      "CHECK_SYSTEM.bat",
+      "ENSURE_BUILD_TOOLS.bat",
+      "ENSURE_PYTHON_HOST_TOOLS.bat",
+      "START_PYTHON_APP.bat",
+      "START_RADIO_WAVE_DIAGNOSTIC.cmd",
+      "START_RADIO_WAVE_v6.66.bat",
+      "START_SOUNDWAVE_666.bat",
+      "theDAW-desktop.bat",
+      "theDAW.bat"
+    ],
+    "finding": "ALL_USE_OWN_DIRECTORY_AND_REQUIRE_APPLICATION_CONTEXT",
+    "decision": "PRESERVE_SEPARATE_HISTORICAL_TREES_NO_RENAME_OR_EXECUTION"
+  },
+  "tdh": {
+    "system_id": "666TRACKHUB-001",
+    "native_root": "PROJECTS/666TDH",
+    "authority": "666TDH UPDATE",
+    "historical_registry_blob": "672bcc9b1f58c247494e1f94ff404cf4bbf94b31",
+    "historical_authority_commit": "c3922f87c236edbd0d1dc98e2c67d55ac63fe2d0",
+    "mirror_tree": "025cd2fdae0ecde187fdfe5a3f49b14526a98fac",
+    "decision": "NO_FOREIGN_POINTER_PROMOTION_NATIVE_CURRENT_OPEN"
+  }
+}
