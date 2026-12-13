@@ -1,0 +1,152 @@
+{
+  "schema": "mainbrain.recovery.radio-wave-causal-evidence.1",
+  "base_candidate": "f56267c019e90778bef82b965ef1469c25eaa4fd",
+  "previous_hash_evidence": {
+    "path": "AUDIT/RADIO_WAVE_SHA256_CLOSURE_20261213.json",
+    "blob": "ec723eeab80204b276f1dc9855f67cb0c101e352",
+    "bindings": 54,
+    "pass": 47,
+    "fail": 7
+  },
+  "previous_ci": {
+    "head": "f56267c019e90778bef82b965ef1469c25eaa4fd",
+    "pass": 89,
+    "runs": [
+      49127259091,
+      49127259132
+    ],
+    "jobs": [
+      151121834521,
+      151121834662
+    ]
+  },
+  "historical_matches": [
+    {
+      "version": "1.19.2",
+      "path": "main.js",
+      "commit": "46779727541760c4599b3802b192cbcba1bbfbb7",
+      "blob": "230fcff1f2ccb12e1e4aef7a17e6bd0beb36e8d0",
+      "sha256": "1514f3c15d4906b8b699afba4a21f3302bb9064430c2979cd7983c09ee88951b"
+    },
+    {
+      "version": "1.19.2",
+      "path": "package.json",
+      "commit": "46779727541760c4599b3802b192cbcba1bbfbb7",
+      "blob": "a3bb9c4bad2a18cb93f7b0e09e7d1a9ade206320",
+      "sha256": "c77f5460ffb40dd79b1e0bd5391feea6a87cec003da1e83a1b32ac103742f182"
+    },
+    {
+      "versions": [
+        "1.19.2",
+        "1.19.3"
+      ],
+      "path": "README.md",
+      "commit": "3a63a6c87e665fd22c0a6eef07f581b54ac5f37e",
+      "blob": "c6f234a3bc6aeffc5dc2494b82be4f34da0e6c81",
+      "sha256": "37066798e358e573f61215f6b114b7970a53ec46dc5b01e6bb98a53d5e58f457"
+    },
+    {
+      "version": "1.19.3",
+      "path": "src/overlay-window.js",
+      "commit": "35ec048f8b7fd09b6745b100d13c655317f56e9f",
+      "blob": "8e9cd3e5789385c1bbff793f19b1583934aff7d8",
+      "sha256": "d06a6fbe9bd68735c231a25e33b0d3b4b113fad98b9b1ed12e9c0a0964bd4a87",
+      "method": "identical Git blob previously hashed for 1.19.2"
+    }
+  ],
+  "causal_deltas": [
+    {
+      "commit": "a3d036273dac2ed08374f51e12cb12fbf7fa5507",
+      "parent": "3a63a6c87e665fd22c0a6eef07f581b54ac5f37e",
+      "finding": "README setup/build documentation changed, manifest not updated; main.js and package.json changed too"
+    },
+    {
+      "commit": "8ed35c4afc6c8f8c99f6a4e7a24d8967e220ea6e",
+      "parents": [
+        "a3d036273dac2ed08374f51e12cb12fbf7fa5507",
+        "46779727541760c4599b3802b192cbcba1bbfbb7"
+      ],
+      "finding": "main.js and README retained first-parent bytes while manifest and expected hashes correspond to second-parent versions; package.json changed with inconsistent resulting hash"
+    },
+    {
+      "commit": "049a07c281d706187eb6860fa8bea388cce98ee5",
+      "parent": "764748282cbb138ac7479b6ac9a47e8a9f8de9fa",
+      "finding": "merge conflict resolution changes main.js archive import/export transaction and limits, package.json Electron pin, overlay sanitization and gesture sync; manifest unchanged"
+    }
+  ],
+  "remaining": {
+    "version": "1.19.3",
+    "status": "READBACK_PENDING_ORIGIN_NOT_LOCATED",
+    "expected": {
+      "main.js": "2b5f21d92272681311b27c0938862e5bd9906c8514d5c790f93888e4a0b2b84a",
+      "package.json": "155ea75498c945c65eb74c85cba4aab7c31a089923b8bbb4aaf71fc39b8dfc3b"
+    },
+    "tested": [
+      {
+        "refs": [
+          "cf8301f56332994b6ae3b3490218695626310d68"
+        ],
+        "path": "main.js",
+        "blob": "7e87f44acc24f61126dabd4a4365138ae9cf16a1",
+        "sha256": "e3233872ef54cb917721e963fbd475de4c5dd5545e52129a06d02b935a4315cf"
+      },
+      {
+        "refs": [
+          "cf8301f56332994b6ae3b3490218695626310d68"
+        ],
+        "path": "package.json",
+        "blob": "5d080937dd2fcb2ef4114e334366eb90fbc54e21",
+        "sha256": "d8f6d6813033c166ef95e8f64421f3419b7bc8db20d360feca7b64dc7ef1b046"
+      },
+      {
+        "refs": [
+          "35ec048f8b7fd09b6745b100d13c655317f56e9f",
+          "bc29ee8eb14635cd913715bc5bf544b0a8be3ee2"
+        ],
+        "path": "main.js",
+        "blob": "eac165d8266a54551f2064a5884636673b1a4493",
+        "sha256": "9b69df41e5778fd54a7b3d96638df000c2dd21205ea623457d22cb9563e093e9"
+      },
+      {
+        "refs": [
+          "35ec048f8b7fd09b6745b100d13c655317f56e9f",
+          "876ddc53b3df6cb9eafed142a4d20ace73328aad",
+          "bc29ee8eb14635cd913715bc5bf544b0a8be3ee2"
+        ],
+        "path": "package.json",
+        "blob": "3ae2dc2b5ebc526637a271054060375bc9e36938",
+        "sha256": "1a305ff46411b6c944f9b097944e93f3c577ae8347719488e5aed16e0b42e7db"
+      },
+      {
+        "refs": [
+          "876ddc53b3df6cb9eafed142a4d20ace73328aad"
+        ],
+        "path": "main.js",
+        "blob": "e8ff90bd92c8a65cce85433515016bdb257e9e1a",
+        "sha256": "2c59baaca337d33a43f6bc01badb9545c7bd86993f05d911c0c136a98433b29f"
+      },
+      {
+        "refs": [
+          "764748282cbb138ac7479b6ac9a47e8a9f8de9fa"
+        ],
+        "path": "main.js",
+        "blob": "0eb619f7b71a672959155b1b53118a7581dece71",
+        "sha256": "4725ad42eb1264716acd12f798424e4d419644fa38e8f30bae8ed7ed70064d1b"
+      },
+      {
+        "refs": [
+          "764748282cbb138ac7479b6ac9a47e8a9f8de9fa"
+        ],
+        "path": "package.json",
+        "blob": "01391cf62cc37c86b023b6c0a1588eb3be86fee4",
+        "sha256": "7b7719cd81772682dd118552a3e2ad4a5cea5f4e1afdf70094d9374cc250e47b"
+      }
+    ]
+  },
+  "origins_resolved": 5,
+  "origins_open": 2,
+  "decision": "NO_ROLLBACK_NO_MANIFEST_REWRITE_NO_RELEASE_PROMOTION",
+  "production_hold": true,
+  "projects_tree": "0a6d160e094dff73dfc0c86991c9f9f6c27a3766",
+  "chatbackup": "CONFLICT_QUARANTINE"
+}
