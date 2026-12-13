@@ -1,0 +1,477 @@
+{
+  "schema": "mainbrain.recovery.radio-wave-sha256-evidence.1",
+  "base_candidate": "50e13f257af8fd7fd4c78ffbe0e4a571a9d5a42f",
+  "previous_ci": {
+    "head": "50e13f257af8fd7fd4c78ffbe0e4a571a9d5a42f",
+    "pass": 89,
+    "runs": [
+      49119835902,
+      49119836028
+    ]
+  },
+  "method": "GitHub base64 decoded bytes, SHA256 known-vector abc test; prior positions 1-7 reused; identical Git blobs reused",
+  "total": 54,
+  "pass": 47,
+  "fail": 7,
+  "unverified": 0,
+  "records": [
+    {
+      "version": "1.19.2",
+      "commit": "8ed35c4afc6c8f8c99f6a4e7a24d8967e220ea6e",
+      "tree": "3534dd356ef1e5afb4e43addbe6c2ce5902c0986",
+      "manifest_blob": "043bb7a382841f3474d58d7cd9fe811762ae64d8",
+      "bindings": [
+        {
+          "position": 1,
+          "path": "main.js",
+          "blob": "ee94a09feb788f440d75e963fe9423de617a65d7",
+          "expected_sha256": "1514f3c15d4906b8b699afba4a21f3302bb9064430c2979cd7983c09ee88951b",
+          "actual_sha256": "a0255bf2cd2a70f78010c49cd8d9d81d9dcf6bc0daf0b97686a6adbb2877ce58",
+          "result": "FAIL"
+        },
+        {
+          "position": 2,
+          "path": "preload.js",
+          "blob": "2690b629038713b04f9f07a485cdbe85535acba4",
+          "expected_sha256": "e2da7566124870741caaf79a7b54cdd11ba40594b03de29fba799c6bf1f1aaf6",
+          "actual_sha256": "e2da7566124870741caaf79a7b54cdd11ba40594b03de29fba799c6bf1f1aaf6",
+          "result": "PASS"
+        },
+        {
+          "position": 3,
+          "path": "src/index.html",
+          "blob": "cb85f59202ad7d71e1676d9b2a26287a63dc4d36",
+          "expected_sha256": "5fa2c4ed76e0a5f4b691359533cf8fdead2e99c004a173131baf302264dff523",
+          "actual_sha256": "5fa2c4ed76e0a5f4b691359533cf8fdead2e99c004a173131baf302264dff523",
+          "result": "PASS"
+        },
+        {
+          "position": 4,
+          "path": "src/style.css",
+          "blob": "b242c85862e1b6526dfe3b0f781c2095d13b3b08",
+          "expected_sha256": "a79d75eb5d12cea0b7579218c008fb7cb84bcd8067e529756eec389d2046aa63",
+          "actual_sha256": "a79d75eb5d12cea0b7579218c008fb7cb84bcd8067e529756eec389d2046aa63",
+          "result": "PASS"
+        },
+        {
+          "position": 5,
+          "path": "src/integration/666-integration.js",
+          "blob": "638b6b5b544447bf04e15856e8383a984530af6d",
+          "expected_sha256": "8d2c7817610b9fa795433ebe7adc1407d2c5931d9ae628d8047ef0b2d3376339",
+          "actual_sha256": "8d2c7817610b9fa795433ebe7adc1407d2c5931d9ae628d8047ef0b2d3376339",
+          "result": "PASS"
+        },
+        {
+          "position": 6,
+          "path": "package.json",
+          "blob": "4115b65e4dda4e1f5655fc02f7f25724bd81e2b9",
+          "expected_sha256": "c77f5460ffb40dd79b1e0bd5391feea6a87cec003da1e83a1b32ac103742f182",
+          "actual_sha256": "f7459272f37207788434bf2b71d05a545301eb8a5ae21581989613a201accb74",
+          "result": "FAIL"
+        },
+        {
+          "position": 7,
+          "path": "package-lock.json",
+          "blob": "361d4dffb41249e43af17db1b536b8aeb4446fd0",
+          "expected_sha256": "2652bdbc63fcc899f04b33a631c4337e16bdfe36ee6fd35d9a3ed3fd0c263011",
+          "actual_sha256": "2652bdbc63fcc899f04b33a631c4337e16bdfe36ee6fd35d9a3ed3fd0c263011",
+          "result": "PASS"
+        },
+        {
+          "position": 8,
+          "path": "MASTER_UI_LOCK_v1.18.md",
+          "blob": "608b399b7347d4b382639c5f9461aec6c684c13e",
+          "expected_sha256": "029cf5f51785fe01da9c29afda5b98cacd707b3f60a556acc60658e432920cc5",
+          "actual_sha256": "029cf5f51785fe01da9c29afda5b98cacd707b3f60a556acc60658e432920cc5",
+          "result": "PASS"
+        },
+        {
+          "position": 9,
+          "path": "src/app.js",
+          "blob": "18143f58ab791a78d66a620e2fd6885fc8cada22",
+          "expected_sha256": "6114290253efee34edbe1fb55fdc1e48aaf4b068442b07c9fe70bb35b93fba40",
+          "actual_sha256": "6114290253efee34edbe1fb55fdc1e48aaf4b068442b07c9fe70bb35b93fba40",
+          "result": "PASS"
+        },
+        {
+          "position": 10,
+          "path": "src/workspace.js",
+          "blob": "16ee95883a1dfb86afeed8a4e002fa5d79ae4a5a",
+          "expected_sha256": "c5efeeb55cedbb18144bec8ed9fff7f5b5d6cbc6538871ba444826cacc736063",
+          "actual_sha256": "c5efeeb55cedbb18144bec8ed9fff7f5b5d6cbc6538871ba444826cacc736063",
+          "result": "PASS"
+        },
+        {
+          "position": 11,
+          "path": "src/overlay-window.js",
+          "blob": "8e9cd3e5789385c1bbff793f19b1583934aff7d8",
+          "expected_sha256": "d06a6fbe9bd68735c231a25e33b0d3b4b113fad98b9b1ed12e9c0a0964bd4a87",
+          "actual_sha256": "d06a6fbe9bd68735c231a25e33b0d3b4b113fad98b9b1ed12e9c0a0964bd4a87",
+          "result": "PASS"
+        },
+        {
+          "position": 12,
+          "path": "src/vendor/cayatur/color-helper.js",
+          "blob": "bc7dd7943956bfe7e3c72a5e5f965384c070084e",
+          "expected_sha256": "7c1c78c5f4b8d2f0b3dc0ba02344d13abbcd6a260674a4eeba875c30595a002a",
+          "actual_sha256": "7c1c78c5f4b8d2f0b3dc0ba02344d13abbcd6a260674a4eeba875c30595a002a",
+          "result": "PASS"
+        },
+        {
+          "position": 13,
+          "path": "src/shared/audio-library.cjs",
+          "blob": "70e4b046fdbb786a08ce0ff315161e0548519cb6",
+          "expected_sha256": "1571669abdb2b72f02fa79c6f286eae4ba3a308fcbd692df714ab44e8c06eda6",
+          "actual_sha256": "1571669abdb2b72f02fa79c6f286eae4ba3a308fcbd692df714ab44e8c06eda6",
+          "result": "PASS"
+        },
+        {
+          "position": 14,
+          "path": "src/shared/vj-data-files.cjs",
+          "blob": "037efb6172b12a81eee6e7e49d801e5284e8b568",
+          "expected_sha256": "d698e13a6f932a730c1c03a4c3474363e2f40ba9276dc4dd07f4616c6c5166c5",
+          "actual_sha256": "d698e13a6f932a730c1c03a4c3474363e2f40ba9276dc4dd07f4616c6c5166c5",
+          "result": "PASS"
+        },
+        {
+          "position": 15,
+          "path": "src/shared/vj-files.cjs",
+          "blob": "c98e305c6cd391505b1be50024bacfeb8dde4763",
+          "expected_sha256": "7abc7195ba2bb4024089ccaa0ba47a33fa7c0c2837b1d16d68ee36227833197b",
+          "actual_sha256": "7abc7195ba2bb4024089ccaa0ba47a33fa7c0c2837b1d16d68ee36227833197b",
+          "result": "PASS"
+        },
+        {
+          "position": 16,
+          "path": "src/shared/vj-sync.cjs",
+          "blob": "7836d9ed28e83352bfbbbab4e3cceb5984dd6a03",
+          "expected_sha256": "ec98bf0376ee246ff08f9a82bc9d69d03076f73b79ed52fe037fbd5c765aa69d",
+          "actual_sha256": "ec98bf0376ee246ff08f9a82bc9d69d03076f73b79ed52fe037fbd5c765aa69d",
+          "result": "PASS"
+        },
+        {
+          "position": 17,
+          "path": "src/vj-audio-sync.js",
+          "blob": "68e7ba66c2f0a7958f5c0e1092132aab9d77be2a",
+          "expected_sha256": "d5d4ba6a54f76d0e23b6d3471deb3f54a1719b453ef808720d9336db87c89116",
+          "actual_sha256": "d5d4ba6a54f76d0e23b6d3471deb3f54a1719b453ef808720d9336db87c89116",
+          "result": "PASS"
+        },
+        {
+          "position": 18,
+          "path": "src/vj-data.js",
+          "blob": "a085a299f087286fee3c85a65a30ee93be47f72d",
+          "expected_sha256": "ab30bed0d417743607d924c1530a54aa819a9b7ce42865235b6875de5a850146",
+          "actual_sha256": "ab30bed0d417743607d924c1530a54aa819a9b7ce42865235b6875de5a850146",
+          "result": "PASS"
+        },
+        {
+          "position": 19,
+          "path": "src/vj-data-controls.js",
+          "blob": "f7d977303891ec4b11e05737b9a82a4976d9154d",
+          "expected_sha256": "524509746b491e00d1dcb859f04392f2f61ace6892842e36e5016bdc372fab98",
+          "actual_sha256": "524509746b491e00d1dcb859f04392f2f61ace6892842e36e5016bdc372fab98",
+          "result": "PASS"
+        },
+        {
+          "position": 20,
+          "path": "src/vj-parity-selector.js",
+          "blob": "551cf667a9dd2a56c652a4990dd09c485e74bc32",
+          "expected_sha256": "569ee7310b7274c4b071cfe9bd7bc6d5d0467205d5dec3c04d851b828ca7769d",
+          "actual_sha256": "569ee7310b7274c4b071cfe9bd7bc6d5d0467205d5dec3c04d851b828ca7769d",
+          "result": "PASS"
+        },
+        {
+          "position": 21,
+          "path": "src/vj-quantum-sampler.js",
+          "blob": "3d301c707bb4dac3ca4267a97059047e9550fe3e",
+          "expected_sha256": "d87b6f3b7571dc77a194f61b555c8c0916ebd09ae348c6434abc1c98e9426718",
+          "actual_sha256": "d87b6f3b7571dc77a194f61b555c8c0916ebd09ae348c6434abc1c98e9426718",
+          "result": "PASS"
+        },
+        {
+          "position": 22,
+          "path": "src/vj-studio.js",
+          "blob": "4243cd2fc586dc5e1c2d0bf61259a4a8b27c2397",
+          "expected_sha256": "1710a514b1ce48241601cecd9e379eb2e08c7c9cefca654ddc053ed03bf6ba3f",
+          "actual_sha256": "1710a514b1ce48241601cecd9e379eb2e08c7c9cefca654ddc053ed03bf6ba3f",
+          "result": "PASS"
+        },
+        {
+          "position": 23,
+          "path": "src/vj-follower.js",
+          "blob": "e93aa654ce6f0134ef0b0566e5490a678270be38",
+          "expected_sha256": "103f37c9db2a7e2ed643d1d186c1a1b2a30a9381e2ae4f1ad6863b54240118ab",
+          "actual_sha256": "103f37c9db2a7e2ed643d1d186c1a1b2a30a9381e2ae4f1ad6863b54240118ab",
+          "result": "PASS"
+        },
+        {
+          "position": 24,
+          "path": "README.md",
+          "blob": "0a995c68c5977f78afb732849c5ebac626743cad",
+          "expected_sha256": "37066798e358e573f61215f6b114b7970a53ec46dc5b01e6bb98a53d5e58f457",
+          "actual_sha256": "88307bc494d2680109e911cce6b0df2bb857253a89ff35403705d6ee2972653c",
+          "result": "FAIL"
+        },
+        {
+          "position": 25,
+          "path": "docs/AUDIO_FX.md",
+          "blob": "fa90d83657b7b6071029eddbea0fd02cab8f8907",
+          "expected_sha256": "ef7b332deadd473a3f5fbdaadfb9b2a960c66527a3f88b8b602feaa2ba192678",
+          "actual_sha256": "ef7b332deadd473a3f5fbdaadfb9b2a960c66527a3f88b8b602feaa2ba192678",
+          "result": "PASS"
+        },
+        {
+          "position": 26,
+          "path": "docs/VJ_STUDIO.md",
+          "blob": "be4ff263990d37d413473c65d8422a957ac3b65d",
+          "expected_sha256": "4c5b8f1f8d576488c757af6433c6b2d60d3ff9756cb32ad64fcee3a2a0e072e2",
+          "actual_sha256": "4c5b8f1f8d576488c757af6433c6b2d60d3ff9756cb32ad64fcee3a2a0e072e2",
+          "result": "PASS"
+        },
+        {
+          "position": 27,
+          "path": "docs/SOUNDCLOUD_SETUP.md",
+          "blob": "fabef790fd2648deff6b3e47254c617f4c8b15f0",
+          "expected_sha256": "f63914d6d1c103f8f0191a347c7b1daefb357d20fe8eb078cfb7f70592a347ae",
+          "actual_sha256": "f63914d6d1c103f8f0191a347c7b1daefb357d20fe8eb078cfb7f70592a347ae",
+          "result": "PASS"
+        }
+      ],
+      "pass": 24,
+      "fail": 3
+    },
+    {
+      "version": "1.19.3",
+      "commit": "049a07c281d706187eb6860fa8bea388cce98ee5",
+      "tree": "b7bcd0d86f8152bab68b55ae3aabbff1bd91d742",
+      "manifest_blob": "150d7bc8c82a8963aeda01fc6a39ef13519a70f5",
+      "bindings": [
+        {
+          "position": 1,
+          "path": "main.js",
+          "blob": "32b41cbb63d6dc540d69774ed391d245b0543f67",
+          "expected_sha256": "2b5f21d92272681311b27c0938862e5bd9906c8514d5c790f93888e4a0b2b84a",
+          "actual_sha256": "7a3ac8e467f0c9087681ff4ccc40a1418c41f4888ede98cab4ef0d5a36973681",
+          "result": "FAIL"
+        },
+        {
+          "position": 2,
+          "path": "preload.js",
+          "blob": "2690b629038713b04f9f07a485cdbe85535acba4",
+          "expected_sha256": "e2da7566124870741caaf79a7b54cdd11ba40594b03de29fba799c6bf1f1aaf6",
+          "actual_sha256": "e2da7566124870741caaf79a7b54cdd11ba40594b03de29fba799c6bf1f1aaf6",
+          "result": "PASS"
+        },
+        {
+          "position": 3,
+          "path": "src/index.html",
+          "blob": "cb85f59202ad7d71e1676d9b2a26287a63dc4d36",
+          "expected_sha256": "5fa2c4ed76e0a5f4b691359533cf8fdead2e99c004a173131baf302264dff523",
+          "actual_sha256": "5fa2c4ed76e0a5f4b691359533cf8fdead2e99c004a173131baf302264dff523",
+          "result": "PASS"
+        },
+        {
+          "position": 4,
+          "path": "src/style.css",
+          "blob": "b242c85862e1b6526dfe3b0f781c2095d13b3b08",
+          "expected_sha256": "a79d75eb5d12cea0b7579218c008fb7cb84bcd8067e529756eec389d2046aa63",
+          "actual_sha256": "a79d75eb5d12cea0b7579218c008fb7cb84bcd8067e529756eec389d2046aa63",
+          "result": "PASS"
+        },
+        {
+          "position": 5,
+          "path": "src/integration/666-integration.js",
+          "blob": "4780fface7ab7c0a7e7c091b13e570e68072c613",
+          "expected_sha256": "dc9ed1af77b5eed5804d1ed7346ca1daf49a3d464288d2a0630ae01b46713e66",
+          "actual_sha256": "dc9ed1af77b5eed5804d1ed7346ca1daf49a3d464288d2a0630ae01b46713e66",
+          "result": "PASS"
+        },
+        {
+          "position": 6,
+          "path": "package.json",
+          "blob": "3ae2dc2b5ebc526637a271054060375bc9e36938",
+          "expected_sha256": "155ea75498c945c65eb74c85cba4aab7c31a089923b8bbb4aaf71fc39b8dfc3b",
+          "actual_sha256": "1a305ff46411b6c944f9b097944e93f3c577ae8347719488e5aed16e0b42e7db",
+          "result": "FAIL"
+        },
+        {
+          "position": 7,
+          "path": "package-lock.json",
+          "blob": "6fe2fc354b9dcb38938bb2502905936984497aa1",
+          "expected_sha256": "66bf5a9993d554f995e645b2d578647188e7843af577daa431147d6064b81903",
+          "actual_sha256": "66bf5a9993d554f995e645b2d578647188e7843af577daa431147d6064b81903",
+          "result": "PASS"
+        },
+        {
+          "position": 8,
+          "path": "MASTER_UI_LOCK_v1.18.md",
+          "blob": "608b399b7347d4b382639c5f9461aec6c684c13e",
+          "expected_sha256": "029cf5f51785fe01da9c29afda5b98cacd707b3f60a556acc60658e432920cc5",
+          "actual_sha256": "029cf5f51785fe01da9c29afda5b98cacd707b3f60a556acc60658e432920cc5",
+          "result": "PASS"
+        },
+        {
+          "position": 9,
+          "path": "src/app.js",
+          "blob": "5e4a8ec54f56b08f0590b7d219b0f6e10648f3c8",
+          "expected_sha256": "947e7c11ab949ee7dd57e4ac55286fe2c72126faef69f95f7439cc76a96db4af",
+          "actual_sha256": "947e7c11ab949ee7dd57e4ac55286fe2c72126faef69f95f7439cc76a96db4af",
+          "result": "PASS"
+        },
+        {
+          "position": 10,
+          "path": "src/workspace.js",
+          "blob": "16ee95883a1dfb86afeed8a4e002fa5d79ae4a5a",
+          "expected_sha256": "c5efeeb55cedbb18144bec8ed9fff7f5b5d6cbc6538871ba444826cacc736063",
+          "actual_sha256": "c5efeeb55cedbb18144bec8ed9fff7f5b5d6cbc6538871ba444826cacc736063",
+          "result": "PASS"
+        },
+        {
+          "position": 11,
+          "path": "src/overlay-window.js",
+          "blob": "938458390998a6041cf40aaea6147dacb3105d3c",
+          "expected_sha256": "d06a6fbe9bd68735c231a25e33b0d3b4b113fad98b9b1ed12e9c0a0964bd4a87",
+          "actual_sha256": "3b3b68d6c9fd5d6d6a0c69f5debf4591d991803a2e51e14abefd7a6fcafe3fea",
+          "result": "FAIL"
+        },
+        {
+          "position": 12,
+          "path": "src/vendor/cayatur/color-helper.js",
+          "blob": "bc7dd7943956bfe7e3c72a5e5f965384c070084e",
+          "expected_sha256": "7c1c78c5f4b8d2f0b3dc0ba02344d13abbcd6a260674a4eeba875c30595a002a",
+          "actual_sha256": "7c1c78c5f4b8d2f0b3dc0ba02344d13abbcd6a260674a4eeba875c30595a002a",
+          "result": "PASS"
+        },
+        {
+          "position": 13,
+          "path": "src/shared/audio-library.cjs",
+          "blob": "70e4b046fdbb786a08ce0ff315161e0548519cb6",
+          "expected_sha256": "1571669abdb2b72f02fa79c6f286eae4ba3a308fcbd692df714ab44e8c06eda6",
+          "actual_sha256": "1571669abdb2b72f02fa79c6f286eae4ba3a308fcbd692df714ab44e8c06eda6",
+          "result": "PASS"
+        },
+        {
+          "position": 14,
+          "path": "src/shared/vj-data-files.cjs",
+          "blob": "037efb6172b12a81eee6e7e49d801e5284e8b568",
+          "expected_sha256": "d698e13a6f932a730c1c03a4c3474363e2f40ba9276dc4dd07f4616c6c5166c5",
+          "actual_sha256": "d698e13a6f932a730c1c03a4c3474363e2f40ba9276dc4dd07f4616c6c5166c5",
+          "result": "PASS"
+        },
+        {
+          "position": 15,
+          "path": "src/shared/vj-files.cjs",
+          "blob": "c98e305c6cd391505b1be50024bacfeb8dde4763",
+          "expected_sha256": "7abc7195ba2bb4024089ccaa0ba47a33fa7c0c2837b1d16d68ee36227833197b",
+          "actual_sha256": "7abc7195ba2bb4024089ccaa0ba47a33fa7c0c2837b1d16d68ee36227833197b",
+          "result": "PASS"
+        },
+        {
+          "position": 16,
+          "path": "src/shared/vj-sync.cjs",
+          "blob": "7836d9ed28e83352bfbbbab4e3cceb5984dd6a03",
+          "expected_sha256": "ec98bf0376ee246ff08f9a82bc9d69d03076f73b79ed52fe037fbd5c765aa69d",
+          "actual_sha256": "ec98bf0376ee246ff08f9a82bc9d69d03076f73b79ed52fe037fbd5c765aa69d",
+          "result": "PASS"
+        },
+        {
+          "position": 17,
+          "path": "src/vj-audio-sync.js",
+          "blob": "68e7ba66c2f0a7958f5c0e1092132aab9d77be2a",
+          "expected_sha256": "d5d4ba6a54f76d0e23b6d3471deb3f54a1719b453ef808720d9336db87c89116",
+          "actual_sha256": "d5d4ba6a54f76d0e23b6d3471deb3f54a1719b453ef808720d9336db87c89116",
+          "result": "PASS"
+        },
+        {
+          "position": 18,
+          "path": "src/vj-data.js",
+          "blob": "a085a299f087286fee3c85a65a30ee93be47f72d",
+          "expected_sha256": "ab30bed0d417743607d924c1530a54aa819a9b7ce42865235b6875de5a850146",
+          "actual_sha256": "ab30bed0d417743607d924c1530a54aa819a9b7ce42865235b6875de5a850146",
+          "result": "PASS"
+        },
+        {
+          "position": 19,
+          "path": "src/vj-data-controls.js",
+          "blob": "f7d977303891ec4b11e05737b9a82a4976d9154d",
+          "expected_sha256": "524509746b491e00d1dcb859f04392f2f61ace6892842e36e5016bdc372fab98",
+          "actual_sha256": "524509746b491e00d1dcb859f04392f2f61ace6892842e36e5016bdc372fab98",
+          "result": "PASS"
+        },
+        {
+          "position": 20,
+          "path": "src/vj-parity-selector.js",
+          "blob": "551cf667a9dd2a56c652a4990dd09c485e74bc32",
+          "expected_sha256": "569ee7310b7274c4b071cfe9bd7bc6d5d0467205d5dec3c04d851b828ca7769d",
+          "actual_sha256": "569ee7310b7274c4b071cfe9bd7bc6d5d0467205d5dec3c04d851b828ca7769d",
+          "result": "PASS"
+        },
+        {
+          "position": 21,
+          "path": "src/vj-quantum-sampler.js",
+          "blob": "3d301c707bb4dac3ca4267a97059047e9550fe3e",
+          "expected_sha256": "d87b6f3b7571dc77a194f61b555c8c0916ebd09ae348c6434abc1c98e9426718",
+          "actual_sha256": "d87b6f3b7571dc77a194f61b555c8c0916ebd09ae348c6434abc1c98e9426718",
+          "result": "PASS"
+        },
+        {
+          "position": 22,
+          "path": "src/vj-studio.js",
+          "blob": "3ca1bc9b8a45d56e75f4bc86888b74da6e2a8ede",
+          "expected_sha256": "0ff27f4f9662b64d78fdcaa3ab41bfbc22e92b2aa0a27aabc18422da122e808d",
+          "actual_sha256": "0ff27f4f9662b64d78fdcaa3ab41bfbc22e92b2aa0a27aabc18422da122e808d",
+          "result": "PASS"
+        },
+        {
+          "position": 23,
+          "path": "src/vj-follower.js",
+          "blob": "e93aa654ce6f0134ef0b0566e5490a678270be38",
+          "expected_sha256": "103f37c9db2a7e2ed643d1d186c1a1b2a30a9381e2ae4f1ad6863b54240118ab",
+          "actual_sha256": "103f37c9db2a7e2ed643d1d186c1a1b2a30a9381e2ae4f1ad6863b54240118ab",
+          "result": "PASS"
+        },
+        {
+          "position": 24,
+          "path": "README.md",
+          "blob": "0a995c68c5977f78afb732849c5ebac626743cad",
+          "expected_sha256": "37066798e358e573f61215f6b114b7970a53ec46dc5b01e6bb98a53d5e58f457",
+          "actual_sha256": "88307bc494d2680109e911cce6b0df2bb857253a89ff35403705d6ee2972653c",
+          "result": "FAIL"
+        },
+        {
+          "position": 25,
+          "path": "docs/AUDIO_FX.md",
+          "blob": "fa90d83657b7b6071029eddbea0fd02cab8f8907",
+          "expected_sha256": "ef7b332deadd473a3f5fbdaadfb9b2a960c66527a3f88b8b602feaa2ba192678",
+          "actual_sha256": "ef7b332deadd473a3f5fbdaadfb9b2a960c66527a3f88b8b602feaa2ba192678",
+          "result": "PASS"
+        },
+        {
+          "position": 26,
+          "path": "docs/VJ_STUDIO.md",
+          "blob": "2a28880ca17c62906b6db22c842dcb6540e1ed8c",
+          "expected_sha256": "44d005811987371c91abdb42ee342dcd746ef618d37447b012b79b539eff3ce8",
+          "actual_sha256": "44d005811987371c91abdb42ee342dcd746ef618d37447b012b79b539eff3ce8",
+          "result": "PASS"
+        },
+        {
+          "position": 27,
+          "path": "docs/SOUNDCLOUD_SETUP.md",
+          "blob": "b111e6c68f10fbd5636e9f42908c5099de404179",
+          "expected_sha256": "3a5c0dc605c0719ad6399101b1d683696171bf33342128ebb089321c319092db",
+          "actual_sha256": "3a5c0dc605c0719ad6399101b1d683696171bf33342128ebb089321c319092db",
+          "result": "PASS"
+        }
+      ],
+      "pass": 23,
+      "fail": 4
+    }
+  ],
+  "production_hold": true,
+  "radio_wave_promotion": "BLOCKED",
+  "original_manifests": "UNCHANGED",
+  "projects_tree": "0a6d160e094dff73dfc0c86991c9f9f6c27a3766",
+  "chatbackup": "CONFLICT_QUARANTINE",
+  "latest_valid_global": false
+}
