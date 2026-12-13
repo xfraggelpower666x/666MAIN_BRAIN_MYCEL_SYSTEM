@@ -1,0 +1,68 @@
+{
+  "schema": "mainbrain.recovery.radio-wave-manifest-provenance.1",
+  "base_candidate": "bfb2f22466609d5d238a113cf58c6d841bec4a2d",
+  "previous_causal_evidence": {
+    "path": "AUDIT/RADIO_WAVE_CAUSAL_ORIGINS_20261213.json",
+    "blob": "89076764b600789304769d051bf073b0b390fee4"
+  },
+  "previous_hash_audit": {
+    "path": "AUDIT/RADIO_WAVE_SHA256_CLOSURE_20261213.json",
+    "blob": "ec723eeab80204b276f1dc9855f67cb0c101e352",
+    "bindings": 54,
+    "pass": 47,
+    "fail": 7
+  },
+  "ci": {
+    "head": "bfb2f22466609d5d238a113cf58c6d841bec4a2d",
+    "passed": 89,
+    "runs": [
+      49131088690,
+      49131088728
+    ],
+    "jobs": [
+      151134116131,
+      151134116381
+    ]
+  },
+  "manifest": {
+    "blob": "150d7bc8c82a8963aeda01fc6a39ef13519a70f5",
+    "creation_commit": "f3489d16a0e5360826c2602c8365705deb0ce0e7",
+    "parent": "77fcb7555aa01dc33a0d04f692d204c7d111155d",
+    "date": "2026-11-14T16:32:10Z",
+    "evidence": "commit diff introduces both expected hashes and corresponding blobs"
+  },
+  "new_matches": [
+    {
+      "path": "main.js",
+      "blob": "c3296982c2f6ca50d161565e4c8a2fc1913a20c8",
+      "sha256": "2b5f21d92272681311b27c0938862e5bd9906c8514d5c790f93888e4a0b2b84a"
+    },
+    {
+      "path": "package.json",
+      "blob": "508d6d183de7e547571f6be98480e4f5c15998b6",
+      "sha256": "155ea75498c945c65eb74c85cba4aab7c31a089923b8bbb4aaf71fc39b8dfc3b"
+    }
+  ],
+  "method": "Base64 original bytes SHA256, known vector abc PASS",
+  "lineage": [
+    {
+      "commit": "876ddc53b3df6cb9eafed142a4d20ace73328aad",
+      "finding": "MilkDrop repair updates main.js and its manifest hash to matching 2c59baaca337d33a43f6bc01badb9545c7bd86993f05d911c0c136a98433b29f, per earlier byte readback"
+    },
+    {
+      "commit": "bb88336af8a28ab725dcd736eeda74fd851c6960",
+      "finding": "Revert restores manifest blob 150d7bc8..., but main.js blob eac165d8266a54551f2064a5884636673b1a4493 hashes to 9b69df41e5778fd54a7b3d96638df000c2dd21205ea623457d22cb9563e093e9, not restored expected hash; package.json mismatch also present at revert per earlier tree and byte evidence"
+    },
+    {
+      "commit": "049a07c281d706187eb6860fa8bea388cce98ee5",
+      "finding": "Later merge resolution changes main.js, package.json and overlay without updating manifest; see prior causal evidence"
+    }
+  ],
+  "origins_resolved": 7,
+  "origins_open": 0,
+  "release_integrity": "FAIL_47_OF_54",
+  "decision": "HISTORICAL_ORIGINS_RESOLVED_NO_SOURCE_ROLLBACK_NO_MANIFEST_REWRITE_NO_PROMOTION",
+  "production_hold": true,
+  "projects_tree": "0a6d160e094dff73dfc0c86991c9f9f6c27a3766",
+  "chatbackup": "CONFLICT_QUARANTINE"
+}
