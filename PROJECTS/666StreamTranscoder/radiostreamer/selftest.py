@@ -76,9 +76,14 @@ def run(report_path=None):
     check("yt-dlp found", yt, f"{yt} ({tools.tool_version(yt)})" if yt else "missing")
     devices = tools.list_input_devices(ff)
     lines.append(f"[INFO] input devices: {devices or 'none'}")
+    if sys.platform == "win32":
+        check("Windows capture backend available", capture.available())
     if capture.available():
         loops = capture.list_loopback_devices()
-        check("system audio capture available", loops, f"{len(loops)} output device(s)")
+        if not loops and os.environ.get("STREAMTRANSCODER_PACKAGE_SMOKE") == "1":
+            lines.append("[SKIP] system audio capture: no output devices; physical host acceptance OPEN")
+        else:
+            check("system audio capture available", loops, f"{len(loops)} output device(s)")
     if capture.app_capture_available():
         apps = capture.list_apps()
         lines.append(f"[INFO] one-app capture: {len(apps)} app(s) running: {', '.join(apps) or 'none'}")

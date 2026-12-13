@@ -49,6 +49,8 @@ jobs:
           LASTFM_API_KEY: ''
           LASTFM_API_SECRET: ''
         run: |
+          $env:STREAMTRANSCODER_BUILD_PYTHON = (Get-Command python.exe).Source
+          $env:STREAMTRANSCODER_PACKAGE_SMOKE = '1'
           powershell.exe -NoProfile -ExecutionPolicy Bypass -File build/R14_BUILD_WINDOWS.ps1 -Action all -ApproveOriginalBuild
           if ($LASTEXITCODE -ne 0) { throw "Windows candidate build failed" }
       - name: Verify packaged engine and bundled runtime
@@ -61,11 +63,12 @@ jobs:
           $yt = @(Get-ChildItem $engine -Recurse -File -Filter yt-dlp.exe)
           if ($ff.Count -lt 1 -or $yt.Count -lt 1) { throw "Bundled multimedia tools missing" }
           $report = Join-Path $env:RUNNER_TEMP 'streamtranscoder-bundled-selftest.txt'
+          $env:STREAMTRANSCODER_PACKAGE_SMOKE = '1'
           $proc = Start-Process -FilePath (Join-Path $engine '3DX Radio Streamer.exe') -ArgumentList '--selftest', ('"' + $report + '"') -PassThru -Wait
           if ($proc.ExitCode -ne 0 -or -not (Test-Path $report)) { throw "Packaged engine self-test failed" }
           $lines = Get-Content $report
           if ($lines -notcontains 'RESULT: PASS' -or -not ($lines -match '^\[PASS\] bundled local monitor dependencies')) { throw "Packaged runtime evidence missing" }
-          $lines | Where-Object { $_ -match '^\[(PASS|FAIL)\]' -or $_ -eq 'RESULT: PASS' } | ForEach-Object { ($_ -split ':',2)[0] }
+          $lines | Where-Object { $_ -match '^\[(PASS|FAIL|SKIP)\]' -or $_ -eq 'RESULT: PASS' } | ForEach-Object { ($_ -split ':',2)[0] }
           Write-Host "Bundled engine self-test: PASS (not physical hardware acceptance)"
       - name: Verify Portable and Setup separately (PE header, size, SHA256)
         run: |
