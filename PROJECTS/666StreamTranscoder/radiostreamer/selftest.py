@@ -57,6 +57,16 @@ def run(report_path=None):
         check("user interface loads", True)
     except Exception as e:
         check("user interface loads", False, repr(e))
+    # Frozen builds must preserve the independent Resin 3 monitor dependencies.
+    # This is an import/PortAudio-library smoke test, not a physical output test.
+    if getattr(sys, "frozen", False):
+        try:
+            import sounddevice as sd
+            import numpy as np
+            sd.get_portaudio_version()
+            check("bundled local monitor dependencies", np.dtype("int16").itemsize == 2)
+        except Exception as e:
+            check("bundled local monitor dependencies", False, repr(e))
     ff = tools.ffmpeg()
     check("ffmpeg found", ff, ff or "missing")
     if ff:

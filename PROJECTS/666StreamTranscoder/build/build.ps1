@@ -83,7 +83,7 @@ $pyiArgs = @("--noconfirm", "--clean", "--windowed", "--name", $appName,
     "--icon", "$root\assets\icon.ico", "--version-file", "$root\build\version_info.txt",
     "--add-data", "$root\assets;assets",
     "--add-binary", "$root\bin\ffmpeg.exe;bin", "--add-binary", "$root\bin\yt-dlp.exe;bin",
-    "--exclude-module", "numpy", "--exclude-module", "PIL")
+    "--exclude-module", "PIL")
 
 & $python -m compileall -q radiostreamer RadioStreamer.py
 if ($LASTEXITCODE -ne 0) { throw "source does not compile" }
