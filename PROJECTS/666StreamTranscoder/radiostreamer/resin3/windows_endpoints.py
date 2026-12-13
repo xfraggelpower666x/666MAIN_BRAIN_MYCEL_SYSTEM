@@ -41,7 +41,7 @@ def _native_render_endpoints():
     def guid(value):
         return GUID.from_buffer_copy(uuid.UUID(value).bytes_le)
 
-    ole32 = ctypes.OleDLL("ole32")
+    ole32 = ctypes.WinDLL("ole32")
     ole32.CoInitializeEx.argtypes = (c_void_p, c_uint32)
     ole32.CoInitializeEx.restype = c_long
     ole32.CoUninitialize.argtypes = ()

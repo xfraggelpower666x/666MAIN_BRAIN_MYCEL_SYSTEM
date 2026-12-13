@@ -22,7 +22,7 @@ class DesktopCommandBridge:
         self.inbox_file = self.directory / "desktop-command-v1.json"
         self.pid = os.getpid()
         self.token = secrets.token_hex(32) if self.enabled else None
-        self.seen = set()
+        self.seen = {}
         if self.enabled:
             self.directory.mkdir(parents=True, exist_ok=True)
             self._atomic_session()
@@ -54,6 +54,7 @@ class DesktopCommandBridge:
                 return None
             pid, now = obj["pid"], int(time.time() * 1000)
             ts, nonce, action = obj["timestamp_ms"], obj["nonce"], obj["action"]
+            self.seen = {key: expiry for key, expiry in self.seen.items() if expiry >= now}
             if (obj["schema"] != SCHEMA or pid != self.pid or type(ts) is not int or
                 abs(now - ts) > 5000 or not isinstance(nonce, str) or
                 len(nonce) != 32 or any(c not in "0123456789abcdef" for c in nonce) or
@@ -64,9 +65,7 @@ class DesktopCommandBridge:
             signature = hmac.new(bytes.fromhex(self.token), body, hashlib.sha256).hexdigest()
             if not hmac.compare_digest(signature, obj["signature"]):
                 return None
-            self.seen.add(nonce)
-            if len(self.seen) > 128:
-                self.seen = {nonce}
+            self.seen[nonce] = ts + 5000
             return action
         except (OSError, ValueError, TypeError, KeyError, UnicodeError):
             return None

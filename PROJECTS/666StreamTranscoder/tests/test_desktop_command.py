@@ -50,3 +50,15 @@ class CommandBridgeTests(unittest.TestCase):
             bridge.token_file.write_text(json.dumps(dict(pid=9999,token="other")))
             bridge.close()
             self.assertTrue(bridge.token_file.exists())
+
+    def test_replay_survives_more_than_128_valid_requests(self):
+        with tempfile.TemporaryDirectory() as d:
+            bridge = DesktopCommandBridge(enabled=True, directory=d)
+            with patch('radiostreamer.resin3.desktop_command.time.time', return_value=1000):
+                first = self.make_request(bridge, nonce='0'*32)
+                for i in range(129):
+                    self.write(bridge, self.make_request(bridge, nonce=f'{i:032x}'))
+                    self.assertEqual(bridge.consume(), 'skip')
+                self.write(bridge, first)
+                self.assertIsNone(bridge.consume())
+            bridge.close()

@@ -90,6 +90,27 @@ class StableEndpointTests(unittest.TestCase):
         self.assertIsNone(ids.unique_native_device_index(
             [self.a], self.a.endpoint_id, records, name_index=1, api_index=2))
 
+    def test_default_loopback_rejects_unrelated_device(self):
+        backend = Mock()
+        backend.get_loopback_device_info_generator.return_value = iter([{"index": 9, "name": "Other (loopback)"}])
+        backend.get_host_api_info_by_type.return_value = {"defaultOutputDevice": 1}
+        backend.get_device_info_by_index.return_value = {"name": "Speakers"}
+        with patch.object(capture, "pyaudio", Mock()):
+            with self.assertRaisesRegex(OSError, "unavailable or ambiguous"):
+                capture._resolve(backend, "")
+
+    def test_capture_close_even_when_stop_fails(self):
+        import threading
+        obj = capture.LoopbackCapture.__new__(capture.LoopbackCapture)
+        obj._lock = threading.Lock()
+        obj._stream = Mock()
+        stream = obj._stream
+        stream.stop_stream.side_effect = OSError("stop failed")
+        obj._p = Mock()
+        obj.stop()
+        stream.close.assert_called_once()
+        self.assertIsNone(obj._stream)
+
 
 if __name__ == "__main__":
     unittest.main()

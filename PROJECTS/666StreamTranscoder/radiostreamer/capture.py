@@ -98,10 +98,10 @@ def _resolve(p, name):
         raise OSError(f"WASAPI endpoint no longer available: {name}")
     wasapi = p.get_host_api_info_by_type(pyaudio.paWASAPI)
     default = p.get_device_info_by_index(wasapi["defaultOutputDevice"])
-    for d in loopbacks:
-        if default["name"] in d["name"]:
-            return d
-    return loopbacks[0]
+    matches = [d for d in loopbacks if windows_endpoints.normalize_name(d["name"]) == windows_endpoints.normalize_name(default["name"])]
+    if len(matches) != 1:
+        raise OSError("Default WASAPI loopback is unavailable or ambiguous; select an explicit endpoint.")
+    return matches[0]
 
 
 class LoopbackCapture:
@@ -144,10 +144,14 @@ class LoopbackCapture:
             if self._stream is not None:
                 try:
                     self._stream.stop_stream()
-                    self._stream.close()
                 except OSError:
                     pass
-                self._stream = None
+                finally:
+                    try:
+                        self._stream.close()
+                    except OSError:
+                        pass
+                    self._stream = None
             if self._p is not None:
                 self._p.terminate()
                 self._p = None
