@@ -1,0 +1,109 @@
+{
+  "schema": "mainbrain.recovery.native-registry-host-parity.1",
+  "base_candidate": "945783cd62f1fa5ff053f7115e7161a9b626b26b",
+  "previous_ci": {
+    "head": "945783cd62f1fa5ff053f7115e7161a9b626b26b",
+    "passed": 89,
+    "runs": [
+      49131320263,
+      49131320370
+    ]
+  },
+  "historical_sources": {
+    "host_current": {
+      "path": "HOST/PLUGIN_CURRENT.md",
+      "blob": "b41daeb3eb759ad06268c6fc3c9e637bf08a0c7e",
+      "base": "0.1.0",
+      "later_observation": "0.3.2"
+    },
+    "state": {
+      "path": "SYSTEM/CURRENT_STATE.md",
+      "blob": "40a50111f1a02b1967b2dbab9298e89aed50fcbd",
+      "observation": "0.2.0"
+    },
+    "registry": {
+      "path": "RUNTIME/RUNTIME_REGISTRY.json",
+      "blob": "555616102d368d1b306d071725323b8ff2cea43c",
+      "base": "0.1.0",
+      "observation": "0.2.2"
+    },
+    "fresh_chat_matrix": {
+      "path": "HOST/FRESH_CHAT_ACCEPTANCE_MATRIX.md",
+      "blob": "53c0433694dd0639bc1e8e6473f9a70d74d73714"
+    }
+  },
+  "original_plugin": {
+    "version": "0.3.2",
+    "release_marked_current": true,
+    "release_list_count": 14,
+    "package_file_count": 296,
+    "source_skill_count": 146,
+    "host_skill_count": 146,
+    "missing_skill_ids": [],
+    "extra_skill_ids": [],
+    "native_skill_text_matches": [
+      "coding",
+      "continuity",
+      "dashboard",
+      "fuck-horst",
+      "help",
+      "status",
+      "systemstart",
+      "update",
+      "vorne"
+    ],
+    "binding_reference": "references/native-runtime-binding.md",
+    "binding_reference_direct_source_read": "PASS",
+    "prior_skill_reader_path": "UNAVAILABLE",
+    "full_package_byte_parity": "NOT_TESTED",
+    "fresh_chat_e2e": "OPEN",
+    "release_handle_namespace_note": "Release listing and source metadata use distinct handle formats; both report version 0.3.2, exact handle equivalence not independently established. Private host identifiers omitted from public audit."
+  },
+  "completion_gate": {
+    "architecture": "CANDIDATE_RECOVERED_PRODUCTION_OPEN",
+    "body_readbacks": "PARTIAL",
+    "runtime_references": "37/37 CI PASS",
+    "facets": "15/15 CI PASS",
+    "livecircle_rehydration": "SOURCE_PRESENT_HOST_OPEN",
+    "continuity_interruption_parallel": "SOURCE_PRESENT_HOST_OPEN",
+    "visual_operations": "HOST_OPEN",
+    "currentness": "HISTORICAL_RELEASE_SCOPE_RESOLVED_CANONICAL_STATE_UNCHANGED",
+    "fresh_chat": "10_CASES_PENDING",
+    "pointer": "ABSENT_IN_CANDIDATE_HOLD",
+    "server_protection": "PREVIOUS_403_NOT_REVALIDATED",
+    "global_latest_valid": "PARTIAL",
+    "migration": "IN_PROGRESS",
+    "drive_role": "MIGRATION_SOURCE_RECOVERY",
+    "repo_first_authority": false
+  },
+  "owner_handoff_preparations": [
+    {
+      "target": "RADIO WAVE",
+      "task": "Native release repair preserving seven resolved historical hash bindings and subsequent valid changes; native regression required"
+    },
+    {
+      "target": "MP3 Manager",
+      "task": "Windows and audio acceptance of restored 84-file source; verify Restoration Lab compatibility"
+    },
+    {
+      "target": "Restoration Lab",
+      "task": "Native runtime acceptance of retained palette variant; no rollback"
+    },
+    {
+      "target": "BATCH / Batch",
+      "task": "Owner-specific launcher context and path mapping; no merge or rename without authority"
+    },
+    {
+      "target": "666TDH",
+      "task": "Native Parent registry and pointer verification under 666TDH UPDATE; no child merge"
+    },
+    {
+      "target": "ChatBackup",
+      "task": "Retain conflict quarantine; no current promotion"
+    }
+  ],
+  "handoff_status": "PREPARED_RECORDS_ONLY_NOT_TRANSMITTED",
+  "production_hold": true,
+  "projects_tree": "0a6d160e094dff73dfc0c86991c9f9f6c27a3766",
+  "foreign_mutation": false
+}
