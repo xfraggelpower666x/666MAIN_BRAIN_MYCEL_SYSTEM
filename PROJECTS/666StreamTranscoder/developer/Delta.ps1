@@ -45,7 +45,7 @@ try {
       $tmp=$f.target+'.'+[guid]::NewGuid()+'.tmp'
       Copy-Item -LiteralPath $f.source -Destination $tmp
       if ((Hash $tmp) -ne $f.after) { throw 'Staging SHA falsch' }
-      [IO.File]::Replace($tmp,$f.target,$null)
+      [IO.File]::Replace($tmp,$f.target,($tmp+'.previous'))
       $done+= $f
       if ((Hash $f.target) -ne $f.after) { throw 'Readback SHA falsch' }
     }
@@ -54,7 +54,7 @@ try {
       $save=Join-Path (Join-Path $backup 'payload') $f.path
       $tmp=$f.target+'.'+[guid]::NewGuid()+'.restore'
       Copy-Item -LiteralPath $save -Destination $tmp
-      [IO.File]::Replace($tmp,$f.target,$null)
+      [IO.File]::Replace($tmp,$f.target,($tmp+'.previous'))
       if ((Hash $f.target) -ne $f.before) { throw "Rollback fehlgeschlagen: $backup" }
     }
     throw
