@@ -10,3 +10,10 @@ build/selftest-*.txt
 __pycache__/
 *.pyc
 radiostreamer/_keys.py
+
+/developer/logs/
+/developer/backups/
+/developer/toolchains/
+/electron-ui/node_modules/
+/electron-ui/dist-r14/
+/electron-ui/dist-preview/
