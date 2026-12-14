@@ -1,4 +1,4 @@
-name: 666StreamTranscoder R14 Windows delivery candidate (no publication)
+name: 666StreamTranscoder R14 Windows delivery candidate (prerelease delivery only)
 
 on:
   push:
@@ -19,6 +19,8 @@ jobs:
   windows-package:
     if: github.event.repository.private == false
     runs-on: windows-latest
+    permissions:
+      contents: write
     timeout-minutes: 45
     defaults:
       run:
@@ -94,4 +96,42 @@ jobs:
             Write-Host "$target VERIFIED | $($file.Length) bytes | SHA256 $hash | $name"
             Add-Content $env:GITHUB_STEP_SUMMARY ("- " + $target + ": " + $file.Length + " bytes; SHA256 " + $hash + "; " + $name)
           }
-          Add-Content $env:GITHUB_STEP_SUMMARY 'Candidate build only. No artifact upload, signing, release, installer execution or physical hardware acceptance.'
+          Add-Content $env:GITHUB_STEP_SUMMARY 'Candidate build only. No Actions artifact upload, signing, installer execution or physical hardware acceptance.'
+
+      - name: Persist verified candidate as non-latest prerelease and download-check each EXE
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $tag = '666streamtranscoder-r14-candidate-0.3.0-x64'
+          $repo = $env:GITHUB_REPOSITORY
+          $out = (Resolve-Path 'electron-ui/dist-r14').Path
+          $files = @(Get-ChildItem $out -Filter '*.exe' -File)
+          if ($files.Count -ne 2) { throw 'Expected exactly two executables' }
+          $sums = Join-Path $out 'SHA256SUMS.txt'
+          $existing = gh release view $tag --repo $repo --json tagName 2>$null
+          if ($LASTEXITCODE -eq 0) { throw 'Release already exists; no overwrite' }
+          gh release create $tag --repo $repo --target $env:GITHUB_SHA --draft --prerelease --latest=false --title '666StreamTranscoder R14 Candidate 0.3.0 x64' --notes "Unsigned Windows test candidate. Production HOLD. Physical WASAPI, VB-CABLE and provider acceptance OPEN. Build source: $env:GITHUB_SHA. FFmpeg upstream: https://github.com/BtbN/FFmpeg-Builds ; yt-dlp upstream: https://github.com/yt-dlp/yt-dlp ."
+          if ($LASTEXITCODE -ne 0) { throw 'Draft creation failed' }
+          gh release upload $tag $files[0].FullName $files[1].FullName $sums --repo $repo
+          if ($LASTEXITCODE -ne 0) { throw 'Asset upload failed; draft retained' }
+          $readback = Join-Path $env:RUNNER_TEMP 'release-readback'
+          New-Item -ItemType Directory -Path $readback | Out-Null
+          gh release download $tag --repo $repo --dir $readback --pattern '*.exe' --pattern 'SHA256SUMS.txt'
+          if ($LASTEXITCODE -ne 0) { throw 'Draft download failed' }
+          foreach ($file in @($files) + @(Get-Item $sums)) {
+            $copy = Get-Item (Join-Path $readback $file.Name)
+            $sha = (Get-FileHash $file.FullName -Algorithm SHA256).Hash
+            if ($copy.Length -ne $file.Length -or (Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $sha) { throw "Draft readback mismatch: $($file.Name)" }
+          }
+          gh release edit $tag --repo $repo --draft=false --prerelease --latest=false
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate publication failed' }
+          foreach ($file in $files) {
+            $dest = Join-Path $readback ('public-' + $file.Name)
+            $url = "https://github.com/$repo/releases/download/$tag/$($file.Name)"
+            curl.exe --fail --location --silent --show-error --output $dest $url
+            if ($LASTEXITCODE -ne 0) { throw 'Public download failed' }
+            $sha = (Get-FileHash $dest -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ((Get-Item $dest).Length -ne $file.Length -or $sha -ne (Get-FileHash $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()) { throw "Public readback mismatch: $($file.Name)" }
+            Write-Host "PUBLIC DOWNLOAD VERIFIED | $($file.Name) | $($file.Length) bytes | SHA256 $sha | $url"
+          }
