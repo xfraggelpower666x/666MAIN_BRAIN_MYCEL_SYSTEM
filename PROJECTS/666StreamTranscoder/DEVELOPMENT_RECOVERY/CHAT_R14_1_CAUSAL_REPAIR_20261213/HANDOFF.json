@@ -1,0 +1,345 @@
+{
+  "schema": "666streamtranscoder.development-handoff.v1",
+  "handoff_id": "CHAT_R14_1_CAUSAL_REPAIR_20261213",
+  "status": "RECOVERY_PAYLOAD_VERIFIED_NO_PROMOTION",
+  "origin": {
+    "chat_label": "Streamtranscoder",
+    "chat_id": null,
+    "visible_date_range": "2026-12-13 to 2026-12-15",
+    "note": "Visible chat reconstructed; older unavailable chat material not invented."
+  },
+  "target": {
+    "project": "666StreamTranscoder",
+    "repository": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+    "project_path": "PROJECTS/666StreamTranscoder/",
+    "recovery_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/",
+    "branch": "recovery/666streamtranscoder-chat-r14.1-20261215",
+    "backup_branch": "backup/666streamtranscoder-chat-recovery-20261215",
+    "authority": "preservation only; not live authority"
+  },
+  "development_goal": "Preserve all available chat-specific R14/R14.1 source, causal audit, regression evidence, interrupted work and integration context without overwriting newer development.",
+  "revisions": {
+    "archive_entry": "8cef17e42d69f4a343a52e1e6410c401a54b9022",
+    "common_development_base": "d330ed61fe66f9911622491687eecd558753af22",
+    "source_repair": "57902e50180502b9c97d17c61198b89a8d44363e",
+    "recovery_base": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+    "saved_payload": "a84e0d58b0c24af15bc57315d801ccc6b957bc81",
+    "commit_sha": "a84e0d58b0c24af15bc57315d801ccc6b957bc81",
+    "tree_sha": "f68f4aec674cb2a8c79bd26d53ff8e5fa7492e05",
+    "readback_status": "VERIFIZIERT_14_OF_14_CONTENT_READBACK",
+    "final_publication_head_ref": "refs/heads/recovery/666streamtranscoder-chat-r14.1-20261215",
+    "final_control_commit_note": "Resolve branch HEAD; self-referential commit SHA not embedded. Payload SHA and manifest blob are immutable recovery anchors."
+  },
+  "manifest": {
+    "path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/RECOVERY_MANIFEST.json",
+    "git_blob_sha": "4e20fcf34180a7bec3dff8e02e76cbf2be99768d",
+    "expected_total_files": 16,
+    "payload_files": [
+      {
+        "path": "DEVELOPMENT_HISTORY.md",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/DEVELOPMENT_HISTORY.md",
+        "git_blob_sha": "d6f62a1c9a371eb78bd00bbb808ba4564f927bb4",
+        "size_bytes": 5975,
+        "mode": "100644",
+        "role": "continuity_document",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "EVIDENCE/BASELINE_BINDINGS.json",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/BASELINE_BINDINGS.json",
+        "git_blob_sha": "45dfb4b00c3aed748dfac99328a2b3869dd01131",
+        "size_bytes": 19128,
+        "mode": "100644",
+        "role": "evidence",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "EVIDENCE/CHAT_SOURCE_DELTA.patch",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/CHAT_SOURCE_DELTA.patch",
+        "git_blob_sha": "643b580ac27c86aeea3e60991b556e8f79b691b6",
+        "size_bytes": 6680,
+        "mode": "100644",
+        "role": "evidence",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "EVIDENCE/CI_R14.json",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/CI_R14.json",
+        "git_blob_sha": "31376f585c0df5113549f8ca898fec9e5bad11b7",
+        "size_bytes": 16728,
+        "mode": "100644",
+        "role": "evidence",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "EVIDENCE/CI_R14_1.json",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/CI_R14_1.json",
+        "git_blob_sha": "0df4ec4044356c7b50a8f0751aab519a4a120fc1",
+        "size_bytes": 17645,
+        "mode": "100644",
+        "role": "evidence",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "EVIDENCE/FINDINGS.json",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/FINDINGS.json",
+        "git_blob_sha": "a88bc1c2464cd3ba5d855914a7fe39f46481a429",
+        "size_bytes": 10087,
+        "mode": "100644",
+        "role": "evidence",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "EVIDENCE/ORIGINAL_SOURCE_PROVENANCE.json",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/ORIGINAL_SOURCE_PROVENANCE.json",
+        "git_blob_sha": "3665478b1a9629fb26ed62645ad713b3d4af38a9",
+        "size_bytes": 6279,
+        "mode": "100644",
+        "role": "evidence",
+        "source_revision": "d330ed61fe66f9911622491687eecd558753af22",
+        "original_repository_path": "PROJECTS/666StreamTranscoder/SOURCE_PROVENANCE.json",
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "EVIDENCE/REPOSITORY_COMPARISON.json",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/REPOSITORY_COMPARISON.json",
+        "git_blob_sha": "e94c78ad92749f453ddea75f9ca8ba204b4255c9",
+        "size_bytes": 10116,
+        "mode": "100644",
+        "role": "evidence",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "OPEN_TASKS.md",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/OPEN_TASKS.md",
+        "git_blob_sha": "b335d856e4f6092c78daa82cfe851acd36ef519a",
+        "size_bytes": 2648,
+        "mode": "100644",
+        "role": "continuity_document",
+        "source_revision": null,
+        "original_repository_path": null,
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "SOURCE/radiostreamer/capture.py",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/radiostreamer/capture.py",
+        "git_blob_sha": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+        "size_bytes": 22500,
+        "mode": "100644",
+        "role": "verbatim_chat_source",
+        "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+        "original_repository_path": "PROJECTS/666StreamTranscoder/radiostreamer/capture.py",
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "SOURCE/radiostreamer/resin3/desktop_command.py",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/radiostreamer/resin3/desktop_command.py",
+        "git_blob_sha": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+        "size_bytes": 3778,
+        "mode": "100644",
+        "role": "verbatim_chat_source",
+        "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+        "original_repository_path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_command.py",
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "SOURCE/radiostreamer/resin3/windows_endpoints.py",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/radiostreamer/resin3/windows_endpoints.py",
+        "git_blob_sha": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+        "size_bytes": 7089,
+        "mode": "100644",
+        "role": "verbatim_chat_source",
+        "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+        "original_repository_path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/windows_endpoints.py",
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "SOURCE/tests/test_desktop_command.py",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/tests/test_desktop_command.py",
+        "git_blob_sha": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+        "size_bytes": 3226,
+        "mode": "100644",
+        "role": "verbatim_chat_source",
+        "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+        "original_repository_path": "PROJECTS/666StreamTranscoder/tests/test_desktop_command.py",
+        "direct_content_readback": "VERIFIZIERT"
+      },
+      {
+        "path": "SOURCE/tests/test_windows_endpoint_ids.py",
+        "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/tests/test_windows_endpoint_ids.py",
+        "git_blob_sha": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+        "size_bytes": 5401,
+        "mode": "100644",
+        "role": "verbatim_chat_source",
+        "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+        "original_repository_path": "PROJECTS/666StreamTranscoder/tests/test_windows_endpoint_ids.py",
+        "direct_content_readback": "VERIFIZIERT"
+      }
+    ],
+    "control_files": [
+      "RECOVERY_MANIFEST.json",
+      "HANDOFF.json"
+    ]
+  },
+  "implemented_capabilities": [
+    {
+      "finding": "ST-A02",
+      "capability": "Nonce retention through expiry; replay rejected after 129 accepted requests",
+      "revision": "57902e50180502b9c97d17c61198b89a8d44363e"
+    },
+    {
+      "finding": "ST-A03",
+      "capability": "Explicit HRESULT handling via WinDLL; existing COM behavior preserved",
+      "revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "open": "Specific native STA/MTA counterprobe"
+    },
+    {
+      "finding": "ST-A09",
+      "capability": "Fail-closed unique normalized WASAPI default matching",
+      "revision": "57902e50180502b9c97d17c61198b89a8d44363e"
+    },
+    {
+      "finding": "ST-A14",
+      "capability": "Capture close attempted despite stop_stream OSError",
+      "revision": "57902e50180502b9c97d17c61198b89a8d44363e"
+    },
+    {
+      "finding": "ST-A11",
+      "capability": "Later independent build source refuses stale output, validates expected artifacts, hashes only requested targets",
+      "revision": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+      "origin": "other development; not chat-generated",
+      "test_status": "specific counterprobe not reevaluated"
+    }
+  ],
+  "changes_vs_common_base": {
+    "source_files": 3,
+    "test_files": 2,
+    "new_regression_tests": 3,
+    "patch_path": "EVIDENCE/CHAT_SOURCE_DELTA.patch",
+    "no_additional_chat_generated_batch_powershell_gui_build_files_evidenced": true
+  },
+  "dependencies": {
+    "runtime": "Original 3DX 1.3.0 / RESIN 3; Python/Tk; FFmpeg/MP3; PyAudioWPatch/PortAudio/sounddevice/NumPy; Electron/Node local UI and IPC; original settings and protocol layer",
+    "build": "Existing Windows local PowerShell/PyInstaller/Electron Builder configuration; later branch-specific Python binding and local Source First controls; do not install or build as part of handoff",
+    "source_bindings": "EVIDENCE/BASELINE_BINDINGS.json",
+    "original_provenance": "EVIDENCE/ORIGINAL_SOURCE_PROVENANCE.json"
+  },
+  "tests": [
+    {
+      "revision": "d330ed61fe66f9911622491687eecd558753af22",
+      "run": 46504490689,
+      "jobs_passed": 3,
+      "jobs_total": 3,
+      "test_executions": 83,
+      "evidence": "EVIDENCE/CI_R14.json"
+    },
+    {
+      "revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "run": 49156644836,
+      "jobs_passed": 3,
+      "jobs_total": 3,
+      "test_executions": 88,
+      "evidence": "EVIDENCE/CI_R14_1.json",
+      "new_tests": [
+        "test_replay_survives_more_than_128_valid_requests",
+        "test_default_loopback_rejects_unrelated_device",
+        "test_capture_close_even_when_stop_fails"
+      ]
+    }
+  ],
+  "test_limits": "Historical executions directly read; no new tests run. Repeated platforms counted. Native Windows CI endpoint count zero; no physical hardware or provider acceptance.",
+  "original_snapshot": {
+    "matched": 43,
+    "expected": 43,
+    "tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+    "status": "VERIFIZIERT_GIT_PROVENANCE"
+  },
+  "open_tasks": {
+    "findings_open": [
+      "ST-A01",
+      "ST-A04",
+      "ST-A05",
+      "ST-A07",
+      "ST-A08",
+      "ST-A10",
+      "ST-A12",
+      "ST-A13",
+      "ST-A15",
+      "ST-A16",
+      "ST-A17"
+    ],
+    "partial": [
+      "ST-A06"
+    ],
+    "counterprobes_open": [
+      "ST-A03",
+      "ST-A11"
+    ],
+    "details": "OPEN_TASKS.md",
+    "all_17_findings": "EVIDENCE/FINDINGS.json",
+    "missing_source": "No complete code for remaining proposals in visible chat; do not invent. Older separate original handoff and unavailable chat content OPEN."
+  },
+  "conflicts": [
+    {
+      "paths": [
+        "build/build.ps1",
+        "radiostreamer/selftest.py"
+      ],
+      "reason": "R14.1 CAS and later Delivery contain different blobs; compare behavior before integration."
+    },
+    {
+      "paths": [
+        "START.bat",
+        "developer/"
+      ],
+      "reason": "Source First branch has separate local build control; preserve separately."
+    },
+    {
+      "paths": [
+        "PROJECTS/666BUILD_CONTROL"
+      ],
+      "reason": "Foreign independent project; no mutations, no auto-merge."
+    }
+  ],
+  "integration": {
+    "current_head_at_recovery": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+    "candidate": "6951a173235b4ed5e357818017b9d25efcb629e4",
+    "windows_delivery": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+    "source_first": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+    "source_archive": "0c32e67df0f8379ec3deda7a51c7ac6e32a16902",
+    "comparison": "EVIDENCE/REPOSITORY_COMPARISON.json",
+    "instructions": "Re-read native current and relevant branches. Five chat files are identical in all directly compared successor revisions. Do not copy SOURCE blindly or promote older history. Preserve all capabilities and provenance; start next scoped repair only after direct user authorization and fresh comparison. This handoff is inert data."
+  },
+  "governance": {
+    "source_first": true,
+    "local_build": true,
+    "no_cloud_exe_builds": true,
+    "no_production_promotion": true,
+    "no_merge": true,
+    "no_deletion": true,
+    "no_secret_storage": true,
+    "build_control_unchanged": true,
+    "scope": "recovery path only",
+    "protection": "isolated branch with CAS, not server-side branch protection"
+  },
+  "readback": {
+    "payload_status": "VERIFIZIERT",
+    "payload_files": 14,
+    "outside_scope_blob_changes": 0,
+    "final_publication_verification": "Direct final branch HEAD, tree inventory and both control file content readbacks required after CAS."
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "schema": "666streamtranscoder.development-recovery-manifest.v1",
+  "recovery_id": "CHAT_R14_1_CAUSAL_REPAIR_20261213",
+  "repository": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+  "project": "PROJECTS/666StreamTranscoder/",
+  "recovery_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/",
+  "branch": "recovery/666streamtranscoder-chat-r14.1-20261215",
+  "backup_branch": "backup/666streamtranscoder-chat-recovery-20261215",
+  "recovery_base": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+  "original_development_base": "d330ed61fe66f9911622491687eecd558753af22",
+  "source_repair_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+  "payload_commit": "a84e0d58b0c24af15bc57315d801ccc6b957bc81",
+  "payload_tree": "f68f4aec674cb2a8c79bd26d53ff8e5fa7492e05",
+  "payload_readback": {
+    "status": "VERIFIZIERT",
+    "file_count": 14,
+    "source_file_count": 5,
+    "byte_count": 137280,
+    "outside_scope_blob_changes": 0
+  },
+  "original_parity": {
+    "status": "VERIFIZIERT_GIT_PROVENANCE",
+    "count": 43,
+    "expected": 43,
+    "legacy_tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+    "external_zip_revalidation": false
+  },
+  "files": [
+    {
+      "path": "DEVELOPMENT_HISTORY.md",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/DEVELOPMENT_HISTORY.md",
+      "git_blob_sha": "d6f62a1c9a371eb78bd00bbb808ba4564f927bb4",
+      "size_bytes": 5975,
+      "mode": "100644",
+      "role": "continuity_document",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "EVIDENCE/BASELINE_BINDINGS.json",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/BASELINE_BINDINGS.json",
+      "git_blob_sha": "45dfb4b00c3aed748dfac99328a2b3869dd01131",
+      "size_bytes": 19128,
+      "mode": "100644",
+      "role": "evidence",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "EVIDENCE/CHAT_SOURCE_DELTA.patch",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/CHAT_SOURCE_DELTA.patch",
+      "git_blob_sha": "643b580ac27c86aeea3e60991b556e8f79b691b6",
+      "size_bytes": 6680,
+      "mode": "100644",
+      "role": "evidence",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "EVIDENCE/CI_R14.json",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/CI_R14.json",
+      "git_blob_sha": "31376f585c0df5113549f8ca898fec9e5bad11b7",
+      "size_bytes": 16728,
+      "mode": "100644",
+      "role": "evidence",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "EVIDENCE/CI_R14_1.json",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/CI_R14_1.json",
+      "git_blob_sha": "0df4ec4044356c7b50a8f0751aab519a4a120fc1",
+      "size_bytes": 17645,
+      "mode": "100644",
+      "role": "evidence",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "EVIDENCE/FINDINGS.json",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/FINDINGS.json",
+      "git_blob_sha": "a88bc1c2464cd3ba5d855914a7fe39f46481a429",
+      "size_bytes": 10087,
+      "mode": "100644",
+      "role": "evidence",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "EVIDENCE/ORIGINAL_SOURCE_PROVENANCE.json",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/ORIGINAL_SOURCE_PROVENANCE.json",
+      "git_blob_sha": "3665478b1a9629fb26ed62645ad713b3d4af38a9",
+      "size_bytes": 6279,
+      "mode": "100644",
+      "role": "evidence",
+      "source_revision": "d330ed61fe66f9911622491687eecd558753af22",
+      "original_repository_path": "PROJECTS/666StreamTranscoder/SOURCE_PROVENANCE.json",
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "EVIDENCE/REPOSITORY_COMPARISON.json",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/EVIDENCE/REPOSITORY_COMPARISON.json",
+      "git_blob_sha": "e94c78ad92749f453ddea75f9ca8ba204b4255c9",
+      "size_bytes": 10116,
+      "mode": "100644",
+      "role": "evidence",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "OPEN_TASKS.md",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/OPEN_TASKS.md",
+      "git_blob_sha": "b335d856e4f6092c78daa82cfe851acd36ef519a",
+      "size_bytes": 2648,
+      "mode": "100644",
+      "role": "continuity_document",
+      "source_revision": null,
+      "original_repository_path": null,
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "SOURCE/radiostreamer/capture.py",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/radiostreamer/capture.py",
+      "git_blob_sha": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+      "size_bytes": 22500,
+      "mode": "100644",
+      "role": "verbatim_chat_source",
+      "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "original_repository_path": "PROJECTS/666StreamTranscoder/radiostreamer/capture.py",
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "SOURCE/radiostreamer/resin3/desktop_command.py",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/radiostreamer/resin3/desktop_command.py",
+      "git_blob_sha": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+      "size_bytes": 3778,
+      "mode": "100644",
+      "role": "verbatim_chat_source",
+      "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "original_repository_path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_command.py",
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "SOURCE/radiostreamer/resin3/windows_endpoints.py",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/radiostreamer/resin3/windows_endpoints.py",
+      "git_blob_sha": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+      "size_bytes": 7089,
+      "mode": "100644",
+      "role": "verbatim_chat_source",
+      "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "original_repository_path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/windows_endpoints.py",
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "SOURCE/tests/test_desktop_command.py",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/tests/test_desktop_command.py",
+      "git_blob_sha": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+      "size_bytes": 3226,
+      "mode": "100644",
+      "role": "verbatim_chat_source",
+      "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "original_repository_path": "PROJECTS/666StreamTranscoder/tests/test_desktop_command.py",
+      "direct_content_readback": "VERIFIZIERT"
+    },
+    {
+      "path": "SOURCE/tests/test_windows_endpoint_ids.py",
+      "repository_path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213/SOURCE/tests/test_windows_endpoint_ids.py",
+      "git_blob_sha": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+      "size_bytes": 5401,
+      "mode": "100644",
+      "role": "verbatim_chat_source",
+      "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "original_repository_path": "PROJECTS/666StreamTranscoder/tests/test_windows_endpoint_ids.py",
+      "direct_content_readback": "VERIFIZIERT"
+    }
+  ],
+  "control_files": [
+    {
+      "path": "RECOVERY_MANIFEST.json",
+      "hash_binding": "final Git tree; self hash cannot be embedded"
+    },
+    {
+      "path": "HANDOFF.json",
+      "hash_binding": "final Git tree; handoff carries manifest blob SHA"
+    }
+  ],
+  "total_files_after_control_publication": 16,
+  "governance": {
+    "source_first": true,
+    "local_build": true,
+    "no_cloud_exe_builds": true,
+    "no_production_promotion": true,
+    "no_merge": true,
+    "no_deletion": true,
+    "no_secret_storage": true,
+    "build_control_unchanged": true,
+    "scope": "recovery path only",
+    "protection": "isolated branch with CAS, not server-side branch protection"
+  },
+  "publication": {
+    "mode": "CAS",
+    "expected_prepublication_head": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+    "final_head_ref": "refs/heads/recovery/666streamtranscoder-chat-r14.1-20261215",
+    "note": "Final control commit cannot self-reference its own SHA. Resolve branch HEAD and inspect the final tree; payload commit above is independently verified."
+  }
+}
