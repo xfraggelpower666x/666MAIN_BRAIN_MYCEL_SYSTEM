@@ -88,6 +88,10 @@ jobs:
           }
 
 
+      - name: Local delta transaction contract (no build)
+        shell: powershell
+        run: .\developer\Test-Delta.ps1
+
   electron-readonly-status:
     name: Electron R13 read-only contract tests (no broadcast)
     runs-on: ubuntu-latest
