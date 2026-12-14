@@ -17,3 +17,5 @@ radiostreamer/_keys.py
 /electron-ui/node_modules/
 /electron-ui/dist-r14/
 /electron-ui/dist-preview/
+
+/developer/delta.lock

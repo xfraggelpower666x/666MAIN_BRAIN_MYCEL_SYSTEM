@@ -79,7 +79,7 @@ jobs:
       - name: R14 PowerShell build and host-acceptance parser smoke (no build)
         shell: pwsh
         run: |
-          $files = @('build/R14_BUILD_WINDOWS.ps1','scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1')
+          $files = @(Get-ChildItem developer -Filter *.ps1 -File | ForEach-Object FullName) + @('build/R14_BUILD_WINDOWS.ps1','scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1')
           foreach ($file in $files) {
             $tokens = $null
             $errors = $null

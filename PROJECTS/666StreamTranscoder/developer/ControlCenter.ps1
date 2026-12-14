@@ -17,7 +17,7 @@ $layout.Dock = 'Fill'
 $layout.Padding = New-Object Windows.Forms.Padding(16)
 $layout.ColumnCount = 1
 $layout.RowCount = 4
-foreach ($height in @(55,230,30)) { $layout.RowStyles.Add((New-Object Windows.Forms.RowStyle([Windows.Forms.SizeType]::Absolute,$height))) | Out-Null }
+foreach ($height in @(55,310,30)) { $layout.RowStyles.Add((New-Object Windows.Forms.RowStyle([Windows.Forms.SizeType]::Absolute,$height))) | Out-Null }
 $layout.RowStyles.Add((New-Object Windows.Forms.RowStyle([Windows.Forms.SizeType]::Percent,100))) | Out-Null
 $form.Controls.Add($layout)
 $title = New-Object Windows.Forms.Label
@@ -51,17 +51,26 @@ $script:err = $null
 $buttons = New-Object Collections.ArrayList
 function Start-Task([string]$action) {
   if ($script:proc -and -not $script:proc.HasExited) { return }
-  if ($action -in @('Prepare','BuildPortable','BuildSetup','BuildAll','FFmpegSource','ElectronSource')) {
+  if ($action -in @('InstallTools','Prepare','BuildPortable','BuildSetup','BuildAll','FFmpegSource','ElectronSource')) {
     if ([Windows.Forms.MessageBox]::Show('Lokale Einrichtung/Build kann freie Abhaengigkeiten herunterladen und Zeit/Speicher benoetigen. Fortfahren?','Build Control','YesNo','Question') -ne 'Yes') { return }
+  }
+  $extra = @()
+  if ($action -in @('Delta','Rollback')) {
+    $dialog = New-Object Windows.Forms.OpenFileDialog
+    $dialog.Filter = 'JSON manifest (*.json)|*.json'
+    if ($dialog.ShowDialog() -ne 'OK') { $dialog.Dispose(); return }
+    $extra = @('-InputPath',('"' + $dialog.FileName + '"'))
+    $dialog.Dispose()
+    if ([Windows.Forms.MessageBox]::Show('Lokale Quelldateien anhand des Manifests ersetzen?','Build Control','YesNo','Warning') -ne 'Yes') { return }
   }
   $stamp = Get-Date -Format 'yyyyMMdd-HHmmss-fff'
   $script:log = Join-Path $logDir "$stamp-$action.log"
   $script:err = Join-Path $logDir "$stamp-$action.stderr.log"
-  $script:proc = Start-Process powershell.exe -ArgumentList @('-NoProfile','-ExecutionPolicy','Bypass','-File',('"' + (Join-Path $PSScriptRoot 'Tasks.ps1') + '"'),'-Action',$action) -WorkingDirectory $root -RedirectStandardOutput $script:log -RedirectStandardError $script:err -WindowStyle Hidden -PassThru
+  $script:proc = Start-Process powershell.exe -ArgumentList (@('-NoProfile','-ExecutionPolicy','Bypass','-File',('"' + (Join-Path $PSScriptRoot 'Tasks.ps1') + '"'),'-Action',$action) + $extra) -WorkingDirectory $root -RedirectStandardOutput $script:log -RedirectStandardError $script:err -WindowStyle Hidden -PassThru
   foreach ($b in $buttons) { $b.Enabled = $false }
   $status.Text = "$action laeuft..."
 }
-$actions = [ordered]@{'System pruefen'='Check';'Abhaengigkeiten einrichten'='Prepare';'Python starten'='RunPython';'Electron starten'='RunElectron';'Portable EXE bauen'='BuildPortable';'Setup bauen'='BuildSetup';'EXE + Setup bauen'='BuildAll';'Regression testen'='Test';'FFmpeg Source-Build'='FFmpegSource';'Electron Source-Build'='ElectronSource';'Quellcode-Backup'='Backup'}
+$actions = [ordered]@{'System pruefen'='Check';'Abhaengigkeiten einrichten'='Prepare';'Python starten'='RunPython';'Electron starten'='RunElectron';'Portable EXE bauen'='BuildPortable';'Setup bauen'='BuildSetup';'EXE + Setup bauen'='BuildAll';'Regression testen'='Test';'FFmpeg Source-Build'='FFmpegSource';'Electron Source-Build'='ElectronSource';'Quellcode-Backup'='Backup';'Grundwerkzeuge installieren'='InstallTools';'Delta einspielen'='Delta';'Rollback ausfuehren'='Rollback'}
 foreach ($entry in $actions.GetEnumerator()) {
   $b = New-Object Windows.Forms.Button
   $b.Text = $entry.Key

@@ -1,5 +1,5 @@
 # Nur lokale Entwickleraktionen. Keine Cloud-Publikation.
-param([Parameter(Mandatory=$true)][ValidateSet('Check','Prepare','RunPython','RunElectron','BuildPortable','BuildSetup','BuildAll','Test','FFmpegSource','ElectronSource','Backup')][string]$Action)
+param([Parameter(Mandatory=$true)][ValidateSet('Check','Prepare','RunPython','RunElectron','BuildPortable','BuildSetup','BuildAll','Test','FFmpegSource','ElectronSource','Backup','InstallTools','Delta','Rollback')][string]$Action,[string]$InputPath)
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 Set-Location $root
@@ -21,6 +21,7 @@ function Prepare {
   Invoke-Checked $venv @('-m','pip','install','-r','requirements-build.txt')
   Push-Location electron-ui
   try { Invoke-Checked (Need 'npm.cmd') @('install','--no-audit','--no-fund') } finally { Pop-Location }
+  Invoke-Checked 'powershell.exe' @('-NoProfile','-ExecutionPolicy','Bypass','-File','developer/RuntimeTools.ps1')
   Write-Host 'Python/Electron eingerichtet. FFmpeg separat pruefen; beim Paketbuild greift der vorhandene Tool-Bootstrap.'
 }
 function Check {
@@ -36,6 +37,7 @@ function Check {
 function Build([string]$target) {
   if (-not (Test-Path $venv)) { throw 'Zuerst Abhaengigkeiten einrichten.' }
   if ($env:LASTFM_API_KEY -or $env:LASTFM_API_SECRET -or (Test-Path 'radiostreamer/_keys.py')) { throw 'Private Last.fm-Schluessel erkannt. Build blockiert.' }
+  Invoke-Checked 'powershell.exe' @('-NoProfile','-ExecutionPolicy','Bypass','-File','developer/RuntimeTools.ps1')
   $env:STREAMTRANSCODER_PACKAGE_SMOKE = $null
   $env:CSC_IDENTITY_AUTO_DISCOVERY = 'false'
   # Alte Ausgaben erhalten, bevor der vorhandene Builder sie neu erzeugt.
@@ -50,6 +52,15 @@ function Build([string]$target) {
 }
 switch ($Action) {
  'Check' { Check }
+ 'InstallTools' {
+    $winget = Need 'winget.exe'
+    foreach ($id in @('Python.Python.3.11','OpenJS.NodeJS.LTS','Git.Git')) {
+      Invoke-Checked $winget @('install','--id',$id,'--exact','--source','winget','--accept-package-agreements','--accept-source-agreements','--disable-interactivity')
+    }
+    Write-Host 'Control Center neu starten, damit PATH aktualisiert wird.'
+ }
+ 'Delta' { Invoke-Checked 'powershell.exe' @('-NoProfile','-ExecutionPolicy','Bypass','-File','developer/Delta.ps1','-Action','Apply','-InputPath',$InputPath) }
+ 'Rollback' { Invoke-Checked 'powershell.exe' @('-NoProfile','-ExecutionPolicy','Bypass','-File','developer/Delta.ps1','-Action','Rollback','-InputPath',$InputPath) }
  'Prepare' { Prepare }
  'RunPython' { if (-not (Test-Path $venv)) { throw 'Zuerst Abhaengigkeiten einrichten.' }; Start-Process $venv -ArgumentList '666StreamTranscoder.py' -WorkingDirectory $root }
  'RunElectron' { if (-not (Test-Path 'electron-ui/node_modules/electron/dist/electron.exe')) { throw 'Zuerst Abhaengigkeiten einrichten.' }; Start-Process (Join-Path $root 'electron-ui/node_modules/electron/dist/electron.exe') -ArgumentList '.' -WorkingDirectory (Join-Path $root 'electron-ui') }
