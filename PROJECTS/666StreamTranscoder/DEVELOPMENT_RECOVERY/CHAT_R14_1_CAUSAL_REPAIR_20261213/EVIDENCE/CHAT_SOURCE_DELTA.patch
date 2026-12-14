@@ -1,0 +1,132 @@
+diff --git a/PROJECTS/666StreamTranscoder/radiostreamer/capture.py b/PROJECTS/666StreamTranscoder/radiostreamer/capture.py
+--- a/PROJECTS/666StreamTranscoder/radiostreamer/capture.py
++++ b/PROJECTS/666StreamTranscoder/radiostreamer/capture.py
+@@ -98,10 +98,10 @@ def _resolve(p, name):
+         raise OSError(f"WASAPI endpoint no longer available: {name}")
+     wasapi = p.get_host_api_info_by_type(pyaudio.paWASAPI)
+     default = p.get_device_info_by_index(wasapi["defaultOutputDevice"])
+-    for d in loopbacks:
+-        if default["name"] in d["name"]:
+-            return d
+-    return loopbacks[0]
++    matches = [d for d in loopbacks if windows_endpoints.normalize_name(d["name"]) == windows_endpoints.normalize_name(default["name"])]
++    if len(matches) != 1:
++        raise OSError("Default WASAPI loopback is unavailable or ambiguous; select an explicit endpoint.")
++    return matches[0]
+ 
+ 
+ class LoopbackCapture:
+@@ -144,10 +144,14 @@ def stop(self):
+             if self._stream is not None:
+                 try:
+                     self._stream.stop_stream()
+-                    self._stream.close()
+                 except OSError:
+                     pass
+-                self._stream = None
++                finally:
++                    try:
++                        self._stream.close()
++                    except OSError:
++                        pass
++                    self._stream = None
+             if self._p is not None:
+                 self._p.terminate()
+                 self._p = None
+
+diff --git a/PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_command.py b/PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_command.py
+--- a/PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_command.py
++++ b/PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_command.py
+@@ -22,7 +22,7 @@ def __init__(self, *, enabled=None, directory=None):
+         self.inbox_file = self.directory / "desktop-command-v1.json"
+         self.pid = os.getpid()
+         self.token = secrets.token_hex(32) if self.enabled else None
+-        self.seen = set()
++        self.seen = {}
+         if self.enabled:
+             self.directory.mkdir(parents=True, exist_ok=True)
+             self._atomic_session()
+@@ -54,6 +54,7 @@ def consume(self):
+                 return None
+             pid, now = obj["pid"], int(time.time() * 1000)
+             ts, nonce, action = obj["timestamp_ms"], obj["nonce"], obj["action"]
++            self.seen = {key: expiry for key, expiry in self.seen.items() if expiry >= now}
+             if (obj["schema"] != SCHEMA or pid != self.pid or type(ts) is not int or
+                 abs(now - ts) > 5000 or not isinstance(nonce, str) or
+                 len(nonce) != 32 or any(c not in "0123456789abcdef" for c in nonce) or
+@@ -64,9 +65,7 @@ def consume(self):
+             signature = hmac.new(bytes.fromhex(self.token), body, hashlib.sha256).hexdigest()
+             if not hmac.compare_digest(signature, obj["signature"]):
+                 return None
+-            self.seen.add(nonce)
+-            if len(self.seen) > 128:
+-                self.seen = {nonce}
++            self.seen[nonce] = ts + 5000
+             return action
+         except (OSError, ValueError, TypeError, KeyError, UnicodeError):
+             return None
+
+diff --git a/PROJECTS/666StreamTranscoder/radiostreamer/resin3/windows_endpoints.py b/PROJECTS/666StreamTranscoder/radiostreamer/resin3/windows_endpoints.py
+--- a/PROJECTS/666StreamTranscoder/radiostreamer/resin3/windows_endpoints.py
++++ b/PROJECTS/666StreamTranscoder/radiostreamer/resin3/windows_endpoints.py
+@@ -41,7 +41,7 @@ class PROPVARIANT(Structure):
+     def guid(value):
+         return GUID.from_buffer_copy(uuid.UUID(value).bytes_le)
+ 
+-    ole32 = ctypes.OleDLL("ole32")
++    ole32 = ctypes.WinDLL("ole32")
+     ole32.CoInitializeEx.argtypes = (c_void_p, c_uint32)
+     ole32.CoInitializeEx.restype = c_long
+     ole32.CoUninitialize.argtypes = ()
+
+diff --git a/PROJECTS/666StreamTranscoder/tests/test_desktop_command.py b/PROJECTS/666StreamTranscoder/tests/test_desktop_command.py
+--- a/PROJECTS/666StreamTranscoder/tests/test_desktop_command.py
++++ b/PROJECTS/666StreamTranscoder/tests/test_desktop_command.py
+@@ -50,3 +50,15 @@ def test_foreign_token_is_preserved(self):
+             bridge.token_file.write_text(json.dumps(dict(pid=9999,token="other")))
+             bridge.close()
+             self.assertTrue(bridge.token_file.exists())
++
++    def test_replay_survives_more_than_128_valid_requests(self):
++        with tempfile.TemporaryDirectory() as d:
++            bridge = DesktopCommandBridge(enabled=True, directory=d)
++            with patch('radiostreamer.resin3.desktop_command.time.time', return_value=1000):
++                first = self.make_request(bridge, nonce='0'*32)
++                for i in range(129):
++                    self.write(bridge, self.make_request(bridge, nonce=f'{i:032x}'))
++                    self.assertEqual(bridge.consume(), 'skip')
++                self.write(bridge, first)
++                self.assertIsNone(bridge.consume())
++            bridge.close()
+
+diff --git a/PROJECTS/666StreamTranscoder/tests/test_windows_endpoint_ids.py b/PROJECTS/666StreamTranscoder/tests/test_windows_endpoint_ids.py
+--- a/PROJECTS/666StreamTranscoder/tests/test_windows_endpoint_ids.py
++++ b/PROJECTS/666StreamTranscoder/tests/test_windows_endpoint_ids.py
+@@ -90,6 +90,27 @@ def test_unique_native_mapping_returns_none_for_other_api(self):
+         self.assertIsNone(ids.unique_native_device_index(
+             [self.a], self.a.endpoint_id, records, name_index=1, api_index=2))
+ 
++    def test_default_loopback_rejects_unrelated_device(self):
++        backend = Mock()
++        backend.get_loopback_device_info_generator.return_value = iter([{"index": 9, "name": "Other (loopback)"}])
++        backend.get_host_api_info_by_type.return_value = {"defaultOutputDevice": 1}
++        backend.get_device_info_by_index.return_value = {"name": "Speakers"}
++        with patch.object(capture, "pyaudio", Mock()):
++            with self.assertRaisesRegex(OSError, "unavailable or ambiguous"):
++                capture._resolve(backend, "")
++
++    def test_capture_close_even_when_stop_fails(self):
++        import threading
++        obj = capture.LoopbackCapture.__new__(capture.LoopbackCapture)
++        obj._lock = threading.Lock()
++        obj._stream = Mock()
++        stream = obj._stream
++        stream.stop_stream.side_effect = OSError("stop failed")
++        obj._p = Mock()
++        obj.stop()
++        stream.close.assert_called_once()
++        self.assertIsNone(obj._stream)
++
+ 
+ if __name__ == "__main__":
+     unittest.main()

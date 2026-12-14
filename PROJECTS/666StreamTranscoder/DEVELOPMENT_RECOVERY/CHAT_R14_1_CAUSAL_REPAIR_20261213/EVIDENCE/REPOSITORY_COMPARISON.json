@@ -1,0 +1,321 @@
+{
+  "schema": "666streamtranscoder.branch-comparison.v1",
+  "source_revision": "57902e50180502b9c97d17c61198b89a8d44363e",
+  "refs": [
+    {
+      "name": "666MAIN_BRAIN",
+      "sha": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+      "compare_to_chat_repair": {
+        "status": "ahead",
+        "ahead": 57,
+        "behind": 0
+      },
+      "chat_source_files": [
+        {
+          "path": "radiostreamer/capture.py",
+          "blob": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/desktop_command.py",
+          "blob": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/windows_endpoints.py",
+          "blob": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+          "identical": true
+        },
+        {
+          "path": "tests/test_desktop_command.py",
+          "blob": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+          "identical": true
+        },
+        {
+          "path": "tests/test_windows_endpoint_ids.py",
+          "blob": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+          "identical": true
+        }
+      ],
+      "build_bindings": [
+        {
+          "path": "build/R14_BUILD_WINDOWS.ps1",
+          "blob": "12bae80c06fa5efe53d549a3c735d234999a2692"
+        },
+        {
+          "path": "docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+          "blob": "4e99fbf3c4d978a63d5e919549a4e00414e0987c"
+        },
+        {
+          "path": "requirements-build.txt",
+          "blob": "8dc6845882e305d16928ed984e586870f7f2bd25"
+        },
+        {
+          "path": "build/build.ps1",
+          "blob": "25b0bbfb1955c9103e1098e5e0d3bb44eda352a7"
+        },
+        {
+          "path": "radiostreamer/selftest.py",
+          "blob": "4295b20a506823a504c80c1d1be25a7692e8503d"
+        }
+      ],
+      "legacy_tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+      "build_control_tree": null
+    },
+    {
+      "name": "feature/666streamtranscoder-r14.1-cas-20261213",
+      "sha": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "compare_to_chat_repair": {
+        "status": "ahead",
+        "ahead": 1,
+        "behind": 0
+      },
+      "chat_source_files": [
+        {
+          "path": "radiostreamer/capture.py",
+          "blob": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/desktop_command.py",
+          "blob": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/windows_endpoints.py",
+          "blob": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+          "identical": true
+        },
+        {
+          "path": "tests/test_desktop_command.py",
+          "blob": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+          "identical": true
+        },
+        {
+          "path": "tests/test_windows_endpoint_ids.py",
+          "blob": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+          "identical": true
+        }
+      ],
+      "build_bindings": [
+        {
+          "path": "build/R14_BUILD_WINDOWS.ps1",
+          "blob": "12bae80c06fa5efe53d549a3c735d234999a2692"
+        },
+        {
+          "path": "docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+          "blob": "4e99fbf3c4d978a63d5e919549a4e00414e0987c"
+        },
+        {
+          "path": "requirements-build.txt",
+          "blob": "8dc6845882e305d16928ed984e586870f7f2bd25"
+        },
+        {
+          "path": "build/build.ps1",
+          "blob": "fde9a149c53d7c4c9d34473fe9d0770f1ed4d660"
+        },
+        {
+          "path": "radiostreamer/selftest.py",
+          "blob": "154c11f8f71b30c096f8cd98169bc869dd9030f4"
+        }
+      ],
+      "legacy_tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+      "build_control_tree": null
+    },
+    {
+      "name": "feature/666streamtranscoder-r14-windows-delivery-20261213",
+      "sha": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "compare_to_chat_repair": {
+        "status": "ahead",
+        "ahead": 4,
+        "behind": 0
+      },
+      "chat_source_files": [
+        {
+          "path": "radiostreamer/capture.py",
+          "blob": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/desktop_command.py",
+          "blob": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/windows_endpoints.py",
+          "blob": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+          "identical": true
+        },
+        {
+          "path": "tests/test_desktop_command.py",
+          "blob": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+          "identical": true
+        },
+        {
+          "path": "tests/test_windows_endpoint_ids.py",
+          "blob": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+          "identical": true
+        }
+      ],
+      "build_bindings": [
+        {
+          "path": "build/R14_BUILD_WINDOWS.ps1",
+          "blob": "12bae80c06fa5efe53d549a3c735d234999a2692"
+        },
+        {
+          "path": "docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+          "blob": "4e99fbf3c4d978a63d5e919549a4e00414e0987c"
+        },
+        {
+          "path": "requirements-build.txt",
+          "blob": "8dc6845882e305d16928ed984e586870f7f2bd25"
+        },
+        {
+          "path": "build/build.ps1",
+          "blob": "25b0bbfb1955c9103e1098e5e0d3bb44eda352a7"
+        },
+        {
+          "path": "radiostreamer/selftest.py",
+          "blob": "4295b20a506823a504c80c1d1be25a7692e8503d"
+        }
+      ],
+      "legacy_tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+      "build_control_tree": null
+    },
+    {
+      "name": "feature/666streamtranscoder-source-first-20261215",
+      "sha": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "compare_to_chat_repair": {
+        "status": "ahead",
+        "ahead": 9,
+        "behind": 0
+      },
+      "chat_source_files": [
+        {
+          "path": "radiostreamer/capture.py",
+          "blob": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/desktop_command.py",
+          "blob": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+          "identical": true
+        },
+        {
+          "path": "radiostreamer/resin3/windows_endpoints.py",
+          "blob": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+          "identical": true
+        },
+        {
+          "path": "tests/test_desktop_command.py",
+          "blob": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+          "identical": true
+        },
+        {
+          "path": "tests/test_windows_endpoint_ids.py",
+          "blob": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+          "identical": true
+        }
+      ],
+      "build_bindings": [
+        {
+          "path": "build/R14_BUILD_WINDOWS.ps1",
+          "blob": "12bae80c06fa5efe53d549a3c735d234999a2692"
+        },
+        {
+          "path": "docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+          "blob": "4e99fbf3c4d978a63d5e919549a4e00414e0987c"
+        },
+        {
+          "path": "requirements-build.txt",
+          "blob": "8dc6845882e305d16928ed984e586870f7f2bd25"
+        },
+        {
+          "path": "build/build.ps1",
+          "blob": "25b0bbfb1955c9103e1098e5e0d3bb44eda352a7"
+        },
+        {
+          "path": "radiostreamer/selftest.py",
+          "blob": "4295b20a506823a504c80c1d1be25a7692e8503d"
+        },
+        {
+          "path": "START.bat",
+          "blob": "5d8f9f7bb374b7f10b8c582c2b8538c7d4771c2f"
+        },
+        {
+          "path": "developer/ControlCenter.ps1",
+          "blob": "d7c63b7fa31a3a297b1bed502ab63c70fddace61"
+        },
+        {
+          "path": "developer/Delta.ps1",
+          "blob": "11e3b2140638caf3def3592d5d5f121309108546"
+        },
+        {
+          "path": "developer/Tasks.ps1",
+          "blob": "9cc18d4d40b0ecc888bb632ef93521fd2cbd933c"
+        },
+        {
+          "path": "developer/Test-Delta.ps1",
+          "blob": "b6bdd8b5471c530aeb1d307c4ba880cde6bb9de9"
+        }
+      ],
+      "legacy_tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+      "build_control_tree": "c39c4b6070a8fe25460aa07645a300eb2caee840"
+    }
+  ],
+  "archive_commit": {
+    "sha": "0c32e67df0f8379ec3deda7a51c7ac6e32a16902",
+    "parent": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+    "chat_source_files": [
+      {
+        "path": "radiostreamer/capture.py",
+        "blob": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+        "identical": true
+      },
+      {
+        "path": "radiostreamer/resin3/desktop_command.py",
+        "blob": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+        "identical": true
+      },
+      {
+        "path": "radiostreamer/resin3/windows_endpoints.py",
+        "blob": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+        "identical": true
+      },
+      {
+        "path": "tests/test_desktop_command.py",
+        "blob": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+        "identical": true
+      },
+      {
+        "path": "tests/test_windows_endpoint_ids.py",
+        "blob": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+        "identical": true
+      }
+    ],
+    "legacy_tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+    "build_control_tree": "c39c4b6070a8fe25460aa07645a300eb2caee840",
+    "note": "Commit directly read; artifact bytes not revalidated."
+  },
+  "legacy_manifest_match": 43,
+  "build_conflicts": [
+    "build/build.ps1",
+    "radiostreamer/selftest.py"
+  ],
+  "later_A11_source_fix": {
+    "blob": "12bae80c06fa5efe53d549a3c735d234999a2692",
+    "doc_blob": "4e99fbf3c4d978a63d5e919549a4e00414e0987c",
+    "status": "source_verified; targeted regression not rerun"
+  },
+  "workflow_filters": {
+    "headless": [
+      "666MAIN_BRAIN",
+      "feature/666streamtranscoder-*"
+    ],
+    "windows_delivery": [
+      "feature/666streamtranscoder-r14-windows-delivery-20261213"
+    ],
+    "recovery_matches": false
+  },
+  "no_merge": true
+}

@@ -1,0 +1,610 @@
+{
+  "revision": "d330ed61fe66f9911622491687eecd558753af22",
+  "archive_entry": "8cef17e42d69f4a343a52e1e6410c401a54b9022",
+  "project_path": "PROJECTS/666StreamTranscoder/",
+  "files": [
+    {
+      "path": "PROJECTS/666StreamTranscoder/.gitignore",
+      "blob": "ab09f6df8d0d942594e965405e8724341e4788ad",
+      "size": 164,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/666StreamTranscoder.py",
+      "blob": "d14ec936984f649da42fd56d5b3f8523fa5d53e8",
+      "size": 138,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/CHANGELOG.md",
+      "blob": "932995da0b660d4f2aa87e45f13ca5c141bc55c2",
+      "size": 6537,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/IMPORT_STATUS.md",
+      "blob": "d7ce0b2293e53d1b972f457d5ddabaa7c85532ae",
+      "size": 5046,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/LICENSE",
+      "blob": "a530a27e1f8e6bae9644a6c168b48a1487d69f69",
+      "size": 1064,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/README.md",
+      "blob": "c100e89160375a8ebcc8e3db6bd7ec9153fcf04e",
+      "size": 8482,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/RadioStreamer.py",
+      "blob": "02367a452dddc78f47ac8798dc1636ad388fe30b",
+      "size": 590,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/SOURCE_PROVENANCE.json",
+      "blob": "3665478b1a9629fb26ed62645ad713b3d4af38a9",
+      "size": 6279,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/Start-666StreamTranscoder.bat",
+      "blob": "9fb18bd58d39cbc20a4abd7d3652b6fd5a8b489a",
+      "size": 297,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/Start-RadioStreamer.bat",
+      "blob": "64b2e28e0d411db0608196d22e05073055a65859",
+      "size": 357,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/THIRD-PARTY-NOTICES.md",
+      "blob": "206b219a1bd8bc116c98f95fae725c3735025149",
+      "size": 1561,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/build/R14_BUILD_WINDOWS.ps1",
+      "blob": "e655c8a4d02f3d136f7f0383c2011d2186350417",
+      "size": 3335,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/build/build.ps1",
+      "blob": "a894d05df92b9ffb01e5556125a5beb3f6401680",
+      "size": 7719,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/build/installer.iss",
+      "blob": "6f67bc9da685a36828462c5eba8e85bd61d7c114",
+      "size": 1369,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/build/make_icon.py",
+      "blob": "3daf8280c3d8aae2ac29b2bc6de6cbbab2b61c24",
+      "size": 1086,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/ARCHITECTURE.md",
+      "blob": "86e4411361bf27b0aad32759f311ecd2440f2eda",
+      "size": 3467,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/R07_ACCEPTANCE.md",
+      "blob": "de9982231a90409d7d13f3d32661734bccdfaace",
+      "size": 2706,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/R11_WINDOWS_HARDWARE_ACCEPTANCE.md",
+      "blob": "7f22899b81b643b610b74ebdc76cc8bc908c1936",
+      "size": 3701,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/R12_1_ELECTRON_PREVIEW_STARTER.md",
+      "blob": "266fc31c2f4fd17c78b857970f066f35d44c7dd9",
+      "size": 2367,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/R12_2_ELECTRON_NEON_POLISH.md",
+      "blob": "eb5630cb514c8b49e356da5f137d8473ad376fca",
+      "size": 1628,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/R12_ELECTRON_UI_ARCHITECTURE.md",
+      "blob": "97c2ba6ca955fc6624ec3a41eb2657c6f396e801",
+      "size": 3066,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/R13_ELECTRON_READONLY_BRIDGE.md",
+      "blob": "fd45782e0c1ab302e32025064e4605675d4b8b50",
+      "size": 2729,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+      "blob": "f0d1c6094e0032933a32fc100de848000a457c08",
+      "size": 3707,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/RESIN_3_MODULES.md",
+      "blob": "d07117984e5cc59605d10d1ce0b672b16b9aee7c",
+      "size": 4338,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/images/how-it-works.svg",
+      "blob": "d1f252eaf28ff7273af7508b707d7042d03a89d6",
+      "size": 2814,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/docs/make_screenshots.py",
+      "blob": "1ac7e231c723c9e6d5ead9c4d8fb11801d58cffc",
+      "size": 4405,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/START_ELECTRON_PREVIEW.cmd",
+      "blob": "b76110f404594ce32769c6755a027687ea195d97",
+      "size": 1733,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/builder-r14.json",
+      "blob": "d2af7a7bfa4c1d0a048bc7c65450c6cf1d9c9904",
+      "size": 1052,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/command-gate.cjs",
+      "blob": "74e5f2972139e1b21206180a4ab4eeec13d18f84",
+      "size": 2039,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/index.html",
+      "blob": "c8ed0925405eef725cda179a4039341569655ea1",
+      "size": 4435,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/main.cjs",
+      "blob": "5efe61e125aeffff8b51559a3cf47116e988202d",
+      "size": 4538,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/neon-polish.css",
+      "blob": "18934958f489cd467c6e1c1474f32ded15e5428e",
+      "size": 3601,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/package.json",
+      "blob": "19419f7da0a6e6234ee742fa0c801b06baea2ad9",
+      "size": 1518,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/preload.cjs",
+      "blob": "e8705756b6ffef8575a2b49399e7c920d28587fe",
+      "size": 541,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/renderer.js",
+      "blob": "f3631a73bdae1eb1e18445011c692794a26aa7ac",
+      "size": 4622,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/status-contract.cjs",
+      "blob": "323aaeebfae2726009336d9dff65ac7eaae2dd83",
+      "size": 1715,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/style.css",
+      "blob": "bb8a59981c46345e64a51120672c4ef177e8646d",
+      "size": 3939,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/electron-ui/tests/security.test.cjs",
+      "blob": "991bb6c39ce5a9b8390195685f0c7cf71ff3342e",
+      "size": 4688,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/__init__.py",
+      "blob": "1cf5837f07b4c8be4afe4acb5d0a67ba14132abc",
+      "size": 191,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/capture.py",
+      "blob": "0bf199960470ff28c7be75e2861e937ac03bd0f9",
+      "size": 22195,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/config.py",
+      "blob": "e7df96071e2f120d16c1fff6e91a24ba6cbdb95c",
+      "size": 8562,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/engine.py",
+      "blob": "c7c9bb8b2380b39b9a322eb9c741ece8ba0e8619",
+      "size": 45586,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/gui.py",
+      "blob": "845f0687ed44a5d705393f12d83d2d80dd797a67",
+      "size": 68417,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/lastfm.py",
+      "blob": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "size": 5132,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/localserver.py",
+      "blob": "df00ce200e1be93926c4041a2ec58ff3ec15d375",
+      "size": 10476,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/media.py",
+      "blob": "0047f1e8b859c8b2603a06fbf7c3407f0bab498b",
+      "size": 15586,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/nowplaying.py",
+      "blob": "957dcec7dabd8ee121d5aa32a33eff44306fd320",
+      "size": 4605,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/protocol.py",
+      "blob": "615161bec6c47aca894f4b91348ac85aff0f19d8",
+      "size": 6778,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/__init__.py",
+      "blob": "f12d9fd631a3f1029022baf1557cabd77960aead",
+      "size": 566,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/control_plane.py",
+      "blob": "d55abf6b3da4da0dc1c469724bf0a5ff20b25bcb",
+      "size": 5980,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_command.py",
+      "blob": "dadb44bc1aee49d0d84b454f00bb0b7c63b04eb4",
+      "size": 3754,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/desktop_status.py",
+      "blob": "4d92c7682dfec2839c7f32795c56097c15c5ff40",
+      "size": 2551,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/encoder.py",
+      "blob": "6ca7dffd7372b0d9c867aff55587f6b79489a631",
+      "size": 630,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/encoder_engine.py",
+      "blob": "cdddde47177131d701178d4a03b912d11d415904",
+      "size": 1677,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/input_router.py",
+      "blob": "c73b895ba0bf402ed3f1a184ec436a73df6076a0",
+      "size": 1984,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/monitor_engine.py",
+      "blob": "2835eecb4ebb9d6d0eab9818f9fcad8f41df50ee",
+      "size": 7080,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/output_engine.py",
+      "blob": "c17ca0f0e80bf5181aac2322b472e51a2345079d",
+      "size": 567,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/output_icecast.py",
+      "blob": "27a4ba882731b92f6f7e0ed74b6d1b795ff98e09",
+      "size": 309,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/output_router.py",
+      "blob": "68229b1b838fdf2635873bf093316081b9690933",
+      "size": 495,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/output_shoutcast.py",
+      "blob": "501dd9829b321e757ccfe42eb3a220140682d8b4",
+      "size": 327,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/relay_engine.py",
+      "blob": "95c018682c5fdbde1dea43b3564947cafa19afe1",
+      "size": 3332,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/source_audio.py",
+      "blob": "7595d75a7ce97381eb2e3028788de81346ec9fcf",
+      "size": 505,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/source_stream.py",
+      "blob": "40ce036a4f062f0dd28e72b4028248498a5bb1d5",
+      "size": 532,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/status_bus.py",
+      "blob": "1683f2160a2b701c6667e78d8daf7f6411c11da9",
+      "size": 1322,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/ui_main.py",
+      "blob": "ac82fe7154e44f9c741768e84f745775e6cd38a1",
+      "size": 662,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/resin3/windows_endpoints.py",
+      "blob": "88ea589e34850b357ed61be9d2253dec3a4bd5c1",
+      "size": 7089,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/selftest.py",
+      "blob": "1870e6cdc35906b156616a590d2c5333ac652bbd",
+      "size": 5926,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/theme.py",
+      "blob": "b9dfe5a30c12657ea54f721fbad0c222132b5285",
+      "size": 19641,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/tools.py",
+      "blob": "bc4a8fb893c7905f674e00e726c26176e484c4d3",
+      "size": 4591,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/tunnel.py",
+      "blob": "a0ae754d5964d5e99c5aee8eb1dc3d9d189aa543",
+      "size": 5380,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/upnp.py",
+      "blob": "56ddeb603306c1d5168f4170aefe5367e3c9d206",
+      "size": 5226,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/radiostreamer/wizard.py",
+      "blob": "5efd8333bf58bec9bad356a01c61fe60ae9b8f43",
+      "size": 23891,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/requirements-build.txt",
+      "blob": "7eac460216e572e0cdfff01c7ba1088d4fd921c5",
+      "size": 50,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/requirements-monitor.txt",
+      "blob": "bf24c500832e614f28c74f7201919a7432d013e7",
+      "size": 31,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/requirements.txt",
+      "blob": "a71928dd4d5748536049cb35ae5a16795d9814b7",
+      "size": 218,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1",
+      "blob": "82fa995c233d371dee585c23871e6a988cb0631d",
+      "size": 1558,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/scripts/run_resin3_acceptance.py",
+      "blob": "ba19b8383a23bd6f3389a1c9147b7ef2a6802d3b",
+      "size": 617,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/scripts/windows_hardware_probe.py",
+      "blob": "108f82b6d11456b568c005b5121ebf641e4f47a4",
+      "size": 1865,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/gui_live.py",
+      "blob": "f517f234f329558ed9f1b3ff5676122b6665b5d4",
+      "size": 1460,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/gui_local.py",
+      "blob": "690780642716eaab6e84d0e3aa3ab84c67713cb8",
+      "size": 3007,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/gui_mic.py",
+      "blob": "a915e5b989995755210f0a51a8f4a3d543d0e63f",
+      "size": 2096,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/gui_shots.py",
+      "blob": "9e4173d8348c2b3a232bb8af44b8e9d5e3e4e096",
+      "size": 1748,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/gui_test_button.py",
+      "blob": "d57ad826d6c410d82591e1b8f829b6d9cac35e29",
+      "size": 2430,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/mock_server.py",
+      "blob": "4f2c6e7527735f251cc83bd2094ddf4d414e5b5e",
+      "size": 1340,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_app_broadcast.py",
+      "blob": "4fa7638842ff8af1154d0d00fb570f250784233d",
+      "size": 1496,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_app_capture.py",
+      "blob": "a809be0120c5cb7284ba719cae2b26aa0d258825",
+      "size": 2727,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_crossfade_audio.py",
+      "blob": "b157ebcf99d8a60122df44accd161c4c51b1ab8b",
+      "size": 1429,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_desktop_command.py",
+      "blob": "9757b67878d88a7a0a63fb6810b3c9a7d2666a66",
+      "size": 2579,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_desktop_status.py",
+      "blob": "133ff4e0ced48ff8576cc1b2b9889a5d44ea8d5a",
+      "size": 1887,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_device_routing.py",
+      "blob": "d6fe38924e317c969064b7097331aa6c9a823c92",
+      "size": 7110,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_e2e_synthetic.py",
+      "blob": "44a226a302f1b7f34e85e1ca869b6984b7b0de8c",
+      "size": 5627,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_engine.py",
+      "blob": "ee18c9f4c4e118e2665a0bc5cfddbdba302434b7",
+      "size": 1776,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_local_server.py",
+      "blob": "5959d0e85357bcaa22ef8c1aa3119405a133d3d6",
+      "size": 3924,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_pipe_lifecycle.py",
+      "blob": "600aab93518940ff69784e0f7ec0cb006141fc9d",
+      "size": 2052,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_resin3_control_plane.py",
+      "blob": "2f14b9c3b12507a00e208ca7f1a8f5d704ce4037",
+      "size": 3247,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_resin3_modules.py",
+      "blob": "c24d635d07599683a096848287613bba5db25c10",
+      "size": 1281,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_resin3_runtime_boundaries.py",
+      "blob": "59b01f0e6e5f485715f93af8b3d99959c5616f88",
+      "size": 6677,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/test_windows_endpoint_ids.py",
+      "blob": "f813339a693e1da265053ffa5bd27b0e6f33aeb4",
+      "size": 4423,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tests/tone.py",
+      "blob": "045c07c24b6e8f011313b84a07956fe6bcb933bb",
+      "size": 956,
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666StreamTranscoder/tools/restore_original_assets.py",
+      "blob": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "size": 2017,
+      "mode": "100644"
+    }
+  ],
+  "legacy_tree": "59cce85fe5a5e94f8e5b97882b9b46763249235d",
+  "legacy_count": 43,
+  "note": "Existing baseline source bindings, not newly generated chat files."
+}
