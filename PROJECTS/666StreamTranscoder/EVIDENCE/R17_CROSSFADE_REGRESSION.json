@@ -1,0 +1,29 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "b067e84fdd1399d3edc8bb6593241f6f5ced0c60",
+  "engine_blob": "085f02adb1616f3ba3950e15eb005458e074c6fc",
+  "source_checks": {
+    "crossfade": {
+      "characters": 700,
+      "fnv1a": 2526534666
+    },
+    "mixer": {
+      "characters": 11725,
+      "fnv1a": 749078380
+    }
+  },
+  "command": "python -m unittest -v test_crossfade",
+  "elapsed_seconds": 0.151,
+  "results": [
+    {
+      "name": "test_endpoints_and_midpoint",
+      "result": "PASS"
+    },
+    {
+      "name": "test_local_transition",
+      "result": "PASS"
+    }
+  ],
+  "scope": "Original crossfade and mixer methods executed with synthetic PCM and decoder test doubles; shortened 0.1s transition; no hardware acceptance",
+  "production": "HOLD"
+}
