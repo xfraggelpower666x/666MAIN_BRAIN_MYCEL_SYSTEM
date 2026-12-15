@@ -1162,6 +1162,11 @@ class App:
         SetupWizard(self)
 
     def on_close(self):
+        if self.broadcaster is not None and self.broadcaster.local_only:
+            self.stop("Local playback stopped.")
+            if self.broadcaster is not None:
+                messagebox.showwarning(APP_NAME, "Local source still stopping. Please retry closing.")
+                return
         self._desktop_command.close()
         remove_desktop_status()
         self.save()

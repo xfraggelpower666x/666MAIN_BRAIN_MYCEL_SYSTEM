@@ -26,7 +26,11 @@ function validateStatus(data, now=Date.now()) {
   const monitorFields=['monitor_available','monitor_muted','monitor_gain'];
   const hasMonitor=monitorFields.some(k=>Object.prototype.hasOwnProperty.call(data,k));
   if (hasMonitor && (typeof data.monitor_available!=='boolean' || typeof data.monitor_muted!=='boolean' || !Number.isInteger(data.monitor_gain) || data.monitor_gain<0 || data.monitor_gain>100)) return null;
+  const hasLocal=['local_play_available','local_playback'].some(k=>Object.prototype.hasOwnProperty.call(data,k));
+  if(hasLocal && (typeof data.local_play_available!=='boolean' || typeof data.local_playback!=='boolean' || (data.local_playback && data.on_air) || (data.local_play_available && (data.local_playback || data.on_air || data.monitor_available)))) return null;
   return {schema:SCHEMA, timestamp_ms:data.timestamp_ms, pid:data.pid,
+    local_play_available:hasLocal && data.local_play_available,
+    local_playback:hasLocal && data.local_playback,
     control_enabled:data.control_enabled, status:data.status,
     on_air:data.on_air, monitor_active:data.monitor_active,
     monitor_available:hasMonitor && data.monitor_available,

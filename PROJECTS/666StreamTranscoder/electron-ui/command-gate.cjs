@@ -12,7 +12,7 @@ function makeCommand(action, status, token, now=Date.now()) {
       !/^[0-9a-f]{64}$/.test(token.token)) throw new Error('Command session unavailable');
   if (action === 'go_live' && status.on_air) throw new Error('Already live');
   if (['off_air','skip'].includes(action) && !status.on_air) throw new Error('Engine not on air');
-  if (action.startsWith('monitor_') && status.monitor_available !== true) throw new Error('Monitor unavailable');
+  if (action.startsWith('monitor_') && status.monitor_available !== true && !(action==='monitor_play' && status.local_play_available===true)) throw new Error('Monitor unavailable');
   const nonce = crypto.randomBytes(16).toString('hex');
   const body = [SCHEMA, status.pid, now, nonce, action].join('|');
   const signature = crypto.createHmac('sha256', Buffer.from(token.token, 'hex'))

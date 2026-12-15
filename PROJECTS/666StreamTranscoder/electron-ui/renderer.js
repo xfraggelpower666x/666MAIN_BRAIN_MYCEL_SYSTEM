@@ -40,6 +40,8 @@ function setControlState(snapshot) {
   for(const id of ['monitorPlay','monitorStop','monitorMute','monitorUnmute','monitorApply','monitorGain']) {
     const control=document.getElementById(id); if(control)control.disabled=!available;
   }
+  const play=document.getElementById('monitorPlay');
+  if(play)play.disabled=!(available || (enabled && snapshot.local_play_available===true));
   if(monitorStatus)monitorStatus.textContent=available?(snapshot.monitor_active?(snapshot.monitor_muted?'MUTED':'ACTIVE'):'STOPPED'):'UNAVAILABLE';
   if(!available)gainDirty=false;
   if(monitorGain && !gainDirty && available)monitorGain.value=String(snapshot.monitor_gain);
@@ -63,7 +65,7 @@ async function refreshReadOnlyStatus() {
     if (!snapshot) return showOffline();
     setControlState(snapshot);
     if (stateBadge) stateBadge.textContent = '● ENGINE STATUS · ' + snapshot.status.toUpperCase();
-    if (broadcastTitle) broadcastTitle.textContent = snapshot.on_air ? 'ON AIR' : 'OFF AIR';
+    if (broadcastTitle) broadcastTitle.textContent = snapshot.on_air ? 'ON AIR' : snapshot.local_playback ? 'OFF AIR · LOCAL PLAYBACK' : 'OFF AIR';
     if (broadcastInfo) broadcastInfo.textContent = snapshot.on_air
       ? 'Status vom laufenden 3DX/Resin-3-Prozess' : 'Python-GUI verbunden, derzeit nicht live';
     if (inputValue) inputValue.textContent = dbText(snapshot.input_dbfs);
