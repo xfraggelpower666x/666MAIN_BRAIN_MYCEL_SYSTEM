@@ -870,7 +870,7 @@ class App:
 
     def start_monitor(self):
         if not self.broadcaster:
-            messagebox.showinfo(APP_NAME, "Start the radio source first.")
+            self.start_local_source()
             return
         if self.monitor is None:
             messagebox.showwarning(APP_NAME, "Local monitor is not initialized.")
@@ -892,6 +892,9 @@ class App:
             messagebox.showerror(APP_NAME, str(e))
 
     def stop_monitor(self):
+        if self.broadcaster is not None and self.broadcaster.local_only:
+            self.stop("Local playback stopped.")
+            return
         if self.monitor is not None:
             self.monitor.stop()
             if self.broadcaster:
@@ -934,12 +937,61 @@ class App:
     # Broadcasting
     # ------------------------------------------------------------------ #
     def toggle(self):
-        if self.broadcaster:
+        if self.broadcaster and not self.broadcaster.local_only:
             self.stop()
         else:
             self.start()
 
+    def start_local_source(self):
+        if self.broadcaster is not None:
+            return
+        b = monitor = None
+        try:
+            cfg = self.collect()
+            if cfg["loopback_device"] == "Default speakers":
+                cfg["loopback_device"] = ""
+            warning = RoutePlan.validate_monitor_route(cfg["source"], cfg["device"], cfg["monitor_device"])
+            if warning:
+                self.log("Monitor routing: " + warning)
+            cfg["mic_on"] = self.mic_on
+            self.playlist.loop = cfg["loop"]
+            b = Broadcaster(cfg, self.playlist, None, local_only=True)
+            b.emit = lambda kind, payload=None: self.events.put((kind, payload, b))
+            monitor = LocalMonitor(samplerate=cfg["samplerate"], channels=cfg["channels"],
+                                   volume=float(cfg["monitor_volume"]) / 100, device=cfg["monitor_device"])
+            monitor.start()
+            b.monitor_sink = monitor
+            self.broadcaster, self.monitor = b, monitor
+            b.start()
+            b.set_monitor_state(True)
+            self.set_status("off", "OFF AIR · LOCAL PLAYBACK")
+            self.set_led("MONITOR", "active")
+        except Exception as exc:
+            try:
+                if b is not None:
+                    b.stop()
+            except Exception as cleanup_error:
+                self.log("Local source cleanup pending: " + str(cleanup_error))
+                messagebox.showerror(APP_NAME, str(exc))
+                return
+            finally:
+                if monitor is not None:
+                    try:
+                        monitor.stop()
+                    except Exception as cleanup_error:
+                        self.log("Local monitor cleanup error: " + str(cleanup_error))
+            self.broadcaster = self.monitor = None
+            messagebox.showerror(APP_NAME, str(exc))
+
     def start(self):
+        if self.broadcaster is not None:
+            if not self.broadcaster.local_only:
+                return
+            if not messagebox.askyesno(APP_NAME, "Stop local playback and start broadcasting?"):
+                return
+            self.stop("Local playback stopped before broadcast.")
+            if self.broadcaster is not None:
+                return
         try:
             cfg = self.collect()
         except ValueError as e:
@@ -1000,7 +1052,11 @@ class App:
         for led_name in ("SOURCE", "MONITOR", "ENCODER", "SERVER", "RELAY"):
             self.set_led(led_name, "off")
         if self.broadcaster:
-            self.broadcaster.stop()
+            try:
+                self.broadcaster.stop()
+            except StreamError as exc:
+                self.log(str(exc))
+                return
             self.broadcaster = None
             self.log(reason)
         if self.scrobbler:
@@ -1181,15 +1237,17 @@ class App:
         self.update_stats()
         # Only the existing Tk main thread may execute any signed command.
         action = self._desktop_command.consume()
-        if action == "go_live" and not self.broadcaster:
+        if action == "go_live" and (not self.broadcaster or self.broadcaster.local_only):
             if messagebox.askyesno(APP_NAME, "Electron requests GO LIVE.\n\n"
                                    "Use the source and server settings in this original window?"):
                 self.start()
-        elif action == "off_air" and self.broadcaster:
+        elif action == "off_air" and self.broadcaster and not self.broadcaster.local_only:
             if messagebox.askyesno(APP_NAME, "Electron requests OFF AIR. Stop the broadcast?"):
                 self.stop()
         elif action == "skip" and self.broadcaster and self.vars["source"].get() == "queue":
             self.skip()
+        elif action == "monitor_play" and self.broadcaster is None:
+            self.start_local_source()
         elif isinstance(action, str) and action.startswith("monitor_") and self.monitor is not None and self.broadcaster is not None:
             try:
                 if action == "monitor_play":
@@ -1243,6 +1301,9 @@ class App:
     def update_stats(self):
         b = self.broadcaster
         if not b:
+            return
+        if b.local_only:
+            self.stats_lbl.config(text="Local playback · no broadcast connection")
             return
         relay = b.relay_controller.snapshot()
         if not b.connected_since:

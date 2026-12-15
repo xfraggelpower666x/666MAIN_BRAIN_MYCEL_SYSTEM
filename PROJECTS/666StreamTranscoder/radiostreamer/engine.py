@@ -273,7 +273,7 @@ class PCMSource:
                         continue
                     try:
                         stdin.write(data)
-                        stdin.flush()
+                        flush()
                     except (OSError, ValueError):
                         return
             pump_thread = threading.Thread(target=pump, daemon=True)
@@ -392,7 +392,9 @@ class PCMSource:
 # --------------------------------------------------------------------------- #
 
 class Broadcaster:
-    def __init__(self, cfg, playlist, emit):
+    def __init__(self, cfg, playlist, emit, *, local_only=False):
+        self.local_only = bool(local_only)
+        self._local_workers = []
         self.cfg = dict(cfg)
         self.playlist = playlist
         self.emit = emit                          # emit(kind, payload)
@@ -465,6 +467,20 @@ class Broadcaster:
                                   self.cfg.get("monitor_device", ""))
         self.emit("log", f"Signal route: {route['input']} → {route['output']} | monitor: {route['monitor']}")
         self._component("source", "starting", route["input"])
+        if self.local_only:
+            if self.monitor_sink is None or not self.monitor_sink.running:
+                raise StreamError("Local playback requires an active monitor.")
+            self.ever_connected.set()
+            self._component("encoder", "off", "Local playback: no encoder.")
+            self._component("server", "off", "Local playback: no broadcast.")
+            targets = [self._mixer]
+            if self.cfg["source"] == "queue":
+                targets.append(self._prefetcher)
+            for target in targets:
+                worker = threading.Thread(target=self._guard, args=(target,), daemon=True)
+                self._local_workers.append(worker)
+                worker.start()
+            return
         self._component("encoder", "starting", "Starting persistent MP3 encoder.")
         self._start_encoder()
         if self.builtin:
@@ -478,6 +494,17 @@ class Broadcaster:
 
     def stop(self):
         self.stop_event.set()
+        if self.local_only:
+            for worker in self._local_workers:
+                if worker is not threading.current_thread():
+                    worker.join(timeout=5)
+            if any(worker.is_alive() for worker in self._local_workers):
+                raise StreamError("Local source still stopping; retry before starting another source.")
+            with self.next_lock:
+                if self.next_src:
+                    self.next_src.close()
+                    self.next_src = None
+            return
         self._drop_socket(None)
         if self.tunnel:
             self.tunnel.stop()
@@ -505,7 +532,7 @@ class Broadcaster:
 
     @property
     def live(self):
-        return self.sock is not None or (self.local is not None and self.local.running)
+        return not self.local_only and (self.sock is not None or (self.local is not None and self.local.running))
 
     def set_title(self, title):
         if self.local:
@@ -795,7 +822,15 @@ class Broadcaster:
         retry_at, live_failures = 0.0, 0
         end_logged = False
         t_next = time.monotonic()
-        stdin = self.encoder.stdin
+        # Local mode uses the identical PCM mixer and monitor tap, without an encoder pipe.
+        stdin = None if self.local_only else self.encoder.stdin
+        def deliver(chunk):
+            pcm = self._with_mic(chunk)
+            if stdin is not None:
+                stdin.write(pcm)
+        def flush():
+            if stdin is not None:
+                stdin.flush()
         while not self.stop_event.is_set():
             if self.skip_event.is_set():
                 self.skip_event.clear()
@@ -892,8 +927,8 @@ class Broadcaster:
                 if len(out) < self.chunk_bytes:
                     out += bytes(self.chunk_bytes - len(out))
                 try:
-                    stdin.write(self._with_mic(out))
-                    stdin.flush()
+                    deliver(out)
+                    flush()
                 except (OSError, ValueError):
                     if not self.stop_event.is_set():
                         tail = self.encoder_tail[-1] if self.encoder_tail else "encoder exited"
@@ -931,8 +966,8 @@ class Broadcaster:
                     chunks = [data if len(data) == self.chunk_bytes else data + bytes(self.chunk_bytes - len(data))]
                 try:
                     for chunk in chunks:
-                        stdin.write(self._with_mic(chunk))
-                    stdin.flush()
+                        deliver(chunk)
+                    flush()
                 except (OSError, ValueError):
                     if not self.stop_event.is_set():
                         tail = self.encoder_tail[-1] if self.encoder_tail else "encoder exited"
@@ -968,8 +1003,8 @@ class Broadcaster:
             if len(out) < self.chunk_bytes:
                 out += bytes(self.chunk_bytes - len(out))
             try:
-                stdin.write(self._with_mic(out))
-                stdin.flush()
+                deliver(out)
+                flush()
             except (OSError, ValueError):
                 if not self.stop_event.is_set():
                     tail = self.encoder_tail[-1] if self.encoder_tail else "encoder exited"
