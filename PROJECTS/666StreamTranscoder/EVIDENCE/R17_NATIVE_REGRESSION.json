@@ -1,0 +1,67 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "8b978e7396df8fe3a56b389d35754c43c7da89cf",
+  "engine_blob": "085f02adb1616f3ba3950e15eb005458e074c6fc",
+  "scope": "isolated original Python methods with test doubles; not Windows hardware acceptance",
+  "source_checks": {
+    "mixer": {
+      "characters": 11725,
+      "fnv1a": 749078380
+    },
+    "lifecycle": {
+      "characters": 3494,
+      "fnv1a": 2692331668
+    }
+  },
+  "runtime": "Python 3.13.5",
+  "command": "python -m unittest -v test_lifecycle test_mixer",
+  "elapsed_seconds": 0.208,
+  "results": [
+    {
+      "name": "test_local_relay_only_mixer_worker",
+      "result": "PASS"
+    },
+    {
+      "name": "test_local_workers_and_isolation",
+      "result": "PASS"
+    },
+    {
+      "name": "test_monitor_required",
+      "result": "PASS"
+    },
+    {
+      "name": "test_timeout_preserves_ownership",
+      "result": "PASS"
+    },
+    {
+      "name": "test_broadcast_pcm_pipe",
+      "result": "PASS"
+    },
+    {
+      "name": "test_close_failure_does_not_skip_mic",
+      "result": "PASS"
+    },
+    {
+      "name": "test_live_pcm_without_encoder",
+      "result": "PASS"
+    },
+    {
+      "name": "test_local_delivery_failure_cleanup",
+      "result": "PASS"
+    },
+    {
+      "name": "test_local_pcm_without_encoder",
+      "result": "PASS"
+    },
+    {
+      "name": "test_local_real_worker_pcm",
+      "result": "PASS"
+    }
+  ],
+  "limitations": [
+    "External decoder, monitor and encoder pipe mocked",
+    "No physical audio or provider connection",
+    "Crossfade arithmetic and full GUI not tested"
+  ],
+  "production": "HOLD"
+}
