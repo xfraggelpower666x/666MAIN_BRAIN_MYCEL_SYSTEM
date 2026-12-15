@@ -128,24 +128,33 @@ class LocalMonitor:
             try:
                 stream.start()
             except Exception:
-                stream.close()
+                try:
+                    stream.close()
+                finally:
+                    self._clear_buffers()
                 raise
             self._stream = stream
 
     def write(self, pcm_s16le):
-        if not self.running or self._muted:
+        # Never block the broadcast producer behind device start/stop.
+        if not self._lock.acquire(blocking=False):
             return
         try:
-            self._queue.put_nowait(bytes(pcm_s16le))
-        except queue.Full:
-            try:
-                self._queue.get_nowait()
-            except queue.Empty:
-                pass
+            if not self.running or self._muted:
+                return
             try:
                 self._queue.put_nowait(bytes(pcm_s16le))
             except queue.Full:
-                pass
+                try:
+                    self._queue.get_nowait()
+                except queue.Empty:
+                    pass
+                try:
+                    self._queue.put_nowait(bytes(pcm_s16le))
+                except queue.Full:
+                    pass
+        finally:
+            self._lock.release()
 
     def set_volume(self, value):
         self.volume = max(0.0, min(1.0, float(value)))
@@ -157,15 +166,20 @@ class LocalMonitor:
         """Stop only the local monitor device; do not disconnect or stop the radio relay."""
         with self._lock:
             stream, self._stream = self._stream, None
-            if stream is not None:
-                try:
-                    stream.stop()
-                except Exception:
-                    pass
-                stream.close()
-            self._pending.clear()
-            while True:
-                try:
-                    self._queue.get_nowait()
-                except queue.Empty:
-                    break
+            try:
+                if stream is not None:
+                    try:
+                        stream.stop()
+                    except Exception:
+                        pass
+                    stream.close()
+            finally:
+                self._clear_buffers()
+
+    def _clear_buffers(self):
+        self._pending.clear()
+        while True:
+            try:
+                self._queue.get_nowait()
+            except queue.Empty:
+                break

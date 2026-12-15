@@ -73,9 +73,23 @@ try {
     if (-not (Test-Path $expected -PathType Leaf)) { throw "Missing requested R14 artifact: $target" }
     $item=Get-Item $expected
     if ($item.Length -le 0) { throw "Empty R14 artifact: $target" }
+    # Validate DOS and PE signatures without loading the executable.
+    $reader = [IO.BinaryReader]::new([IO.File]::OpenRead($item.FullName))
+    try {
+      if ($reader.BaseStream.Length -lt 64 -or $reader.ReadUInt16() -ne 0x5A4D) { throw "Invalid DOS header: $target" }
+      $reader.BaseStream.Position = 60
+      $offset = $reader.ReadInt32()
+      if ($offset -lt 64 -or $offset -gt ($reader.BaseStream.Length - 6)) { throw "Invalid PE offset: $target" }
+      $reader.BaseStream.Position = $offset
+      if ($reader.ReadUInt32() -ne 0x4550) { throw "Invalid PE signature: $target" }
+      if ($reader.ReadUInt16() -ne 0x8664) { throw "Artifact is not x64: $target" }
+    } finally { $reader.Dispose() }
     $item
   })
   $list=$artifacts | ForEach-Object { "{0}  {1}" -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant(),$_.Name }
   [IO.File]::WriteAllText((Join-Path $out "SHA256SUMS.txt"),(($list -join "`n")+"`n"))
+  $readback = @(Get-Content -LiteralPath (Join-Path $out "SHA256SUMS.txt"))
+  $actual = @($artifacts | ForEach-Object { "{0}  {1}" -f (Get-FileHash $_.FullName -Algorithm SHA256).Hash.ToLowerInvariant(),$_.Name })
+  if ($readback.Count -ne $actual.Count -or (Compare-Object $actual $readback)) { throw "R15 checksum readback mismatch" }
   Write-Host "R14 candidate built. Windows host, routing, GO LIVE, SKIP acceptance still OPEN."
 } finally { Pop-Location }

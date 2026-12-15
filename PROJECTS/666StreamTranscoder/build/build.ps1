@@ -137,7 +137,8 @@ $iscc = @("${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe", "$env:ProgramFiles\I
           "$env:LOCALAPPDATA\Programs\Inno Setup 6\ISCC.exe") | Where-Object { Test-Path $_ } | Select-Object -First 1
 if ($iscc) {
     & $iscc /Q "/DAppVersion=$version" "/DSourceDir=$distDir" "/O$root\dist" build\installer.iss
-    if ($LASTEXITCODE -eq 0) { Write-Host "Installer built in dist\" -ForegroundColor Green }
+    if ($LASTEXITCODE -ne 0) { throw "Inno Setup failed: $LASTEXITCODE" }
+    Write-Host "Installer built in dist\" -ForegroundColor Green
 } else {
     Write-Host "Inno Setup 6 not found - skipped the installer." -ForegroundColor Yellow
 }
