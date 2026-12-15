@@ -933,9 +933,9 @@ class Broadcaster:
                         flush()
                     except (OSError, ValueError):
                         if not self.stop_event.is_set():
-                            tail = self.encoder_tail[-1] if self.encoder_tail else "encoder exited"
-                            self._component("encoder", "error", tail)
-                            self.emit("fatal", f"MP3 encoder stopped: {tail}")
+                            tail = "local PCM delivery failed" if self.local_only else (self.encoder_tail[-1] if self.encoder_tail else "encoder exited")
+                            self._component("monitor" if self.local_only else "encoder", "error", tail)
+                            self.emit("fatal", tail if self.local_only else f"MP3 encoder stopped: {tail}")
                         break
                     t_next += CHUNK_SEC
                     delay = t_next - time.monotonic()
@@ -972,9 +972,9 @@ class Broadcaster:
                         flush()
                     except (OSError, ValueError):
                         if not self.stop_event.is_set():
-                            tail = self.encoder_tail[-1] if self.encoder_tail else "encoder exited"
-                            self._component("encoder", "error", tail)
-                            self.emit("fatal", f"MP3 encoder stopped: {tail}")
+                            tail = "local PCM delivery failed" if self.local_only else (self.encoder_tail[-1] if self.encoder_tail else "encoder exited")
+                            self._component("monitor" if self.local_only else "encoder", "error", tail)
+                            self.emit("fatal", tail if self.local_only else f"MP3 encoder stopped: {tail}")
                         break
                     t_next = time.monotonic()
                     continue
@@ -1009,8 +1009,8 @@ class Broadcaster:
                     flush()
                 except (OSError, ValueError):
                     if not self.stop_event.is_set():
-                        tail = self.encoder_tail[-1] if self.encoder_tail else "encoder exited"
-                        self.emit("fatal", f"MP3 encoder stopped: {tail}")
+                        tail = "local PCM delivery failed" if self.local_only else (self.encoder_tail[-1] if self.encoder_tail else "encoder exited")
+                        self.emit("fatal", tail if self.local_only else f"MP3 encoder stopped: {tail}")
                     break
 
                 t_next += CHUNK_SEC
@@ -1020,12 +1020,13 @@ class Broadcaster:
                 elif delay < -1.0:
                     t_next = time.monotonic()
         finally:
-            if fade_next is not None:
-                fade_next.close()
-            if cur is not None:
-                cur.close()
-            if self.mic_src is not None:
-                self.mic_src.close()
+            # Attempt every owned resource even if one close fails.
+            for source in (fade_next, cur, self.mic_src):
+                if source is not None:
+                    try:
+                        source.close()
+                    except Exception as exc:
+                        self.emit("log", f"PCM source cleanup failed: {exc}")
 
     # -- microphone ------------------------------------------------------------ #
     def _with_mic(self, chunk):

@@ -1047,8 +1047,12 @@ class App:
 
     def stop(self, reason="Broadcast stopped."):
         if self.monitor is not None:
-            self.monitor.stop()
-            self.monitor = None
+            try:
+                self.monitor.stop()
+            except Exception as exc:
+                self.log("Monitor cleanup failed: " + str(exc))
+            finally:
+                self.monitor = None
         for led_name in ("SOURCE", "MONITOR", "ENCODER", "SERVER", "RELAY"):
             self.set_led(led_name, "off")
         if self.broadcaster:
