@@ -62,6 +62,19 @@ try {
   elseif ($Action -eq "setup") { & npx --no-install electron-builder --config builder-r14.json --win nsis --x64 }
   else { & npm run build:windows-r14 }
   if ($LASTEXITCODE -ne 0) { throw "Electron R14 builder failed" }
+  # Verify the unpacked application itself, not the NSIS launcher architecture.
+  $config = Get-Content (Join-Path $electron "builder-r14.json") -Raw | ConvertFrom-Json
+  $appExe = Join-Path $out ("win-unpacked/" + $config.productName + ".exe")
+  if (-not (Test-Path -LiteralPath $appExe -PathType Leaf)) { throw "Missing unpacked x64 application" }
+  $appReader = [IO.BinaryReader]::new([IO.File]::OpenRead($appExe))
+  try {
+    if ($appReader.BaseStream.Length -lt 64 -or $appReader.ReadUInt16() -ne 0x5A4D) { throw "Invalid application DOS header" }
+    $appReader.BaseStream.Position = 60
+    $appOffset = $appReader.ReadInt32()
+    if ($appOffset -lt 64 -or $appOffset -gt ($appReader.BaseStream.Length - 6)) { throw "Invalid application PE offset" }
+    $appReader.BaseStream.Position = $appOffset
+    if ($appReader.ReadUInt32() -ne 0x4550 -or $appReader.ReadUInt16() -ne 0x8664) { throw "Unpacked application is not x64 PE" }
+  } finally { $appReader.Dispose() }
   $version=(Get-Content (Join-Path $electron "package.json") -Raw | ConvertFrom-Json).version
   $targets=switch ($Action) {
     "portable" { "PORTABLE" }
@@ -82,7 +95,9 @@ try {
       if ($offset -lt 64 -or $offset -gt ($reader.BaseStream.Length - 6)) { throw "Invalid PE offset: $target" }
       $reader.BaseStream.Position = $offset
       if ($reader.ReadUInt32() -ne 0x4550) { throw "Invalid PE signature: $target" }
-      if ($reader.ReadUInt16() -ne 0x8664) { throw "Artifact is not x64: $target" }
+      # NSIS setup and portable launchers may be x86 even for x64 payloads.
+      $machine = $reader.ReadUInt16()
+      if ($machine -notin @(0x014c, 0x8664)) { throw "Unsupported launcher architecture: $target" }
     } finally { $reader.Dispose() }
     $item
   })
