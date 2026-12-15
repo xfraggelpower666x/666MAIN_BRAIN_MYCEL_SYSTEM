@@ -27,11 +27,23 @@ const dbText = (x) => typeof x === 'number' ? x.toFixed(1) + ' dBFS' : '— dBFS
 const goLiveButton=document.getElementById('requestGoLive');
 const offAirButton=document.getElementById('requestOffAir');
 const skipButton=document.getElementById('requestSkip');
+const monitorGain=document.getElementById('monitorGain');
+const monitorGainValue=document.getElementById('monitorGainValue');
+const monitorStatus=document.getElementById('monitorStatus');
+let gainDirty=false;
 function setControlState(snapshot) {
   const enabled=!!(snapshot && snapshot.control_enabled);
   if(goLiveButton)goLiveButton.disabled=!enabled || !!snapshot.on_air;
   if(offAirButton)offAirButton.disabled=!enabled || !snapshot.on_air;
   if(skipButton)skipButton.disabled=!enabled || !snapshot.on_air;
+  const available=enabled && snapshot.monitor_available===true;
+  for(const id of ['monitorPlay','monitorStop','monitorMute','monitorUnmute','monitorApply','monitorGain']) {
+    const control=document.getElementById(id); if(control)control.disabled=!available;
+  }
+  if(monitorStatus)monitorStatus.textContent=available?(snapshot.monitor_active?(snapshot.monitor_muted?'MUTED':'ACTIVE'):'STOPPED'):'UNAVAILABLE';
+  if(!available)gainDirty=false;
+  if(monitorGain && !gainDirty && available)monitorGain.value=String(snapshot.monitor_gain);
+  if(monitorGainValue && !gainDirty)monitorGainValue.textContent=available?String(snapshot.monitor_gain)+'%':'—';
 }
 function showOffline() {
   setControlState(null);
@@ -90,3 +102,15 @@ if(startEngine)startEngine.addEventListener('click',async()=>{
     if(broadcastInfo)broadcastInfo.textContent='Engine nicht gestartet: '+String(error.message||error);
   }
 });
+
+// Monitor requests use the same authenticated channel; no broadcast commands here.
+if(monitorGain)monitorGain.addEventListener('input',()=>{gainDirty=true;if(monitorGainValue)monitorGainValue.textContent=monitorGain.value+'% (Entwurf)';});
+for(const [id,action] of [['monitorPlay','monitor_play'],['monitorStop','monitor_stop'],['monitorMute','monitor_mute'],['monitorUnmute','monitor_unmute'],['monitorApply',null]]) {
+  const button=document.getElementById(id);
+  if(button)button.addEventListener('click',async()=>{
+    button.disabled=true;
+    try { await statusAPI.requestCommand(action || ('monitor_gain_'+monitorGain.value)); gainDirty=false; }
+    catch(error) {if(broadcastInfo)broadcastInfo.textContent='Monitor-Anforderung abgelehnt: '+String(error.message||error);}
+    await refreshReadOnlyStatus();
+  });
+}

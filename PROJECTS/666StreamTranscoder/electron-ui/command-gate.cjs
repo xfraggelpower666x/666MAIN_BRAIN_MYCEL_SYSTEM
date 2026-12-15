@@ -4,14 +4,15 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 const SCHEMA = '666.streamtranscoder.desktop-command.v1';
-const ACTIONS = new Set(['go_live', 'off_air', 'skip']);
+const ACTIONS = new Set(['go_live', 'off_air', 'skip', 'monitor_play', 'monitor_stop', 'monitor_mute', 'monitor_unmute', ...Array.from({length:101}, (_,n)=>`monitor_gain_${n}`)]);
 function makeCommand(action, status, token, now=Date.now()) {
   if (!ACTIONS.has(action) || !status || status.control_enabled !== true ||
       !Number.isSafeInteger(status.pid) || status.pid <= 0 ||
       !token || token.pid !== status.pid || typeof token.token !== 'string' ||
       !/^[0-9a-f]{64}$/.test(token.token)) throw new Error('Command session unavailable');
   if (action === 'go_live' && status.on_air) throw new Error('Already live');
-  if (action !== 'go_live' && !status.on_air) throw new Error('Engine not on air');
+  if (['off_air','skip'].includes(action) && !status.on_air) throw new Error('Engine not on air');
+  if (action.startsWith('monitor_') && status.monitor_available !== true) throw new Error('Monitor unavailable');
   const nonce = crypto.randomBytes(16).toString('hex');
   const body = [SCHEMA, status.pid, now, nonce, action].join('|');
   const signature = crypto.createHmac('sha256', Buffer.from(token.token, 'hex'))

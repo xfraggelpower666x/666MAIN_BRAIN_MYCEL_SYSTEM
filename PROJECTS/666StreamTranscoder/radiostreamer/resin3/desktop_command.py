@@ -11,7 +11,7 @@ import time
 from ..config import DATA_DIR
 
 SCHEMA = "666.streamtranscoder.desktop-command.v1"
-ALLOWED = frozenset(("go_live", "off_air", "skip"))
+ALLOWED = frozenset(("go_live", "off_air", "skip", "monitor_play", "monitor_stop", "monitor_mute", "monitor_unmute")) | frozenset(f"monitor_gain_{n}" for n in range(101))
 
 class DesktopCommandBridge:
     def __init__(self, *, enabled=None, directory=None):

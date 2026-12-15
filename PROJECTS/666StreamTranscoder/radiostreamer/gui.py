@@ -1190,6 +1190,21 @@ class App:
                 self.stop()
         elif action == "skip" and self.broadcaster and self.vars["source"].get() == "queue":
             self.skip()
+        elif isinstance(action, str) and action.startswith("monitor_") and self.monitor is not None and self.broadcaster is not None:
+            try:
+                if action == "monitor_play":
+                    self.start_monitor()
+                elif action == "monitor_stop":
+                    self.stop_monitor()
+                elif action in ("monitor_mute", "monitor_unmute"):
+                    self.monitor.mute(action == "monitor_mute")
+                elif action.startswith("monitor_gain_"):
+                    gain = int(action.rsplit("_", 1)[1])
+                    if 0 <= gain <= 100:
+                        self.vars["monitor_volume"].set(gain)
+                        self.set_monitor_volume(gain)
+            except Exception as exc:
+                self.log("Local monitor command failed: " + str(exc))
         # Additive read-only desktop telemetry. Audio flow never depends on disk I/O.
         if time.monotonic() - self._desktop_status_last >= 1.0:
             self._desktop_status_last = time.monotonic()

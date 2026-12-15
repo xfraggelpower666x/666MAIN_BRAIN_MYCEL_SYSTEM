@@ -34,6 +34,9 @@ def sanitized_snapshot(*, status="off", broadcaster=None, monitor=None,
     return {"schema": SCHEMA, "timestamp_ms": int((time.time() if timestamp is None else timestamp)*1000),
             "pid": os.getpid(), "status": state, "control_enabled": bool(control_enabled), "on_air": bool(live and state == "live"),
             "monitor_active": bool(monitor is not None and getattr(monitor, "running", False)),
+            "monitor_available": bool(monitor is not None and broadcaster is not None),
+            "monitor_muted": bool(monitor is not None and getattr(monitor, "_muted", False)),
+            "monitor_gain": round(max(0., min(1., float(getattr(monitor, "volume", 0.)))) * 100),
             "input_dbfs": dbfs(input_dbfs), "output_dbfs": dbfs(output_dbfs),
             "components": components}
 

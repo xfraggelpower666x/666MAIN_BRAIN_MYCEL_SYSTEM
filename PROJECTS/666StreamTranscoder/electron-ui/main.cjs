@@ -5,7 +5,7 @@ const {spawn} = require('child_process');
 const fs = require('fs');
 const path = require('path');
 const {validateStatus} = require('./status-contract.cjs');
-const {makeCommand,writeCommand,loadToken} = require('./command-gate.cjs');
+const {ACTIONS,makeCommand,writeCommand,loadToken} = require('./command-gate.cjs');
 let primaryWindow = null;
 let managedEngine = null;
 const statusDirectory = () => path.join(app.getPath('appData'), '3DXRadioStreamer');
@@ -30,9 +30,14 @@ function readOnlyStatus(event) {
 ipcMain.handle('stream:status', readOnlyStatus);
 ipcMain.handle('stream:command', async (event, action) => {
   if (!authorized(event)) throw new Error('Unauthorisierter Steueraufruf');
-  if (!['go_live','off_air','skip'].includes(action)) throw new Error('Unknown command');
+  if (!ACTIONS.has(action)) throw new Error('Unknown command');
   const snapshot = readOnlyStatus(event);
   if (!snapshot || snapshot.control_enabled !== true) throw new Error('Control disabled');
+  if (action.startsWith('monitor_')) {
+    const token = loadToken(statusDirectory());
+    writeCommand(statusDirectory(), makeCommand(action, snapshot, token));
+    return {requested:true};
+  }
   const response = await dialog.showMessageBox(primaryWindow, {
     type:'question', buttons:['Abbrechen','Ausführen'], defaultId:0, cancelId:0,
     message: 'Aktion an bestehender 3DX/Resin-3-GUI anfordern: ' + action,
