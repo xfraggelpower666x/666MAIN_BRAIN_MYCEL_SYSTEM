@@ -1,0 +1,51 @@
+{
+  "appId": "com.666soundsdesign.streamtranscoder.r14",
+  "productName": "666StreamTranscoder R14 CANDIDATE",
+  "directories": {
+    "output": "dist-r14"
+  },
+  "asar": true,
+  "files": [
+    "main.cjs",
+    "preload.cjs",
+    "renderer.js",
+    "status-contract.cjs",
+    "command-gate.cjs",
+    "index.html",
+    "style.css",
+    "neon-polish.css",
+    "package.json"
+  ],
+  "extraResources": [
+    {
+      "from": "../dist/3DX Radio Streamer",
+      "to": "engine-runtime"
+    }
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "portable",
+        "arch": [
+          "x64"
+        ]
+      },
+      {
+        "target": "nsis",
+        "arch": [
+          "x64"
+        ]
+      }
+    ]
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "perMachine": false,
+    "createDesktopShortcut": true,
+    "artifactName": "666StreamTranscoder-R14-CANDIDATE-SETUP-${version}-${arch}.${ext}"
+  },
+  "portable": {
+    "artifactName": "666StreamTranscoder-R14-CANDIDATE-PORTABLE-${version}-${arch}.${ext}"
+  }
+}

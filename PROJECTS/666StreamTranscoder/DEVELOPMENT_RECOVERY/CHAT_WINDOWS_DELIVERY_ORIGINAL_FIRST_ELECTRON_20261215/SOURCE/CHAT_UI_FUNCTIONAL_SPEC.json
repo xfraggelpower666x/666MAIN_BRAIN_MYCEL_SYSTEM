@@ -1,0 +1,136 @@
+{
+  "schema": "666streamtranscoder-chat-ui-intent-v1",
+  "classification": "Derived from creator decisions and interactive conversation previews. NOT original executable Electron/engine source. No claimed runtime implementation.",
+  "origin": "Chat Windows Delivery / Original First / Electron, 2026-12-13 to 2026-12-15",
+  "main_surface": {
+    "name": "666StreamTranscoder Electron Cyber Edition",
+    "authority": "3DX Radio Streamer 1.3.0 functional source; Resin 3 integrated capabilities; Electron future single app UI",
+    "palette": {
+      "neon_purple": "#b65cff",
+      "neon_pink": "#ff29b6",
+      "neon_turquoise": "#25f4e5",
+      "anthracite": "#202027",
+      "black": "allowed"
+    },
+    "navigation": [
+      "Broadcast",
+      "Player / Playlist / Music Library",
+      "Radio Stream Manager",
+      "Server Manager",
+      "Audio Routing / Virtual Cable",
+      "Integrations (minus active Last.fm)",
+      "Settings / Logs / Wizard"
+    ],
+    "preserve_original_features": [
+      "GO LIVE/OFF AIR",
+      "Listen/copy link",
+      "Peak meter",
+      "Playlist, system, app, device sources",
+      "Mic and F9 ducking",
+      "Now Playing metadata",
+      "Queue Files/Folder/Add links/search, Play next, Skip, reorder, Shuffle, Remove, Clear, Loop",
+      "Provider profiles, Icecast, Shoutcast v1/v2, host/port/auth/mount/stream ID, connection test",
+      "Station metadata, bitrate, sample rate, channels, loudness leveling, reconnect",
+      "YouTube/SoundCloud/Spotify and supported media resolver, cookie integration only with user permission",
+      "Mixxx import, yt-dlp update, clear cache",
+      "Setup wizard/settings folder/exit, Logs, built-in local server, tunnel and UPnP where present"
+    ]
+  },
+  "previews": [
+    {
+      "name": "Crossfade (chat sketch)",
+      "controls": [
+        "Auto crossfade on/off",
+        "Duration 0–30 s (illustrative)",
+        "A/B crossfader 0–100",
+        "Reset mix",
+        "Next track / manual crossfade"
+      ],
+      "defaults": {
+        "auto": true,
+        "duration_seconds": 8,
+        "mix": 0
+      },
+      "gain_law": "Equal power proposal: A=cos(theta), B=sin(theta), theta=fader_fraction*pi/2",
+      "conflict": "Existing source supports 3–15 s; retain existing contract until changed and tested; preview range is not implemented."
+    },
+    {
+      "name": "Radio Stream Manager",
+      "controls": [
+        "Input library add/edit/remove/select station name + URL",
+        "One active input (preview)",
+        "Choose independent target profiles",
+        "1 input to N outputs",
+        "Per-target status/reconnect/format/bitrate"
+      ],
+      "example_target_types": [
+        "Shoutcast",
+        "Shoutcast",
+        "Icecast",
+        "Icecast"
+      ],
+      "note": "No real host addresses, passwords or actual network connection in preview."
+    },
+    {
+      "name": "Electron Cyber Edition",
+      "controls": [
+        "GO LIVE / END BROADCAST",
+        "Monitor ON/OFF independent",
+        "Monitor volume",
+        "Broadcast gain",
+        "Stereo meter",
+        "Now Playing artwork/waveform",
+        "Previous, Play/Pause, Stop, Next, Seek",
+        "Auto/manual crossfade and queue",
+        "Radio Library, Music Database, Routing, Cable, Server Manager, Settings/Logs"
+      ],
+      "defaults_demo": {
+        "monitor": true,
+        "monitor_volume_percent": 75,
+        "broadcast_gain_percent": 85,
+        "auto_fade_seconds": 8
+      },
+      "note": "Waveform and meter were illustrative and controls only manipulated preview state; no audio engine connected. Existing gain range 0–200% must not be narrowed silently."
+    }
+  ],
+  "creator_priority": "When GO LIVE sends audio, hear the actual local mixed signal through normal PC speakers without opening the delayed public stream. Local monitor off/stop/mute/volume must not interrupt broadcast.",
+  "player_stop_distinction": "Original creator rule refers to relay/monitor STOP. Player transport Stop/Pause during live stream needs explicit safe silence/fallback behavior and testing, not disconnect by default.",
+  "library": {
+    "music": {
+      "proposal": "local SQLite or compatible local persistence; final schema not implemented",
+      "features": [
+        "folder import",
+        "track database",
+        "playlist CRUD",
+        "drag/drop",
+        "title/artist/genre/BPM search",
+        "duration/metadata/waveform analysis",
+        "history",
+        "playback controls"
+      ]
+    },
+    "radio": {
+      "features": [
+        "saved direct HTTP(S) radio URLs",
+        "select source",
+        "source metadata",
+        "compatible compressed passthrough optional",
+        "transcode when needed",
+        "per-server profile and independent reconnect",
+        "failover optional"
+      ]
+    }
+  },
+  "routing": {
+    "target": "One source/mix feeding independently managed local monitor and multiple server outputs; per-output codecs/gains as justified",
+    "guards": [
+      "No feedback from monitored WASAPI endpoint into captured endpoint",
+      "Same VB-CABLE loop prohibited",
+      "No relay self-loop",
+      "Stable IMMDevice mapping; fail closed on ambiguity",
+      "Local secrets storage only",
+      "No unapproved driver redistribution or installation"
+    ]
+  },
+  "build": "SOURCE FIRST, LOCAL BUILD, no cloud EXE builds. Keep existing development tooling out of end-user UI. Preserve historical public candidates, no promotion."
+}

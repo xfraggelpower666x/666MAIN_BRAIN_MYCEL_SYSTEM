@@ -1,0 +1,34 @@
+# OPEN_TASKS — continuation contract
+
+## Priority 0: preserve and reconcile
+1. Read HANDOFF and RECOVERY_MANIFEST, verify recorded Git objects and current branch HEADs. Do not merge snapshots automatically. Compare R14.1 CAS and Delivery build/build.ps1 + radiostreamer/selftest.py semantically; preserve monitor packaging, interpreter binding, stale-artifact safeguards, smoke vs hardware separation. Integrate with Source First local tooling only in a separately authorized candidate. Existing public binaries historical; no new cloud EXE builds.
+2. Keep PROJECTS/666BUILD_CONTROL unchanged. Do not merge developer controls into end-user application. Local source ZIP 151/151 remains separate. Current project/branches may advance after this recovery; revalidate before write.
+3. Preserve imported legacy blobs and restore nine original assets only by exact hashes if needed for local build. Compare all original functional screens and behaviors, not only hashes. Native GUI remains a safe fallback until full Electron parity.
+4. Consult Coding Profi native Current, verified skill contracts and Learning Memory before substantial real development; separate actual agent execution from skill consultation. No claim of independent specialist execution.
+
+## Priority 1: actual monitoring
+5. Diagnose actual Windows speaker silence in the user's configuration (no confirmed root cause). Inspect current PCM tap, LocalMonitor, configured output/device ID, monitor dependency packaging, actual speaker/mute/gain and startup conditions. Existing monitor implementation and independent gain must be reused. Monitor ON/Play must hear real mixer output; STOP/MUTE/volume changes only monitor, not relay or encoder/socket. Test on/off air, hotplug/reorder, feedback guard, output selection; no forced fallback on ambiguous IDs.
+6. Extend protected Electron command/status contract with real local monitoring and gain controls. Preserve HMAC/session, explicit authorization, no stale/forged/replayed commands, renderer isolation and no hidden broadcast. Expose actual levels, status LEDs (SOURCE/MONITOR/ENCODER/SERVER/RELAY/ERROR/OUTPUT as appropriate), not decorative simulated data.
+
+## Priority 2: full Electron main UI and player
+7. Reuse existing Electron files and 3DX engine; migrate all original Broadcast/Server/Integrations/Log/File/Tools/Queue/Wizard functions. One end-user app after acceptance; no forced second original GUI once parity proven. Do not remove legacy source. Neon purple/pink/turquoise/anthracite/black; accessibility and status clarity.
+8. Add local music library, persisted playlists, import folders/files, drag/drop, search, metadata and history; SQLite is a proposal, schema/lifecycle OPEN. Player transport Previous/Play/Pause/Stop/Next/Seek and queue CRUD/reorder/shuffle/loop. Determine on-air Stop/Pause safe behavior; not a disconnect by default. Local pre-listen/preview routing must not unintentionally feed on-air mix.
+9. Existing auto/Skip PCM crossfade (3–15 s, default 8) and persistent encoder/socket verified historically. Add manual crossfader and manual fade trigger without restart, equal-power proposal, bounded buffering, no clipping/silence regressions, finite vs live source safety. Demo 0–30 s is not current contract; decide range with evidence; preserve existing 0–200% stream gain.
+
+## Priority 3: Radio Stream Manager and output fan-out
+10. Remove active Last.fm UI/runtime dependencies and credential settings via controlled migration; preserve legacy source, original export and third-party notices. Do not delete Now Playing or other integrations.
+11. Implement saved radio source list/database (name, direct URL, enabled/source metadata), selection/CRUD/persistence and guarded URL validation; no hardcoded real stations, secrets or endpoints. Reuse native HTTP(S) relay. Optional metadata relay, source failover and compatible compressed passthrough need design/test; transcode when format differs. Prevent self-relay loops.
+12. Multiple output profiles: separate Icecast mount/user/pass and Shoutcast stream ID/auth, format, bitrate, sample rate, status, retry. One source/mix -> N independent destinations; per-destination failure must not stop other outputs or local monitor. Current output_router.connect(cfg) selects a single protocol path; no multi-target acceptance yet. Test four targets in isolated loopback mocks first; real provider tests only with user's own endpoints and explicit authorization. Never commit credentials.
+13. Virtual Audio Cable: detect and manage installed VB-CABLE/other endpoints; WASAPI system/app capture, physical inputs, independent monitor/routing. Keep existing IMMDevice identity checks, feedback guard and driver safety. Study Virtual-Cables, SynchronousAudioRouter and SoundSync as reference; no blind code import. Driver licensing, signing, supported Windows versions, redistribution and install consent OPEN.
+
+## Priority 4: local acceptance and delivery
+14. Run original and new deterministic regressions locally; compare all original file/protocol/media/GUI capabilities. Test actual FFmpeg -> PCM -> MP3 path and no encoder/socket restart through crossfade. Verify independent output, monitor and player controls, per-target reconnect, privacy, settings migration, safe IPC and source manifest.
+15. Physical Windows acceptance: normal speaker monitor, WASAPI hardware, stable IMMDevice/hotplug, VB-CABLE, real authorized Icecast/Shoutcast, setup/portable start/install/uninstall/cold start, driver consent. Existing CI smoke cannot certify hardware.
+16. Build locally through protected Source First Control Center, explicit dependencies and archive/rollback; verify individual portable/setup sizes, PE and SHA256. No new cloud EXE builds; no public promotion until explicit approval. Avoid additional cost, licenses, paid storage or credits. Account billing verification separate.
+
+## Remaining recovery gaps
+- Missing original code from the earlier abandoned chat if never committed; no exact earlier transcript beyond available 24-message RESIN export and current conversation. Preserve status OFFEN, do not reconstruct bytes as original.
+- Original ZIP driver/reference sources not imported wholesale; raw uploads remain attachments and hash inventory, because they are reference evidence, include binaries or potentially private configuration, and licensing/secret review unfinished.
+- UI sketches are requirements only; no executable source or tests claimed for those new requirements. No actual new app implementation authored in this conversation.
+- Full independent Coding-Profi Learning Memory/agent execution, previous ST-A01..ST-A17 detailed receipts, and physical host tests remain open. Other chat recovery referenced, not merged.
+- Repository server-side protection not configured by this recovery; isolated backup + ref lease are implemented procedural safeguards.

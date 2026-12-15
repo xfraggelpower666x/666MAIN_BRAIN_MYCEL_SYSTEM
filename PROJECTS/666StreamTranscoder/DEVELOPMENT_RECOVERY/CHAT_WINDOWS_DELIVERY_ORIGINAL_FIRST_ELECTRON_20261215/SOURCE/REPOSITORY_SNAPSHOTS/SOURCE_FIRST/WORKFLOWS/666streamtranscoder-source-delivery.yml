@@ -1,0 +1,54 @@
+name: 666StreamTranscoder source-only delivery
+on:
+  push:
+    branches: [feature/source-package-delivery-20261215]
+    paths: ['.github/workflows/666streamtranscoder-source-delivery.yml']
+permissions:
+  contents: write
+jobs:
+  source-package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 9d9c9139fb15a7de0c3f60193059ffa59a631f20
+      - name: Assemble verify and publish source only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          project=PROJECTS/666StreamTranscoder
+          tag=666streamtranscoder-source-9d9c9139
+          name=666StreamTranscoder-SOURCE-9d9c9139.zip
+          test "$(git rev-parse HEAD)" = "9d9c9139fb15a7de0c3f60193059ffa59a631f20"
+          test "$(git rev-parse HEAD:$project)" = "13887838bd50f7991810516921504142f8dc5ee5"
+          if gh release view "$tag" >/dev/null 2>&1; then echo 'Existing release: no overwrite'; exit 1; fi
+          cd "$RUNNER_TEMP"
+          git -C "$GITHUB_WORKSPACE" archive --format=zip --output="$PWD/$name" "HEAD:$project"
+          unzip -t "$name"
+          mkdir extracted
+          unzip -q "$name" -d extracted
+          test -f extracted/START.bat
+          count=0
+          while IFS=$'\t' read -r meta path; do
+            expected=${meta##* }
+            actual=$(git -C "$GITHUB_WORKSPACE" hash-object --no-filters "$PWD/extracted/$path")
+            test "$actual" = "$expected"
+            count=$((count+1))
+          done < <(git -C "$GITHUB_WORKSPACE" ls-tree -r "HEAD:$project")
+          test "$count" = 151
+          test "$(find extracted -type f | wc -l)" = "$count"
+          sha256sum "$name" > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          echo "SOURCE ARCHIVE VERIFIED | $count files | $(stat -c%s "$name") bytes | $(cat SHA256SUMS.txt)"
+          gh release create "$tag" "$name" SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "9d9c9139fb15a7de0c3f60193059ffa59a631f20" --draft --prerelease --latest=false --title "666StreamTranscoder Source Candidate 9d9c9139" --notes "Source only, 151 tracked files, local build via START.bat. No EXE build. Production HOLD. Physical Windows acceptance open."
+          mkdir downloaded
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir downloaded --pattern "$name"
+          cmp "$name" "downloaded/$name"
+          gh release edit "$tag" --repo "$GITHUB_REPOSITORY" --draft=false --prerelease --latest=false
+          url="https://github.com/$GITHUB_REPOSITORY/releases/download/$tag/$name"
+          curl --fail --location --silent --show-error "$url" -o public.zip
+          cmp "$name" public.zip
+          echo "PUBLIC SOURCE DOWNLOAD VERIFIED | $(stat -c%s public.zip) bytes | $(cat SHA256SUMS.txt) | $url"

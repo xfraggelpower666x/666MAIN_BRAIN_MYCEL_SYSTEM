@@ -1,0 +1,137 @@
+name: 666StreamTranscoder R14 Windows delivery candidate (prerelease delivery only)
+
+on:
+  push:
+    branches:
+      - feature/666streamtranscoder-r14-windows-delivery-20261213
+    paths:
+      - 'PROJECTS/666StreamTranscoder/**'
+      - '.github/workflows/666streamtranscoder-r14-windows-delivery.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: 666streamtranscoder-r14-windows-delivery
+  cancel-in-progress: false
+
+jobs:
+  windows-package:
+    if: github.event.repository.private == false
+    runs-on: windows-latest
+    permissions:
+      contents: write
+    timeout-minutes: 45
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: PROJECTS/666StreamTranscoder
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install existing Electron build dependencies (no persistent cache)
+        run: |
+          Push-Location electron-ui
+          try {
+            npm install --no-audit --no-fund --no-package-lock
+            if ($LASTEXITCODE -ne 0) { throw "Electron dependency installation failed" }
+            npm ls electron electron-builder
+            if ($LASTEXITCODE -ne 0) { throw "Dependency inventory failed" }
+          } finally { Pop-Location }
+      - name: Build actual Windows engine, Portable and Setup
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+          LASTFM_API_KEY: ''
+          LASTFM_API_SECRET: ''
+        run: |
+          $env:STREAMTRANSCODER_BUILD_PYTHON = (Get-Command python.exe).Source
+          $env:STREAMTRANSCODER_PACKAGE_SMOKE = '1'
+          powershell.exe -NoProfile -ExecutionPolicy Bypass -File build/R14_BUILD_WINDOWS.ps1 -Action all -ApproveOriginalBuild
+          if ($LASTEXITCODE -ne 0) { throw "Windows candidate build failed" }
+      - name: Verify packaged engine and bundled runtime
+        run: |
+          $engine = 'electron-ui/dist-r14/win-unpacked/resources/engine-runtime'
+          foreach ($name in @('3DX Radio Streamer.exe','LICENSE','THIRD-PARTY-NOTICES.md','FFMPEG-LICENSE.txt')) {
+            if (-not (Test-Path (Join-Path $engine $name) -PathType Leaf)) { throw "Missing bundled runtime file: $name" }
+          }
+          $ff = @(Get-ChildItem $engine -Recurse -File -Filter ffmpeg.exe)
+          $yt = @(Get-ChildItem $engine -Recurse -File -Filter yt-dlp.exe)
+          if ($ff.Count -lt 1 -or $yt.Count -lt 1) { throw "Bundled multimedia tools missing" }
+          $report = Join-Path $env:RUNNER_TEMP 'streamtranscoder-bundled-selftest.txt'
+          $env:STREAMTRANSCODER_PACKAGE_SMOKE = '1'
+          $proc = Start-Process -FilePath (Join-Path $engine '3DX Radio Streamer.exe') -ArgumentList '--selftest', ('"' + $report + '"') -PassThru -Wait
+          if ($proc.ExitCode -ne 0 -or -not (Test-Path $report)) { throw "Packaged engine self-test failed" }
+          $lines = Get-Content $report
+          if ($lines -notcontains 'RESULT: PASS' -or -not ($lines -match '^\[PASS\] bundled local monitor dependencies')) { throw "Packaged runtime evidence missing" }
+          $lines | Where-Object { $_ -match '^\[(PASS|FAIL|SKIP)\]' -or $_ -eq 'RESULT: PASS' } | ForEach-Object { ($_ -split ':',2)[0] }
+          Write-Host "Bundled engine self-test: PASS (not physical hardware acceptance)"
+      - name: Verify Portable and Setup separately (PE header, size, SHA256)
+        run: |
+          $out = 'electron-ui/dist-r14'
+          $version = (Get-Content electron-ui/package.json -Raw | ConvertFrom-Json).version
+          $sums = Get-Content (Join-Path $out 'SHA256SUMS.txt')
+          if (@($sums).Count -ne 2) { throw "Expected exactly two artifact checksums" }
+          foreach ($target in @('PORTABLE','SETUP')) {
+            $name = "666StreamTranscoder-R14-CANDIDATE-$target-$version-x64.exe"
+            $file = Get-Item (Join-Path $out $name)
+            $stream = [IO.File]::OpenRead($file.FullName)
+            try {
+              if ($stream.Length -lt 64 -or $stream.ReadByte() -ne 77 -or $stream.ReadByte() -ne 90) { throw "Invalid executable DOS header: $target" }
+              $reader = [IO.BinaryReader]::new($stream)
+              $stream.Position = 60
+              $offset = $reader.ReadInt32()
+              if ($offset -lt 64 -or $offset -gt ($stream.Length - 4)) { throw "Invalid PE offset: $target" }
+              $stream.Position = $offset
+              if ($reader.ReadUInt32() -ne 0x4550) { throw "Invalid PE signature: $target" }
+            } finally { $stream.Dispose() }
+            $hash = (Get-FileHash $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ($sums -notcontains "$hash  $name") { throw "Checksum mismatch: $target" }
+            Write-Host "$target VERIFIED | $($file.Length) bytes | SHA256 $hash | $name"
+            Add-Content $env:GITHUB_STEP_SUMMARY ("- " + $target + ": " + $file.Length + " bytes; SHA256 " + $hash + "; " + $name)
+          }
+          Add-Content $env:GITHUB_STEP_SUMMARY 'Candidate build only. No Actions artifact upload, signing, installer execution or physical hardware acceptance.'
+
+      - name: Persist verified candidate as non-latest prerelease and download-check each EXE
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $tag = '666streamtranscoder-r14-candidate-0.3.0-x64'
+          $repo = $env:GITHUB_REPOSITORY
+          $out = (Resolve-Path 'electron-ui/dist-r14').Path
+          $files = @(Get-ChildItem $out -Filter '*.exe' -File)
+          if ($files.Count -ne 2) { throw 'Expected exactly two executables' }
+          $sums = Join-Path $out 'SHA256SUMS.txt'
+          $existing = gh release view $tag --repo $repo --json tagName 2>$null
+          if ($LASTEXITCODE -eq 0) { throw 'Release already exists; no overwrite' }
+          gh release create $tag --repo $repo --target $env:GITHUB_SHA --draft --prerelease --latest=false --title '666StreamTranscoder R14 Candidate 0.3.0 x64' --notes "Unsigned Windows test candidate. Production HOLD. Physical WASAPI, VB-CABLE and provider acceptance OPEN. Build source: $env:GITHUB_SHA. FFmpeg upstream: https://github.com/BtbN/FFmpeg-Builds ; yt-dlp upstream: https://github.com/yt-dlp/yt-dlp ."
+          if ($LASTEXITCODE -ne 0) { throw 'Draft creation failed' }
+          gh release upload $tag $files[0].FullName $files[1].FullName $sums --repo $repo
+          if ($LASTEXITCODE -ne 0) { throw 'Asset upload failed; draft retained' }
+          $readback = Join-Path $env:RUNNER_TEMP 'release-readback'
+          New-Item -ItemType Directory -Path $readback | Out-Null
+          gh release download $tag --repo $repo --dir $readback --pattern '*.exe' --pattern 'SHA256SUMS.txt'
+          if ($LASTEXITCODE -ne 0) { throw 'Draft download failed' }
+          foreach ($file in @($files) + @(Get-Item $sums)) {
+            $copy = Get-Item (Join-Path $readback $file.Name)
+            $sha = (Get-FileHash $file.FullName -Algorithm SHA256).Hash
+            if ($copy.Length -ne $file.Length -or (Get-FileHash $copy.FullName -Algorithm SHA256).Hash -ne $sha) { throw "Draft readback mismatch: $($file.Name)" }
+          }
+          gh release edit $tag --repo $repo --draft=false --prerelease --latest=false
+          if ($LASTEXITCODE -ne 0) { throw 'Candidate publication failed' }
+          foreach ($file in $files) {
+            $dest = Join-Path $readback ('public-' + $file.Name)
+            $url = "https://github.com/$repo/releases/download/$tag/$($file.Name)"
+            curl.exe --fail --location --silent --show-error --output $dest $url
+            if ($LASTEXITCODE -ne 0) { throw 'Public download failed' }
+            $sha = (Get-FileHash $dest -Algorithm SHA256).Hash.ToLowerInvariant()
+            if ((Get-Item $dest).Length -ne $file.Length -or $sha -ne (Get-FileHash $file.FullName -Algorithm SHA256).Hash.ToLowerInvariant()) { throw "Public readback mismatch: $($file.Name)" }
+            Write-Host "PUBLIC DOWNLOAD VERIFIED | $($file.Name) | $($file.Length) bytes | SHA256 $sha | $url"
+          }

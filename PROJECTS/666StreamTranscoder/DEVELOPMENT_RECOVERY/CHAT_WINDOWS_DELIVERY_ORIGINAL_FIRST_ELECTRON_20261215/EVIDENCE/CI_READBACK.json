@@ -1,0 +1,238 @@
+{
+  "schema": "666streamtranscoder-ci-evidence-v1",
+  "runs": [
+    {
+      "run_id": 45245853133,
+      "jobs": [
+        {
+          "id": 137942279547,
+          "name": "Resin 3 contract tests (headless)",
+          "conclusion": "success",
+          "checks": [
+            "compile",
+            "Resin 3 suite",
+            "Crossfade pure PCM",
+            "FFmpeg process/pipe lifecycle",
+            "R10 device routing and loopback socket failure",
+            "R11 mocked stable IMMDevice identity",
+            "Real FFmpeg -> PCM -> MP3 -> localhost HTTP"
+          ]
+        },
+        {
+          "id": 137942280505,
+          "name": "R11 native Windows MMDevice smoke",
+          "conclusion": "success",
+          "checks": [
+            "compile",
+            "Core Audio identity",
+            "read-only IMMDevice enumeration"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": 49157704378,
+      "jobs": [
+        {
+          "id": 151219006021,
+          "name": "Resin 3 contract tests",
+          "conclusion": "success",
+          "checks": [
+            "R14 authenticity/replay/privacy",
+            "R13 telemetry atomic writes",
+            "Resin 3",
+            "crossfade",
+            "pipe lifecycle",
+            "R10 routing/loopback",
+            "R11 identity",
+            "FFmpeg E2E"
+          ]
+        },
+        {
+          "id": 151219006308,
+          "name": "Electron R13 read-only",
+          "conclusion": "success",
+          "checks": [
+            "syntax",
+            "security",
+            "stale-status"
+          ]
+        },
+        {
+          "id": 151219006360,
+          "name": "Windows MMDevice smoke",
+          "conclusion": "success",
+          "checks": [
+            "compile",
+            "Core Audio",
+            "read-only enumeration",
+            "R14 PowerShell parser, no build"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": 49159863262,
+      "jobs": [
+        {
+          "id": 151225975697,
+          "name": "windows-package",
+          "conclusion": "success",
+          "checks": [
+            "existing dependency install",
+            "actual Windows engine/Portable/Setup",
+            "bundled runtime",
+            "individual PE/size/SHA256"
+          ]
+        }
+      ],
+      "artifacts": 0
+    },
+    {
+      "run_id": 49415163299,
+      "jobs": [
+        {
+          "id": 152100670079,
+          "name": "windows-package",
+          "conclusion": "success",
+          "checks": [
+            "public download SHA256 and size both EXEs",
+            "bundled monitor dependency smoke"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": 49418013012,
+      "jobs": [
+        {
+          "id": 152110655486,
+          "name": "Windows MMDevice smoke",
+          "conclusion": "success",
+          "checks": [
+            "12 Core Audio identity tests OK",
+            "PowerShell parser smoke",
+            "Local delta contract"
+          ]
+        },
+        {
+          "id": 152110655754,
+          "name": "Resin 3 contracts",
+          "conclusion": "success",
+          "checks": [
+            "R14 command",
+            "R13 privacy",
+            "Resin 3",
+            "crossfade",
+            "pipe",
+            "routing",
+            "IMMDevice",
+            "local FFmpeg E2E"
+          ]
+        },
+        {
+          "id": 152110655977,
+          "name": "Electron R13 read-only",
+          "conclusion": "success",
+          "checks": [
+            "syntax",
+            "security",
+            "stale status"
+          ]
+        }
+      ]
+    },
+    {
+      "run_id": 49418203591,
+      "jobs": [
+        {
+          "id": 152111313916,
+          "name": "source-package",
+          "conclusion": "success",
+          "checks": [
+            "151 Git file hashes",
+            "ZIP SHA256",
+            "draft and public download byte equality"
+          ]
+        }
+      ]
+    }
+  ],
+  "verified_release": {
+    "tag": "666streamtranscoder-r14-candidate-0.3.0-x64",
+    "target": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+    "run_id": 49415163299,
+    "job_id": 152100670079,
+    "published_at": "2026-12-14T23:08:08Z",
+    "draft": false,
+    "prerelease": true,
+    "production": "HOLD",
+    "assets": [
+      {
+        "name": "666StreamTranscoder-R14-CANDIDATE-PORTABLE-0.3.0-x64.exe",
+        "size": 163474742,
+        "sha256": "153669882603a069cc650c481b49cce1aea7fb40e06181f2240c05ccbd3f4ede",
+        "readback": "CI public download rehash matched"
+      },
+      {
+        "name": "666StreamTranscoder-R14-CANDIDATE-SETUP-0.3.0-x64.exe",
+        "size": 176981224,
+        "sha256": "2e78e18c4619faf7b29c4d89bacecabb9a4fcabcbd2b941890270de8f153f7c9",
+        "readback": "CI public download rehash matched"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "size": 243,
+        "sha256": "092a74f04472862e5c479191eda5ad09dd681f7d2a2b8d6b25f36f10dc0e2b3b",
+        "readback": "release metadata and draft checksum readback"
+      }
+    ],
+    "old_build": {
+      "revision": "d315f3a635ac2c6d286c0ea7fe787eeabeca2758",
+      "run_id": 49159863262,
+      "artifacts": 0,
+      "portable": {
+        "size": 163479685,
+        "sha256": "4fe1fc3adcd4de00600d93e43a7812cb48100495e8ae0320290de0fac555d9f5"
+      },
+      "setup": {
+        "size": 176981087,
+        "sha256": "75c19d994ae9aa92c102456132dd9dd6a0f97f7f49d86279d3560d3fc7002e1b"
+      }
+    },
+    "note": "Historical cloud EXE work only; no new cloud EXE build permitted."
+  },
+  "source_archive": {
+    "revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+    "archive_commit": "0c32e67df0f8379ec3deda7a51c7ac6e32a16902",
+    "run_id": 49418203591,
+    "job_id": 152111313916,
+    "tag": "666streamtranscoder-source-9d9c9139",
+    "file": "666StreamTranscoder-SOURCE-9d9c9139.zip",
+    "files": 151,
+    "size": 297890,
+    "sha256": "8e71009a8d62757b0f5dec2a3df6389480a95a2613448111975855f8812c1c12",
+    "log": "SOURCE ARCHIVE VERIFIED | 151 files | 297890 bytes; PUBLIC SOURCE DOWNLOAD VERIFIED | 297890 bytes | identical SHA256",
+    "scope": "archive assembly, no compilation"
+  },
+  "delta": {
+    "run_id": 49418013012,
+    "job_id": 152110655486,
+    "log": "DELTA CONTRACT PASS: conflict, traversal, apply, rollback",
+    "windows_endpoint_tests": "Ran 12 tests; OK",
+    "scope": "CI, not local physical Windows host acceptance"
+  },
+  "historical_claims_not_freshly_reexecuted": [
+    "R10 48/48 CI PASS in prior chat summary",
+    "ST-A01..ST-A17 earlier repair history; exact receipts require targeted other-chat handoff if not in stored project files"
+  ],
+  "open": [
+    "Physical Windows monitor, WASAPI and VB-CABLE hardware",
+    "External user-owned Shoutcast/Icecast provider",
+    "Installer execution, uninstall, cold start",
+    "Full Electron feature parity",
+    "New radio library, multi-output and manual fade behavior",
+    "Account-level billing readback; no new paid operation triggered"
+  ],
+  "readback_basis": "Direct GitHub run jobs, release metadata and filtered job logs observed during this recovery; no tests re-run."
+}

@@ -1,0 +1,194 @@
+{
+  "schema": "666streamtranscoder-recovery-inputs-v1",
+  "archives": [
+    {
+      "name": "3dx-radio-streamer-1.3.0(1)(2).zip",
+      "size": 437650,
+      "sha256": "7eaef1a288f9b4fb8535e6dbbe3e9cd35533d86b398077bce48d5fd802db01bd",
+      "entries": 57,
+      "files": 50,
+      "zip_comment": "e4749e83853f8de7367de773e0b727ca656932a5",
+      "note": "duplicate (1)(1) same hash",
+      "storage": "chat attachment; hash and inventory only; no new publication"
+    },
+    {
+      "name": "3dx-radio-streamer-main(2).zip",
+      "size": 505497,
+      "sha256": "1f2f55efab362fc8178e19a75b3af3e484b100df955501542831777f0b1f31b6",
+      "entries": 58,
+      "files": 51,
+      "zip_comment": "b99d9a5353bb0d9e617cb36c4837751494963d7c",
+      "note": "duplicate main(1) same hash",
+      "storage": "chat attachment; hash and inventory only; no new publication"
+    },
+    {
+      "name": "Virtual-Cables-main(2).zip",
+      "size": 7626597,
+      "sha256": "e3079f0678d3b45a816a84b0fc06c264741e6e3576df805353e40fc2becc5139",
+      "entries": 41,
+      "files": 32,
+      "zip_comment": "8a819c29971d30a73955178ac8a3aac00b1a5230",
+      "note": "duplicate (1) same hash; driver/reference only",
+      "storage": "chat attachment; hash and inventory only; no new publication"
+    },
+    {
+      "name": "SynchronousAudioRouter-master(2).zip",
+      "size": 378447,
+      "sha256": "ee63756fc3092f8a0f5ef9b0c0834ef49713878c3574c5d7185a17f3c2fb6933",
+      "entries": 149,
+      "files": 129,
+      "zip_comment": "494ed9a810a0a5bfbf25b62a34605628f635fe6a",
+      "note": "duplicate (1) same hash; reference only",
+      "storage": "chat attachment; hash and inventory only; no new publication"
+    },
+    {
+      "name": "soundsync-master(2).zip",
+      "size": 4147264,
+      "sha256": "7c791ef492eb3a5355140783d7afb69db4830fdd96c6e270ed8481851f91965d",
+      "entries": 823,
+      "files": 713,
+      "zip_comment": "fe89ef32163fb97a934247de3e001b045b6e6669",
+      "note": "duplicate (1) same hash; reference only",
+      "storage": "chat attachment; hash and inventory only; no new publication"
+    },
+    {
+      "name": "vb-cable(1).zip",
+      "size": 1301526,
+      "sha256": "81d38287ce82bc8c2c47a9b43a7bcc1b1f6c75327fa590201e0bb67f0fa1b91d",
+      "entries": 32,
+      "files": 31,
+      "zip_comment": null,
+      "note": "external driver; licensing/signature/re-distribution not yet approved",
+      "storage": "chat attachment; hash and inventory only; no new publication"
+    },
+    {
+      "name": "3DX-Radio-Streamer-1.3.0-win64-portable(1).zip",
+      "size": 85959599,
+      "sha256": "03409828a68d489230bd3a0f6cc55cab5e6606bdae5ca1a81c56896044f72219",
+      "entries": 1044,
+      "files": 1004,
+      "zip_comment": null,
+      "note": "original Windows binary reference; not executed, not republished",
+      "storage": "chat attachment; hash and inventory only; no new publication"
+    }
+  ],
+  "screenshots": [
+    {
+      "name": "CCDA330C-FD0A-4055-8958-70EE171DC283.png",
+      "size": 19853,
+      "sha256": "901365691ac73c08dc100f08d08eb5f9126beeadca4cd55f926bf854a12cf654",
+      "observed": "Add links/search modal: URL/song search, queue addition",
+      "storage": "attachment only; actual image reviewed; no server details or credentials copied"
+    },
+    {
+      "name": "508DD6BE-200C-4F5B-B2E5-190DE424D200.png",
+      "size": 24493,
+      "sha256": "696a4e03773f436995850d653e0b8e720861c6eb4fb0256937303e9fbf410b23",
+      "observed": "File: wizard, settings folder, exit; Log tab",
+      "storage": "attachment only; actual image reviewed; no server details or credentials copied"
+    },
+    {
+      "name": "736DE8CC-5FEB-4AC0-836F-F876815BA665.png",
+      "size": 52056,
+      "sha256": "404bb346a4688e29753086675a129c3a7545b85be4a8455be40cdc07d9060195",
+      "observed": "Server: provider, server type, host/port, source authentication, mount/stream ID, test, station and audio quality/reconnect; values redacted",
+      "storage": "attachment only; actual image reviewed; no server details or credentials copied"
+    },
+    {
+      "name": "DD79B729-4C08-4A2D-80BE-D75FE3384F82.png",
+      "size": 26499,
+      "sha256": "6660d4bb49058f0a8326c3708b5827f4f055c7f0346b13b7883903089d3aa642",
+      "observed": "Tools: connection test, Mixxx import, yt-dlp update, clear cache",
+      "storage": "attachment only; actual image reviewed; no server details or credentials copied"
+    },
+    {
+      "name": "28E25022-C66E-4113-96A1-A3BE9CC79032.png",
+      "size": 45567,
+      "sha256": "fd8b30bc659b99f13ce3d3c68542985bedcf3395c385eddc1b1694da5773b9fa",
+      "observed": "Integrations: YouTube/SoundCloud/Spotify/link resolver; browser sign-in cookies; Last.fm scrobble and external now playing",
+      "storage": "attachment only; actual image reviewed; no server details or credentials copied"
+    },
+    {
+      "name": "3400D9FB-5EFC-44CB-9B40-42C521B664C8.png",
+      "size": 78437,
+      "sha256": "6488e1b14979ef8e942328beaae39171ae85810e82ae21b847923c8dc02b38fa",
+      "observed": "Broadcast: GO LIVE/OFF AIR, levels/listen, playlist/system/app/device, mic/ducking, metadata, queue controls; endpoint values redacted",
+      "storage": "attachment only; actual image reviewed; no server details or credentials copied"
+    }
+  ],
+  "duplicate_screenshots": [
+    "CCDA330C-FD0A-4055-8958-70EE171DC283(1).png",
+    "508DD6BE-200C-4F5B-B2E5-190DE424D200(1).png",
+    "736DE8CC-5FEB-4AC0-836F-F876815BA665(1).png"
+  ],
+  "chat_export": {
+    "name": "Eingefügter Text(6)(1).txt",
+    "size": 60804,
+    "sha256": "1a9cc43342108bb4bc54ddb683a7675adce305025c45523212f2dd7014ba7e5a",
+    "exported": "2026-11-23T13:48:31.984Z",
+    "title": "RESIN 3.0",
+    "message_count": 24,
+    "duplicate_same_sha": true,
+    "scope": "Only project-specific facts extracted. Other native systems and raw chat export not republished."
+  },
+  "diagnostic": {
+    "name": "diagnostic.json",
+    "duplicate": "diagnostic(1).json",
+    "size": 1050,
+    "sha256": "8f8384c388e055bdf419a4ab001763e94da2ebc21c511ede93fa90648baa9db7",
+    "status": "IMPORT_FAILED_NO_MESSAGES",
+    "version": "1.0.9",
+    "primary_error": "HTTP 503",
+    "webview": "SOURCE_DOM NO_FETCHED_SOURCE; LIVE_WEBVIEW DOM_NO_MESSAGES",
+    "fetched_html_characters": 0,
+    "source_present": false,
+    "conclusion": "No transcript extracted, no partial backup; parser failure not proven. Shared URL intentionally omitted."
+  },
+  "original_assets": [
+    {
+      "path": "assets/icon.ico",
+      "blob": "18c1bba698bf40eea6d07fe8c95a2607cb8d555f",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "assets/icon.png",
+      "blob": "e87f0f46b5748827fe250f6b727cd68f331171e6",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "docs/images/add-links.png",
+      "blob": "f60e045c358862a088ffd9cf42b2d0a2bc3fe5d1",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "docs/images/main-live.png",
+      "blob": "5e723237db33f7ffcf50457ce693fb15a020a012",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "docs/images/server-tab.png",
+      "blob": "6ca78ea81a771c1b64b94a1f5d34cbd81bd97a15",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "docs/images/wizard-1-welcome.png",
+      "blob": "0314ba8d020686712452cb0c136c994f62ae31f6",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "docs/images/wizard-2-server.png",
+      "blob": "aae1d19e8fd17064422638ad5c18b1421a9d9faa",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "docs/images/wizard-3-source.png",
+      "blob": "a8c58a09d4e2782be6a28b87f7762b587fd12d38",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    },
+    {
+      "path": "docs/images/wizard-4-done.png",
+      "blob": "a19b4e995f193646bd823fa89f5a8c1b8bcd15f2",
+      "origin": "local original ZIP; matched restoration tool pinned hash"
+    }
+  ]
+}

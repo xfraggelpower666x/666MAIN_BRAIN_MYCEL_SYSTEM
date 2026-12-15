@@ -1,0 +1,281 @@
+{
+  "schema": "666streamtranscoder-branch-comparison-v1",
+  "base": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+  "base_project_tree": "f4ad0ba9bbe724aceca817d38a02d008f212e813",
+  "snapshots": [
+    {
+      "name": "R14_DELIVERY",
+      "revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "tree": "f4ad0ba9bbe724aceca817d38a02d008f212e813",
+      "file_count": 143
+    },
+    {
+      "name": "R14_1_CAS",
+      "revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "tree": "16f43665de004e89320515735d3d808b2b64dbc6",
+      "file_count": 143
+    },
+    {
+      "name": "SOURCE_FIRST",
+      "revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "tree": "13887838bd50f7991810516921504142f8dc5ee5",
+      "file_count": 151
+    }
+  ],
+  "workflows": [
+    {
+      "variant": "R14_DELIVERY",
+      "name": "666streamtranscoder-r07.yml",
+      "blob": "c62ab3c96ddb153956775ed66dd6ee2bd2f23f75",
+      "revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "stored_inactive": true
+    },
+    {
+      "variant": "R14_DELIVERY",
+      "name": "666streamtranscoder-r14-windows-delivery.yml",
+      "blob": "93336aeeb74b03e6a3ae8337f64cfbdf9e3f241f",
+      "revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "stored_inactive": true
+    },
+    {
+      "variant": "R14_DELIVERY",
+      "name": "666streamtranscoder-r14-windows-delivery-pre-publication.yml",
+      "blob": "9bfb0a98923c5bdaaeda98f47f23c87168ad02a0",
+      "revision": "d315f3a635ac2c6d286c0ea7fe787eeabeca2758",
+      "stored_inactive": true
+    },
+    {
+      "variant": "R14_1_CAS",
+      "name": "666streamtranscoder-r07.yml",
+      "blob": "c62ab3c96ddb153956775ed66dd6ee2bd2f23f75",
+      "revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "stored_inactive": true
+    },
+    {
+      "variant": "SOURCE_FIRST",
+      "name": "666streamtranscoder-r07.yml",
+      "blob": "da21dff3d79c627bac6bde898830e17e56f661da",
+      "revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "stored_inactive": true
+    },
+    {
+      "variant": "SOURCE_FIRST",
+      "name": "666streamtranscoder-source-delivery.yml",
+      "blob": "f04d658790acdaa1e4fc23e5b7bb5102c1852ca6",
+      "revision": "0c32e67df0f8379ec3deda7a51c7ac6e32a16902",
+      "stored_inactive": true
+    }
+  ],
+  "refs": [
+    {
+      "ref": "feature/666streamtranscoder-r08-real-e2e",
+      "sha": "ebdab4dfc369101cc9ff1ae381d7f1f7027f3e1c",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r09-pipe-lifecycle",
+      "sha": "13cfba015579cfbacc869bb9b7fcc96e24f530f6",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r10-device-routing",
+      "sha": "3472871b6bf7658542b4f98624d01a78886c9907",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r11-immdevice",
+      "sha": "b37175fd3fd47a5b86c6fea88c35d9d1d6bb793a",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r13-ci-ubuntu24-20261126",
+      "sha": "9dc5fcb0c5f62f401d1ceb16eb7bc9cc5423ba2d",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r13-electron-readonly-20261126",
+      "sha": "55a419750ff7197c9bdf9ca107ac3d6fb3e89fbb",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r14-host-commands-20261130",
+      "sha": "d330ed61fe66f9911622491687eecd558753af22",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r14-windows-delivery-20261213",
+      "sha": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-r14.1-cas-20261213",
+      "sha": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-resin3-r06",
+      "sha": "bea04287e6c51cf1ace50be0f9a354bd4e7f75e3",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/666streamtranscoder-source-first-20261215",
+      "sha": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "feature/source-package-delivery-20261215",
+      "sha": "0c32e67df0f8379ec3deda7a51c7ac6e32a16902",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/666streamtranscoder-chat-recovery-20261215",
+      "sha": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/666streamtranscoder-r14-artifact-delivery-20261215",
+      "sha": "d315f3a635ac2c6d286c0ea7fe787eeabeca2758",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/666streamtranscoder-r14-delivery-prechange-20261213",
+      "sha": "57902e50180502b9c97d17c61198b89a8d44363e",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/666streamtranscoder-r14-runner-repair-20261213",
+      "sha": "5ce8957dfb0eaaadef071ec28fb8c59965ae6321",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/666streamtranscoder-r14.1-prechange-20261213",
+      "sha": "d330ed61fe66f9911622491687eecd558753af22",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/666streamtranscoder-source-completion-20261215",
+      "sha": "e8663437fff348f029bd50bd5444a206ce023e22",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/pre-666streamtranscoder-r09-a7def8c0f6",
+      "sha": "a7def8c0f60ba78306f06dbe5c86061c318f9ea7",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/pre-666streamtranscoder-r10-5b1db9590f",
+      "sha": "5b1db9590f8c33051f6371e591729c07b0054c5f",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/pre-666streamtranscoder-r11-6e0f65e7e8",
+      "sha": "6e0f65e7e84003f6291f6fcceced2f60c8929028",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/pre-666streamtranscoder-v3.0-20261123-54982154",
+      "sha": "54982154fc6c765edfa99745b07881149b5dfad8",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/pre-666streamtranscoder-write-20261123-ce87dde",
+      "sha": "ce87dde6629376acf5b44b662a6224c9c8c264fd",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "recovery/666streamtranscoder-chat-r14.1-20261215",
+      "sha": "36f56e7270b2c3139c4be6ad28dc4d05732d9520",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "666MAIN_BRAIN",
+      "sha": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+      "status": "direct ref readback observed during recovery"
+    },
+    {
+      "ref": "backup/666streamtranscoder-chat-delivery-electron-20261215",
+      "sha": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+      "status": "direct ref readback observed during recovery"
+    }
+  ],
+  "full_project_tree_comparison": {
+    "R14_1_CAS": {
+      "changed": [
+        "build/build.ps1",
+        "radiostreamer/selftest.py"
+      ],
+      "added": [],
+      "removed": []
+    },
+    "SOURCE_FIRST": {
+      "changed": [
+        ".gitignore"
+      ],
+      "added": [
+        "START.bat",
+        "developer/ControlCenter.ps1",
+        "developer/Delta.ps1",
+        "developer/README-DE.md",
+        "developer/RuntimeTools.ps1",
+        "developer/SourceDependencies.ps1",
+        "developer/Tasks.ps1",
+        "developer/Test-Delta.ps1"
+      ],
+      "removed": []
+    }
+  },
+  "original_provenance_blob": "3665478b1a9629fb26ed62645ad713b3d4af38a9",
+  "original_zip_file_count": 50,
+  "imported_manifest_entries": 43,
+  "original_binary_assets_restore_tool_blob": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+  "original_parity": "Historical 43/43, exact final tree/provenance recheck required; no physical/functional acceptance inferred.",
+  "source_build_control_tree": "c39c4b6070a8fe25460aa07645a300eb2caee840",
+  "other_chat": {
+    "branch": "recovery/666streamtranscoder-chat-r14.1-20261215",
+    "revision": "36f56e7270b2c3139c4be6ad28dc4d05732d9520",
+    "path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_R14_1_CAUSAL_REPAIR_20261213",
+    "status": "separate recovery, not overwritten, content not merged"
+  },
+  "semantic_findings": [
+    {
+      "path": "electron-ui/index.html",
+      "blob": "c8ed0925405eef725cda179a4039341569655ea1",
+      "finding": "Actual R14 is a presentation/status preview with gated GO LIVE/OFF AIR/SKIP, disabled gain controls, separate original GUI launcher and explicitly unbound playlist data; not final single Electron UI."
+    },
+    {
+      "path": "electron-ui/command-gate.cjs",
+      "blob": "74e5f2972139e1b21206180a4ab4eeec13d18f84",
+      "finding": "Same-user opt-in, HMAC-signed allowlist go_live/off_air/skip; session/PID, nonce and pending request restrictions. Preserve security; extend explicit contracts rather than bypass."
+    },
+    {
+      "path": "radiostreamer/resin3/control_plane.py",
+      "blob": "d55abf6b3da4da0dc1c469724bf0a5ff20b25bcb",
+      "finding": "Thread-safe gain 0–200%, monitor tap pre-stream gain, peak dBFS, route description and loop protection, connection watch, bounded backoff. Existing runtime capability not equal to full UI binding."
+    },
+    {
+      "path": "radiostreamer/resin3/output_router.py",
+      "blob": "68229b1b838fdf2635873bf093316081b9690933",
+      "finding": "One cfg selected for Icecast or Shoutcast. Multi-target registry, fan-out and independent live output lifecycle remain open."
+    },
+    {
+      "path": "radiostreamer/lastfm.py",
+      "blob": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "finding": "Still present. Creator authorizes removal from active product, not destruction of preserved original."
+    },
+    {
+      "path": "README.md",
+      "blob": "c100e89160375a8ebcc8e3db6bd7ec9153fcf04e",
+      "finding": "Existing automatic and Skip crossfade 3–15 s/default 8, persistent PCM/encoder/socket, HTTP(S) relay, independent monitor, device routing and stable IMMDevice. Manual A/B crossfader and full player remain separate open requirements."
+    },
+    {
+      "path": "tools/restore_original_assets.py",
+      "blob": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "finding": "Nine binary assets pinned to original Git blob hashes. Restore only if exact match; no assets newly downloaded or published in recovery."
+    },
+    {
+      "path": "developer/README-DE.md",
+      "blob": "665ae16f8f7867ca9292798ab18a35cf0521b1ec",
+      "finding": "Local WinForms/PowerShell START.bat, dependency setup, local Python/Electron run, portable/setup, tests, archived build output and guarded Delta/Rollback. Separate from app; no cloud uploads."
+    }
+  ]
+}
