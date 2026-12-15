@@ -1,0 +1,132 @@
+{
+  "schema": "666streamtranscoder-recovery-readback-v1",
+  "status": "BODY_DIRECT_VERIFIED",
+  "body_commit": "8cd091554191a56610a4d2d01c81286007bd4cb1",
+  "body_tree": "d8d6da5ab7ef50b3f1294f499dd2bf290359d304",
+  "recovery_subtree": "7ec7b5ad651dd8c078df2fc6788f07ec3a116b15",
+  "body_file_count": 450,
+  "source_snapshots": [
+    {
+      "name": "R14_DELIVERY",
+      "revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "tree": "f4ad0ba9bbe724aceca817d38a02d008f212e813",
+      "files": 143,
+      "branch": "feature/666streamtranscoder-r14-windows-delivery-20261213"
+    },
+    {
+      "name": "R14_1_CAS",
+      "revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "tree": "16f43665de004e89320515735d3d808b2b64dbc6",
+      "files": 143,
+      "branch": "feature/666streamtranscoder-r14.1-cas-20261213"
+    },
+    {
+      "name": "SOURCE_FIRST",
+      "revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "tree": "13887838bd50f7991810516921504142f8dc5ee5",
+      "files": 151,
+      "branch": "feature/666streamtranscoder-source-first-20261215"
+    }
+  ],
+  "exact_snapshot_tree_matches": 3,
+  "workflow_blob_count": 6,
+  "new_document_content_readbacks": [
+    {
+      "path": "DEVELOPMENT_HISTORY.md",
+      "blob_sha": "2a25792d8716130037057c3cfa3033611e987c86",
+      "content_readback": "VERIFIED",
+      "size_bytes": 8320
+    },
+    {
+      "path": "EVIDENCE/CI_READBACK.json",
+      "blob_sha": "4d9cf98bf75c89d3bc1cf559e14bec67e5b42e07",
+      "content_readback": "VERIFIED",
+      "size_bytes": 7092
+    },
+    {
+      "path": "EVIDENCE/INPUT_REFERENCES.json",
+      "blob_sha": "c62bef37eb866f4bd82aca13c62e175e95b5bff3",
+      "content_readback": "VERIFIED",
+      "size_bytes": 8162
+    },
+    {
+      "path": "EVIDENCE/REPOSITORY_COMPARISON.json",
+      "blob_sha": "a564d98522b431b47ba2b34a9bae8b4a648d7f87",
+      "content_readback": "VERIFIED",
+      "size_bytes": 11273
+    },
+    {
+      "path": "OPEN_TASKS.md",
+      "blob_sha": "c8d80bd6981f2bd9ed09cd2010a58d4477e40664",
+      "content_readback": "VERIFIED",
+      "size_bytes": 6889
+    },
+    {
+      "path": "SOURCE/CHAT_UI_FUNCTIONAL_SPEC.json",
+      "blob_sha": "837c2c92c31296d3f764078dab9609f2e0885718",
+      "content_readback": "VERIFIED",
+      "size_bytes": 5484
+    },
+    {
+      "path": "SOURCE/README.md",
+      "blob_sha": "f35c52d211b11bf8a58124a3eacedce958b5c59c",
+      "content_readback": "VERIFIED",
+      "size_bytes": 1101
+    }
+  ],
+  "original_manifest_parity": [
+    {
+      "snapshot": "R14_DELIVERY",
+      "matched": 43,
+      "expected": 43
+    },
+    {
+      "snapshot": "R14_1_CAS",
+      "matched": 43,
+      "expected": 43
+    },
+    {
+      "snapshot": "SOURCE_FIRST",
+      "matched": 43,
+      "expected": 43
+    }
+  ],
+  "uploaded_original_overlap": {
+    "matched": 41,
+    "total": 50,
+    "asset_restore_open": 9
+  },
+  "scope_check": {
+    "root_added": [],
+    "root_removed": [],
+    "root_changed": [
+      "PROJECTS"
+    ],
+    "projects_added": [],
+    "projects_removed": [],
+    "projects_changed": [
+      "666StreamTranscoder"
+    ],
+    "project_added": [
+      "DEVELOPMENT_RECOVERY"
+    ],
+    "project_removed": [],
+    "project_existing_entries_changed": [],
+    "other_projects_and_workflows_unchanged": true,
+    "scope": "Direct base/body tree comparison"
+  },
+  "backup": {
+    "branch": "backup/666streamtranscoder-chat-delivery-electron-20261215",
+    "head": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+    "status": "DIRECT_READBACK_VERIFIED"
+  },
+  "publication": {
+    "branch": "recovery/666streamtranscoder-chat-delivery-electron-20261215",
+    "expected_previous_head": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+    "method": "single non-force CAS update after closure object readback",
+    "status_at_receipt": "not yet published; verify final branch ref externally",
+    "server_side_branch_protection": "NOT_CONFIGURED_BY_THIS_RECOVERY"
+  },
+  "no_build_no_merge_no_promotion": true,
+  "secret_handling": "No new private credentials or raw screenshots/chat exports uploaded. Existing public code is preserved; no comprehensive new secret scan claimed."
+}

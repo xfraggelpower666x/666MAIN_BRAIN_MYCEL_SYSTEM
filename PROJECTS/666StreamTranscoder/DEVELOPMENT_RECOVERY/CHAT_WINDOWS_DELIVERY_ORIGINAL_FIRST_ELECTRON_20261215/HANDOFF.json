@@ -1,0 +1,175 @@
+{
+  "schema": "666streamtranscoder-development-recovery-handoff-v1",
+  "system": "666StreamTranscoder",
+  "handoff_id": "CHAT_WINDOWS_DELIVERY_ORIGINAL_FIRST_ELECTRON_20261215",
+  "source_chat": {
+    "label": "666StreamTranscoder Windows Delivery / ORIGINAL FIRST / Electron",
+    "period": "2026-12-13 to 2026-12-15",
+    "source_scope": "Current available chat and project-specific evidence of attached RESIN 3.0 export (24 messages, 2026-11-23). Not a claim of full recovery of unavailable earlier chats."
+  },
+  "goal": "Vollständige Sicherung der vorhandenen Entwicklungsvarianten und neuen Creator-Anforderungen ohne Capability-Verlust, keine Live-Promotion, nächste Entwicklung lokal.",
+  "repository": {
+    "name": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+    "path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_WINDOWS_DELIVERY_ORIGINAL_FIRST_ELECTRON_20261215",
+    "branch": "recovery/666streamtranscoder-chat-delivery-electron-20261215",
+    "backup_branch": "backup/666streamtranscoder-chat-delivery-electron-20261215",
+    "base_commit": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+    "saved_revision": "8cd091554191a56610a4d2d01c81286007bd4cb1",
+    "commit_sha": "8cd091554191a56610a4d2d01c81286007bd4cb1",
+    "tree_sha": "d8d6da5ab7ef50b3f1294f499dd2bf290359d304",
+    "body_recovery_tree": "7ec7b5ad651dd8c078df2fc6788f07ec3a116b15",
+    "closure_note": "HANDOFF is written after direct body readback. A Git commit cannot embed its own hash. Final closure commit is the head of the recovery branch after CAS and must contain this handoff and exact manifest blob."
+  },
+  "source_snapshots": [
+    {
+      "name": "R14_DELIVERY",
+      "revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "tree": "f4ad0ba9bbe724aceca817d38a02d008f212e813",
+      "files": 143,
+      "branch": "feature/666streamtranscoder-r14-windows-delivery-20261213"
+    },
+    {
+      "name": "R14_1_CAS",
+      "revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "tree": "16f43665de004e89320515735d3d808b2b64dbc6",
+      "files": 143,
+      "branch": "feature/666streamtranscoder-r14.1-cas-20261213"
+    },
+    {
+      "name": "SOURCE_FIRST",
+      "revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "tree": "13887838bd50f7991810516921504142f8dc5ee5",
+      "files": 151,
+      "branch": "feature/666streamtranscoder-source-first-20261215"
+    }
+  ],
+  "file_manifest": {
+    "path": "RECOVERY_MANIFEST.json",
+    "blob_sha": "e64baae84ab079ea107f524ef0d736f82709bfa3",
+    "logical_files": 454,
+    "source_snapshot_files": 437,
+    "historical_workflows": 6,
+    "new_recovery_files": 11,
+    "coverage": "Complete path-by-path manifest of all 454 logical files; self and handoff hashes resolved through final Git tree."
+  },
+  "implemented_existing_capabilities": [
+    "Original 3DX 1.3.0 functional core and imported legacy 43/43 per snapshot",
+    "Icecast/Shoutcast protocol primitives, playlist and media resolver, existing now playing, mic/ducking, local server",
+    "Resin 3 native adapters, persistent PCM/FFmpeg, auto/Skip crossfade, HTTP(S) relay, independent monitor/gain/meter, routing/feedback protection",
+    "R09 lifecycle, R10 deterministic routing, R11 IMMDevice identities",
+    "R13 privacy/stale-status, R14 allowlisted same-user opt-in command gate and partial Electron UI",
+    "R14.1 bundled monitor and stale-artifact safeguards plus R14 runner repair (divergent variants)",
+    "Source First local START.bat, developer control center, dependencies, delta/rollback, local build tooling",
+    "Historical R14 unsigned prerelease and 151-file Source ZIP delivery"
+  ],
+  "changes_vs_common_base": {
+    "R14_DELIVERY": "Same project tree as observed main; publication-only workflow successor",
+    "R14_1_CAS": [
+      "build/build.ps1",
+      "radiostreamer/selftest.py"
+    ],
+    "SOURCE_FIRST": {
+      "added": [
+        "START.bat",
+        "developer/ControlCenter.ps1",
+        "developer/Delta.ps1",
+        "developer/README-DE.md",
+        "developer/RuntimeTools.ps1",
+        "developer/SourceDependencies.ps1",
+        "developer/Tasks.ps1",
+        "developer/Test-Delta.ps1"
+      ],
+      "changed": [
+        ".gitignore"
+      ]
+    },
+    "chat_only": "Derived UI/functional specification; no executable new app file authored in this chat. Creator chose 3DX functional base, Resin 3 module, Electron single future UI, audible local monitor, Last.fm removal, Radio Library, multi-broadcast, full player/library, auto/manual fade and virtual cable."
+  },
+  "dependencies": [
+    "Python 3.11 / existing 3DX requirements, optional/bundled sounddevice and NumPy",
+    "FFmpeg and yt-dlp from existing local build/dependency path",
+    "Electron ^35.7.5 and electron-builder ^26.0.12 in observed package.json, Node.js 22 for existing local tooling",
+    "Windows PowerShell/WinForms, existing build scripts, optional Inno Setup for original package path",
+    "WASAPI/IMMDevice and installed device drivers; VB-CABLE licensing/signing/redistribution not approved by recovery",
+    "SQLite proposed for music/radio library, not an installed new dependency"
+  ],
+  "confirmed_tests": {
+    "evidence": "EVIDENCE/CI_READBACK.json",
+    "runs": [
+      45245853133,
+      49157704378,
+      49159863262,
+      49415163299,
+      49418013012,
+      49418203591
+    ],
+    "source_zip": {
+      "files": 151,
+      "bytes": 297890,
+      "sha256": "8e71009a8d62757b0f5dec2a3df6389480a95a2613448111975855f8812c1c12",
+      "public_readback": "historical CI PASS"
+    },
+    "original_parity": "43/43 each of three exact snapshots; 41/50 original ZIP files match preserved original; 9 asset restore paths open",
+    "delta": "DELTA CONTRACT PASS: conflict, traversal, apply, rollback",
+    "windows_hardware": "OPEN; no simulated physical acceptance"
+  },
+  "open_tasks": {
+    "path": "OPEN_TASKS.md",
+    "priority": [
+      "Revalidate branches and Coding-Profi Current/Learning Memory",
+      "Semantic reconciliation of CAS and Delivery build/selftest with Source First local tooling",
+      "Actual Windows monitor diagnosis and protected Electron IPC bindings",
+      "Full original functional Electron parity, library/player/manual crossfade",
+      "Radio source library instead of active Last.fm; independent multi-output relay",
+      "Virtual cable routing and driver consent/licensing",
+      "Local build, actual physical Windows/provider acceptance, no production promotion"
+    ]
+  },
+  "conflicts": [
+    "Electron currently preview/partial controls plus original GUI launcher; not yet single complete main UI.",
+    "Existing automatic crossfade range 3–15 s; chat illustration 0–30 s is not implemented. Existing gain 0–200% must not be silently narrowed.",
+    "CAS and Delivery build/selftest differences require semantic reconciliation; no automatic replacement by newer date.",
+    "Source First developer tooling distinct from end-user UI and separate 666BUILD_CONTROL.",
+    "Original imported 43 files differ from upstream ZIP 50 due nine binary assets and two import-side files.",
+    "Original user speaker-silence cause not verified; existing monitor path is not a proof of actual Windows audible output.",
+    "No autonomous Coding-Profi agent execution or complete Learning Memory consultation established."
+  ],
+  "integration_hints": [
+    "Read EVIDENCE/REPOSITORY_COMPARISON.json and all source snapshots before coding.",
+    "Preserve existing native audio/protocol/security code; extend actual missing contracts only.",
+    "Do not execute recovery workflow copies. No cloud EXE builds. Keep PROJECTS/666BUILD_CONTROL untouched.",
+    "Read other chat recovery separately: recovery/666streamtranscoder-chat-r14.1-20261215 at observed 36f56e7270b2c3139c4be6ad28dc4d05732d9520; no automatic merge.",
+    "Original external archives are evidence and not new dependencies or published drivers; see EVIDENCE/INPUT_REFERENCES.json."
+  ],
+  "readback": {
+    "status": "BODY_DIRECT_VERIFIED",
+    "receipt_path": "EVIDENCE/RECOVERY_READBACK.json",
+    "receipt_blob": "0347dbdb6e79482060d34f496e3cd89748e6d08f",
+    "body_files": 450,
+    "expected_final_files": 454,
+    "original_parity": "129/129 imported legacy blob bindings across 3 snapshots",
+    "publication_gate": "Verify exact closure commit/tree and branch lease; final branch readback after CAS is required. No mutation after pointer publication in this operation."
+  },
+  "governance": {
+    "zero_capability_loss": true,
+    "source_first": true,
+    "local_build": true,
+    "no_cloud_exe_builds": true,
+    "no_production_promotion": true,
+    "no_unreviewed_merges": true,
+    "no_deleted_developments": true,
+    "no_new_secrets": true,
+    "build_control_unchanged": true,
+    "prechange_backup": true,
+    "production": "HOLD",
+    "cost": "ZERO-ZERO-ZERO; no new paid operation or build initiated",
+    "server_side_branch_protection": "OPEN; isolated backup + non-force CAS used"
+  },
+  "remaining_gaps": [
+    "Unavailable original bytes from earlier aborted conversations remain OPEN.",
+    "Raw uploaded archives/screenshots/chat export not republished; only verified inventory and sanitized observations. Full third-party license/driver audit open.",
+    "Full independent specialist execution and Learning Memory, ST-A01..ST-A17 detailed prior receipts, and native hardware acceptance open.",
+    "No new application code or tests produced by this recovery."
+  ],
+  "next_executable_step": "Read current recovery branch and validate manifest/receipt, then reconcile two divergent build/selftest files and existing monitor path against Source First candidate. Do not start a build or merge as part of handoff readback."
+}

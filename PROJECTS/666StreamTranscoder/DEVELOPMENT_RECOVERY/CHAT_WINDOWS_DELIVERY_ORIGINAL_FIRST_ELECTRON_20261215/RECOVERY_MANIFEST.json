@@ -1,0 +1,4115 @@
+{
+  "schema": "666streamtranscoder-recovery-manifest-v1",
+  "recovery_id": "CHAT_WINDOWS_DELIVERY_ORIGINAL_FIRST_ELECTRON_20261215",
+  "repo": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+  "branch": "recovery/666streamtranscoder-chat-delivery-electron-20261215",
+  "backup": "backup/666streamtranscoder-chat-delivery-electron-20261215",
+  "base_commit": "b9ce22debb925903c824bc4e6eff95321e6b7556",
+  "body_commit": "8cd091554191a56610a4d2d01c81286007bd4cb1",
+  "body_tree": "d8d6da5ab7ef50b3f1294f499dd2bf290359d304",
+  "body_recovery_tree": "7ec7b5ad651dd8c078df2fc6788f07ec3a116b15",
+  "path": "PROJECTS/666StreamTranscoder/DEVELOPMENT_RECOVERY/CHAT_WINDOWS_DELIVERY_ORIGINAL_FIRST_ELECTRON_20261215",
+  "production": "HOLD",
+  "cost_policy": "ZERO-ZERO-ZERO",
+  "source_policy": "SOURCE FIRST / LOCAL BUILD / NO CLOUD EXE BUILDS",
+  "source_snapshots": [
+    {
+      "name": "R14_DELIVERY",
+      "revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "tree": "f4ad0ba9bbe724aceca817d38a02d008f212e813",
+      "files": 143,
+      "branch": "feature/666streamtranscoder-r14-windows-delivery-20261213"
+    },
+    {
+      "name": "R14_1_CAS",
+      "revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "tree": "16f43665de004e89320515735d3d808b2b64dbc6",
+      "files": 143,
+      "branch": "feature/666streamtranscoder-r14.1-cas-20261213"
+    },
+    {
+      "name": "SOURCE_FIRST",
+      "revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "tree": "13887838bd50f7991810516921504142f8dc5ee5",
+      "files": 151,
+      "branch": "feature/666streamtranscoder-source-first-20261215"
+    }
+  ],
+  "source_snapshot_file_count": 437,
+  "workflow_file_count": 6,
+  "body_document_count": 7,
+  "closure_document_count": 4,
+  "body_file_count": 450,
+  "final_logical_file_count": 454,
+  "original_parity": [
+    {
+      "snapshot": "R14_DELIVERY",
+      "matched": 43,
+      "expected": 43
+    },
+    {
+      "snapshot": "R14_1_CAS",
+      "matched": 43,
+      "expected": 43
+    },
+    {
+      "snapshot": "SOURCE_FIRST",
+      "matched": 43,
+      "expected": 43
+    }
+  ],
+  "file_manifest": [
+    {
+      "path": "DEVELOPMENT_HISTORY.md",
+      "blob_sha": "2a25792d8716130037057c3cfa3033611e987c86",
+      "mode": "100644",
+      "size_bytes": 8320,
+      "kind": "new_recovery_document"
+    },
+    {
+      "path": "EVIDENCE/CI_READBACK.json",
+      "blob_sha": "4d9cf98bf75c89d3bc1cf559e14bec67e5b42e07",
+      "mode": "100644",
+      "size_bytes": 7092,
+      "kind": "new_recovery_document"
+    },
+    {
+      "path": "EVIDENCE/INPUT_REFERENCES.json",
+      "blob_sha": "c62bef37eb866f4bd82aca13c62e175e95b5bff3",
+      "mode": "100644",
+      "size_bytes": 8162,
+      "kind": "new_recovery_document"
+    },
+    {
+      "path": "EVIDENCE/ORIGINAL_PARITY.json",
+      "blob_sha": "590468283ea4fe26a3b500e90ba61b83c7fec3f8",
+      "mode": "100644",
+      "kind": "closure_evidence"
+    },
+    {
+      "path": "EVIDENCE/RECOVERY_READBACK.json",
+      "blob_sha": "0347dbdb6e79482060d34f496e3cd89748e6d08f",
+      "mode": "100644",
+      "kind": "closure_evidence"
+    },
+    {
+      "path": "EVIDENCE/REPOSITORY_COMPARISON.json",
+      "blob_sha": "a564d98522b431b47ba2b34a9bae8b4a648d7f87",
+      "mode": "100644",
+      "size_bytes": 11273,
+      "kind": "new_recovery_document"
+    },
+    {
+      "path": "OPEN_TASKS.md",
+      "blob_sha": "c8d80bd6981f2bd9ed09cd2010a58d4477e40664",
+      "mode": "100644",
+      "size_bytes": 6889,
+      "kind": "new_recovery_document"
+    },
+    {
+      "path": "SOURCE/CHAT_UI_FUNCTIONAL_SPEC.json",
+      "blob_sha": "837c2c92c31296d3f764078dab9609f2e0885718",
+      "mode": "100644",
+      "size_bytes": 5484,
+      "kind": "new_recovery_document"
+    },
+    {
+      "path": "SOURCE/README.md",
+      "blob_sha": "f35c52d211b11bf8a58124a3eacedce958b5c59c",
+      "mode": "100644",
+      "size_bytes": 1101,
+      "kind": "new_recovery_document"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/.gitignore",
+      "blob_sha": "ab09f6df8d0d942594e965405e8724341e4788ad",
+      "mode": "100644",
+      "size_bytes": 164,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": ".gitignore"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/666StreamTranscoder.py",
+      "blob_sha": "d14ec936984f649da42fd56d5b3f8523fa5d53e8",
+      "mode": "100644",
+      "size_bytes": 138,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "666StreamTranscoder.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/build/build.ps1",
+      "blob_sha": "fde9a149c53d7c4c9d34473fe9d0770f1ed4d660",
+      "mode": "100644",
+      "size_bytes": 7690,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "build/build.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/build/installer.iss",
+      "blob_sha": "6f67bc9da685a36828462c5eba8e85bd61d7c114",
+      "mode": "100644",
+      "size_bytes": 1369,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "build/installer.iss"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/build/make_icon.py",
+      "blob_sha": "3daf8280c3d8aae2ac29b2bc6de6cbbab2b61c24",
+      "mode": "100644",
+      "size_bytes": 1086,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "build/make_icon.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/build/R14_BUILD_WINDOWS.ps1",
+      "blob_sha": "12bae80c06fa5efe53d549a3c735d234999a2692",
+      "mode": "100644",
+      "size_bytes": 4130,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "build/R14_BUILD_WINDOWS.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/CHANGELOG.md",
+      "blob_sha": "932995da0b660d4f2aa87e45f13ca5c141bc55c2",
+      "mode": "100644",
+      "size_bytes": 6537,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "CHANGELOG.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/ARCHITECTURE.md",
+      "blob_sha": "86e4411361bf27b0aad32759f311ecd2440f2eda",
+      "mode": "100644",
+      "size_bytes": 3467,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/ARCHITECTURE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/images/how-it-works.svg",
+      "blob_sha": "d1f252eaf28ff7273af7508b707d7042d03a89d6",
+      "mode": "100644",
+      "size_bytes": 2814,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/images/how-it-works.svg"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/make_screenshots.py",
+      "blob_sha": "1ac7e231c723c9e6d5ead9c4d8fb11801d58cffc",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/make_screenshots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/R07_ACCEPTANCE.md",
+      "blob_sha": "de9982231a90409d7d13f3d32661734bccdfaace",
+      "mode": "100644",
+      "size_bytes": 2706,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/R07_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/R11_WINDOWS_HARDWARE_ACCEPTANCE.md",
+      "blob_sha": "7f22899b81b643b610b74ebdc76cc8bc908c1936",
+      "mode": "100644",
+      "size_bytes": 3701,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/R11_WINDOWS_HARDWARE_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/R12_1_ELECTRON_PREVIEW_STARTER.md",
+      "blob_sha": "266fc31c2f4fd17c78b857970f066f35d44c7dd9",
+      "mode": "100644",
+      "size_bytes": 2367,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/R12_1_ELECTRON_PREVIEW_STARTER.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/R12_2_ELECTRON_NEON_POLISH.md",
+      "blob_sha": "eb5630cb514c8b49e356da5f137d8473ad376fca",
+      "mode": "100644",
+      "size_bytes": 1628,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/R12_2_ELECTRON_NEON_POLISH.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/R12_ELECTRON_UI_ARCHITECTURE.md",
+      "blob_sha": "97c2ba6ca955fc6624ec3a41eb2657c6f396e801",
+      "mode": "100644",
+      "size_bytes": 3066,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/R12_ELECTRON_UI_ARCHITECTURE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/R13_ELECTRON_READONLY_BRIDGE.md",
+      "blob_sha": "fd45782e0c1ab302e32025064e4605675d4b8b50",
+      "mode": "100644",
+      "size_bytes": 2729,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/R13_ELECTRON_READONLY_BRIDGE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+      "blob_sha": "4e99fbf3c4d978a63d5e919549a4e00414e0987c",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/docs/RESIN_3_MODULES.md",
+      "blob_sha": "d07117984e5cc59605d10d1ce0b672b16b9aee7c",
+      "mode": "100644",
+      "size_bytes": 4338,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "docs/RESIN_3_MODULES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/builder-r14.json",
+      "blob_sha": "d2af7a7bfa4c1d0a048bc7c65450c6cf1d9c9904",
+      "mode": "100644",
+      "size_bytes": 1052,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/builder-r14.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/command-gate.cjs",
+      "blob_sha": "74e5f2972139e1b21206180a4ab4eeec13d18f84",
+      "mode": "100644",
+      "size_bytes": 2039,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/command-gate.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/index.html",
+      "blob_sha": "c8ed0925405eef725cda179a4039341569655ea1",
+      "mode": "100644",
+      "size_bytes": 4435,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/index.html"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/main.cjs",
+      "blob_sha": "5efe61e125aeffff8b51559a3cf47116e988202d",
+      "mode": "100644",
+      "size_bytes": 4538,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/main.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/neon-polish.css",
+      "blob_sha": "18934958f489cd467c6e1c1474f32ded15e5428e",
+      "mode": "100644",
+      "size_bytes": 3601,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/neon-polish.css"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/package.json",
+      "blob_sha": "19419f7da0a6e6234ee742fa0c801b06baea2ad9",
+      "mode": "100644",
+      "size_bytes": 1518,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/package.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/preload.cjs",
+      "blob_sha": "e8705756b6ffef8575a2b49399e7c920d28587fe",
+      "mode": "100644",
+      "size_bytes": 541,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/preload.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/renderer.js",
+      "blob_sha": "f3631a73bdae1eb1e18445011c692794a26aa7ac",
+      "mode": "100644",
+      "size_bytes": 4622,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/renderer.js"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/START_ELECTRON_PREVIEW.cmd",
+      "blob_sha": "b76110f404594ce32769c6755a027687ea195d97",
+      "mode": "100644",
+      "size_bytes": 1733,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/START_ELECTRON_PREVIEW.cmd"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/status-contract.cjs",
+      "blob_sha": "323aaeebfae2726009336d9dff65ac7eaae2dd83",
+      "mode": "100644",
+      "size_bytes": 1715,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/status-contract.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/style.css",
+      "blob_sha": "bb8a59981c46345e64a51120672c4ef177e8646d",
+      "mode": "100644",
+      "size_bytes": 3939,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/style.css"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/electron-ui/tests/security.test.cjs",
+      "blob_sha": "991bb6c39ce5a9b8390195685f0c7cf71ff3342e",
+      "mode": "100644",
+      "size_bytes": 4688,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "electron-ui/tests/security.test.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/IMPORT_STATUS.md",
+      "blob_sha": "d7ce0b2293e53d1b972f457d5ddabaa7c85532ae",
+      "mode": "100644",
+      "size_bytes": 5046,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "IMPORT_STATUS.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/.gitignore",
+      "blob_sha": "ab09f6df8d0d942594e965405e8724341e4788ad",
+      "mode": "100644",
+      "size_bytes": 164,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/.gitignore"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/build.ps1",
+      "blob_sha": "a894d05df92b9ffb01e5556125a5beb3f6401680",
+      "mode": "100644",
+      "size_bytes": 7719,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/build.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/installer.iss",
+      "blob_sha": "6f67bc9da685a36828462c5eba8e85bd61d7c114",
+      "mode": "100644",
+      "size_bytes": 1369,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/installer.iss"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/make_icon.py",
+      "blob_sha": "3daf8280c3d8aae2ac29b2bc6de6cbbab2b61c24",
+      "mode": "100644",
+      "size_bytes": 1086,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/make_icon.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/CHANGELOG.md",
+      "blob_sha": "0fc45f97ad8a71328fc7e0736ed897452118dc3d",
+      "mode": "100644",
+      "size_bytes": 4222,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/CHANGELOG.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/docs/images/how-it-works.svg",
+      "blob_sha": "d1f252eaf28ff7273af7508b707d7042d03a89d6",
+      "mode": "100644",
+      "size_bytes": 2814,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/docs/images/how-it-works.svg"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/docs/make_screenshots.py",
+      "blob_sha": "1ac7e231c723c9e6d5ead9c4d8fb11801d58cffc",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/docs/make_screenshots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/IMPORT_STATUS.md",
+      "blob_sha": "a6bceb7e8959f7f56ff66bfaa0f5b96051335aa3",
+      "mode": "100644",
+      "size_bytes": 1562,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/IMPORT_STATUS.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/LICENSE",
+      "blob_sha": "a530a27e1f8e6bae9644a6c168b48a1487d69f69",
+      "mode": "100644",
+      "size_bytes": 1064,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/LICENSE"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/RadioStreamer.py",
+      "blob_sha": "02367a452dddc78f47ac8798dc1636ad388fe30b",
+      "mode": "100644",
+      "size_bytes": 590,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/RadioStreamer.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/__init__.py",
+      "blob_sha": "1cf5837f07b4c8be4afe4acb5d0a67ba14132abc",
+      "mode": "100644",
+      "size_bytes": 191,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/capture.py",
+      "blob_sha": "4a14b99b0cf7a87405e17ac2d51ed61d76b04cda",
+      "mode": "100644",
+      "size_bytes": 19901,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/config.py",
+      "blob_sha": "02583b3aa1350306adc159750d02bbc93e505cb0",
+      "mode": "100644",
+      "size_bytes": 8347,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/config.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/engine.py",
+      "blob_sha": "82efd9dd65062cb7bfc1980041cdc8ecdb875152",
+      "mode": "100644",
+      "size_bytes": 35419,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/gui.py",
+      "blob_sha": "7430ce3813c99beaa3695b2e99036c99f8672528",
+      "mode": "100644",
+      "size_bytes": 55345,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/gui.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/lastfm.py",
+      "blob_sha": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "mode": "100644",
+      "size_bytes": 5132,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/lastfm.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/localserver.py",
+      "blob_sha": "df00ce200e1be93926c4041a2ec58ff3ec15d375",
+      "mode": "100644",
+      "size_bytes": 10476,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/localserver.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/media.py",
+      "blob_sha": "0047f1e8b859c8b2603a06fbf7c3407f0bab498b",
+      "mode": "100644",
+      "size_bytes": 15586,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/media.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/nowplaying.py",
+      "blob_sha": "957dcec7dabd8ee121d5aa32a33eff44306fd320",
+      "mode": "100644",
+      "size_bytes": 4605,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/nowplaying.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/protocol.py",
+      "blob_sha": "615161bec6c47aca894f4b91348ac85aff0f19d8",
+      "mode": "100644",
+      "size_bytes": 6778,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/protocol.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/selftest.py",
+      "blob_sha": "1870e6cdc35906b156616a590d2c5333ac652bbd",
+      "mode": "100644",
+      "size_bytes": 5926,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/selftest.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/theme.py",
+      "blob_sha": "14e6b8be6e6ef3b801538bfcb7d675d57b4a1035",
+      "mode": "100644",
+      "size_bytes": 19641,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/theme.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/tools.py",
+      "blob_sha": "bc4a8fb893c7905f674e00e726c26176e484c4d3",
+      "mode": "100644",
+      "size_bytes": 4591,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/tools.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/tunnel.py",
+      "blob_sha": "a0ae754d5964d5e99c5aee8eb1dc3d9d189aa543",
+      "mode": "100644",
+      "size_bytes": 5380,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/tunnel.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/upnp.py",
+      "blob_sha": "56ddeb603306c1d5168f4170aefe5367e3c9d206",
+      "mode": "100644",
+      "size_bytes": 5226,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/upnp.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/wizard.py",
+      "blob_sha": "5efd8333bf58bec9bad356a01c61fe60ae9b8f43",
+      "mode": "100644",
+      "size_bytes": 23891,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/wizard.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/README.md",
+      "blob_sha": "ba0788dd71fcd11142ce44ac8377b4d6b2828600",
+      "mode": "100644",
+      "size_bytes": 9574,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/README.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/requirements-build.txt",
+      "blob_sha": "7eac460216e572e0cdfff01c7ba1088d4fd921c5",
+      "mode": "100644",
+      "size_bytes": 50,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/requirements-build.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/requirements.txt",
+      "blob_sha": "a71928dd4d5748536049cb35ae5a16795d9814b7",
+      "mode": "100644",
+      "size_bytes": 218,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/requirements.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/Start-RadioStreamer.bat",
+      "blob_sha": "64b2e28e0d411db0608196d22e05073055a65859",
+      "mode": "100644",
+      "size_bytes": 357,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/Start-RadioStreamer.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_live.py",
+      "blob_sha": "f517f234f329558ed9f1b3ff5676122b6665b5d4",
+      "mode": "100644",
+      "size_bytes": 1460,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_live.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_local.py",
+      "blob_sha": "690780642716eaab6e84d0e3aa3ab84c67713cb8",
+      "mode": "100644",
+      "size_bytes": 3007,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_local.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_mic.py",
+      "blob_sha": "a915e5b989995755210f0a51a8f4a3d543d0e63f",
+      "mode": "100644",
+      "size_bytes": 2096,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_mic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_shots.py",
+      "blob_sha": "9e4173d8348c2b3a232bb8af44b8e9d5e3e4e096",
+      "mode": "100644",
+      "size_bytes": 1748,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_shots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_test_button.py",
+      "blob_sha": "d57ad826d6c410d82591e1b8f829b6d9cac35e29",
+      "mode": "100644",
+      "size_bytes": 2430,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_test_button.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/mock_server.py",
+      "blob_sha": "4f2c6e7527735f251cc83bd2094ddf4d414e5b5e",
+      "mode": "100644",
+      "size_bytes": 1340,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/mock_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_app_broadcast.py",
+      "blob_sha": "4fa7638842ff8af1154d0d00fb570f250784233d",
+      "mode": "100644",
+      "size_bytes": 1496,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_app_broadcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_app_capture.py",
+      "blob_sha": "a809be0120c5cb7284ba719cae2b26aa0d258825",
+      "mode": "100644",
+      "size_bytes": 2727,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_app_capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_engine.py",
+      "blob_sha": "ee18c9f4c4e118e2665a0bc5cfddbdba302434b7",
+      "mode": "100644",
+      "size_bytes": 1776,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_local_server.py",
+      "blob_sha": "5959d0e85357bcaa22ef8c1aa3119405a133d3d6",
+      "mode": "100644",
+      "size_bytes": 3924,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_local_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/tone.py",
+      "blob_sha": "045c07c24b6e8f011313b84a07956fe6bcb933bb",
+      "mode": "100644",
+      "size_bytes": 956,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/tone.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/THIRD-PARTY-NOTICES.md",
+      "blob_sha": "206b219a1bd8bc116c98f95fae725c3735025149",
+      "mode": "100644",
+      "size_bytes": 1561,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/THIRD-PARTY-NOTICES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/legacy/3dx-radio-streamer-1.3.0/tools/restore_original_assets.py",
+      "blob_sha": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "mode": "100644",
+      "size_bytes": 2017,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tools/restore_original_assets.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/LICENSE",
+      "blob_sha": "a530a27e1f8e6bae9644a6c168b48a1487d69f69",
+      "mode": "100644",
+      "size_bytes": 1064,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "LICENSE"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/RadioStreamer.py",
+      "blob_sha": "02367a452dddc78f47ac8798dc1636ad388fe30b",
+      "mode": "100644",
+      "size_bytes": 590,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "RadioStreamer.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/__init__.py",
+      "blob_sha": "1cf5837f07b4c8be4afe4acb5d0a67ba14132abc",
+      "mode": "100644",
+      "size_bytes": 191,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/capture.py",
+      "blob_sha": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+      "mode": "100644",
+      "size_bytes": 22500,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/config.py",
+      "blob_sha": "e7df96071e2f120d16c1fff6e91a24ba6cbdb95c",
+      "mode": "100644",
+      "size_bytes": 8562,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/config.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/engine.py",
+      "blob_sha": "c7c9bb8b2380b39b9a322eb9c741ece8ba0e8619",
+      "mode": "100644",
+      "size_bytes": 45586,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/gui.py",
+      "blob_sha": "845f0687ed44a5d705393f12d83d2d80dd797a67",
+      "mode": "100644",
+      "size_bytes": 68417,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/gui.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/lastfm.py",
+      "blob_sha": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "mode": "100644",
+      "size_bytes": 5132,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/lastfm.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/localserver.py",
+      "blob_sha": "df00ce200e1be93926c4041a2ec58ff3ec15d375",
+      "mode": "100644",
+      "size_bytes": 10476,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/localserver.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/media.py",
+      "blob_sha": "0047f1e8b859c8b2603a06fbf7c3407f0bab498b",
+      "mode": "100644",
+      "size_bytes": 15586,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/media.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/nowplaying.py",
+      "blob_sha": "957dcec7dabd8ee121d5aa32a33eff44306fd320",
+      "mode": "100644",
+      "size_bytes": 4605,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/nowplaying.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/protocol.py",
+      "blob_sha": "615161bec6c47aca894f4b91348ac85aff0f19d8",
+      "mode": "100644",
+      "size_bytes": 6778,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/protocol.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/__init__.py",
+      "blob_sha": "f12d9fd631a3f1029022baf1557cabd77960aead",
+      "mode": "100644",
+      "size_bytes": 566,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/control_plane.py",
+      "blob_sha": "d55abf6b3da4da0dc1c469724bf0a5ff20b25bcb",
+      "mode": "100644",
+      "size_bytes": 5980,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/control_plane.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/desktop_command.py",
+      "blob_sha": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+      "mode": "100644",
+      "size_bytes": 3778,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/desktop_command.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/desktop_status.py",
+      "blob_sha": "4d92c7682dfec2839c7f32795c56097c15c5ff40",
+      "mode": "100644",
+      "size_bytes": 2551,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/desktop_status.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/encoder_engine.py",
+      "blob_sha": "cdddde47177131d701178d4a03b912d11d415904",
+      "mode": "100644",
+      "size_bytes": 1677,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/encoder_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/encoder.py",
+      "blob_sha": "6ca7dffd7372b0d9c867aff55587f6b79489a631",
+      "mode": "100644",
+      "size_bytes": 630,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/encoder.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/input_router.py",
+      "blob_sha": "c73b895ba0bf402ed3f1a184ec436a73df6076a0",
+      "mode": "100644",
+      "size_bytes": 1984,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/input_router.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/monitor_engine.py",
+      "blob_sha": "2835eecb4ebb9d6d0eab9818f9fcad8f41df50ee",
+      "mode": "100644",
+      "size_bytes": 7080,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/monitor_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/output_engine.py",
+      "blob_sha": "c17ca0f0e80bf5181aac2322b472e51a2345079d",
+      "mode": "100644",
+      "size_bytes": 567,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/output_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/output_icecast.py",
+      "blob_sha": "27a4ba882731b92f6f7e0ed74b6d1b795ff98e09",
+      "mode": "100644",
+      "size_bytes": 309,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/output_icecast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/output_router.py",
+      "blob_sha": "68229b1b838fdf2635873bf093316081b9690933",
+      "mode": "100644",
+      "size_bytes": 495,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/output_router.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/output_shoutcast.py",
+      "blob_sha": "501dd9829b321e757ccfe42eb3a220140682d8b4",
+      "mode": "100644",
+      "size_bytes": 327,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/output_shoutcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/relay_engine.py",
+      "blob_sha": "95c018682c5fdbde1dea43b3564947cafa19afe1",
+      "mode": "100644",
+      "size_bytes": 3332,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/relay_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/source_audio.py",
+      "blob_sha": "7595d75a7ce97381eb2e3028788de81346ec9fcf",
+      "mode": "100644",
+      "size_bytes": 505,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/source_audio.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/source_stream.py",
+      "blob_sha": "40ce036a4f062f0dd28e72b4028248498a5bb1d5",
+      "mode": "100644",
+      "size_bytes": 532,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/source_stream.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/status_bus.py",
+      "blob_sha": "1683f2160a2b701c6667e78d8daf7f6411c11da9",
+      "mode": "100644",
+      "size_bytes": 1322,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/status_bus.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/ui_main.py",
+      "blob_sha": "ac82fe7154e44f9c741768e84f745775e6cd38a1",
+      "mode": "100644",
+      "size_bytes": 662,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/ui_main.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/resin3/windows_endpoints.py",
+      "blob_sha": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+      "mode": "100644",
+      "size_bytes": 7089,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/resin3/windows_endpoints.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/selftest.py",
+      "blob_sha": "154c11f8f71b30c096f8cd98169bc869dd9030f4",
+      "mode": "100644",
+      "size_bytes": 6438,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/selftest.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/theme.py",
+      "blob_sha": "b9dfe5a30c12657ea54f721fbad0c222132b5285",
+      "mode": "100644",
+      "size_bytes": 19641,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/theme.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/tools.py",
+      "blob_sha": "bc4a8fb893c7905f674e00e726c26176e484c4d3",
+      "mode": "100644",
+      "size_bytes": 4591,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/tools.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/tunnel.py",
+      "blob_sha": "a0ae754d5964d5e99c5aee8eb1dc3d9d189aa543",
+      "mode": "100644",
+      "size_bytes": 5380,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/tunnel.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/upnp.py",
+      "blob_sha": "56ddeb603306c1d5168f4170aefe5367e3c9d206",
+      "mode": "100644",
+      "size_bytes": 5226,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/upnp.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/radiostreamer/wizard.py",
+      "blob_sha": "5efd8333bf58bec9bad356a01c61fe60ae9b8f43",
+      "mode": "100644",
+      "size_bytes": 23891,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "radiostreamer/wizard.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/README.md",
+      "blob_sha": "c100e89160375a8ebcc8e3db6bd7ec9153fcf04e",
+      "mode": "100644",
+      "size_bytes": 8482,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "README.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/requirements-build.txt",
+      "blob_sha": "8dc6845882e305d16928ed984e586870f7f2bd25",
+      "mode": "100644",
+      "size_bytes": 78,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "requirements-build.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/requirements-monitor.txt",
+      "blob_sha": "bf24c500832e614f28c74f7201919a7432d013e7",
+      "mode": "100644",
+      "size_bytes": 31,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "requirements-monitor.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/requirements.txt",
+      "blob_sha": "a71928dd4d5748536049cb35ae5a16795d9814b7",
+      "mode": "100644",
+      "size_bytes": 218,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "requirements.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1",
+      "blob_sha": "82fa995c233d371dee585c23871e6a988cb0631d",
+      "mode": "100644",
+      "size_bytes": 1558,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/scripts/run_resin3_acceptance.py",
+      "blob_sha": "ba19b8383a23bd6f3389a1c9147b7ef2a6802d3b",
+      "mode": "100644",
+      "size_bytes": 617,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "scripts/run_resin3_acceptance.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/scripts/windows_hardware_probe.py",
+      "blob_sha": "108f82b6d11456b568c005b5121ebf641e4f47a4",
+      "mode": "100644",
+      "size_bytes": 1865,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "scripts/windows_hardware_probe.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/SOURCE_PROVENANCE.json",
+      "blob_sha": "3665478b1a9629fb26ed62645ad713b3d4af38a9",
+      "mode": "100644",
+      "size_bytes": 6279,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "SOURCE_PROVENANCE.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/Start-666StreamTranscoder.bat",
+      "blob_sha": "9fb18bd58d39cbc20a4abd7d3652b6fd5a8b489a",
+      "mode": "100644",
+      "size_bytes": 297,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "Start-666StreamTranscoder.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/Start-RadioStreamer.bat",
+      "blob_sha": "64b2e28e0d411db0608196d22e05073055a65859",
+      "mode": "100644",
+      "size_bytes": 357,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "Start-RadioStreamer.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/gui_live.py",
+      "blob_sha": "f517f234f329558ed9f1b3ff5676122b6665b5d4",
+      "mode": "100644",
+      "size_bytes": 1460,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/gui_live.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/gui_local.py",
+      "blob_sha": "690780642716eaab6e84d0e3aa3ab84c67713cb8",
+      "mode": "100644",
+      "size_bytes": 3007,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/gui_local.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/gui_mic.py",
+      "blob_sha": "a915e5b989995755210f0a51a8f4a3d543d0e63f",
+      "mode": "100644",
+      "size_bytes": 2096,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/gui_mic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/gui_shots.py",
+      "blob_sha": "9e4173d8348c2b3a232bb8af44b8e9d5e3e4e096",
+      "mode": "100644",
+      "size_bytes": 1748,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/gui_shots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/gui_test_button.py",
+      "blob_sha": "d57ad826d6c410d82591e1b8f829b6d9cac35e29",
+      "mode": "100644",
+      "size_bytes": 2430,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/gui_test_button.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/mock_server.py",
+      "blob_sha": "4f2c6e7527735f251cc83bd2094ddf4d414e5b5e",
+      "mode": "100644",
+      "size_bytes": 1340,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/mock_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_app_broadcast.py",
+      "blob_sha": "4fa7638842ff8af1154d0d00fb570f250784233d",
+      "mode": "100644",
+      "size_bytes": 1496,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_app_broadcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_app_capture.py",
+      "blob_sha": "a809be0120c5cb7284ba719cae2b26aa0d258825",
+      "mode": "100644",
+      "size_bytes": 2727,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_app_capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_crossfade_audio.py",
+      "blob_sha": "b157ebcf99d8a60122df44accd161c4c51b1ab8b",
+      "mode": "100644",
+      "size_bytes": 1429,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_crossfade_audio.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_desktop_command.py",
+      "blob_sha": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+      "mode": "100644",
+      "size_bytes": 3226,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_desktop_command.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_desktop_status.py",
+      "blob_sha": "133ff4e0ced48ff8576cc1b2b9889a5d44ea8d5a",
+      "mode": "100644",
+      "size_bytes": 1887,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_desktop_status.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_device_routing.py",
+      "blob_sha": "d6fe38924e317c969064b7097331aa6c9a823c92",
+      "mode": "100644",
+      "size_bytes": 7110,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_device_routing.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_e2e_synthetic.py",
+      "blob_sha": "44a226a302f1b7f34e85e1ca869b6984b7b0de8c",
+      "mode": "100644",
+      "size_bytes": 5627,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_e2e_synthetic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_engine.py",
+      "blob_sha": "ee18c9f4c4e118e2665a0bc5cfddbdba302434b7",
+      "mode": "100644",
+      "size_bytes": 1776,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_local_server.py",
+      "blob_sha": "5959d0e85357bcaa22ef8c1aa3119405a133d3d6",
+      "mode": "100644",
+      "size_bytes": 3924,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_local_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_pipe_lifecycle.py",
+      "blob_sha": "600aab93518940ff69784e0f7ec0cb006141fc9d",
+      "mode": "100644",
+      "size_bytes": 2052,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_pipe_lifecycle.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_resin3_control_plane.py",
+      "blob_sha": "2f14b9c3b12507a00e208ca7f1a8f5d704ce4037",
+      "mode": "100644",
+      "size_bytes": 3247,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_resin3_control_plane.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_resin3_modules.py",
+      "blob_sha": "c24d635d07599683a096848287613bba5db25c10",
+      "mode": "100644",
+      "size_bytes": 1281,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_resin3_modules.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_resin3_runtime_boundaries.py",
+      "blob_sha": "59b01f0e6e5f485715f93af8b3d99959c5616f88",
+      "mode": "100644",
+      "size_bytes": 6677,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_resin3_runtime_boundaries.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/test_windows_endpoint_ids.py",
+      "blob_sha": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+      "mode": "100644",
+      "size_bytes": 5401,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/test_windows_endpoint_ids.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tests/tone.py",
+      "blob_sha": "045c07c24b6e8f011313b84a07956fe6bcb933bb",
+      "mode": "100644",
+      "size_bytes": 956,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tests/tone.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/THIRD-PARTY-NOTICES.md",
+      "blob_sha": "206b219a1bd8bc116c98f95fae725c3735025149",
+      "mode": "100644",
+      "size_bytes": 1561,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "THIRD-PARTY-NOTICES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/PROJECT/tools/restore_original_assets.py",
+      "blob_sha": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "mode": "100644",
+      "size_bytes": 2017,
+      "kind": "exact_repository_source",
+      "origin_revision": "6951a173235b4ed5e357818017b9d25efcb629e4",
+      "origin_path": "tools/restore_original_assets.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_1_CAS/WORKFLOWS/666streamtranscoder-r07.yml",
+      "blob_sha": "c62ab3c96ddb153956775ed66dd6ee2bd2f23f75",
+      "mode": "100644",
+      "size_bytes": 4653,
+      "kind": "exact_historical_inactive_workflow"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/.gitignore",
+      "blob_sha": "ab09f6df8d0d942594e965405e8724341e4788ad",
+      "mode": "100644",
+      "size_bytes": 164,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": ".gitignore"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/666StreamTranscoder.py",
+      "blob_sha": "d14ec936984f649da42fd56d5b3f8523fa5d53e8",
+      "mode": "100644",
+      "size_bytes": 138,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "666StreamTranscoder.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/build/build.ps1",
+      "blob_sha": "25b0bbfb1955c9103e1098e5e0d3bb44eda352a7",
+      "mode": "100644",
+      "size_bytes": 8200,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "build/build.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/build/installer.iss",
+      "blob_sha": "6f67bc9da685a36828462c5eba8e85bd61d7c114",
+      "mode": "100644",
+      "size_bytes": 1369,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "build/installer.iss"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/build/make_icon.py",
+      "blob_sha": "3daf8280c3d8aae2ac29b2bc6de6cbbab2b61c24",
+      "mode": "100644",
+      "size_bytes": 1086,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "build/make_icon.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/build/R14_BUILD_WINDOWS.ps1",
+      "blob_sha": "12bae80c06fa5efe53d549a3c735d234999a2692",
+      "mode": "100644",
+      "size_bytes": 4130,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "build/R14_BUILD_WINDOWS.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/CHANGELOG.md",
+      "blob_sha": "932995da0b660d4f2aa87e45f13ca5c141bc55c2",
+      "mode": "100644",
+      "size_bytes": 6537,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "CHANGELOG.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/ARCHITECTURE.md",
+      "blob_sha": "86e4411361bf27b0aad32759f311ecd2440f2eda",
+      "mode": "100644",
+      "size_bytes": 3467,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/ARCHITECTURE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/images/how-it-works.svg",
+      "blob_sha": "d1f252eaf28ff7273af7508b707d7042d03a89d6",
+      "mode": "100644",
+      "size_bytes": 2814,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/images/how-it-works.svg"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/make_screenshots.py",
+      "blob_sha": "1ac7e231c723c9e6d5ead9c4d8fb11801d58cffc",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/make_screenshots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/R07_ACCEPTANCE.md",
+      "blob_sha": "de9982231a90409d7d13f3d32661734bccdfaace",
+      "mode": "100644",
+      "size_bytes": 2706,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/R07_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/R11_WINDOWS_HARDWARE_ACCEPTANCE.md",
+      "blob_sha": "7f22899b81b643b610b74ebdc76cc8bc908c1936",
+      "mode": "100644",
+      "size_bytes": 3701,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/R11_WINDOWS_HARDWARE_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/R12_1_ELECTRON_PREVIEW_STARTER.md",
+      "blob_sha": "266fc31c2f4fd17c78b857970f066f35d44c7dd9",
+      "mode": "100644",
+      "size_bytes": 2367,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/R12_1_ELECTRON_PREVIEW_STARTER.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/R12_2_ELECTRON_NEON_POLISH.md",
+      "blob_sha": "eb5630cb514c8b49e356da5f137d8473ad376fca",
+      "mode": "100644",
+      "size_bytes": 1628,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/R12_2_ELECTRON_NEON_POLISH.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/R12_ELECTRON_UI_ARCHITECTURE.md",
+      "blob_sha": "97c2ba6ca955fc6624ec3a41eb2657c6f396e801",
+      "mode": "100644",
+      "size_bytes": 3066,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/R12_ELECTRON_UI_ARCHITECTURE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/R13_ELECTRON_READONLY_BRIDGE.md",
+      "blob_sha": "fd45782e0c1ab302e32025064e4605675d4b8b50",
+      "mode": "100644",
+      "size_bytes": 2729,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/R13_ELECTRON_READONLY_BRIDGE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+      "blob_sha": "4e99fbf3c4d978a63d5e919549a4e00414e0987c",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/docs/RESIN_3_MODULES.md",
+      "blob_sha": "d07117984e5cc59605d10d1ce0b672b16b9aee7c",
+      "mode": "100644",
+      "size_bytes": 4338,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "docs/RESIN_3_MODULES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/builder-r14.json",
+      "blob_sha": "d2af7a7bfa4c1d0a048bc7c65450c6cf1d9c9904",
+      "mode": "100644",
+      "size_bytes": 1052,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/builder-r14.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/command-gate.cjs",
+      "blob_sha": "74e5f2972139e1b21206180a4ab4eeec13d18f84",
+      "mode": "100644",
+      "size_bytes": 2039,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/command-gate.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/index.html",
+      "blob_sha": "c8ed0925405eef725cda179a4039341569655ea1",
+      "mode": "100644",
+      "size_bytes": 4435,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/index.html"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/main.cjs",
+      "blob_sha": "5efe61e125aeffff8b51559a3cf47116e988202d",
+      "mode": "100644",
+      "size_bytes": 4538,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/main.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/neon-polish.css",
+      "blob_sha": "18934958f489cd467c6e1c1474f32ded15e5428e",
+      "mode": "100644",
+      "size_bytes": 3601,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/neon-polish.css"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/package.json",
+      "blob_sha": "19419f7da0a6e6234ee742fa0c801b06baea2ad9",
+      "mode": "100644",
+      "size_bytes": 1518,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/package.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/preload.cjs",
+      "blob_sha": "e8705756b6ffef8575a2b49399e7c920d28587fe",
+      "mode": "100644",
+      "size_bytes": 541,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/preload.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/renderer.js",
+      "blob_sha": "f3631a73bdae1eb1e18445011c692794a26aa7ac",
+      "mode": "100644",
+      "size_bytes": 4622,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/renderer.js"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/START_ELECTRON_PREVIEW.cmd",
+      "blob_sha": "b76110f404594ce32769c6755a027687ea195d97",
+      "mode": "100644",
+      "size_bytes": 1733,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/START_ELECTRON_PREVIEW.cmd"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/status-contract.cjs",
+      "blob_sha": "323aaeebfae2726009336d9dff65ac7eaae2dd83",
+      "mode": "100644",
+      "size_bytes": 1715,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/status-contract.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/style.css",
+      "blob_sha": "bb8a59981c46345e64a51120672c4ef177e8646d",
+      "mode": "100644",
+      "size_bytes": 3939,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/style.css"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/electron-ui/tests/security.test.cjs",
+      "blob_sha": "991bb6c39ce5a9b8390195685f0c7cf71ff3342e",
+      "mode": "100644",
+      "size_bytes": 4688,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "electron-ui/tests/security.test.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/IMPORT_STATUS.md",
+      "blob_sha": "d7ce0b2293e53d1b972f457d5ddabaa7c85532ae",
+      "mode": "100644",
+      "size_bytes": 5046,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "IMPORT_STATUS.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/.gitignore",
+      "blob_sha": "ab09f6df8d0d942594e965405e8724341e4788ad",
+      "mode": "100644",
+      "size_bytes": 164,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/.gitignore"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/build.ps1",
+      "blob_sha": "a894d05df92b9ffb01e5556125a5beb3f6401680",
+      "mode": "100644",
+      "size_bytes": 7719,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/build.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/installer.iss",
+      "blob_sha": "6f67bc9da685a36828462c5eba8e85bd61d7c114",
+      "mode": "100644",
+      "size_bytes": 1369,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/installer.iss"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/make_icon.py",
+      "blob_sha": "3daf8280c3d8aae2ac29b2bc6de6cbbab2b61c24",
+      "mode": "100644",
+      "size_bytes": 1086,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/make_icon.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/CHANGELOG.md",
+      "blob_sha": "0fc45f97ad8a71328fc7e0736ed897452118dc3d",
+      "mode": "100644",
+      "size_bytes": 4222,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/CHANGELOG.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/docs/images/how-it-works.svg",
+      "blob_sha": "d1f252eaf28ff7273af7508b707d7042d03a89d6",
+      "mode": "100644",
+      "size_bytes": 2814,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/docs/images/how-it-works.svg"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/docs/make_screenshots.py",
+      "blob_sha": "1ac7e231c723c9e6d5ead9c4d8fb11801d58cffc",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/docs/make_screenshots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/IMPORT_STATUS.md",
+      "blob_sha": "a6bceb7e8959f7f56ff66bfaa0f5b96051335aa3",
+      "mode": "100644",
+      "size_bytes": 1562,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/IMPORT_STATUS.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/LICENSE",
+      "blob_sha": "a530a27e1f8e6bae9644a6c168b48a1487d69f69",
+      "mode": "100644",
+      "size_bytes": 1064,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/LICENSE"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/RadioStreamer.py",
+      "blob_sha": "02367a452dddc78f47ac8798dc1636ad388fe30b",
+      "mode": "100644",
+      "size_bytes": 590,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/RadioStreamer.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/__init__.py",
+      "blob_sha": "1cf5837f07b4c8be4afe4acb5d0a67ba14132abc",
+      "mode": "100644",
+      "size_bytes": 191,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/capture.py",
+      "blob_sha": "4a14b99b0cf7a87405e17ac2d51ed61d76b04cda",
+      "mode": "100644",
+      "size_bytes": 19901,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/config.py",
+      "blob_sha": "02583b3aa1350306adc159750d02bbc93e505cb0",
+      "mode": "100644",
+      "size_bytes": 8347,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/config.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/engine.py",
+      "blob_sha": "82efd9dd65062cb7bfc1980041cdc8ecdb875152",
+      "mode": "100644",
+      "size_bytes": 35419,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/gui.py",
+      "blob_sha": "7430ce3813c99beaa3695b2e99036c99f8672528",
+      "mode": "100644",
+      "size_bytes": 55345,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/gui.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/lastfm.py",
+      "blob_sha": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "mode": "100644",
+      "size_bytes": 5132,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/lastfm.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/localserver.py",
+      "blob_sha": "df00ce200e1be93926c4041a2ec58ff3ec15d375",
+      "mode": "100644",
+      "size_bytes": 10476,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/localserver.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/media.py",
+      "blob_sha": "0047f1e8b859c8b2603a06fbf7c3407f0bab498b",
+      "mode": "100644",
+      "size_bytes": 15586,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/media.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/nowplaying.py",
+      "blob_sha": "957dcec7dabd8ee121d5aa32a33eff44306fd320",
+      "mode": "100644",
+      "size_bytes": 4605,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/nowplaying.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/protocol.py",
+      "blob_sha": "615161bec6c47aca894f4b91348ac85aff0f19d8",
+      "mode": "100644",
+      "size_bytes": 6778,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/protocol.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/selftest.py",
+      "blob_sha": "1870e6cdc35906b156616a590d2c5333ac652bbd",
+      "mode": "100644",
+      "size_bytes": 5926,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/selftest.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/theme.py",
+      "blob_sha": "14e6b8be6e6ef3b801538bfcb7d675d57b4a1035",
+      "mode": "100644",
+      "size_bytes": 19641,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/theme.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/tools.py",
+      "blob_sha": "bc4a8fb893c7905f674e00e726c26176e484c4d3",
+      "mode": "100644",
+      "size_bytes": 4591,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/tools.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/tunnel.py",
+      "blob_sha": "a0ae754d5964d5e99c5aee8eb1dc3d9d189aa543",
+      "mode": "100644",
+      "size_bytes": 5380,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/tunnel.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/upnp.py",
+      "blob_sha": "56ddeb603306c1d5168f4170aefe5367e3c9d206",
+      "mode": "100644",
+      "size_bytes": 5226,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/upnp.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/wizard.py",
+      "blob_sha": "5efd8333bf58bec9bad356a01c61fe60ae9b8f43",
+      "mode": "100644",
+      "size_bytes": 23891,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/wizard.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/README.md",
+      "blob_sha": "ba0788dd71fcd11142ce44ac8377b4d6b2828600",
+      "mode": "100644",
+      "size_bytes": 9574,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/README.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/requirements-build.txt",
+      "blob_sha": "7eac460216e572e0cdfff01c7ba1088d4fd921c5",
+      "mode": "100644",
+      "size_bytes": 50,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/requirements-build.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/requirements.txt",
+      "blob_sha": "a71928dd4d5748536049cb35ae5a16795d9814b7",
+      "mode": "100644",
+      "size_bytes": 218,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/requirements.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/Start-RadioStreamer.bat",
+      "blob_sha": "64b2e28e0d411db0608196d22e05073055a65859",
+      "mode": "100644",
+      "size_bytes": 357,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/Start-RadioStreamer.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_live.py",
+      "blob_sha": "f517f234f329558ed9f1b3ff5676122b6665b5d4",
+      "mode": "100644",
+      "size_bytes": 1460,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_live.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_local.py",
+      "blob_sha": "690780642716eaab6e84d0e3aa3ab84c67713cb8",
+      "mode": "100644",
+      "size_bytes": 3007,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_local.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_mic.py",
+      "blob_sha": "a915e5b989995755210f0a51a8f4a3d543d0e63f",
+      "mode": "100644",
+      "size_bytes": 2096,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_mic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_shots.py",
+      "blob_sha": "9e4173d8348c2b3a232bb8af44b8e9d5e3e4e096",
+      "mode": "100644",
+      "size_bytes": 1748,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_shots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_test_button.py",
+      "blob_sha": "d57ad826d6c410d82591e1b8f829b6d9cac35e29",
+      "mode": "100644",
+      "size_bytes": 2430,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_test_button.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/mock_server.py",
+      "blob_sha": "4f2c6e7527735f251cc83bd2094ddf4d414e5b5e",
+      "mode": "100644",
+      "size_bytes": 1340,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/mock_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_app_broadcast.py",
+      "blob_sha": "4fa7638842ff8af1154d0d00fb570f250784233d",
+      "mode": "100644",
+      "size_bytes": 1496,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_app_broadcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_app_capture.py",
+      "blob_sha": "a809be0120c5cb7284ba719cae2b26aa0d258825",
+      "mode": "100644",
+      "size_bytes": 2727,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_app_capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_engine.py",
+      "blob_sha": "ee18c9f4c4e118e2665a0bc5cfddbdba302434b7",
+      "mode": "100644",
+      "size_bytes": 1776,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_local_server.py",
+      "blob_sha": "5959d0e85357bcaa22ef8c1aa3119405a133d3d6",
+      "mode": "100644",
+      "size_bytes": 3924,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_local_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/tone.py",
+      "blob_sha": "045c07c24b6e8f011313b84a07956fe6bcb933bb",
+      "mode": "100644",
+      "size_bytes": 956,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/tone.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/THIRD-PARTY-NOTICES.md",
+      "blob_sha": "206b219a1bd8bc116c98f95fae725c3735025149",
+      "mode": "100644",
+      "size_bytes": 1561,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/THIRD-PARTY-NOTICES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/legacy/3dx-radio-streamer-1.3.0/tools/restore_original_assets.py",
+      "blob_sha": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "mode": "100644",
+      "size_bytes": 2017,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tools/restore_original_assets.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/LICENSE",
+      "blob_sha": "a530a27e1f8e6bae9644a6c168b48a1487d69f69",
+      "mode": "100644",
+      "size_bytes": 1064,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "LICENSE"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/RadioStreamer.py",
+      "blob_sha": "02367a452dddc78f47ac8798dc1636ad388fe30b",
+      "mode": "100644",
+      "size_bytes": 590,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "RadioStreamer.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/__init__.py",
+      "blob_sha": "1cf5837f07b4c8be4afe4acb5d0a67ba14132abc",
+      "mode": "100644",
+      "size_bytes": 191,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/capture.py",
+      "blob_sha": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+      "mode": "100644",
+      "size_bytes": 22500,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/config.py",
+      "blob_sha": "e7df96071e2f120d16c1fff6e91a24ba6cbdb95c",
+      "mode": "100644",
+      "size_bytes": 8562,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/config.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/engine.py",
+      "blob_sha": "c7c9bb8b2380b39b9a322eb9c741ece8ba0e8619",
+      "mode": "100644",
+      "size_bytes": 45586,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/gui.py",
+      "blob_sha": "845f0687ed44a5d705393f12d83d2d80dd797a67",
+      "mode": "100644",
+      "size_bytes": 68417,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/gui.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/lastfm.py",
+      "blob_sha": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "mode": "100644",
+      "size_bytes": 5132,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/lastfm.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/localserver.py",
+      "blob_sha": "df00ce200e1be93926c4041a2ec58ff3ec15d375",
+      "mode": "100644",
+      "size_bytes": 10476,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/localserver.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/media.py",
+      "blob_sha": "0047f1e8b859c8b2603a06fbf7c3407f0bab498b",
+      "mode": "100644",
+      "size_bytes": 15586,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/media.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/nowplaying.py",
+      "blob_sha": "957dcec7dabd8ee121d5aa32a33eff44306fd320",
+      "mode": "100644",
+      "size_bytes": 4605,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/nowplaying.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/protocol.py",
+      "blob_sha": "615161bec6c47aca894f4b91348ac85aff0f19d8",
+      "mode": "100644",
+      "size_bytes": 6778,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/protocol.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/__init__.py",
+      "blob_sha": "f12d9fd631a3f1029022baf1557cabd77960aead",
+      "mode": "100644",
+      "size_bytes": 566,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/control_plane.py",
+      "blob_sha": "d55abf6b3da4da0dc1c469724bf0a5ff20b25bcb",
+      "mode": "100644",
+      "size_bytes": 5980,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/control_plane.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/desktop_command.py",
+      "blob_sha": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+      "mode": "100644",
+      "size_bytes": 3778,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/desktop_command.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/desktop_status.py",
+      "blob_sha": "4d92c7682dfec2839c7f32795c56097c15c5ff40",
+      "mode": "100644",
+      "size_bytes": 2551,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/desktop_status.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/encoder_engine.py",
+      "blob_sha": "cdddde47177131d701178d4a03b912d11d415904",
+      "mode": "100644",
+      "size_bytes": 1677,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/encoder_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/encoder.py",
+      "blob_sha": "6ca7dffd7372b0d9c867aff55587f6b79489a631",
+      "mode": "100644",
+      "size_bytes": 630,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/encoder.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/input_router.py",
+      "blob_sha": "c73b895ba0bf402ed3f1a184ec436a73df6076a0",
+      "mode": "100644",
+      "size_bytes": 1984,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/input_router.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/monitor_engine.py",
+      "blob_sha": "2835eecb4ebb9d6d0eab9818f9fcad8f41df50ee",
+      "mode": "100644",
+      "size_bytes": 7080,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/monitor_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/output_engine.py",
+      "blob_sha": "c17ca0f0e80bf5181aac2322b472e51a2345079d",
+      "mode": "100644",
+      "size_bytes": 567,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/output_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/output_icecast.py",
+      "blob_sha": "27a4ba882731b92f6f7e0ed74b6d1b795ff98e09",
+      "mode": "100644",
+      "size_bytes": 309,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/output_icecast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/output_router.py",
+      "blob_sha": "68229b1b838fdf2635873bf093316081b9690933",
+      "mode": "100644",
+      "size_bytes": 495,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/output_router.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/output_shoutcast.py",
+      "blob_sha": "501dd9829b321e757ccfe42eb3a220140682d8b4",
+      "mode": "100644",
+      "size_bytes": 327,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/output_shoutcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/relay_engine.py",
+      "blob_sha": "95c018682c5fdbde1dea43b3564947cafa19afe1",
+      "mode": "100644",
+      "size_bytes": 3332,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/relay_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/source_audio.py",
+      "blob_sha": "7595d75a7ce97381eb2e3028788de81346ec9fcf",
+      "mode": "100644",
+      "size_bytes": 505,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/source_audio.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/source_stream.py",
+      "blob_sha": "40ce036a4f062f0dd28e72b4028248498a5bb1d5",
+      "mode": "100644",
+      "size_bytes": 532,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/source_stream.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/status_bus.py",
+      "blob_sha": "1683f2160a2b701c6667e78d8daf7f6411c11da9",
+      "mode": "100644",
+      "size_bytes": 1322,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/status_bus.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/ui_main.py",
+      "blob_sha": "ac82fe7154e44f9c741768e84f745775e6cd38a1",
+      "mode": "100644",
+      "size_bytes": 662,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/ui_main.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/resin3/windows_endpoints.py",
+      "blob_sha": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+      "mode": "100644",
+      "size_bytes": 7089,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/resin3/windows_endpoints.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/selftest.py",
+      "blob_sha": "4295b20a506823a504c80c1d1be25a7692e8503d",
+      "mode": "100644",
+      "size_bytes": 6748,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/selftest.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/theme.py",
+      "blob_sha": "b9dfe5a30c12657ea54f721fbad0c222132b5285",
+      "mode": "100644",
+      "size_bytes": 19641,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/theme.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/tools.py",
+      "blob_sha": "bc4a8fb893c7905f674e00e726c26176e484c4d3",
+      "mode": "100644",
+      "size_bytes": 4591,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/tools.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/tunnel.py",
+      "blob_sha": "a0ae754d5964d5e99c5aee8eb1dc3d9d189aa543",
+      "mode": "100644",
+      "size_bytes": 5380,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/tunnel.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/upnp.py",
+      "blob_sha": "56ddeb603306c1d5168f4170aefe5367e3c9d206",
+      "mode": "100644",
+      "size_bytes": 5226,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/upnp.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/radiostreamer/wizard.py",
+      "blob_sha": "5efd8333bf58bec9bad356a01c61fe60ae9b8f43",
+      "mode": "100644",
+      "size_bytes": 23891,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "radiostreamer/wizard.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/README.md",
+      "blob_sha": "c100e89160375a8ebcc8e3db6bd7ec9153fcf04e",
+      "mode": "100644",
+      "size_bytes": 8482,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "README.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/requirements-build.txt",
+      "blob_sha": "8dc6845882e305d16928ed984e586870f7f2bd25",
+      "mode": "100644",
+      "size_bytes": 78,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "requirements-build.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/requirements-monitor.txt",
+      "blob_sha": "bf24c500832e614f28c74f7201919a7432d013e7",
+      "mode": "100644",
+      "size_bytes": 31,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "requirements-monitor.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/requirements.txt",
+      "blob_sha": "a71928dd4d5748536049cb35ae5a16795d9814b7",
+      "mode": "100644",
+      "size_bytes": 218,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "requirements.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1",
+      "blob_sha": "82fa995c233d371dee585c23871e6a988cb0631d",
+      "mode": "100644",
+      "size_bytes": 1558,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/scripts/run_resin3_acceptance.py",
+      "blob_sha": "ba19b8383a23bd6f3389a1c9147b7ef2a6802d3b",
+      "mode": "100644",
+      "size_bytes": 617,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "scripts/run_resin3_acceptance.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/scripts/windows_hardware_probe.py",
+      "blob_sha": "108f82b6d11456b568c005b5121ebf641e4f47a4",
+      "mode": "100644",
+      "size_bytes": 1865,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "scripts/windows_hardware_probe.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/SOURCE_PROVENANCE.json",
+      "blob_sha": "3665478b1a9629fb26ed62645ad713b3d4af38a9",
+      "mode": "100644",
+      "size_bytes": 6279,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "SOURCE_PROVENANCE.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/Start-666StreamTranscoder.bat",
+      "blob_sha": "9fb18bd58d39cbc20a4abd7d3652b6fd5a8b489a",
+      "mode": "100644",
+      "size_bytes": 297,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "Start-666StreamTranscoder.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/Start-RadioStreamer.bat",
+      "blob_sha": "64b2e28e0d411db0608196d22e05073055a65859",
+      "mode": "100644",
+      "size_bytes": 357,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "Start-RadioStreamer.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/gui_live.py",
+      "blob_sha": "f517f234f329558ed9f1b3ff5676122b6665b5d4",
+      "mode": "100644",
+      "size_bytes": 1460,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/gui_live.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/gui_local.py",
+      "blob_sha": "690780642716eaab6e84d0e3aa3ab84c67713cb8",
+      "mode": "100644",
+      "size_bytes": 3007,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/gui_local.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/gui_mic.py",
+      "blob_sha": "a915e5b989995755210f0a51a8f4a3d543d0e63f",
+      "mode": "100644",
+      "size_bytes": 2096,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/gui_mic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/gui_shots.py",
+      "blob_sha": "9e4173d8348c2b3a232bb8af44b8e9d5e3e4e096",
+      "mode": "100644",
+      "size_bytes": 1748,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/gui_shots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/gui_test_button.py",
+      "blob_sha": "d57ad826d6c410d82591e1b8f829b6d9cac35e29",
+      "mode": "100644",
+      "size_bytes": 2430,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/gui_test_button.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/mock_server.py",
+      "blob_sha": "4f2c6e7527735f251cc83bd2094ddf4d414e5b5e",
+      "mode": "100644",
+      "size_bytes": 1340,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/mock_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_app_broadcast.py",
+      "blob_sha": "4fa7638842ff8af1154d0d00fb570f250784233d",
+      "mode": "100644",
+      "size_bytes": 1496,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_app_broadcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_app_capture.py",
+      "blob_sha": "a809be0120c5cb7284ba719cae2b26aa0d258825",
+      "mode": "100644",
+      "size_bytes": 2727,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_app_capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_crossfade_audio.py",
+      "blob_sha": "b157ebcf99d8a60122df44accd161c4c51b1ab8b",
+      "mode": "100644",
+      "size_bytes": 1429,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_crossfade_audio.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_desktop_command.py",
+      "blob_sha": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+      "mode": "100644",
+      "size_bytes": 3226,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_desktop_command.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_desktop_status.py",
+      "blob_sha": "133ff4e0ced48ff8576cc1b2b9889a5d44ea8d5a",
+      "mode": "100644",
+      "size_bytes": 1887,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_desktop_status.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_device_routing.py",
+      "blob_sha": "d6fe38924e317c969064b7097331aa6c9a823c92",
+      "mode": "100644",
+      "size_bytes": 7110,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_device_routing.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_e2e_synthetic.py",
+      "blob_sha": "44a226a302f1b7f34e85e1ca869b6984b7b0de8c",
+      "mode": "100644",
+      "size_bytes": 5627,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_e2e_synthetic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_engine.py",
+      "blob_sha": "ee18c9f4c4e118e2665a0bc5cfddbdba302434b7",
+      "mode": "100644",
+      "size_bytes": 1776,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_local_server.py",
+      "blob_sha": "5959d0e85357bcaa22ef8c1aa3119405a133d3d6",
+      "mode": "100644",
+      "size_bytes": 3924,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_local_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_pipe_lifecycle.py",
+      "blob_sha": "600aab93518940ff69784e0f7ec0cb006141fc9d",
+      "mode": "100644",
+      "size_bytes": 2052,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_pipe_lifecycle.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_resin3_control_plane.py",
+      "blob_sha": "2f14b9c3b12507a00e208ca7f1a8f5d704ce4037",
+      "mode": "100644",
+      "size_bytes": 3247,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_resin3_control_plane.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_resin3_modules.py",
+      "blob_sha": "c24d635d07599683a096848287613bba5db25c10",
+      "mode": "100644",
+      "size_bytes": 1281,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_resin3_modules.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_resin3_runtime_boundaries.py",
+      "blob_sha": "59b01f0e6e5f485715f93af8b3d99959c5616f88",
+      "mode": "100644",
+      "size_bytes": 6677,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_resin3_runtime_boundaries.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/test_windows_endpoint_ids.py",
+      "blob_sha": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+      "mode": "100644",
+      "size_bytes": 5401,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/test_windows_endpoint_ids.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tests/tone.py",
+      "blob_sha": "045c07c24b6e8f011313b84a07956fe6bcb933bb",
+      "mode": "100644",
+      "size_bytes": 956,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tests/tone.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/THIRD-PARTY-NOTICES.md",
+      "blob_sha": "206b219a1bd8bc116c98f95fae725c3735025149",
+      "mode": "100644",
+      "size_bytes": 1561,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "THIRD-PARTY-NOTICES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/PROJECT/tools/restore_original_assets.py",
+      "blob_sha": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "mode": "100644",
+      "size_bytes": 2017,
+      "kind": "exact_repository_source",
+      "origin_revision": "b90228fdf884d4041fa3dd6eb94c4b4c0da543d3",
+      "origin_path": "tools/restore_original_assets.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/WORKFLOWS/666streamtranscoder-r07.yml",
+      "blob_sha": "c62ab3c96ddb153956775ed66dd6ee2bd2f23f75",
+      "mode": "100644",
+      "size_bytes": 4653,
+      "kind": "exact_historical_inactive_workflow"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/WORKFLOWS/666streamtranscoder-r14-windows-delivery-pre-publication.yml",
+      "blob_sha": "9bfb0a98923c5bdaaeda98f47f23c87168ad02a0",
+      "mode": "100644",
+      "size_bytes": 5175,
+      "kind": "exact_historical_inactive_workflow"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/R14_DELIVERY/WORKFLOWS/666streamtranscoder-r14-windows-delivery.yml",
+      "blob_sha": "93336aeeb74b03e6a3ae8337f64cfbdf9e3f241f",
+      "mode": "100644",
+      "size_bytes": 8190,
+      "kind": "exact_historical_inactive_workflow"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/.gitignore",
+      "blob_sha": "5bbf03b0a5e34b4954601b74f21c69d8b4f98888",
+      "mode": "100644",
+      "size_bytes": 325,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": ".gitignore"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/666StreamTranscoder.py",
+      "blob_sha": "d14ec936984f649da42fd56d5b3f8523fa5d53e8",
+      "mode": "100644",
+      "size_bytes": 138,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "666StreamTranscoder.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/build/build.ps1",
+      "blob_sha": "25b0bbfb1955c9103e1098e5e0d3bb44eda352a7",
+      "mode": "100644",
+      "size_bytes": 8200,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "build/build.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/build/installer.iss",
+      "blob_sha": "6f67bc9da685a36828462c5eba8e85bd61d7c114",
+      "mode": "100644",
+      "size_bytes": 1369,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "build/installer.iss"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/build/make_icon.py",
+      "blob_sha": "3daf8280c3d8aae2ac29b2bc6de6cbbab2b61c24",
+      "mode": "100644",
+      "size_bytes": 1086,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "build/make_icon.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/build/R14_BUILD_WINDOWS.ps1",
+      "blob_sha": "12bae80c06fa5efe53d549a3c735d234999a2692",
+      "mode": "100644",
+      "size_bytes": 4130,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "build/R14_BUILD_WINDOWS.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/CHANGELOG.md",
+      "blob_sha": "932995da0b660d4f2aa87e45f13ca5c141bc55c2",
+      "mode": "100644",
+      "size_bytes": 6537,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "CHANGELOG.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/developer/ControlCenter.ps1",
+      "blob_sha": "d7c63b7fa31a3a297b1bed502ab63c70fddace61",
+      "mode": "100644",
+      "size_bytes": 5901,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "developer/ControlCenter.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/developer/Delta.ps1",
+      "blob_sha": "11e3b2140638caf3def3592d5d5f121309108546",
+      "mode": "100644",
+      "size_bytes": 3743,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "developer/Delta.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/developer/README-DE.md",
+      "blob_sha": "665ae16f8f7867ca9292798ab18a35cf0521b1ec",
+      "mode": "100644",
+      "size_bytes": 2031,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "developer/README-DE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/developer/RuntimeTools.ps1",
+      "blob_sha": "b529f2a2a169aa7c67ccb6ea1913b0e6a061f459",
+      "mode": "100644",
+      "size_bytes": 1503,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "developer/RuntimeTools.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/developer/SourceDependencies.ps1",
+      "blob_sha": "e0b7531fb40716235ba7b5ec591e62d36f1e8c3b",
+      "mode": "100644",
+      "size_bytes": 2184,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "developer/SourceDependencies.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/developer/Tasks.ps1",
+      "blob_sha": "9cc18d4d40b0ecc888bb632ef93521fd2cbd933c",
+      "mode": "100644",
+      "size_bytes": 6246,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "developer/Tasks.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/developer/Test-Delta.ps1",
+      "blob_sha": "b6bdd8b5471c530aeb1d307c4ba880cde6bb9de9",
+      "mode": "100644",
+      "size_bytes": 1768,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "developer/Test-Delta.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/ARCHITECTURE.md",
+      "blob_sha": "86e4411361bf27b0aad32759f311ecd2440f2eda",
+      "mode": "100644",
+      "size_bytes": 3467,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/ARCHITECTURE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/images/how-it-works.svg",
+      "blob_sha": "d1f252eaf28ff7273af7508b707d7042d03a89d6",
+      "mode": "100644",
+      "size_bytes": 2814,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/images/how-it-works.svg"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/make_screenshots.py",
+      "blob_sha": "1ac7e231c723c9e6d5ead9c4d8fb11801d58cffc",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/make_screenshots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/R07_ACCEPTANCE.md",
+      "blob_sha": "de9982231a90409d7d13f3d32661734bccdfaace",
+      "mode": "100644",
+      "size_bytes": 2706,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/R07_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/R11_WINDOWS_HARDWARE_ACCEPTANCE.md",
+      "blob_sha": "7f22899b81b643b610b74ebdc76cc8bc908c1936",
+      "mode": "100644",
+      "size_bytes": 3701,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/R11_WINDOWS_HARDWARE_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/R12_1_ELECTRON_PREVIEW_STARTER.md",
+      "blob_sha": "266fc31c2f4fd17c78b857970f066f35d44c7dd9",
+      "mode": "100644",
+      "size_bytes": 2367,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/R12_1_ELECTRON_PREVIEW_STARTER.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/R12_2_ELECTRON_NEON_POLISH.md",
+      "blob_sha": "eb5630cb514c8b49e356da5f137d8473ad376fca",
+      "mode": "100644",
+      "size_bytes": 1628,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/R12_2_ELECTRON_NEON_POLISH.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/R12_ELECTRON_UI_ARCHITECTURE.md",
+      "blob_sha": "97c2ba6ca955fc6624ec3a41eb2657c6f396e801",
+      "mode": "100644",
+      "size_bytes": 3066,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/R12_ELECTRON_UI_ARCHITECTURE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/R13_ELECTRON_READONLY_BRIDGE.md",
+      "blob_sha": "fd45782e0c1ab302e32025064e4605675d4b8b50",
+      "mode": "100644",
+      "size_bytes": 2729,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/R13_ELECTRON_READONLY_BRIDGE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md",
+      "blob_sha": "4e99fbf3c4d978a63d5e919549a4e00414e0987c",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/R14_ELECTRON_WINDOWS_HOST_ACCEPTANCE.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/docs/RESIN_3_MODULES.md",
+      "blob_sha": "d07117984e5cc59605d10d1ce0b672b16b9aee7c",
+      "mode": "100644",
+      "size_bytes": 4338,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "docs/RESIN_3_MODULES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/builder-r14.json",
+      "blob_sha": "d2af7a7bfa4c1d0a048bc7c65450c6cf1d9c9904",
+      "mode": "100644",
+      "size_bytes": 1052,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/builder-r14.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/command-gate.cjs",
+      "blob_sha": "74e5f2972139e1b21206180a4ab4eeec13d18f84",
+      "mode": "100644",
+      "size_bytes": 2039,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/command-gate.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/index.html",
+      "blob_sha": "c8ed0925405eef725cda179a4039341569655ea1",
+      "mode": "100644",
+      "size_bytes": 4435,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/index.html"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/main.cjs",
+      "blob_sha": "5efe61e125aeffff8b51559a3cf47116e988202d",
+      "mode": "100644",
+      "size_bytes": 4538,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/main.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/neon-polish.css",
+      "blob_sha": "18934958f489cd467c6e1c1474f32ded15e5428e",
+      "mode": "100644",
+      "size_bytes": 3601,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/neon-polish.css"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/package.json",
+      "blob_sha": "19419f7da0a6e6234ee742fa0c801b06baea2ad9",
+      "mode": "100644",
+      "size_bytes": 1518,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/package.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/preload.cjs",
+      "blob_sha": "e8705756b6ffef8575a2b49399e7c920d28587fe",
+      "mode": "100644",
+      "size_bytes": 541,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/preload.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/renderer.js",
+      "blob_sha": "f3631a73bdae1eb1e18445011c692794a26aa7ac",
+      "mode": "100644",
+      "size_bytes": 4622,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/renderer.js"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/START_ELECTRON_PREVIEW.cmd",
+      "blob_sha": "b76110f404594ce32769c6755a027687ea195d97",
+      "mode": "100644",
+      "size_bytes": 1733,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/START_ELECTRON_PREVIEW.cmd"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/status-contract.cjs",
+      "blob_sha": "323aaeebfae2726009336d9dff65ac7eaae2dd83",
+      "mode": "100644",
+      "size_bytes": 1715,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/status-contract.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/style.css",
+      "blob_sha": "bb8a59981c46345e64a51120672c4ef177e8646d",
+      "mode": "100644",
+      "size_bytes": 3939,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/style.css"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/electron-ui/tests/security.test.cjs",
+      "blob_sha": "991bb6c39ce5a9b8390195685f0c7cf71ff3342e",
+      "mode": "100644",
+      "size_bytes": 4688,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "electron-ui/tests/security.test.cjs"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/IMPORT_STATUS.md",
+      "blob_sha": "d7ce0b2293e53d1b972f457d5ddabaa7c85532ae",
+      "mode": "100644",
+      "size_bytes": 5046,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "IMPORT_STATUS.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/.gitignore",
+      "blob_sha": "ab09f6df8d0d942594e965405e8724341e4788ad",
+      "mode": "100644",
+      "size_bytes": 164,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/.gitignore"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/build.ps1",
+      "blob_sha": "a894d05df92b9ffb01e5556125a5beb3f6401680",
+      "mode": "100644",
+      "size_bytes": 7719,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/build.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/installer.iss",
+      "blob_sha": "6f67bc9da685a36828462c5eba8e85bd61d7c114",
+      "mode": "100644",
+      "size_bytes": 1369,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/installer.iss"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/build/make_icon.py",
+      "blob_sha": "3daf8280c3d8aae2ac29b2bc6de6cbbab2b61c24",
+      "mode": "100644",
+      "size_bytes": 1086,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/build/make_icon.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/CHANGELOG.md",
+      "blob_sha": "0fc45f97ad8a71328fc7e0736ed897452118dc3d",
+      "mode": "100644",
+      "size_bytes": 4222,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/CHANGELOG.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/docs/images/how-it-works.svg",
+      "blob_sha": "d1f252eaf28ff7273af7508b707d7042d03a89d6",
+      "mode": "100644",
+      "size_bytes": 2814,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/docs/images/how-it-works.svg"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/docs/make_screenshots.py",
+      "blob_sha": "1ac7e231c723c9e6d5ead9c4d8fb11801d58cffc",
+      "mode": "100644",
+      "size_bytes": 4405,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/docs/make_screenshots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/IMPORT_STATUS.md",
+      "blob_sha": "a6bceb7e8959f7f56ff66bfaa0f5b96051335aa3",
+      "mode": "100644",
+      "size_bytes": 1562,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/IMPORT_STATUS.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/LICENSE",
+      "blob_sha": "a530a27e1f8e6bae9644a6c168b48a1487d69f69",
+      "mode": "100644",
+      "size_bytes": 1064,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/LICENSE"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/RadioStreamer.py",
+      "blob_sha": "02367a452dddc78f47ac8798dc1636ad388fe30b",
+      "mode": "100644",
+      "size_bytes": 590,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/RadioStreamer.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/__init__.py",
+      "blob_sha": "1cf5837f07b4c8be4afe4acb5d0a67ba14132abc",
+      "mode": "100644",
+      "size_bytes": 191,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/capture.py",
+      "blob_sha": "4a14b99b0cf7a87405e17ac2d51ed61d76b04cda",
+      "mode": "100644",
+      "size_bytes": 19901,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/config.py",
+      "blob_sha": "02583b3aa1350306adc159750d02bbc93e505cb0",
+      "mode": "100644",
+      "size_bytes": 8347,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/config.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/engine.py",
+      "blob_sha": "82efd9dd65062cb7bfc1980041cdc8ecdb875152",
+      "mode": "100644",
+      "size_bytes": 35419,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/gui.py",
+      "blob_sha": "7430ce3813c99beaa3695b2e99036c99f8672528",
+      "mode": "100644",
+      "size_bytes": 55345,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/gui.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/lastfm.py",
+      "blob_sha": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "mode": "100644",
+      "size_bytes": 5132,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/lastfm.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/localserver.py",
+      "blob_sha": "df00ce200e1be93926c4041a2ec58ff3ec15d375",
+      "mode": "100644",
+      "size_bytes": 10476,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/localserver.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/media.py",
+      "blob_sha": "0047f1e8b859c8b2603a06fbf7c3407f0bab498b",
+      "mode": "100644",
+      "size_bytes": 15586,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/media.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/nowplaying.py",
+      "blob_sha": "957dcec7dabd8ee121d5aa32a33eff44306fd320",
+      "mode": "100644",
+      "size_bytes": 4605,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/nowplaying.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/protocol.py",
+      "blob_sha": "615161bec6c47aca894f4b91348ac85aff0f19d8",
+      "mode": "100644",
+      "size_bytes": 6778,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/protocol.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/selftest.py",
+      "blob_sha": "1870e6cdc35906b156616a590d2c5333ac652bbd",
+      "mode": "100644",
+      "size_bytes": 5926,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/selftest.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/theme.py",
+      "blob_sha": "14e6b8be6e6ef3b801538bfcb7d675d57b4a1035",
+      "mode": "100644",
+      "size_bytes": 19641,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/theme.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/tools.py",
+      "blob_sha": "bc4a8fb893c7905f674e00e726c26176e484c4d3",
+      "mode": "100644",
+      "size_bytes": 4591,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/tools.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/tunnel.py",
+      "blob_sha": "a0ae754d5964d5e99c5aee8eb1dc3d9d189aa543",
+      "mode": "100644",
+      "size_bytes": 5380,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/tunnel.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/upnp.py",
+      "blob_sha": "56ddeb603306c1d5168f4170aefe5367e3c9d206",
+      "mode": "100644",
+      "size_bytes": 5226,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/upnp.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/radiostreamer/wizard.py",
+      "blob_sha": "5efd8333bf58bec9bad356a01c61fe60ae9b8f43",
+      "mode": "100644",
+      "size_bytes": 23891,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/radiostreamer/wizard.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/README.md",
+      "blob_sha": "ba0788dd71fcd11142ce44ac8377b4d6b2828600",
+      "mode": "100644",
+      "size_bytes": 9574,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/README.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/requirements-build.txt",
+      "blob_sha": "7eac460216e572e0cdfff01c7ba1088d4fd921c5",
+      "mode": "100644",
+      "size_bytes": 50,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/requirements-build.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/requirements.txt",
+      "blob_sha": "a71928dd4d5748536049cb35ae5a16795d9814b7",
+      "mode": "100644",
+      "size_bytes": 218,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/requirements.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/Start-RadioStreamer.bat",
+      "blob_sha": "64b2e28e0d411db0608196d22e05073055a65859",
+      "mode": "100644",
+      "size_bytes": 357,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/Start-RadioStreamer.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_live.py",
+      "blob_sha": "f517f234f329558ed9f1b3ff5676122b6665b5d4",
+      "mode": "100644",
+      "size_bytes": 1460,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_live.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_local.py",
+      "blob_sha": "690780642716eaab6e84d0e3aa3ab84c67713cb8",
+      "mode": "100644",
+      "size_bytes": 3007,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_local.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_mic.py",
+      "blob_sha": "a915e5b989995755210f0a51a8f4a3d543d0e63f",
+      "mode": "100644",
+      "size_bytes": 2096,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_mic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_shots.py",
+      "blob_sha": "9e4173d8348c2b3a232bb8af44b8e9d5e3e4e096",
+      "mode": "100644",
+      "size_bytes": 1748,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_shots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/gui_test_button.py",
+      "blob_sha": "d57ad826d6c410d82591e1b8f829b6d9cac35e29",
+      "mode": "100644",
+      "size_bytes": 2430,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/gui_test_button.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/mock_server.py",
+      "blob_sha": "4f2c6e7527735f251cc83bd2094ddf4d414e5b5e",
+      "mode": "100644",
+      "size_bytes": 1340,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/mock_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_app_broadcast.py",
+      "blob_sha": "4fa7638842ff8af1154d0d00fb570f250784233d",
+      "mode": "100644",
+      "size_bytes": 1496,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_app_broadcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_app_capture.py",
+      "blob_sha": "a809be0120c5cb7284ba719cae2b26aa0d258825",
+      "mode": "100644",
+      "size_bytes": 2727,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_app_capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_engine.py",
+      "blob_sha": "ee18c9f4c4e118e2665a0bc5cfddbdba302434b7",
+      "mode": "100644",
+      "size_bytes": 1776,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/test_local_server.py",
+      "blob_sha": "5959d0e85357bcaa22ef8c1aa3119405a133d3d6",
+      "mode": "100644",
+      "size_bytes": 3924,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/test_local_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tests/tone.py",
+      "blob_sha": "045c07c24b6e8f011313b84a07956fe6bcb933bb",
+      "mode": "100644",
+      "size_bytes": 956,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tests/tone.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/THIRD-PARTY-NOTICES.md",
+      "blob_sha": "206b219a1bd8bc116c98f95fae725c3735025149",
+      "mode": "100644",
+      "size_bytes": 1561,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/THIRD-PARTY-NOTICES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/legacy/3dx-radio-streamer-1.3.0/tools/restore_original_assets.py",
+      "blob_sha": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "mode": "100644",
+      "size_bytes": 2017,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "legacy/3dx-radio-streamer-1.3.0/tools/restore_original_assets.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/LICENSE",
+      "blob_sha": "a530a27e1f8e6bae9644a6c168b48a1487d69f69",
+      "mode": "100644",
+      "size_bytes": 1064,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "LICENSE"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/RadioStreamer.py",
+      "blob_sha": "02367a452dddc78f47ac8798dc1636ad388fe30b",
+      "mode": "100644",
+      "size_bytes": 590,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "RadioStreamer.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/__init__.py",
+      "blob_sha": "1cf5837f07b4c8be4afe4acb5d0a67ba14132abc",
+      "mode": "100644",
+      "size_bytes": 191,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/capture.py",
+      "blob_sha": "5ebcd7d7b91bf87f757f36e423e5f4d50b06a78c",
+      "mode": "100644",
+      "size_bytes": 22500,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/config.py",
+      "blob_sha": "e7df96071e2f120d16c1fff6e91a24ba6cbdb95c",
+      "mode": "100644",
+      "size_bytes": 8562,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/config.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/engine.py",
+      "blob_sha": "c7c9bb8b2380b39b9a322eb9c741ece8ba0e8619",
+      "mode": "100644",
+      "size_bytes": 45586,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/gui.py",
+      "blob_sha": "845f0687ed44a5d705393f12d83d2d80dd797a67",
+      "mode": "100644",
+      "size_bytes": 68417,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/gui.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/lastfm.py",
+      "blob_sha": "97f1653b86f0a03f469c90e99bd2c7a6c6f940a8",
+      "mode": "100644",
+      "size_bytes": 5132,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/lastfm.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/localserver.py",
+      "blob_sha": "df00ce200e1be93926c4041a2ec58ff3ec15d375",
+      "mode": "100644",
+      "size_bytes": 10476,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/localserver.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/media.py",
+      "blob_sha": "0047f1e8b859c8b2603a06fbf7c3407f0bab498b",
+      "mode": "100644",
+      "size_bytes": 15586,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/media.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/nowplaying.py",
+      "blob_sha": "957dcec7dabd8ee121d5aa32a33eff44306fd320",
+      "mode": "100644",
+      "size_bytes": 4605,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/nowplaying.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/protocol.py",
+      "blob_sha": "615161bec6c47aca894f4b91348ac85aff0f19d8",
+      "mode": "100644",
+      "size_bytes": 6778,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/protocol.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/__init__.py",
+      "blob_sha": "f12d9fd631a3f1029022baf1557cabd77960aead",
+      "mode": "100644",
+      "size_bytes": 566,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/__init__.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/control_plane.py",
+      "blob_sha": "d55abf6b3da4da0dc1c469724bf0a5ff20b25bcb",
+      "mode": "100644",
+      "size_bytes": 5980,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/control_plane.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/desktop_command.py",
+      "blob_sha": "5f5e187cd1b6412a02d234152b742c7e20c1aabd",
+      "mode": "100644",
+      "size_bytes": 3778,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/desktop_command.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/desktop_status.py",
+      "blob_sha": "4d92c7682dfec2839c7f32795c56097c15c5ff40",
+      "mode": "100644",
+      "size_bytes": 2551,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/desktop_status.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/encoder_engine.py",
+      "blob_sha": "cdddde47177131d701178d4a03b912d11d415904",
+      "mode": "100644",
+      "size_bytes": 1677,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/encoder_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/encoder.py",
+      "blob_sha": "6ca7dffd7372b0d9c867aff55587f6b79489a631",
+      "mode": "100644",
+      "size_bytes": 630,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/encoder.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/input_router.py",
+      "blob_sha": "c73b895ba0bf402ed3f1a184ec436a73df6076a0",
+      "mode": "100644",
+      "size_bytes": 1984,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/input_router.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/monitor_engine.py",
+      "blob_sha": "2835eecb4ebb9d6d0eab9818f9fcad8f41df50ee",
+      "mode": "100644",
+      "size_bytes": 7080,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/monitor_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/output_engine.py",
+      "blob_sha": "c17ca0f0e80bf5181aac2322b472e51a2345079d",
+      "mode": "100644",
+      "size_bytes": 567,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/output_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/output_icecast.py",
+      "blob_sha": "27a4ba882731b92f6f7e0ed74b6d1b795ff98e09",
+      "mode": "100644",
+      "size_bytes": 309,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/output_icecast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/output_router.py",
+      "blob_sha": "68229b1b838fdf2635873bf093316081b9690933",
+      "mode": "100644",
+      "size_bytes": 495,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/output_router.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/output_shoutcast.py",
+      "blob_sha": "501dd9829b321e757ccfe42eb3a220140682d8b4",
+      "mode": "100644",
+      "size_bytes": 327,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/output_shoutcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/relay_engine.py",
+      "blob_sha": "95c018682c5fdbde1dea43b3564947cafa19afe1",
+      "mode": "100644",
+      "size_bytes": 3332,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/relay_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/source_audio.py",
+      "blob_sha": "7595d75a7ce97381eb2e3028788de81346ec9fcf",
+      "mode": "100644",
+      "size_bytes": 505,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/source_audio.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/source_stream.py",
+      "blob_sha": "40ce036a4f062f0dd28e72b4028248498a5bb1d5",
+      "mode": "100644",
+      "size_bytes": 532,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/source_stream.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/status_bus.py",
+      "blob_sha": "1683f2160a2b701c6667e78d8daf7f6411c11da9",
+      "mode": "100644",
+      "size_bytes": 1322,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/status_bus.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/ui_main.py",
+      "blob_sha": "ac82fe7154e44f9c741768e84f745775e6cd38a1",
+      "mode": "100644",
+      "size_bytes": 662,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/ui_main.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/resin3/windows_endpoints.py",
+      "blob_sha": "617b50b6ee0c29a369e2e31ae45bc039e8d35a38",
+      "mode": "100644",
+      "size_bytes": 7089,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/resin3/windows_endpoints.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/selftest.py",
+      "blob_sha": "4295b20a506823a504c80c1d1be25a7692e8503d",
+      "mode": "100644",
+      "size_bytes": 6748,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/selftest.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/theme.py",
+      "blob_sha": "b9dfe5a30c12657ea54f721fbad0c222132b5285",
+      "mode": "100644",
+      "size_bytes": 19641,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/theme.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/tools.py",
+      "blob_sha": "bc4a8fb893c7905f674e00e726c26176e484c4d3",
+      "mode": "100644",
+      "size_bytes": 4591,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/tools.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/tunnel.py",
+      "blob_sha": "a0ae754d5964d5e99c5aee8eb1dc3d9d189aa543",
+      "mode": "100644",
+      "size_bytes": 5380,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/tunnel.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/upnp.py",
+      "blob_sha": "56ddeb603306c1d5168f4170aefe5367e3c9d206",
+      "mode": "100644",
+      "size_bytes": 5226,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/upnp.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/radiostreamer/wizard.py",
+      "blob_sha": "5efd8333bf58bec9bad356a01c61fe60ae9b8f43",
+      "mode": "100644",
+      "size_bytes": 23891,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "radiostreamer/wizard.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/README.md",
+      "blob_sha": "c100e89160375a8ebcc8e3db6bd7ec9153fcf04e",
+      "mode": "100644",
+      "size_bytes": 8482,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "README.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/requirements-build.txt",
+      "blob_sha": "8dc6845882e305d16928ed984e586870f7f2bd25",
+      "mode": "100644",
+      "size_bytes": 78,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "requirements-build.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/requirements-monitor.txt",
+      "blob_sha": "bf24c500832e614f28c74f7201919a7432d013e7",
+      "mode": "100644",
+      "size_bytes": 31,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "requirements-monitor.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/requirements.txt",
+      "blob_sha": "a71928dd4d5748536049cb35ae5a16795d9814b7",
+      "mode": "100644",
+      "size_bytes": 218,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "requirements.txt"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1",
+      "blob_sha": "82fa995c233d371dee585c23871e6a988cb0631d",
+      "mode": "100644",
+      "size_bytes": 1558,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/scripts/run_resin3_acceptance.py",
+      "blob_sha": "ba19b8383a23bd6f3389a1c9147b7ef2a6802d3b",
+      "mode": "100644",
+      "size_bytes": 617,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "scripts/run_resin3_acceptance.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/scripts/windows_hardware_probe.py",
+      "blob_sha": "108f82b6d11456b568c005b5121ebf641e4f47a4",
+      "mode": "100644",
+      "size_bytes": 1865,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "scripts/windows_hardware_probe.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/SOURCE_PROVENANCE.json",
+      "blob_sha": "3665478b1a9629fb26ed62645ad713b3d4af38a9",
+      "mode": "100644",
+      "size_bytes": 6279,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "SOURCE_PROVENANCE.json"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/Start-666StreamTranscoder.bat",
+      "blob_sha": "9fb18bd58d39cbc20a4abd7d3652b6fd5a8b489a",
+      "mode": "100644",
+      "size_bytes": 297,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "Start-666StreamTranscoder.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/Start-RadioStreamer.bat",
+      "blob_sha": "64b2e28e0d411db0608196d22e05073055a65859",
+      "mode": "100644",
+      "size_bytes": 357,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "Start-RadioStreamer.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/START.bat",
+      "blob_sha": "5d8f9f7bb374b7f10b8c582c2b8538c7d4771c2f",
+      "mode": "100644",
+      "size_bytes": 141,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "START.bat"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/gui_live.py",
+      "blob_sha": "f517f234f329558ed9f1b3ff5676122b6665b5d4",
+      "mode": "100644",
+      "size_bytes": 1460,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/gui_live.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/gui_local.py",
+      "blob_sha": "690780642716eaab6e84d0e3aa3ab84c67713cb8",
+      "mode": "100644",
+      "size_bytes": 3007,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/gui_local.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/gui_mic.py",
+      "blob_sha": "a915e5b989995755210f0a51a8f4a3d543d0e63f",
+      "mode": "100644",
+      "size_bytes": 2096,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/gui_mic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/gui_shots.py",
+      "blob_sha": "9e4173d8348c2b3a232bb8af44b8e9d5e3e4e096",
+      "mode": "100644",
+      "size_bytes": 1748,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/gui_shots.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/gui_test_button.py",
+      "blob_sha": "d57ad826d6c410d82591e1b8f829b6d9cac35e29",
+      "mode": "100644",
+      "size_bytes": 2430,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/gui_test_button.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/mock_server.py",
+      "blob_sha": "4f2c6e7527735f251cc83bd2094ddf4d414e5b5e",
+      "mode": "100644",
+      "size_bytes": 1340,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/mock_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_app_broadcast.py",
+      "blob_sha": "4fa7638842ff8af1154d0d00fb570f250784233d",
+      "mode": "100644",
+      "size_bytes": 1496,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_app_broadcast.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_app_capture.py",
+      "blob_sha": "a809be0120c5cb7284ba719cae2b26aa0d258825",
+      "mode": "100644",
+      "size_bytes": 2727,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_app_capture.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_crossfade_audio.py",
+      "blob_sha": "b157ebcf99d8a60122df44accd161c4c51b1ab8b",
+      "mode": "100644",
+      "size_bytes": 1429,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_crossfade_audio.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_desktop_command.py",
+      "blob_sha": "823ad421d17091f3749ee21c1a25c5c4c4d96e5a",
+      "mode": "100644",
+      "size_bytes": 3226,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_desktop_command.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_desktop_status.py",
+      "blob_sha": "133ff4e0ced48ff8576cc1b2b9889a5d44ea8d5a",
+      "mode": "100644",
+      "size_bytes": 1887,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_desktop_status.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_device_routing.py",
+      "blob_sha": "d6fe38924e317c969064b7097331aa6c9a823c92",
+      "mode": "100644",
+      "size_bytes": 7110,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_device_routing.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_e2e_synthetic.py",
+      "blob_sha": "44a226a302f1b7f34e85e1ca869b6984b7b0de8c",
+      "mode": "100644",
+      "size_bytes": 5627,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_e2e_synthetic.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_engine.py",
+      "blob_sha": "ee18c9f4c4e118e2665a0bc5cfddbdba302434b7",
+      "mode": "100644",
+      "size_bytes": 1776,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_engine.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_local_server.py",
+      "blob_sha": "5959d0e85357bcaa22ef8c1aa3119405a133d3d6",
+      "mode": "100644",
+      "size_bytes": 3924,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_local_server.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_pipe_lifecycle.py",
+      "blob_sha": "600aab93518940ff69784e0f7ec0cb006141fc9d",
+      "mode": "100644",
+      "size_bytes": 2052,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_pipe_lifecycle.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_resin3_control_plane.py",
+      "blob_sha": "2f14b9c3b12507a00e208ca7f1a8f5d704ce4037",
+      "mode": "100644",
+      "size_bytes": 3247,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_resin3_control_plane.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_resin3_modules.py",
+      "blob_sha": "c24d635d07599683a096848287613bba5db25c10",
+      "mode": "100644",
+      "size_bytes": 1281,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_resin3_modules.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_resin3_runtime_boundaries.py",
+      "blob_sha": "59b01f0e6e5f485715f93af8b3d99959c5616f88",
+      "mode": "100644",
+      "size_bytes": 6677,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_resin3_runtime_boundaries.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/test_windows_endpoint_ids.py",
+      "blob_sha": "9f1195c457c88bd4754599b594d33ff05d917ef1",
+      "mode": "100644",
+      "size_bytes": 5401,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/test_windows_endpoint_ids.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tests/tone.py",
+      "blob_sha": "045c07c24b6e8f011313b84a07956fe6bcb933bb",
+      "mode": "100644",
+      "size_bytes": 956,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tests/tone.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/THIRD-PARTY-NOTICES.md",
+      "blob_sha": "206b219a1bd8bc116c98f95fae725c3735025149",
+      "mode": "100644",
+      "size_bytes": 1561,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "THIRD-PARTY-NOTICES.md"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/PROJECT/tools/restore_original_assets.py",
+      "blob_sha": "c3a1a26d78d6b95e7b8a1e184a63ec15953cf63f",
+      "mode": "100644",
+      "size_bytes": 2017,
+      "kind": "exact_repository_source",
+      "origin_revision": "9d9c9139fb15a7de0c3f60193059ffa59a631f20",
+      "origin_path": "tools/restore_original_assets.py"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/WORKFLOWS/666streamtranscoder-r07.yml",
+      "blob_sha": "da21dff3d79c627bac6bde898830e17e56f661da",
+      "mode": "100644",
+      "size_bytes": 4853,
+      "kind": "exact_historical_inactive_workflow"
+    },
+    {
+      "path": "SOURCE/REPOSITORY_SNAPSHOTS/SOURCE_FIRST/WORKFLOWS/666streamtranscoder-source-delivery.yml",
+      "blob_sha": "f04d658790acdaa1e4fc23e5b7bb5102c1852ca6",
+      "mode": "100644",
+      "size_bytes": 2836,
+      "kind": "exact_historical_inactive_workflow"
+    },
+    {
+      "path": "RECOVERY_MANIFEST.json",
+      "blob_sha": null,
+      "kind": "self_hash_excluded; final Git tree supplies hash"
+    },
+    {
+      "path": "HANDOFF.json",
+      "blob_sha": null,
+      "kind": "manifest binding; final Git tree supplies hash"
+    }
+  ],
+  "readback_receipt": {
+    "path": "EVIDENCE/RECOVERY_READBACK.json",
+    "blob_sha": "0347dbdb6e79482060d34f496e3cd89748e6d08f"
+  },
+  "readback_status": "BODY_DIRECT_VERIFIED; final branch must be read back after non-force CAS publication",
+  "scope_guard": "Only new recovery subtree; no changes to existing app code, foreign projects or active workflows."
+}
