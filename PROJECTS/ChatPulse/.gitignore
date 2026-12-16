@@ -1,0 +1,37 @@
+# Dependencies and local runtimes
+/node_modules/
+/.venv/
+/.tools/
+# Generated output, evidence and local state
+/dist/
+/release/
+/evidence/
+/.test-temp/
+/.data/
+/CHATPULSE-Data/
+/settings.json
+/runtime.json
+/chats/
+/audio/
+/downloads/
+*.log
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.ogg
+*.opus
+*.mp4
+*.zip
+*.exe
+*.dll
+*.pdb
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*

@@ -1,0 +1,64 @@
+name: Windows source checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      PYTHONIOENCODING: utf-8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install project dependencies
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .venv/Scripts/python.exe -m pip install -r requirements.txt
+          npm ci --no-audit --no-fund
+      - name: Resolve development runtimes
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          New-Item -ItemType Directory -Force .tools | Out-Null
+          $ffmpeg = (Get-Command ffmpeg -ErrorAction SilentlyContinue).Source
+          $ffprobe = (Get-Command ffprobe -ErrorAction SilentlyContinue).Source
+          if (-not $ffmpeg -or -not $ffprobe) {
+            choco install ffmpeg --no-progress -y
+            if ($LASTEXITCODE -ne 0) { throw 'FFmpeg installation failed' }
+            $ffmpeg = (Get-Command ffmpeg -ErrorAction Stop).Source
+            $ffprobe = (Get-Command ffprobe -ErrorAction Stop).Source
+          }
+          @{
+            python = (Resolve-Path .venv/Scripts/python.exe).Path
+            node = (Get-Command node).Source
+            ffmpeg = $ffmpeg
+            ffprobe = $ffprobe
+          } | ConvertTo-Json | Set-Content -Encoding utf8 .tools/runtime.json
+      - name: Python and JavaScript tests
+        run: npm test
+      - name: Real Electron smoke (synthetic chat only)
+        run: npm run smoke
+      - name: Offline audio queue (synthetic tone, loopback only)
+        run: .venv/Scripts/python.exe tests/verify_pipeline.py
+      - name: Build and verify source-only archive
+        run: |
+          npm run build
+          .venv/Scripts/python.exe tests/verify_delivery.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CHATPULSE-source
+          path: |
+            release/CHATPULSE-Source-*.zip
+            release/CHATPULSE-Source-*.zip.sha256
+          if-no-files-found: error
