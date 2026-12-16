@@ -1,0 +1,27 @@
+{
+  "basis": "d9875d6ac7966af0d4a710ed2d81663cb3d8f539",
+  "backup": "backup/pre-666-development-a01-a06-d9875d6",
+  "checks": [
+    "state parity",
+    "8 unique tasks",
+    "R07-R09 retained",
+    "next task",
+    "no silent fallback",
+    "registry snapshot unchanged",
+    "release snapshot unchanged",
+    "README version"
+  ],
+  "space_prior_readback": {
+    "registry": 44,
+    "release": 44,
+    "sequences": [
+      2,
+      0
+    ]
+  },
+  "space_write": "OFFEN",
+  "browser": "OFFEN",
+  "native_host": "OFFEN",
+  "external_governance_revision": "OFFEN",
+  "release": "HOLD"
+}

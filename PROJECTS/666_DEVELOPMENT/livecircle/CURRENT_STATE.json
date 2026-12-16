@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "project_id": "666-DEVELOPMENT-001",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "status": "PARTIAL",
   "release": "HOLD",
-  "source_basis": "68e9033b78fab5f11f74096620a5f505584a837a",
+  "source_basis": "d9875d6ac7966af0d4a710ed2d81663cb3d8f539",
   "registry_sequence": 2,
   "release_sequence": 0,
   "last_view": "overview",
@@ -59,6 +59,14 @@
       "evidence": "evidence/D01_RECOVERY_R01_R06.json"
     }
   ],
-  "snapshot_status": "HISTORICAL_SPACE_SNAPSHOTS",
-  "recovery_evidence": "evidence/D01_RECOVERY_R01_R06.json"
+  "snapshot_status": "SPACE_READBACK_VERIFIED_88_OF_88_AT_BASE",
+  "recovery_evidence": "evidence/D01_RECOVERY_R01_R06.json",
+  "repair": {
+    "A01": "SOURCE_REPAIRED",
+    "A02": "SOURCE_REPAIRED",
+    "A03": "PARTIAL",
+    "A04": "OFFEN",
+    "A05": "READBACK_VERIFIED_UPDATE_OPEN",
+    "A06": "NATIVE_GOVERNANCE_BOUND"
+  }
 }

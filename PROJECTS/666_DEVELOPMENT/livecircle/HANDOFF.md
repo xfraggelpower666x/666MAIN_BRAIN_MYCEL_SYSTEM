@@ -1,3 +1,7 @@
+# Aktiver Handoff — 0.1.2
+Projekt 666-DEVELOPMENT-001. Basis d9875d6ac7966af0d4a710ed2d81663cb3d8f539. Nächster Schritt R07 gemäß Current State. R08–R09 bleiben offen. Release HOLD. Browser- und native Host-Abnahme sowie Space-Fortschreibung offen; 88/88 Space-Blöcke gegen bisherige Snapshots direkt geprüft.
+
+## Historische Handoffs (nicht aktiv)
 # Handoff
 Projekt: 666-DEVELOPMENT-001. Basis: 9c2b5177619a5f137728958b9f0984ad03377be0. Scope: Projektinventar und Release-Kontrolle. Letzte belegte Arbeit: Space-Registry 0.3 und Release-Control 0.1 gelesen. Nächster Schritt D01, danach D02/D03/D04/D05. Keine native Produktmutation. Bei neuer Sitzung frischen Projektpointer, aktuellen Commit, Page-Sequenzen und Aufgabenstatus abgleichen. UI-Ansicht ist kein fachlicher Zustand.
 
