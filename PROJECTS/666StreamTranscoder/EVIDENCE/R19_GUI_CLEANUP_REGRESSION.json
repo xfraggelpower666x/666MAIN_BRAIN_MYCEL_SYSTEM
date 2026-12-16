@@ -1,0 +1,14 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "eb06aae518bbaa7243368ad72ed6a5c1a46f4b0a",
+  "backup_ref": "backup/666streamtranscoder-r19-ui-lifecycle-prechange-20261216",
+  "runtime": "Python 3.13.5",
+  "command": "python tests/r19_isolated/test_gui_cleanup.py",
+  "exit_code": 0,
+  "tests": 4,
+  "passed": 4,
+  "failures": 0,
+  "elapsed_seconds": 0.002,
+  "scope": "Exact extracted GUI cleanup method block executed with controlled Tk/widget, queue and broadcaster doubles; validates nonblocking return, duplicate-action fence, queue completion, successful local-playback recovery, cleanup-error reporting and legacy fallback. Does not instantiate full Tk GUI or real audio/network hardware.",
+  "production": "HOLD"
+}
