@@ -1,0 +1,54 @@
+{
+  "record_id": "LYVRA_MP3_MANAGER_C09_FRESH_VERIFICATION_20261216",
+  "record_date": "2026-12-16",
+  "project_authority": "MAIN_BRAIN_PROJECT",
+  "archive_filename": "LYVRA_MP3_MANAGER_ELECTRON_C09_CAUSAL_STUDIOS_SOURCE.zip",
+  "archive_sha256": "3bb48c044052cd1bcce16c6180f3594eb86b93472e51cf8697c298eb0da588ba",
+  "archive_bytes": 22766145,
+  "zip_entries": 301,
+  "sha256_manifest_files": 300,
+  "all_manifest_hashes_verified_local": true,
+  "zip_integrity_pass": true,
+  "uncompressed_bytes": 23891788,
+  "c09_test_run": {
+    "date": "2026-12-16",
+    "command": "python -m unittest discover -s tests -v",
+    "cwd": "ELECTRON_CANDIDATE",
+    "total": 48,
+    "pass": 43,
+    "skip": 5,
+    "fail": 0,
+    "exit_code": 0
+  },
+  "electron_js_syntax": {
+    "commands": [
+      "node --check electron/main.cjs",
+      "node --check electron/preload.cjs",
+      "node --check renderer/app.js"
+    ],
+    "pass": 3,
+    "fail": 0
+  },
+  "auto_dj_r10_4_test_run": {
+    "date": "2026-12-16",
+    "command": "python -m unittest discover -s tests -v",
+    "cwd": "666_AUTO_DJ_STUDIO_R10_4",
+    "total": 37,
+    "pass": 36,
+    "skip": 1,
+    "fail": 0,
+    "exit_code": 0
+  },
+  "auto_dj_r10_4_js_contracts": {
+    "test_files": 4,
+    "pass": 4
+  },
+  "environment": "Linux container, not Windows host",
+  "windows_host_acceptance": "OPEN",
+  "restoration_pywavelets_acceptance": "OPEN",
+  "source_payload_upload": "PENDING",
+  "source_repository_readback": "PENDING",
+  "note": "These checks verify the local C09 archive and executed tests; they do not prove GitHub storage of the 301 source entries. No productive promotion permitted.",
+  "historical_pfs_role": "HISTORICAL_ONLY",
+  "github_branch_head_prewrite": "b48658239ed6a8f59c8bc3107dd7c1b123a1365f"
+}
