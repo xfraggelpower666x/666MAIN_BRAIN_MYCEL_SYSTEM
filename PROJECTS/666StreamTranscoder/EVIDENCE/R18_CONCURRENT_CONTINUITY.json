@@ -1,0 +1,11 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "4c7122c7eab447fa9419d71aad7c5d03f42cbc95",
+  "command": "python -m unittest -v test_concurrent test_continuity test_attach test_cancellation",
+  "tests": 10,
+  "failures": 0,
+  "exit_code": 0,
+  "elapsed_seconds": 6.707,
+  "scope": "isolated original methods; independent mixer and control threads, two attach/detach cycles during three-second synthetic crossfade, 63 PCM blocks; no real decoder, GUI, provider or hardware",
+  "production": "HOLD"
+}
