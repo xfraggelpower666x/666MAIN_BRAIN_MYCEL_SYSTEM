@@ -25,9 +25,9 @@ Guarded importer: tools/IMPORT_C09_TO_MAIN_BRAIN.ps1
 Run on Windows:
 powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\IMPORT_C09_TO_MAIN_BRAIN.ps1 -ArchivePath "C:\path\to\LYVRA_MP3_MANAGER_ELECTRON_C09_CAUSAL_STUDIOS_SOURCE.zip"
 
-The script uses the existing Git Credential Manager, verifies the exact archive SHA-256, 301 ZIP entries, uncompressed size, all 300 manifest file hashes, the pre-change backup branch, and expected MAIN-BRAIN HEAD. It stages only source/C09, asks for explicit JA before pushing, performs no force-push, and verifies all 300 source blobs plus the embedded manifest against the remote branch after push.
+The script uses the existing Git Credential Manager, verifies the exact archive SHA-256, 301 ZIP entries, uncompressed size, all 300 manifest file hashes, the pre-change backup branch, and expected MAIN-BRAIN ancestry checkpoint. It stages only source/C09, asks for explicit JA before pushing, performs no force-push, and verifies all 300 source blobs plus the embedded manifest against the remote branch after push.
 
-Expected starting MAIN-BRAIN HEAD:
+Required MAIN-BRAIN ancestry checkpoint (not an exact HEAD lock):
 44dd6f35898a6ab1087091900b05f7318f879161
 
 Expected pre-change backup:

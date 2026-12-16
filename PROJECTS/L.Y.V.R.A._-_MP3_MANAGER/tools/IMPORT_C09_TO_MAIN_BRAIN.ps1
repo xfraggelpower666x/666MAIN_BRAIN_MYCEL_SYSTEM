@@ -7,7 +7,7 @@ $ErrorActionPreference = 'Stop'
 
 $RepoUrl = 'https://github.com/xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM.git'
 $Branch = '666MAIN_BRAIN'
-$ExpectedMainHead = '44dd6f35898a6ab1087091900b05f7318f879161'
+$ExpectedMainlineAncestor = '44dd6f35898a6ab1087091900b05f7318f879161'
 $BackupBranch = 'backup/mp3-manager-before-c09-mainbrain-20261216'
 $ExpectedBackupHead = '76b4fb380a4518f8612683af0cfc0fc5af2bb5c7'
 $TargetRelativePath = 'PROJECTS/L.Y.V.R.A._-_MP3_MANAGER/source/C09'
@@ -57,7 +57,7 @@ try {
 
     $remoteMain = Get-RemoteHead "refs/heads/$Branch"
     $remoteBackup = Get-RemoteHead "refs/heads/$BackupBranch"
-    if ($remoteMain -ne $ExpectedMainHead) { throw "MAIN_BRAIN-HEAD drifted: $remoteMain. Keine Mutation." }
+    if (-not $remoteMain) { throw 'MAIN_BRAIN-Branch nicht lesbar.' }
     if ($remoteBackup -ne $ExpectedBackupHead) { throw "Backup-Branch stimmt nicht: $remoteBackup. Keine Mutation." }
 
     $workRoot = Join-Path $env:TEMP ("LYVRA_MP3_MANAGER_C09_IMPORT_" + [guid]::NewGuid().ToString('N'))
@@ -69,7 +69,9 @@ try {
     $cloneOutput = & git clone --branch $Branch --single-branch $RepoUrl $RepoDirectory 2>&1
     if ($LASTEXITCODE -ne 0) { throw "Clone fehlgeschlagen: $($cloneOutput -join ' ')" }
     $repoHead = (& git -C $RepoDirectory rev-parse HEAD 2>&1).Trim()
-    if ($LASTEXITCODE -ne 0 -or $repoHead -ne $ExpectedMainHead) { throw "Clone-HEAD stimmt nicht: $repoHead" }
+    if ($LASTEXITCODE -ne 0 -or $repoHead -ne $remoteMain) { throw "Clone-HEAD stimmt nicht mit zuvor gelesenem Remote-HEAD überein: $repoHead / $remoteMain" }
+    & git -C $RepoDirectory merge-base --is-ancestor $ExpectedMainlineAncestor HEAD 2>&1 | Out-Null
+    if ($LASTEXITCODE -ne 0) { throw "MAIN_BRAIN liegt nicht auf der erwarteten Projektbasis $ExpectedMainlineAncestor. Keine Mutation." }
     $status = Invoke-RepoGit @('status', '--porcelain')
     if ($status) { throw 'Clone-Arbeitsbaum ist nicht sauber.' }
 

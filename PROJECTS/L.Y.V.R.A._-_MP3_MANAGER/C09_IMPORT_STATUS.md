@@ -31,7 +31,7 @@ MAIN BRAIN / PROJECTS is the sole current project authority. PFS is historical p
 - Transfer method: local Git + existing Git Credential Manager
 - Destination: PROJECTS/L.Y.V.R.A._-_MP3_MANAGER/source/C09/
 - Expected source files: 300 plus C09_SHA256_MANIFEST.json
-- Expected starting MAIN-BRAIN HEAD: 44dd6f35898a6ab1087091900b05f7318f879161
+- Required MAIN-BRAIN ancestry checkpoint: 44dd6f35898a6ab1087091900b05f7318f879161 (branch may advance; importer captures and checks fresh HEAD)
 - Expected backup branch: backup/mp3-manager-before-c09-mainbrain-20261216
 - Script status: CREATED; WINDOWS_EXECUTION_AND_REMOTE_READBACK_PENDING
 
