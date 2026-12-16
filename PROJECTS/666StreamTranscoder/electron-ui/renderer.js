@@ -31,18 +31,23 @@ const monitorGain=document.getElementById('monitorGain');
 const monitorGainValue=document.getElementById('monitorGainValue');
 const monitorStatus=document.getElementById('monitorStatus');
 let gainDirty=false;
+let statusSequence=0;
+let lastSnapshot=null;
+let commandPending=false;
+let commandNotice='';
 function setControlState(snapshot) {
-  const enabled=!!(snapshot && snapshot.control_enabled);
+  lastSnapshot=snapshot;
+  const enabled=!!(snapshot && snapshot.control_enabled && !commandPending);
   const requested=enabled && (snapshot.broadcast_requested || snapshot.on_air);
   if(goLiveButton)goLiveButton.disabled=!enabled || requested;
   if(offAirButton)offAirButton.disabled=!requested;
   if(skipButton)skipButton.disabled=!enabled || !(snapshot.on_air || snapshot.local_playback);
-  const available=enabled && snapshot.monitor_available===true;
+  const available=!!(snapshot && snapshot.control_enabled && snapshot.monitor_available===true);
   for(const id of ['monitorPlay','monitorStop','monitorMute','monitorUnmute','monitorApply','monitorGain']) {
-    const control=document.getElementById(id); if(control)control.disabled=!available;
+    const control=document.getElementById(id); if(control)control.disabled=!available || commandPending;
   }
   const play=document.getElementById('monitorPlay');
-  if(play)play.disabled=!(available || (enabled && snapshot.local_play_available===true));
+  if(play)play.disabled=commandPending || !(available || (enabled && snapshot.local_play_available===true));
   if(monitorStatus)monitorStatus.textContent=available?(snapshot.monitor_active?(snapshot.monitor_muted?'MUTED':'ACTIVE'):'STOPPED'):'UNAVAILABLE';
   if(!available)gainDirty=false;
   if(monitorGain && !gainDirty && available)monitorGain.value=String(snapshot.monitor_gain);
@@ -60,9 +65,11 @@ function showOffline() {
   componentLabels.forEach(n => { n.textContent = 'UNBEKANNT'; });
 }
 async function refreshReadOnlyStatus() {
+  const sequence=++statusSequence;
   try {
     const snapshot = statusAPI && typeof statusAPI.getStatus === 'function'
       ? await statusAPI.getStatus() : null;
+    if (sequence!==statusSequence) return;
     if (!snapshot) return showOffline();
     setControlState(snapshot);
     if (stateBadge) stateBadge.textContent = '● ENGINE STATUS · ' + snapshot.status.toUpperCase();
@@ -75,7 +82,8 @@ async function refreshReadOnlyStatus() {
     if (inputMeter) inputMeter.style.width = width(snapshot.input_dbfs);
     if (outputMeter) outputMeter.style.width = width(snapshot.output_dbfs);
     componentLabels.forEach((n,i) => { n.textContent = snapshot.components[inputNames[i]].toUpperCase(); });
-  } catch (_) { showOffline(); }
+    if(commandNotice && broadcastInfo)broadcastInfo.textContent=commandNotice;
+  } catch (_) { if(sequence===statusSequence)showOffline(); }
 }
 showOffline();
 refreshReadOnlyStatus();
@@ -86,14 +94,20 @@ setInterval(refreshReadOnlyStatus, 1500);
 for (const [id,action] of [['requestGoLive','go_live'],['requestOffAir','off_air'],['requestSkip','skip']]) {
   const button=document.getElementById(id);
   if(button)button.addEventListener('click',async()=>{
-    button.disabled=true;
+    if(commandPending || button.disabled)return;
+    commandPending=true;
+    commandNotice='';
+    setControlState(lastSnapshot);
     try {
       if(!statusAPI || typeof statusAPI.requestCommand!=='function')throw new Error('Host unavailable');
       await statusAPI.requestCommand(action);
     } catch (error) {
-      if(broadcastInfo)broadcastInfo.textContent='Steueranforderung nicht angenommen: '+String(error.message||error);
+      commandNotice='Steueranforderung nicht angenommen: '+String(error.message||error);
+    } finally {
+      await refreshReadOnlyStatus();
+      commandPending=false;
+      setControlState(lastSnapshot);
     }
-    await refreshReadOnlyStatus();
   });
 }
 const startEngine=document.getElementById('launchEngine');
@@ -111,9 +125,16 @@ if(monitorGain)monitorGain.addEventListener('input',()=>{gainDirty=true;if(monit
 for(const [id,action] of [['monitorPlay','monitor_play'],['monitorStop','monitor_stop'],['monitorMute','monitor_mute'],['monitorUnmute','monitor_unmute'],['monitorApply',null]]) {
   const button=document.getElementById(id);
   if(button)button.addEventListener('click',async()=>{
-    button.disabled=true;
+    if(commandPending || button.disabled)return;
+    commandPending=true;
+    commandNotice='';
+    setControlState(lastSnapshot);
     try { await statusAPI.requestCommand(action || ('monitor_gain_'+monitorGain.value)); gainDirty=false; }
-    catch(error) {if(broadcastInfo)broadcastInfo.textContent='Monitor-Anforderung abgelehnt: '+String(error.message||error);}
-    await refreshReadOnlyStatus();
+    catch(error) {commandNotice='Monitor-Anforderung abgelehnt: '+String(error.message||error);}
+    finally {
+      await refreshReadOnlyStatus();
+      commandPending=false;
+      setControlState(lastSnapshot);
+    }
   });
 }
