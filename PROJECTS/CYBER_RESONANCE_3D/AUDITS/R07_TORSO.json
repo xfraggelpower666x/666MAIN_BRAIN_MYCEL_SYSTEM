@@ -1,0 +1,10 @@
+{
+  "inputSHA256": "568e7103aa009e2a2877f4dd0504b94bc7f125ccc8d19e7cbd6b1805b0bd11e1",
+  "vertices": 528,
+  "quads": 480,
+  "edges": 1008,
+  "boundaryEdges": 96,
+  "euler": 0,
+  "outputSHA256": "2bc8bf78c246131e318dbd5d11eeec9bdd8df69f6d320cd71b7a35add4ad190c",
+  "status": "prototype structural pass; visual fit and rig pending"
+}
