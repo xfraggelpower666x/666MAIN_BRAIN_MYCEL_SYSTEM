@@ -35,6 +35,7 @@ class App:
         self.events = queue.Queue()            # (kind, payload, source broadcaster or None)
         self.broadcaster = None
         self._output_cleanup_pending = False
+        self._source_stop_pending = False
         self.monitor = None
         self.scrobbler = None
         self.level = -120.0
@@ -938,7 +939,7 @@ class App:
     # Broadcasting
     # ------------------------------------------------------------------ #
     def toggle(self):
-        if self._output_cleanup_pending:
+        if self._output_cleanup_pending or self._source_stop_pending:
             return
         if self.broadcaster and not self.broadcaster.local_only:
             self.stop_broadcast_output()
@@ -946,6 +947,8 @@ class App:
             self.start()
 
     def stop_broadcast_output(self):
+        if self._source_stop_pending:
+            return
         b = self.broadcaster
         if b is None:
             return
@@ -982,7 +985,7 @@ class App:
         self.set_status("off", "OFF AIR · LOCAL PLAYBACK")
 
     def start_local_source(self):
-        if self.broadcaster is not None:
+        if self._source_stop_pending or self.broadcaster is not None:
             return
         b = monitor = None
         try:
@@ -1023,7 +1026,7 @@ class App:
             messagebox.showerror(APP_NAME, str(exc))
 
     def start(self):
-        if self._output_cleanup_pending:
+        if self._output_cleanup_pending or self._source_stop_pending:
             return
         existing = self.broadcaster
         if existing is not None and not existing.local_only:
@@ -1101,8 +1104,27 @@ class App:
         self.log(f"Starting broadcast ({SOURCES[cfg['source']]})")
 
     def stop(self, reason="Broadcast stopped."):
-        if self._output_cleanup_pending:
-            self.log("Broadcast output is releasing; retry stop after cleanup.")
+        if self._output_cleanup_pending or self._source_stop_pending:
+            self.log("Audio resources are releasing; retry stop after cleanup.")
+            return
+        b = self.broadcaster
+        if b is not None and getattr(b, "_continuity_source", False):
+            monitor = self.monitor
+            self._source_stop_pending = True
+            self.set_status("off", "Stopping local audio source · releasing workers")
+            def cleanup():
+                error = None
+                try:
+                    b.stop()
+                    if monitor is not None:
+                        monitor.stop()
+                except Exception as exc:
+                    error = str(exc)
+                self.events.put(("source_stop_done", error, b))
+            try:
+                self.in_background(cleanup)
+            except Exception as exc:
+                self._finish_source_stop(str(exc), b)
             return
         if self.monitor is not None:
             try:
@@ -1129,6 +1151,28 @@ class App:
         self.set_status("off", "OFF AIR")
         self.stats_lbl.config(text="Press GO LIVE when your music is ready.")
         self.level = -120.0
+        self.refresh_queue(force=True)
+
+    def _finish_source_stop(self, error, source):
+        self._source_stop_pending = False
+        if error is not None:
+            self.log("Audio source cleanup pending: " + error)
+            self.set_status("error", "Audio source cleanup pending · retry STOP")
+            return
+        if self.broadcaster is source:
+            self.broadcaster = None
+            self.monitor = None
+        for led_name in ("SOURCE", "MONITOR", "ENCODER", "SERVER", "RELAY"):
+            self.set_led(led_name, "off")
+        if self.scrobbler:
+            scrobbler = self.scrobbler
+            self.scrobbler = None
+            self.in_background(scrobbler.title_changed, None)
+        self.go_btn.configure_button("GO LIVE", theme.GO_GRADIENT)
+        self.set_status("off", "OFF AIR")
+        self.stats_lbl.config(text="Press GO LIVE when your music is ready.")
+        self.level = -120.0
+        self.log("Audio source stopped.")
         self.refresh_queue(force=True)
 
     def set_status(self, state, text):
@@ -1224,12 +1268,15 @@ class App:
         SetupWizard(self)
 
     def on_close(self):
+        if self._source_stop_pending:
+            messagebox.showwarning(APP_NAME, "Audio source is still stopping. Please retry closing.")
+            return
         if self._output_cleanup_pending:
             messagebox.showwarning(APP_NAME, "Broadcast output is still releasing. Please retry closing.")
             return
         if self.broadcaster is not None:
             self.stop("Audio source stopped.")
-            if self.broadcaster is not None:
+            if self.broadcaster is not None or self._source_stop_pending:
                 messagebox.showwarning(APP_NAME, "Audio source still stopping. Please retry closing.")
                 return
         self._desktop_command.close()
@@ -1250,6 +1297,9 @@ class App:
                     if kind == "log":
                         self.log(payload)
                     continue                      # late event from a stopped broadcast
+                if kind == "source_stop_done":
+                    self._finish_source_stop(payload, src)
+                    continue
                 if kind == "output_cleanup_done":
                     self._finish_output_cleanup(payload)
                     continue
