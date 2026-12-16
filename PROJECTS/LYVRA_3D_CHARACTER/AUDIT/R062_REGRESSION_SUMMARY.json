@@ -1,0 +1,36 @@
+{
+  "stage": "R06.2",
+  "status": "ALL_CANDIDATES_REJECTED",
+  "source": "65de8b6fe1e6ffbfa668d2333b049f791756394f54656323240ba82091a0e211",
+  "method": "Adjacency Laplacian weight smoothing, 0.5 mixing, R05 anatomical guards, top four influences; original R06 diagnostic",
+  "baseline": 53970,
+  "candidates": [
+    {
+      "iterations": 1,
+      "critical": 55826,
+      "pass": false
+    },
+    {
+      "iterations": 3,
+      "critical": 57424,
+      "pass": false
+    },
+    {
+      "iterations": 6,
+      "critical": 58850,
+      "pass": false
+    },
+    {
+      "iterations": 12,
+      "critical": 61016,
+      "pass": false
+    }
+  ],
+  "casesPerCandidate": 8,
+  "baselineCases": 8,
+  "sourceScriptSHA256": "788f23dde7cfc1186c56d842ea061c31a88284d2271fa07378ad16fae5f4d91e",
+  "localReportSHA256": "f1ac636f4be4ca02df4ed3a5d0926d640073174403570a38fb3bba3f3932c059",
+  "decision": "No GLB export; original preserved. Next isolate joint subtree weights and local transition regions; compare same poses and inspect actual topology. No visual acceptance.",
+  "current": "HOLD",
+  "remoteBinary": "OPEN"
+}
