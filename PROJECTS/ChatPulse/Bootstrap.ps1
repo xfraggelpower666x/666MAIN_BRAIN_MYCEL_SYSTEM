@@ -1,5 +1,8 @@
 param([switch]$CheckOnly,[switch]$Update,[switch]$Start,[switch]$Build,[switch]$BundleTools)
 $ErrorActionPreference='Stop'
+$ProgressPreference='SilentlyContinue'
+# PowerShell 5.1 can inherit a PowerShell 7 module path from CI.
+$env:PSModulePath=(Join-Path $PSHOME 'Modules')+';'+$env:PSModulePath
 Set-Location $PSScriptRoot
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
 $Tools=Join-Path $PSScriptRoot '.tools'
@@ -7,6 +10,12 @@ function Say($s){Write-Host $s -ForegroundColor Cyan}
 function Run($exe,$arguments){ & $exe @arguments; if($LASTEXITCODE -ne 0){throw "Command failed ($LASTEXITCODE): $exe $arguments"} }
 function Print-Version($exe,$argument){if(-not $exe){return};try{$p=New-Object System.Diagnostics.Process;$p.StartInfo.FileName=$exe;$p.StartInfo.Arguments=$argument;$p.StartInfo.UseShellExecute=$false;$p.StartInfo.CreateNoWindow=$true;$p.StartInfo.RedirectStandardOutput=$true;$p.StartInfo.RedirectStandardError=$true;[void]$p.Start();$o=$p.StandardOutput.ReadToEnd();$e=$p.StandardError.ReadToEnd();$p.WaitForExit();Write-Host (($o -split "`r?`n")[0])}catch{Write-Warning "Version probe failed: $exe"}}
 function Get-File($url,$dest){Say "Download: $url";Invoke-WebRequest -UseBasicParsing -Uri $url -OutFile $dest}
+function Get-Sha256($file){
+ $stream=[System.IO.File]::OpenRead((Resolve-Path -LiteralPath $file).Path)
+ $algorithm=[System.Security.Cryptography.SHA256]::Create()
+ try{return [BitConverter]::ToString($algorithm.ComputeHash($stream)).Replace('-','').ToLowerInvariant()}
+ finally{$algorithm.Dispose();$stream.Dispose()}
+}
 function Find-Python {
  $candidates=@()
  if(Test-Path "$Tools/python/python.exe"){$candidates+="$Tools/python/python.exe"}
@@ -53,7 +62,7 @@ if(-not $Python){
  $asset=$release.assets|Where-Object {$_.name -match '^cpython-3\.13\..*x86_64-pc-windows-msvc-install_only\.tar\.gz$'}|Select-Object -First 1
  if(-not $asset -or $asset.digest -notmatch '^sha256:[a-f0-9]{64}$'){throw 'Verified portable Python asset unavailable'}
  $archive=Join-Path $Tools 'python.tar.gz';Get-File $asset.browser_download_url $archive
- if((Get-FileHash $archive -Algorithm SHA256).Hash.ToLower() -ne $asset.digest.Substring(7)){throw 'Python SHA256 verification failed'}
+ if((Get-Sha256 $archive) -ne $asset.digest.Substring(7)){throw 'Python SHA256 verification failed'}
  Run 'tar.exe' @('-xzf',$archive,'-C',$Tools)
  Remove-Item $archive
  $Python=Join-Path $Tools 'python/python.exe'
@@ -64,7 +73,7 @@ if(-not $Node -or ($Update -and $Node.StartsWith($Tools))){
  $name="node-$($release.version)-win-x64.zip";$url="https://nodejs.org/dist/$($release.version)";$zip=Join-Path $Tools $name
  Get-File "$url/$name" $zip
  $sums=(Invoke-WebRequest -UseBasicParsing "$url/SHASUMS256.txt").Content
- $hash=(Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
+ $hash=Get-Sha256 $zip
  if($sums -notmatch "(?m)^$hash\s+$([regex]::Escape($name))\s*$"){throw 'Node SHA256 verification failed'}
  $unpack=Join-Path $Tools 'node-unpack';Expand-Archive -Force $zip $unpack
  if(Test-Path "$Tools/node"){Remove-Item -Recurse -Force "$Tools/node"};Move-Item "$unpack/node-$($release.version)-win-x64" "$Tools/node";Remove-Item -Recurse -Force $unpack;Remove-Item $zip
@@ -88,14 +97,14 @@ if(-not $Ffmpeg -or -not $Ffprobe -or ($Update -and $Ffmpeg.StartsWith($Tools)) 
  $zip=Join-Path $Tools 'ffmpeg.zip';$url='https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip'
  Get-File $url $zip
  $sum=(Invoke-WebRequest -UseBasicParsing ($url+'.sha256')).Content.Trim().Split(' ')[0].ToLower()
- if((Get-FileHash $zip -Algorithm SHA256).Hash.ToLower() -ne $sum){throw 'FFmpeg SHA256 verification failed'}
+ if((Get-Sha256 $zip) -ne $sum){throw 'FFmpeg SHA256 verification failed'}
  $unpack=Join-Path $Tools 'ffmpeg-unpack';Expand-Archive -Force $zip $unpack
  $folder=Get-ChildItem $unpack -Directory|Select-Object -First 1
  if(Test-Path "$Tools/ffmpeg"){Remove-Item -Recurse -Force "$Tools/ffmpeg"};Move-Item $folder.FullName "$Tools/ffmpeg";Remove-Item -Recurse -Force $unpack;Remove-Item $zip
  $Ffmpeg="$Tools/ffmpeg/bin/ffmpeg.exe";$Ffprobe="$Tools/ffmpeg/bin/ffprobe.exe"
 }
 $npm=Join-Path (Split-Path $Node) 'npm.cmd'
-$lockHash=(Get-FileHash 'package-lock.json' -Algorithm SHA256).Hash
+$lockHash=Get-Sha256 'package-lock.json'
 $lockStamp=Join-Path $Tools 'npm-lock.sha256'
 $installedHash=if(Test-Path $lockStamp){(Get-Content $lockStamp -Raw).Trim()}else{''}
 if($Update -or $lockHash -ne $installedHash -or -not (Test-Path 'node_modules/electron/package.json') -or -not (Test-Path 'node_modules/electron-builder/package.json') -or -not (Test-Path 'node_modules/playwright/package.json') -or -not (Test-Path 'node_modules/yazl/package.json')){
