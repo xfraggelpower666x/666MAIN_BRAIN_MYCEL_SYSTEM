@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-16",
+  "status": "PARTIAL_BINARY_TRANSFER_PENDING",
+  "recovery": {
+    "name": "LYVRA_3D_CHARACTER_RECOVERY.zip",
+    "sha256": "140b84bf718745a4fb78b1186236ad89f5f3c83655d27cd7309cd2443c669c68",
+    "entries": 22,
+    "zipTest": "PASS",
+    "remote": false
+  },
+  "native": [
+    {
+      "file": "LYVRA_reference_3D.glb",
+      "sha256": "0835d222d18cc365c84d39ed38d18a2b140212034b3d12b1e702e0b440a5d1d5",
+      "remote": false
+    },
+    {
+      "file": "LYVRA_Rigging_Prototype.glb",
+      "sha256": "8c58537ce1ff0d9b7a23baf2cd513fed6fd3e813ec661feab5c9640719fc794b",
+      "remote": false
+    },
+    {
+      "file": "LYVRA_R03_Animation.glb",
+      "sha256": "79f79d39101f54eabf30eb5c378c6add0f97bb4b50a48d58365b38a59a1bf15d",
+      "remote": false
+    },
+    {
+      "file": "LYVRA_R04_Materials.glb",
+      "sha256": "004bc5bdb716cf266339d995ee3536710ac9fe3b6565a27720dd6bc9af5cd471",
+      "remote": false
+    },
+    {
+      "file": "LYVRA_R05_Skinning.glb",
+      "sha256": "65de8b6fe1e6ffbfa668d2333b049f791756394f54656323240ba82091a0e211",
+      "remote": false
+    }
+  ],
+  "rodin": {
+    "reportedStage": "R36",
+    "binaryAvailable": false,
+    "reference": "HISTORY/RODIN_R01_R36.md"
+  },
+  "next": "Transfer originals and native assets with verified binary bridge; read back; then publish project pointer. R06 deformation only after baseline recovery."
+}

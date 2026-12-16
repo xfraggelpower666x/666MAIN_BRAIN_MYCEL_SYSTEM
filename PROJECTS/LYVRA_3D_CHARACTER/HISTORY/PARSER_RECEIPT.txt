@@ -1,0 +1,16 @@
+{
+  "tool": "666 ChatBackup Scriptable iPhone",
+  "toolVersion": "1.0.9",
+  "parser": "ssr-source-transcript",
+  "parserDetails": "Direct raw HTML transcript parser: data-conversation-transcript + data-message-role",
+  "primaryError": null,
+  "integrityProfile": {
+    "source": "SOURCE_OK",
+    "raw": "RAW_NOT_AVAILABLE",
+    "uiBindings": "UI_BINDINGS_RESOLVED_OR_NONE",
+    "assets": "ASSETS_NONE",
+    "visualParity": "NOT_CLAIMED"
+  },
+  "sourceUrl": "https://chatgpt.com/share/6b21f92a-3bb8-83eb-a845-8bef347a277c?ogimg=plain",
+  "exportedAt": "2026-12-16T02:36:46.219Z"
+}
