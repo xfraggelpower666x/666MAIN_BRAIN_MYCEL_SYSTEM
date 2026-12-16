@@ -1,0 +1,18 @@
+{
+  "project_key": "ChatPulse",
+  "software_version": "1.0.0",
+  "integration_revision": "1",
+  "status": "PARTIAL",
+  "release": "HOLD",
+  "authority": "PROJECT_LOCAL",
+  "identity": "SYSTEM_IDENTITY.json",
+  "state": "livecircle/CURRENT_STATE.json",
+  "handoff": "livecircle/HANDOFF.md",
+  "rehydration": "rehydration/CONTRACT.md",
+  "dashboard": "DASHBOARD_CARD.md",
+  "evidence": "evidence/INTEGRATION_R1.json",
+  "integration_commit": "9b2afb8db927fe42362202598db7feca7fbb7af4",
+  "next_task": "CP-02",
+  "original_source_blob_parity": "38/38",
+  "windows_execution": "OPEN"
+}
