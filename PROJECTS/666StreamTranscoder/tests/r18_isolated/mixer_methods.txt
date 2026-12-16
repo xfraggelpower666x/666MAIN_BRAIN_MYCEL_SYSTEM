@@ -1,0 +1,225 @@
+    def _mixer(self):
+        while not self.ever_connected.is_set():
+            if self.stop_event.wait(0.2):
+                return
+        silence = bytes(self.chunk_bytes)
+        cur, buffering = None, True
+        fade_next, fade_total, fade_pos = None, 0, 0
+        skip_requested = False
+        cur_was_buffered = False
+        retry_at, live_failures = 0.0, 0
+        end_logged = False
+        t_next = time.monotonic()
+        # Local mode uses the identical PCM mixer and monitor tap, without an encoder pipe.
+        stdin = None if self._continuity_source or self.local_only else self.encoder.stdin
+        def deliver(chunk):
+            pcm = self._with_mic(chunk)
+            if self._continuity_source:
+                with self._output_state_lock:
+                    pending, stop, generation = self._output_queue, self._output_stop, self._output_generation
+                if pending is not None and not stop.is_set():
+                    try:
+                        pending.put_nowait(pcm)
+                    except queue.Full:
+                        self._emit_output_failure("Broadcast output overloaded; local source retained.", generation)
+            elif stdin is not None:
+                stdin.write(pcm)
+        def flush():
+            if stdin is not None:
+                stdin.flush()
+        try:
+            while not self.stop_event.is_set():
+                if self.skip_event.is_set():
+                    self.skip_event.clear()
+                    if fade_next is not None:
+                        # Coalesce repeated Skip presses while a transition is already running.
+                        pass
+                    elif self.cfg["source"] == "queue" and self.crossfade_enabled and cur is not None and not cur.live:
+                        skip_requested = True
+                    elif cur is not None:
+                        cur.close()
+                        cur = None
+
+                if cur is None and time.monotonic() >= retry_at:
+                    try:
+                        cur = self._take_next()
+                    except (OSError, StreamError) as e:
+                        live_failures += 1
+                        self.emit("log", f"Audio source error: {e}")
+                        self._component("source", "retrying", str(e))
+                        if live_failures >= 3:
+                            self._component("source", "error", str(e))
+                            self.emit("fatal", f"Cannot open the audio source: {e}")
+                            return
+                        retry_at = time.monotonic() + 3
+                    if cur is not None:
+                        buffering, end_logged = True, False
+                    elif self.cfg["source"] == "queue" and self.playlist.peek() is None and not end_logged:
+                        end_logged = True
+                        items, _ = self.playlist.snapshot()
+                        self.emit("log", "Queue finished - sending silence. Add tracks to keep playing."
+                                  if items else "Queue is empty - add tracks (sending silence).")
+                        self.emit("track", "")
+
+                # Start an automatic transition near the end of a finite queue track.
+                # Skip requests use the same transition, but wait for the next source to be ready.
+                if (cur is not None and not cur.live and fade_next is None
+                        and self.cfg["source"] == "queue" and self.crossfade_enabled
+                        and not buffering):
+                    candidate = self._peek_prepared_next()
+                    threshold = int(self.crossfade_seconds / CHUNK_SEC)
+                    queued = cur.q.qsize()
+                    if queued > threshold:
+                        cur_was_buffered = True
+                    decoder_finished = cur.proc is not None and cur.proc.poll() is not None
+                    near_end = cur_was_buffered and queued <= threshold
+                    short_track_finished = decoder_finished and queued <= threshold
+                    if candidate is not None and candidate.ready() and (skip_requested or near_end or short_track_finished):
+                        fade_next = self._take_prepared_next()
+                        if fade_next is not None:
+                            fade_total = max(1, int(self.crossfade_seconds / CHUNK_SEC))
+                            fade_pos = 0
+                            skip_requested = False
+                            self.emit("log", f"Crossfade: {cur.title} -> {fade_next.title} ({self.crossfade_seconds}s)")
+
+                if fade_next is not None:
+                    # Pull both decoders on the same mixer clock; the encoder/socket remain untouched.
+                    old_data = cur.get() if cur is not None and not buffering else None
+                    new_data = fade_next.get()
+                    if old_data is EOF:
+                        self._finish(cur)
+                        if new_data is EOF:
+                            self._finish(fade_next)
+                            cur = None
+                            fade_next = None
+                            buffering = True
+                            skip_requested = False
+                            out = silence
+                        else:
+                            cur = fade_next
+                            fade_next = None
+                            cur_was_buffered = False
+                            buffering = new_data is None
+                            out = new_data if new_data is not None else silence
+                    elif new_data is EOF:
+                        self._finish(fade_next)
+                        fade_next = None
+                        fade_total, fade_pos = 0, 0
+                        self.emit("log", "Crossfade target ended before transition; continuing current track.")
+                        out = old_data if old_data not in (None, EOF) else silence
+                    elif new_data is None:
+                        # Do not advance fade time while the incoming decoder is temporarily starved.
+                        out = old_data if old_data not in (None, EOF) else silence
+                    else:
+                        old_chunk = old_data if old_data not in (None, EOF) else silence
+                        fade_pos += 1
+                        out = crossfade_mix(old_chunk, new_data, fade_pos / fade_total)
+                        if fade_pos >= fade_total:
+                            self._finish(cur)
+                            cur = fade_next
+                            fade_next = None
+                            cur_was_buffered = False
+                            buffering = False
+                            fade_total, fade_pos = 0, 0
+                    if len(out) < self.chunk_bytes:
+                        out += bytes(self.chunk_bytes - len(out))
+                    try:
+                        deliver(out)
+                        flush()
+                    except (OSError, ValueError):
+                        if not self.stop_event.is_set():
+                            tail = "local PCM delivery failed" if self.local_only else (self.encoder_tail[-1] if self.encoder_tail else "encoder exited")
+                            self._component("monitor" if self.local_only else "encoder", "error", tail)
+                            self.emit("fatal", tail if self.local_only else f"MP3 encoder stopped: {tail}")
+                        break
+                    t_next += CHUNK_SEC
+                    delay = t_next - time.monotonic()
+                    if delay > 0:
+                        time.sleep(delay)
+                    elif delay < -1.0:
+                        t_next = time.monotonic()
+                    continue
+
+                if cur is not None and cur.live:
+                    # A live source (system audio, input device, internet radio) runs on its own clock:
+                    # pass its audio through as it arrives, so there's nothing to drift against.
+                    data = cur.get_wait(LIVE_IDLE)
+                    if data is EOF:
+                        reason = cur.error() or "ended"
+                        live_failures += 1 if cur.bytes == 0 else 0
+                        cur.close()
+                        cur = None
+                        if live_failures >= 3:
+                            self.emit("fatal", f"Cannot open the audio source: {reason}")
+                            return
+                        self.emit("log", f"Audio source stopped ({reason}) - restarting")
+                        self._component("source", "retrying", reason)
+                        retry_at = time.monotonic() + 3
+                        continue
+                    if data is None:
+                        chunks = [silence] * round(LIVE_IDLE / CHUNK_SEC)   # quiet source: keep the stream alive
+                    else:
+                        live_failures = 0
+                        chunks = [data if len(data) == self.chunk_bytes else data + bytes(self.chunk_bytes - len(data))]
+                    try:
+                        for chunk in chunks:
+                            deliver(chunk)
+                        flush()
+                    except (OSError, ValueError):
+                        if not self.stop_event.is_set():
+                            tail = "local PCM delivery failed" if self.local_only else (self.encoder_tail[-1] if self.encoder_tail else "encoder exited")
+                            self._component("monitor" if self.local_only else "encoder", "error", tail)
+                            self.emit("fatal", tail if self.local_only else f"MP3 encoder stopped: {tail}")
+                        break
+                    t_next = time.monotonic()
+                    continue
+
+                data = None
+                if cur is not None:
+                    if buffering and cur.ready():
+                        buffering = False
+                    if not buffering:
+                        data = cur.get()
+                        if data is EOF:
+                            if cur.live:
+                                reason = cur.error() or "ended"
+                                live_failures += 1 if cur.bytes == 0 else 0
+                                if live_failures >= 3:
+                                    cur.close()
+                                    self.emit("fatal", f"Cannot open the audio source: {reason}")
+                                    return
+                                self.emit("log", f"Audio source stopped ({reason}) - restarting")
+                                self._component("source", "retrying", reason)
+                                retry_at = time.monotonic() + 3
+                            self._finish(cur)
+                            cur = None
+                            skip_requested = False
+                            cur_was_buffered = False
+                            continue          # take the next track in the same time slot
+                out = data if data else silence
+                if len(out) < self.chunk_bytes:
+                    out += bytes(self.chunk_bytes - len(out))
+                try:
+                    deliver(out)
+                    flush()
+                except (OSError, ValueError):
+                    if not self.stop_event.is_set():
+                        tail = "local PCM delivery failed" if self.local_only else (self.encoder_tail[-1] if self.encoder_tail else "encoder exited")
+                        self.emit("fatal", tail if self.local_only else f"MP3 encoder stopped: {tail}")
+                    break
+
+                t_next += CHUNK_SEC
+                delay = t_next - time.monotonic()
+                if delay > 0:
+                    time.sleep(delay)
+                elif delay < -1.0:
+                    t_next = time.monotonic()
+        finally:
+            # Attempt every owned resource even if one close fails.
+            for source in (fade_next, cur, self.mic_src):
+                if source is not None:
+                    try:
+                        source.close()
+                    except Exception as exc:
+                        self.emit("log", f"PCM source cleanup failed: {exc}")
+

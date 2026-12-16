@@ -1,0 +1,28 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "6c10464722091b098241b4beacf7b54c73577435",
+  "runtime": "Python 3.13.5",
+  "command": "python -m unittest -v test_continuity test_attach test_cancellation",
+  "exit_code": 0,
+  "elapsed_seconds": 3.555,
+  "tests": 9,
+  "failures": 0,
+  "baseline": {
+    "tests": 9,
+    "failures": 1,
+    "elapsed_seconds": 3.556,
+    "cause": "fixture returned already consumed prepared decoder; corrected fixture only"
+  },
+  "source_checks": {
+    "mixer": {
+      "length": 12242,
+      "fnv1a": 482777908
+    },
+    "crossfade": {
+      "length": 700,
+      "fnv1a": 2526534666
+    }
+  },
+  "scope": "isolated original methods, 63 synthetic 8-byte PCM blocks, 3-second crossfade, 2 attach/detach cycles triggered inside monitor callback; actual threads; mocked decoder, process, network and playlist; not independent GUI thread or real hardware acceptance",
+  "production": "HOLD"
+}
