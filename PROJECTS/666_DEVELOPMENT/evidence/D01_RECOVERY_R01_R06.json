@@ -1,0 +1,1227 @@
+{
+  "schema": 1,
+  "scope": "additive recovery source storage only",
+  "status": "PARTIAL",
+  "release": "HOLD",
+  "authority_promotion": false,
+  "base": "6f74ecd7c59f8a99fff7eb02ee3ce8f390775094",
+  "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+  "candidate": "64515dbfa5d2e0ccbbcc0960f4d78593975f0fcb",
+  "restored": [
+    {
+      "path": "PROJECTS/666MIRA/README.md",
+      "sha": "8feb214a9c13a6d084fc82fad02f6673208bb0e2",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/continuity/CURRENT_HANDOFF.json",
+      "sha": "5605ae062193862fa72679cce0200705c328e9f0",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/mira.py",
+      "sha": "551cdd2d4cb3a932e845a2feb71f41c8d0fdaab6",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/FREEZE.md",
+      "sha": "4bb0a9be7db95be3264f7a586c238b0b3f1510d0",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/MIGRATION.md",
+      "sha": "5d08629cf7d40dfebeaa6431f1ccf8bfdefadcfe",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/pfs-v1.0.17/666MIRA_v1.0.17_AUDIT_REPAIR_FREEZE.md",
+      "sha": "55c37b876fef25695a03f6cf58e955d257357bd1",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/pfs-v1.0.17/666MIRA_v1.0.17_FULL_SYSTEM.md",
+      "sha": "53887aa3474f776f478aa723c3ce820707fe91c5",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/pfs-v1.0.17/666MIRA_v1.0.17_NEW_CHAT_HANDOFF.md",
+      "sha": "c54a993a5892d5798f1503051bda41ecca008f93",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/pfs-v1.0.17/666MIRA_v1.0.17_REGISTRY_PATCH_CONTRACT.md",
+      "sha": "412ad0682681f5c39424ed83cac354d87fb496e6",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/pfs-v1.0.17/666MIRA_v1.0.17_SENTENCE_ALIAS_ROUTE.md",
+      "sha": "fd1beb233ba494a1da307bb045827fd0748ce709",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/pfs-v1.0.17/666MIRA_v1.0.17_SYSTEMSICHERUNG_666.md",
+      "sha": "f7217330f2a17d836807aadf6421960023d096b8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/provenance/pfs-v1.0.17/SHA256SUMS.txt",
+      "sha": "474fd5538e6a5e60733a3452b5d0bbb571ac1515",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/runtime/FRAMEWORK.md",
+      "sha": "34cc34a3f504534e7da268dd84b65918de0f1fa3",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/runtime/IDENTITY.md",
+      "sha": "026a8c3ec78db402bd1914b2af71676c158d0e8c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/runtime/LIVECIRCLE.md",
+      "sha": "c1baf0893fef9d797a0d34fa87f0ec5774013e24",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/runtime/REHYDRATION.md",
+      "sha": "555c36394043b0f7f30a70363358b186c8247613",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/runtime/TRIGGERS.json",
+      "sha": "95861a02c77a33b9164ee6f1b37f30a4a52764f8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/skills/666mira/SKILL.md",
+      "sha": "728ef8d3f7ff2dc38a7efe18ccc75e536a92b6e8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/tests/test_mira.py",
+      "sha": "6663603225b82ad833e6bb4e2a1c0987202d9f18",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/visual/assets/charts.html",
+      "sha": "8b7e9731ba4cb6c21353e9b206e5a00da21cd8f4",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/visual/assets/companion.js",
+      "sha": "6fcc0c6dcfff0c1dd21d187c188316240f58e2cc",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/visual/assets/ui-template.html",
+      "sha": "5cb1905caa1596e69b16ebe150b3354fa4c639bf",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/visual/assets/visual-daemon.html",
+      "sha": "2408b2eec314bc932f62c8edd3b4a808edc47cf8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/visual/assets/visualform-menu.html",
+      "sha": "59ac869b9a22bef3a4f4ac56272139498b85da17",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/visual/mira-view.json",
+      "sha": "ff6bd9bac62320a39249838815a34bd2af22105f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666MIRA/visual/scripts/render_ui.py",
+      "sha": "4a813f78ed138a6981dcf89661fd283625d4c9d1",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/.gitattributes",
+      "sha": "f28c07a3feabbe7bebbaa491efebdbd834eba156",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/666_CHATBACKUP_ARCHIVE_INTELLIGENCE.spec",
+      "sha": "bc5046f55167852e09b993d992124e29f0d9dc08",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/666_CHATBACKUP_PC_TOOL.spec",
+      "sha": "4bf3902805f5df542edb85e0e6d4d2a15998e78f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/AUDIT_REPAIR_REAUDIT_FREEZE_R1.md",
+      "sha": "b86d86b44f12a96f0639643323331cd78ce13e6e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/AUDIT_REPORT.md",
+      "sha": "19f2b417bc0459877728afe773699daab90b6d60",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/AUTO_SETUP_AND_START.bat",
+      "sha": "1bd65df636b2da92895b4784f03860d7ece37492",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/BACKEND_ARCHITECTURE_v1.5.0.md",
+      "sha": "ae9d30e97ac9a54065ab17f19ca43984c55b078e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/BUG_REPORT_LONG_CHAT_READBACK_2026-08-14.md",
+      "sha": "37e9e90a52b42982c89fd76c6b1380b3b581b158",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/BUG_REPORT_POWERSHELL51_ENCODING_v1.2.1.md",
+      "sha": "1d586b9571125383fc4e737c8eef5ab48260e77a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/BUG_REPORT_PYTHON_PATCH_INSTALLER_DISCOVERY_v1.5.2.md",
+      "sha": "49e86b683a3d001920e22915e18b75b83741b5d9",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/BUILD_EXE.bat",
+      "sha": "430fa05e8f40ec6e8b80ed88816427aa5ec89423",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/BUILD_STATUS.txt",
+      "sha": "d1493cf2d8d25591fc616f5fab9fb186efcc4941",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/CHANGELOG.md",
+      "sha": "cef9ccf437008f5bd8a4ada5c88fb76a6aee5ec3",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/CLEAN_BUILD.bat",
+      "sha": "72249499ebf90e2258b4790514ca959fdbb807db",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/CURRENT_RELEASE_INDEX.md",
+      "sha": "ed48763df17e1b9096920c4f8e610a386d124a66",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_AUTH_WALL_BROWSER_RECOVERY_v1.10.0.md",
+      "sha": "cd656d0abd644e098b5b290993cbc6c597016c66",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_BILINGUAL_UI_v1.6.0.md",
+      "sha": "20c50ec110ca92b8c8048445c0f69d0e5589b266",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_CHAT_IMAGE_BROWSER_v1.4.0.md",
+      "sha": "c99acd852d738b66b074c3f386b12243bc237efd",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_DIRECT_IMAGE_DOWNLOAD_v1.8.2.md",
+      "sha": "38dad8731b480b00ab40eec52fd197554b0c3cb2",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_GROUP_CHAT_SUPPORT_v1.8.0.md",
+      "sha": "f1a8dbae85046e35fe8eebb8a9dfc46861b08d24",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_PRIVATE_MANUAL_IMPORT_v1.7.0.md",
+      "sha": "18f226b872c6de184f03a38526a2a9b4142c86ba",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_SCRIPTABLE_IPHONE_COMPANION_v1.10.1.md",
+      "sha": "dc1dd602f054fc7e89cce9ea0764bc9cef70e757",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_SCRIPTABLE_IPHONE_COMPANION_v1.10.2.md",
+      "sha": "3f78e8b62c0ff44efb72a68f7e29bbc41256e17e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_SCRIPTABLE_IPHONE_COMPANION_v1.10.3.md",
+      "sha": "54c1f1632b4b8f8c06c544c8ea56afa78b00e0a8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_SCRIPTABLE_IPHONE_COMPANION_v1.10.4.md",
+      "sha": "71a5fc66f72304054984755bfc70965b295b113c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FEATURE_SCRIPTABLE_IPHONE_COMPANION_v1.9.0.md",
+      "sha": "3c9af90594229b252d1eaef9cec08a61c8612624",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FORCE_PARALLEL_DEPLOYMENT_REPORT_v1.10.4.md",
+      "sha": "c9e0e62244bef681626cf7f1fe72370d14117c5f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FREEZE_REPORT_v1.10.3.md",
+      "sha": "852b4e4c4ec50e7f80a4f752f1b81b8695089ed2",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FREEZE_REPORT_v1.10.4.md",
+      "sha": "8daf266e0ab6fefc0a395aaf711c19edf63fd9f9",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/FREEZE_REPORT_v1.10.5.md",
+      "sha": "da86bb499c7b7289d1c7196aaf40172dc07b4a9e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/MACHINE_EXPORT_SCHEMA.md",
+      "sha": "513f555649a5c66fb532a6a97ca9b6e89dfc9060",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/MANIFEST.sha256",
+      "sha": "00497b3fb74ad473b5241385f0107246c9df6102",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/MIGRATION_FROM_PFS_R1.md",
+      "sha": "dddbadc082d3b770f0e155166951aeb62122008e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/R1_VALIDATION_RESULTS.json",
+      "sha": "4b29e0af9800d7ae9c69e3970aab588815b0150a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/README.md",
+      "sha": "ba68d1a46dfbbf693352f3db470bb85a79689e6d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/RELEASE_INTEGRITY_PROTOCOL.md",
+      "sha": "c7f4c357f201d18ad518de28bcd053ce95a451dc",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/REPAIR_NOTES_v1.10.5.md",
+      "sha": "41dab57ecf4ee2826e67118db2483e9fcac68418",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/SCRIPTABLE_UPSTREAM_RECONCILIATION_v1.5.0.md",
+      "sha": "c88d1088a000be43200207e996f9425ffd7963ff",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/SOURCE_MAPPING.md",
+      "sha": "59522d3aec6527269a844cdb88961cd96a66bacb",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/START_ARCHIVE_INTELLIGENCE.bat",
+      "sha": "5641739e70bcbb44d920b8499b8b864c659d42ff",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/START_EXE.bat",
+      "sha": "273f8308ff314e564de1f7a6d72801f6f08b1676",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/START_PYTHON.bat",
+      "sha": "1eb8d8c52e87663f0f2638e6c397977eaa656f6a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/START_TOOL.bat",
+      "sha": "6d08304bc44f339f37013993c0ca898d6301629b",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/START_WINDOWS_SILENT.bat",
+      "sha": "978673b0e1dbfd2b528d43aa5c2b96ff48d64386",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/START_WINDOWS_SILENT.vbs",
+      "sha": "ed7c51730611c04d837948a1b1495074f1a0a750",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/STRUCTURE_INSPECTOR_SCHEMA.md",
+      "sha": "006c0d34586b221fe4e3830ef6705d746901ab5c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/SYSTEM_CHECK_ONLY.bat",
+      "sha": "1ab2ffea678b0b80b028060e2e6974aa1092395b",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/TEST_RESULTS.txt",
+      "sha": "d1493cf2d8d25591fc616f5fab9fb186efcc4941",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/VERIFY_RELEASE_INTEGRITY.bat",
+      "sha": "6c09e13dd38b1dfa838d894e0a1ce0a24db645ec",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/VERIFY_WINDOWS_HOST_ACCEPTANCE.bat",
+      "sha": "e38f005a0bd2bb75c597a25fea3d2cb3786d2c4f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/VERIFY_WINDOWS_RUNTIME.bat",
+      "sha": "c0ee17be0546963e8bf84acd8698d09ddc2ceb82",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/VERSION.json",
+      "sha": "5b3f70bc0d2e64026426053e563bdb553e2901e2",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/WINDOWS_HOST_ACCEPTANCE_PROTOCOL.md",
+      "sha": "cbdbcc2c43dcd82db18b6e7d8a327e0da25188c1",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/WINDOWS_RUNTIME_READBACK_PROTOCOL.md",
+      "sha": "137814dd9064cb35a142cd4c3713fa69d1096e05",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/__init__.py",
+      "sha": "e761b63731deea1777ac8b4a116aec58acbdc761",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_branch_tree.py",
+      "sha": "a338fe8a3a3c4fb864adfb112f86c8b448c4e944",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_extensions.py",
+      "sha": "9361a41bfc74b870a57512871d3a636613e2494b",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_intelligence.py",
+      "sha": "9c3eecea42d1087140f078837c5499c57a5cd7fd",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_message_navigation.py",
+      "sha": "714a96df28b66fc064f4cf72eb76c3bcedeaa32c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_navigation.py",
+      "sha": "6c9f96241c34344aaa6016bd0f8cbb9df0a3d055",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_research.py",
+      "sha": "522628e8d5d34b21c6b5064ad00afa7a885897b0",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_source_relocation.py",
+      "sha": "cb043bdeff018dee2c45f75df68142396beebdde",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/archive_streaming.py",
+      "sha": "18303c538880ef3d7f2635e3504616925fca7b89",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/chatbackup_backend.py",
+      "sha": "8029a86d64dd0ea0d4791338255aa8f4e1cfe287",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/chatbackup_core.py",
+      "sha": "56413c490e4aed4c00472f5eb6b843894fd847fb",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/chatbackup_gui.py",
+      "sha": "ca1ba769c3a8f1f557d8940d5eb756d905307adb",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/chatbackup_gui.pyw",
+      "sha": "2ce43001a2332f88efe328cec5666d3ef1d17b36",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/app/safe_image_fetch.py",
+      "sha": "8bf9f5a5435d61edbe62082ad49708897275736d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/app_icon.png",
+      "sha": "890e0aafb2f754933456d87179be57688d56e7ca",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/app_icon_64.png",
+      "sha": "b55416df7b673f7aabf6765af028aa2a94e637d7",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/app_icon_source.png",
+      "sha": "9af6c0f83e080b1e1f1263739a4333c95b730000",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/app_logo.png",
+      "sha": "16bfae720d6d07823cd73fc53fcd953328ed3744",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/app_logo_source.png",
+      "sha": "ce4843a8bf63841ba3e1ff925813672e8c0353cc",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/chatbackup.ico",
+      "sha": "73e72f2383099eed97c723afb5dea14a846c7a26",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/header_banner.png",
+      "sha": "f7e72bd0eefa61afa7a89b36115bcb74fedbc762",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/assets/header_banner_source.png",
+      "sha": "4b754886014fb5cfe368e44caa77b7d1a2f240d1",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/bootstrap/README_BOOTSTRAP.md",
+      "sha": "d3e456d9e3fc1facfedae58d512cb775470c872b",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/bootstrap/bootstrap.ps1",
+      "sha": "70844f51d42dc63ee3b2112634c604980ad32ac8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/bootstrap/dependencies.json",
+      "sha": "9cac33c32e688554b9bb996b4795b3acd93afa7f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/docs/ARCHIVE_INTELLIGENCE_R5.md",
+      "sha": "8fa714bb8e45cf7e6ace98f20b731f964b0d1d74",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/docs/ARCHIVE_INTELLIGENCE_R51.md",
+      "sha": "3d87f264e4ff33ba7c787452613496aa1cccf85c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/docs/ARCHIVE_INTELLIGENCE_R54.md",
+      "sha": "57ddc19b3f661cc2327f965a5c841fb4b9375ec5",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/docs/ARCHIVE_INTELLIGENCE_R55.md",
+      "sha": "afd3846fa1532397f52dba4e345b74332eabc667",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.9.zip.sha256",
+      "sha": "39c15fab84534fd46ae7416f21c5764d79075197",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/README.md",
+      "sha": "fadc16f6e8a8644c7fc97da39146e4ea869bb719",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.0.zip.sha256",
+      "sha": "6fb3ca17c07abb6c4ed91bbc930bfa4d4cded93e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.6.zip.sha256",
+      "sha": "0e3bf26bfb0adc9603d2bc00a8fc4becbe6bf496",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.7.zip.sha256",
+      "sha": "2d8e84a32bcefd79b6e2503d0d91c3a910c7a4c4",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.8.zip.sha256",
+      "sha": "20d83144b378341210ecd542b093043459629cb3",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.9.js",
+      "sha": "0ec1df9e85187f6820c3ff839f59a6bca0608680",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/AUDIT_REPAIR_REAUDIT_FREEZE_R1.md",
+      "sha": "b86d86b44f12a96f0639643323331cd78ce13e6e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/AUDIT_REPORT.md",
+      "sha": "eacc13524caa09be145c1589176f54995d65878f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/HOST_READBACK_PROTOCOL.md",
+      "sha": "1ce24fe4ea1bd5c199fe7e0078cf43a0c5fd0b63",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/LIVE_VARIANT_EVIDENCE_2026-11-06.md",
+      "sha": "b44e8199b9eff4c53cd9012cb0cb8edf3377ad30",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/MANIFEST.sha256",
+      "sha": "b61424a5bd7d0eff12b5bcf0a94e2a93a1071c56",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/README.md",
+      "sha": "c229a11f8cc92f196b78d1913bf0249ff8cc0197",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/REPAIR_NOTES_v1.0.8.md",
+      "sha": "b92f2ea6c6ccba2e0f0f13c6091d34c3cbc8b000",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/REPAIR_NOTES_v1.0.9.md",
+      "sha": "b912d2ac43ca1268eb105a3c3dfab0d12ee16d1e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/TEST_RESULTS.txt",
+      "sha": "39027488769ce05e4173e9e533634b15927cb22d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/VERSION.json",
+      "sha": "abc40e491cc0ff2517acd21fe4c6c44ed5731a4a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/history/REPAIR_NOTES_v1.0.6.md",
+      "sha": "e2621310547cc88df70dea0e507a0c8967ba424e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/tests/host_acceptance.test.cjs",
+      "sha": "b99daa54079ca0e5b01d2fd9b7263cb544c03109",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/source/tests/image_download_security.test.cjs",
+      "sha": "825b257a79ab04db90bcd203551c316787a0b4ad",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/HOST_ACCEPTANCE_HANDOFF_2026-11-20.md",
+      "sha": "f62efd2c330cef9369f8e61a28dd685a303ade45",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/MIGRATION_READBACK_2026-11-20_R2.md",
+      "sha": "f6274bf0426479737b8af08bcd9cd2fc47dfc759",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/PFS_DETACH_READBACK_2026-11-20.md",
+      "sha": "7ca74a6be150d75206ab6fcf6ff7e81eddcbd01d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/REPO_REGRESSION_READBACK.json",
+      "sha": "3ed51ffc50f7dc8a82a48ac47ab49dd427643808",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/CURRENT_STATE.md",
+      "sha": "099d22fd44dadfabc679fda0eb2001bdc9441306",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/DASHBOARD_CARD.md",
+      "sha": "d5a1afd8144d8361673d7f9ed6035aa46346dad2",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/REHYDRATION.md",
+      "sha": "edcfd2b8243cf87e697c50151878bee9440f0e1c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/SOURCE_BINDING.md",
+      "sha": "10da2f3ca26a29ba96d5bb0096a1c6ac568787e0",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/SYSTEM_IDENTITY.md",
+      "sha": "4eb9b17e8853864faccf1de8e804a09fb9bf83eb",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/backup/2026-10-28_VERIFIED_ORIGINALS/BACKUP_RECEIPT.json",
+      "sha": "e2f58841994dd9575a4e42cf6534272e3cdfb1fe",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/provenance/SHA256SUMS.txt",
+      "sha": "95065007d2de019bf0f0491d9e2b2b2d631b2484",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/requirements-build.txt",
+      "sha": "c45e5c3f6cd0fd4ebe8352689e98d698eb47ec34",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/requirements-runtime.txt",
+      "sha": "7df936ba3982a40d81411fb2e472a296b6c2a38c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/runtime_readback/README.md",
+      "sha": "2763c16cfcba8b88db8fb33879d7b801766a1dca",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/runtime_readback/history/v1.10.4/local_fixture_host_acceptance.json",
+      "sha": "c4fbf3a52bc20882fa0084166b1bc82e0fb9d321",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/runtime_readback/history/v1.10.4/local_non_windows_probe.json",
+      "sha": "4f463cfb948b5573f242a87e826e18e661d6532d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/runtime_readback/history/v1.10.4/mobile_v1.0.8_node_harness.json",
+      "sha": "bc947bf33b061d0cdf7e12e6897599a18b25183f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/runtime_readback/history/v1.10.4/release_integrity_readback.json",
+      "sha": "c88f8d21383c2232be8ac0ad4e92acce21df0b4d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/runtime_readback/history/v1.10.4/windows_runtime_readback.json",
+      "sha": "9888e22c865ff720eff0dbfc40dad61ca2e4288b",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/source_reference/ORIGINAL_SCRIPTABLE_CHAT_EXPORT.js",
+      "sha": "c18580b4fcfafbadd7d23ca40a3e7fe0aaa8c121",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/RUN_TESTS.bat",
+      "sha": "e4a145e23d2930a6ffbac4a63f379f0fe920436d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/host_acceptance_probe.py",
+      "sha": "4394107d82114df78049187f5a81d925da28188a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/release_integrity_probe.py",
+      "sha": "f48be02944cf2cb0db8fa9d2cc25c554330d7401",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/run_tests.py",
+      "sha": "16b3052a8c6ba4783382a0a328543f9810af6366",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/runtime_readback_probe.py",
+      "sha": "848780121ae6cd15d2a777ede9449a45dc5d2bfc",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_branch_navigation.py",
+      "sha": "59e3d3e438bde107d5346178bb7e2fc5adaf562c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_branch_tree.py",
+      "sha": "000ac8b476d80c834b4dc33bf8fd2e2b47295422",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_dual_build.py",
+      "sha": "c2c460272c3eb842f909a5bb8da0830452615678",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_extensions.py",
+      "sha": "49409c20f75435eafe8b6b6f1e8a1c04adf9c500",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_intelligence.py",
+      "sha": "509ab42cd9a1ca088fa756ffb213bbab8ed98cdc",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_message_navigation.py",
+      "sha": "035dd064c9e6350db20f551066fedb2c32eb9ddb",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_navigation.py",
+      "sha": "65228798a824975b62fe6930cbb7f9b96bcee9b8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_relocation_entrypoints.py",
+      "sha": "33464718f753544c242e5f25b22da4f94392e778",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_source_relocation.py",
+      "sha": "e8bedd4fced24c1097d5c781d3ec146ff66d9776",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_archive_streaming.py",
+      "sha": "b92b46ea19dd1487ac3a7c0c8a296f64d522e105",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_backend.py",
+      "sha": "04bb01d91124d1747e36f9e32b5d56b3a5a7338e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_core.py",
+      "sha": "507cdcd0fe79493e7628c80b6f84ab82508b6487",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_image_download_ui.py",
+      "sha": "bf578cc17142fce562b046b7bd48841b1b272483",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_original_pc_app_archive_integration.py",
+      "sha": "6d0dbe209741cc6025a0935066c939b590581eb7",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_release_integrity.py",
+      "sha": "8cf2e04c38d79c78ca8b1c6ed9780ba85ba753f4",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_safe_image_fetch.py",
+      "sha": "76046ec7abd83373d5a0cd01fece7b0ae07f2921",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/test_share_transport_security.py",
+      "sha": "98f0b05752cb0848d13f5237f9c56cde810887d6",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/windows_compiled_exe_gui_acceptance.py",
+      "sha": "46dd89f76aa30b276161385bc98409b1791ac6da",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tests/windows_gui_acceptance.py",
+      "sha": "ac82b14472f54feffb7bda0e8102df202983fa85",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tools/archive_branch_tree_ui.py",
+      "sha": "3b0f47409e605db8ef36f73a7345c83cea92f299",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tools/archive_intelligence_cli.py",
+      "sha": "39fd86cdb045c30c45ca211861ebb76e5914aace",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tools/archive_intelligence_gui.py",
+      "sha": "ce3cb29be2bb79cc6105955cf24bc8514d80c836",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tools/archive_windows_acceptance.py",
+      "sha": "967150b5e5d25f37ef91db96bc16aafd1c538918",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/tools/materialize_mobile_source.py",
+      "sha": "a9cb59f8af58844853c5726c6b1a4143e681f21f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/README.md",
+      "sha": "13999e3b9dd4a9a0c6af828857a0baa6ee4c9c5a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/continuity/CURRENT_HANDOFF.json",
+      "sha": "7facd0073bb17564f8876b30253279bde9b3abdd",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/FREEZE.md",
+      "sha": "ca5f7c3f14f7c6364ae825a8b29b2ccb7bb01250",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/FREEZE_1.1.0.md",
+      "sha": "2a0d406000a5ba1d73781f3c8ba5d378b977946a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/MIGRATION_FROM_PFS.md",
+      "sha": "48f5de68b322bcadd977bb7d90ea1e457fabd297",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/PFS_CHILD_FILE_INDEX.json",
+      "sha": "2e351f0341a629bdd09dcb7d29c9c3f72c3f1a46",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/PFS_DETACHMENT.md",
+      "sha": "5e8d6b4f02d70048a1a7fb8acd5ca2ad06ffd7bd",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/CURRENT_STATE.md",
+      "sha": "f79cdd7bacf767d8a44d86814361a5e0cceab5b6",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/DASHBOARD_CARD.md",
+      "sha": "2af163d50a27b31c3f844a7a258b7c0b6976b476",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/REHYDRATION.md",
+      "sha": "f75dc6815e9af96dc634ec0aaa11cf5875c292c2",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/SOURCE_BINDING.md",
+      "sha": "afb50b9dd52f52e04f982921962f200d0bfaad11",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/SOURCE_MANIFEST.md",
+      "sha": "29a99bbf527818301420fa64bf1ec1f1e97fb4c7",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/SYSTEM_IDENTITY.md",
+      "sha": "745acd0ea04f7a3cfb6cae13699b1eca8970d529",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/intake/SCC_PC_v2_3_0_R01_ALBUM_EXPORT_INTAKE_2026-11-01.md",
+      "sha": "16522e61efb0a6b90fc8ee757d60906e156eb254",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/intake/SCC_SCRIPTABLE_v1_3_1_UPDATE_2026-11-01.md",
+      "sha": "65d1df9ed834ca660bd14a5edf342f2504b81e2f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/provenance/SHA256SUMS.txt",
+      "sha": "b0a0724375bf96dfd1054595562bf71f6b07cedc",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/recovery/SCRIPTABLE_v1_3_1_RECOVERY_MANIFEST.md",
+      "sha": "6f4c8161c63f28cd742e74015f4648869c932445",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/recovery/SCRIPTABLE_v1_3_2_RECOVERY_MANIFEST.md",
+      "sha": "71f099593109eadd4291bc62c4a342c6ae39f0b3",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.1/source.js.gz.b64.part01",
+      "sha": "95e828f52dc87aacadf4aa58828a7692459d6b37",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.1/source.js.gz.b64.part02",
+      "sha": "fdb74e2f9c88b37df7fc3d7cb42dc6e992ba7ce5",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.1/source.js.gz.b64.part03",
+      "sha": "54e03781e1cdbdb501c327ed43dcc75af243175b",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.1/source.js.gz.b64.part04",
+      "sha": "6934c198ad68092dac21917178f4a99751ea6baa",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.1/source.js.gz.b64.part05",
+      "sha": "f63dd9a717e13d7e11d489d621fb1584f6ee1c1a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.1/source.js.gz.b64.part06",
+      "sha": "6572aa9d411cfc1a6027afef274ed42b36fed0a6",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.1/source.js.gz.b64.part07",
+      "sha": "e5243cbea0dc7b34b25f4baccea724cd78541cd3",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/scriptable_v1.3.2/PATCH_FROM_v1.3.1.diff",
+      "sha": "64e98e5745c2b8905f45e0e7b3aa13657e91c950",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/runtime/FRAMEWORK.md",
+      "sha": "d2aa47be671662dafb7927857dac9b4ceb9d3d8f",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/runtime/IDENTITY.md",
+      "sha": "6cecddcf71c96b3bf43596d964cc5f5396bb5845",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/runtime/LIVECIRCLE.md",
+      "sha": "8669c5bcade9991baa5e6b5cc89cbd47dbb79ca5",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/runtime/REHYDRATION.md",
+      "sha": "181d49bceb9e39ebd6592a1d414b807c43039660",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/runtime/TRIGGERS.json",
+      "sha": "25096c3ac0d003bf8cbf51dc507b4518b9d11a1a",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/scc.py",
+      "sha": "b9d359a618f19a43255c0aeb71e5bdaa0371fc65",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/skills/scc-12001/SKILL.md",
+      "sha": "2f022d7385699557f9ad63902a4cf114b5c67dcb",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/source/CURRENT_SOURCE.json",
+      "sha": "54591afbec5309a24913e196333e28510f4ddf5e",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/source/README.md",
+      "sha": "4c922dccd5a4c586737eb6826e7c680540021fdc",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/state/CURRENT_STATE.json",
+      "sha": "da7a45c63d9a70edb79036b95765199a4eeb734d",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/tests/test_scc_runtime.py",
+      "sha": "8c770cceff993b083a8afd87b0c0610202d76615",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/tools/materialize_source.py",
+      "sha": "c9e185dcd6eea979b37c972d2d27dbf392df1cca",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/A01_A05_FRESH_ACCEPTANCE_20261126.md",
+      "sha": "1148e36d6ed109af64b3fdceb40883143d537005",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/R57_1_REPAIR_STATUS.md",
+      "sha": "cfa8a02b4c74760d28e299619ef811865fba22ff",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/R57_2_MAX_WEITER_A01_A05_REMOTE_CHECKPOINT.md",
+      "sha": "0dd37b2caf42bcb5e4f079883e7b4251729b0098",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/SOURCE_TRANSFER_STATUS.md",
+      "sha": "8c7060e7b6a6b09c81653202b28c4d92a1a80b2c",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/electron/BUILD_WINDOWS_ELECTRON.ps1",
+      "sha": "a0ac349f058a9211c91610c450b579bfc03846a7",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/electron/VERIFY_WINDOWS_ARTIFACTS.ps1",
+      "sha": "58064d97d7926cc9929c974ec73b5de0c11f91f7",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/electron/ipc-guards.cjs",
+      "sha": "4d401e0d8df693277c5f9779e9dc637e33ecd420",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/electron/verify-build-inputs.cjs",
+      "sha": "9ae6b533b1590eee23e57d91fd30d2cb288190bd",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/tests/test_electron_build_input_gate.cjs",
+      "sha": "becf7f97c72ea1db26e0d8cbc14fff44419271e1",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/tests/test_electron_ipc_guards.cjs",
+      "sha": "266e096f48b542419daf1b97ee25d64b777c9ff8",
+      "mode": "100644"
+    },
+    {
+      "path": "PROJECTS/666_CHATBACKUP_PC_TOOL/tools/verify_source_parity.py",
+      "sha": "c35d8d438b6b5f7e5c323a76d515ddfcc2e85adc",
+      "mode": "100644"
+    }
+  ],
+  "excluded_archive": [
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.9.zip",
+      "sha": "70e828d67b1008ea0b0790ecc1f8f24d2b37fbea",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.0.zip",
+      "sha": "18b416fcf9d9b3ed262d256224c02b2d8cc478e7",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.6.zip",
+      "sha": "16ef07cfc2298b132702ecf148e70542ffdeca25",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.7.zip",
+      "sha": "22e272e349034cbd63a4fb9022a51869ce9360c9",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/mobile_scriptable/history/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.8.zip",
+      "sha": "1f73ef7cbfb2b38818bd8f0c8651fc58a694cecf",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/backup/2026-10-28_VERIFIED_ORIGINALS/666_CHATBACKUP_PC_TOOL_v1.10.0.zip",
+      "sha": "75547ff2dcd365b30a434d546803ae773ce07bc6",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/backup/2026-10-28_VERIFIED_ORIGINALS/666_CHATBACKUP_SCRIPTABLE_IPHONE_v1.0.5.zip",
+      "sha": "17924e8caf061349cda322515604b9f35dd25490",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/ChatBackup PC Tool/provenance/pfs-child-history/runtime/666_CHATBACKUP_PC_TOOL_v1.1.1.zip",
+      "sha": "f6a8619e871315088cfb43eaba565a01b2b9ddca",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/provenance/pfs-child-history/runtime/SoundCloud_Control_Center_PC_v2_2_0_FREEZE_01_SYSTEMSICHERUNG.zip",
+      "sha": "084d716f90d9ecefb79c73138486cbb7df949b7b",
+      "mode": "100644",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "public repository archive privacy and binary parity not revalidated"
+    }
+  ],
+  "withheld_native_pointers": [
+    {
+      "path": "PROJECTS/666MIRA/CURRENT_POINTER.json",
+      "sha": "2bd2a978ac4a9d0a60919a9047e5067f0996a6e3",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "no historic authority promotion"
+    },
+    {
+      "path": "PROJECTS/SCC-12001-SOUNDCLOUD-CONTROL-CENTER/CURRENT_POINTER.json",
+      "sha": "67d4e21074475176e3e67c8fecc266c2ec52ea35",
+      "source": "fb6f620d2f85b17f3f7e82dc0a1ad6e465e9d96e",
+      "reason": "no historic authority promotion"
+    }
+  ],
+  "next": "Private archive review, R57.2 full source transfer, native owner-specific acceptance; no production promotion."
+}
