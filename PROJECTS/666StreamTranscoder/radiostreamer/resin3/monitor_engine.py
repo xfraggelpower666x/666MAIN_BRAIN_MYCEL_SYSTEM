@@ -87,14 +87,23 @@ class LocalMonitor:
         self._stream = None
         self._lock = threading.RLock()
         self._muted = False
+        self._stop_pending = False
         self._pending = bytearray()
 
     @property
     def running(self):
-        return self._stream is not None
+        with self._lock:
+            return self._stream is not None and not self._stop_pending
+
+    @property
+    def stop_pending(self):
+        with self._lock:
+            return self._stop_pending
 
     def start(self):
         with self._lock:
+            if self._stop_pending:
+                raise RuntimeError("Monitor cleanup is pending; retry Stop before starting playback.")
             if self._stream is not None:
                 return
             try:
@@ -163,16 +172,26 @@ class LocalMonitor:
         self._muted = bool(muted)
 
     def stop(self):
-        """Stop only the local monitor device; do not disconnect or stop the radio relay."""
+        """Stop only the monitor; retain a failed-close handle for a safe retry."""
         with self._lock:
-            stream, self._stream = self._stream, None
+            stream = self._stream
+            if stream is None:
+                self._stop_pending = False
+                self._clear_buffers()
+                return
+            self._stop_pending = True
             try:
-                if stream is not None:
-                    try:
-                        stream.stop()
-                    except Exception:
-                        pass
-                    stream.close()
+                try:
+                    stream.stop()
+                except Exception:
+                    pass
+                stream.close()
+            except Exception:
+                self._clear_buffers()
+                raise
+            else:
+                self._stream = None
+                self._stop_pending = False
             finally:
                 self._clear_buffers()
 

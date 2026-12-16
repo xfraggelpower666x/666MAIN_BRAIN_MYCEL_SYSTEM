@@ -12,7 +12,7 @@ SCHEMA = "666.streamtranscoder.desktop-status.v1"
 STATUS_FILE = DATA_DIR / "desktop-status-v1.json"
 COMPONENTS = ("source", "monitor", "encoder", "server", "relay", "error")
 STATES = {"off", "live", "connecting", "error"}
-EVENT_STATES = {"active", "connected", "connecting", "starting", "retrying", "error", "idle", "off"}
+EVENT_STATES = {"active", "connected", "connecting", "starting", "stopping", "retrying", "error", "idle", "off"}
 
 def dbfs(value):
     if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
@@ -20,7 +20,8 @@ def dbfs(value):
     return round(max(-120., min(12., float(value))), 1)
 
 def sanitized_snapshot(*, status="off", broadcaster=None, monitor=None,
-                       input_dbfs=None, output_dbfs=None, timestamp=None, control_enabled=False):
+                       input_dbfs=None, output_dbfs=None, timestamp=None, control_enabled=False,
+                       monitor_stop_inflight=False):
     live = bool(broadcaster is not None and getattr(broadcaster, "live", False))
     state = status if status in STATES else "off"
     if state == "live" and not live:
@@ -34,6 +35,8 @@ def sanitized_snapshot(*, status="off", broadcaster=None, monitor=None,
     return {"schema": SCHEMA, "timestamp_ms": int((time.time() if timestamp is None else timestamp)*1000),
             "pid": os.getpid(), "status": state, "control_enabled": bool(control_enabled), "on_air": bool(live and state == "live"),
             "monitor_active": bool(monitor is not None and getattr(monitor, "running", False)),
+            "monitor_stopping": bool(monitor is not None and getattr(monitor, "stop_pending", False)),
+            "monitor_stop_inflight": bool(monitor_stop_inflight),
             "monitor_available": bool(monitor is not None and broadcaster is not None),
             "local_play_available": bool(control_enabled and broadcaster is None),
             "local_playback": bool(broadcaster is not None and getattr(broadcaster, "local_only", False)),

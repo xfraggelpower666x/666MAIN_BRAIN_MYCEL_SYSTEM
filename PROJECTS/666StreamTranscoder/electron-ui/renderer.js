@@ -43,12 +43,19 @@ function setControlState(snapshot) {
   if(offAirButton)offAirButton.disabled=!requested;
   if(skipButton)skipButton.disabled=!enabled || !(snapshot.on_air || snapshot.local_playback);
   const available=!!(snapshot && snapshot.control_enabled && snapshot.monitor_available===true);
+  const monitorStopping=!!(snapshot && snapshot.monitor_stopping);
+  const monitorStopInflight=!!(snapshot && snapshot.monitor_stop_inflight);
   for(const id of ['monitorPlay','monitorStop','monitorMute','monitorUnmute','monitorApply','monitorGain']) {
-    const control=document.getElementById(id); if(control)control.disabled=!available || commandPending;
+    const control=document.getElementById(id);
+    if(control)control.disabled=!available || commandPending || monitorStopInflight ||
+      (monitorStopping && id!=='monitorStop');
   }
   const play=document.getElementById('monitorPlay');
-  if(play)play.disabled=commandPending || !(available || (enabled && snapshot.local_play_available===true));
-  if(monitorStatus)monitorStatus.textContent=available?(snapshot.monitor_active?(snapshot.monitor_muted?'MUTED':'ACTIVE'):'STOPPED'):'UNAVAILABLE';
+  if(play)play.disabled=commandPending || monitorStopping || monitorStopInflight ||
+    !(available || (enabled && snapshot.local_play_available===true));
+  if(monitorStatus)monitorStatus.textContent=monitorStopInflight?'STOPPING':
+    monitorStopping?'CLEANUP PENDING':
+    available?(snapshot.monitor_active?(snapshot.monitor_muted?'MUTED':'ACTIVE'):'STOPPED'):'UNAVAILABLE';
   if(!available)gainDirty=false;
   if(monitorGain && !gainDirty && available)monitorGain.value=String(snapshot.monitor_gain);
   if(monitorGainValue && !gainDirty)monitorGainValue.textContent=available?String(snapshot.monitor_gain)+'%':'—';

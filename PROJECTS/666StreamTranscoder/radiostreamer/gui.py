@@ -37,6 +37,7 @@ class App:
         self._output_cleanup_pending = False
         self._source_stop_pending = False
         self._source_stop_context = None
+        self._monitor_stop_pending = False
         self.monitor = None
         self.scrobbler = None
         self.level = -120.0
@@ -867,16 +868,22 @@ class App:
             self.broadcaster.set_stream_gain(percent)
 
     def change_monitor_device(self):
-        if self.monitor is not None and self.monitor.running:
+        if self.monitor is not None and (self.monitor.running or self.monitor.stop_pending):
             self.stop_monitor()
-            self.log("Monitor device changed. Press Play monitor to use the new output.")
+            self.log("Monitor device changed. Press Play monitor after cleanup to use the new output.")
 
     def start_monitor(self):
+        if self._monitor_stop_pending:
+            messagebox.showwarning(APP_NAME, "Local monitor is still stopping. Please wait.")
+            return
         if not self.broadcaster:
             self.start_local_source()
             return
         if self.monitor is None:
             messagebox.showwarning(APP_NAME, "Local monitor is not initialized.")
+            return
+        if self.monitor.stop_pending:
+            messagebox.showwarning(APP_NAME, "Monitor cleanup is pending. Press Stop monitor to retry cleanup first.")
             return
         try:
             warning = RoutePlan.validate_monitor_route(
@@ -890,20 +897,43 @@ class App:
             if self.broadcaster:
                 self.broadcaster.set_monitor_state(True)
             self.set_led("MONITOR", "active")
-            self.log("Local monitor started. Radio relay is unchanged.")
+            self.log("Local monitor started. Source playback and radio relay are unchanged.")
         except Exception as e:
             messagebox.showerror(APP_NAME, str(e))
 
-    def stop_monitor(self):
-        if self.broadcaster is not None and self.broadcaster.local_only:
-            self.stop("Local playback stopped.")
+    def _finish_monitor_stop(self, result):
+        self._monitor_stop_pending = False
+        monitor = result["monitor"]
+        if result["error"] is not None:
+            if self.broadcaster:
+                self.broadcaster.set_monitor_state(False, error=True)
+            self.set_led("MONITOR", "error")
+            self.log("Local monitor cleanup pending; press Stop monitor to retry: " + result["error"])
             return
-        if self.monitor is not None:
-            self.monitor.stop()
+        if self.monitor is monitor:
             if self.broadcaster:
                 self.broadcaster.set_monitor_state(False)
             self.set_led("MONITOR", "off")
-            self.log("Local monitor stopped. Radio relay remains connected.")
+        self.log("Local monitor stopped. Source playback and radio relay continue.")
+
+    def stop_monitor(self):
+        monitor = self.monitor
+        if monitor is None or self._monitor_stop_pending:
+            return
+        self._monitor_stop_pending = True
+        if self.broadcaster:
+            self.broadcaster.set_monitor_state(False, stopping=True)
+        def cleanup():
+            error = None
+            try:
+                monitor.stop()
+            except Exception as exc:
+                error = str(exc)
+            self.events.put(("monitor_stop_done", {"monitor": monitor, "error": error}, None))
+        try:
+            self.in_background(cleanup)
+        except Exception as exc:
+            self._finish_monitor_stop({"monitor": monitor, "error": str(exc)})
 
     def set_monitor_volume(self, value):
         if self.monitor is not None:
@@ -1062,24 +1092,20 @@ class App:
                 return
         self.save()
         if existing is not None:
-            if cfg["server_type"] == BUILTIN:
-                if not messagebox.askyesno(APP_NAME, "Built-in server requires restarting the source. Continue?"):
-                    return
-                self.stop("Local playback stopped before built-in broadcast.")
-                if self.broadcaster is not None:
-                    return
-            else:
-                if not messagebox.askyesno(APP_NAME, "Attach external broadcast to current playback?"):
-                    return
-                try:
-                    existing.attach_broadcast(cfg)
-                except Exception as exc:
-                    messagebox.showerror(APP_NAME, str(exc))
-                    return
-                self.go_btn.configure_button("OFF AIR", theme.STOP_GRADIENT)
-                self.last_bytes, self.kbps = (0, time.time()), 0.0
-                self.set_status("connecting", "Connecting broadcast · local playback continues")
+            if not messagebox.askyesno(
+                    APP_NAME,
+                    "Attach broadcast to current playback? The current track, queue position and crossfade continue."
+            ):
                 return
+            try:
+                existing.attach_broadcast(cfg)
+            except Exception as exc:
+                messagebox.showerror(APP_NAME, str(exc))
+                return
+            self.go_btn.configure_button("OFF AIR", theme.STOP_GRADIENT)
+            self.last_bytes, self.kbps = (0, time.time()), 0.0
+            self.set_status("connecting", "Connecting broadcast · local playback continues")
+            return
         self.playlist.loop = cfg["loop"]
         cfg["mic_on"] = self.mic_on
         b = Broadcaster(cfg, self.playlist, None)
@@ -1273,6 +1299,9 @@ class App:
         SetupWizard(self)
 
     def on_close(self):
+        if self._monitor_stop_pending:
+            messagebox.showwarning(APP_NAME, "Local monitor is still stopping. Please retry closing.")
+            return
         if self._source_stop_pending:
             messagebox.showwarning(APP_NAME, "Audio source is still stopping. Please retry closing.")
             return
@@ -1303,6 +1332,9 @@ class App:
         try:
             while True:
                 kind, payload, src = self.events.get_nowait()
+                if kind == "monitor_stop_done":
+                    self._finish_monitor_stop(payload)
+                    continue
                 if src is not None and src is not self.broadcaster:
                     if kind == "log":
                         self.log(payload)
@@ -1417,7 +1449,8 @@ class App:
                                      broadcaster=self.broadcaster, monitor=self.monitor,
                                      input_dbfs=getattr(self, "input_level", None),
                                      output_dbfs=getattr(self, "output_level", None),
-                                     control_enabled=self._desktop_command.enabled)
+                                     control_enabled=self._desktop_command.enabled,
+                                     monitor_stop_inflight=self._monitor_stop_pending)
             except OSError:
                 pass
         self.root.after(100, self.poll)
