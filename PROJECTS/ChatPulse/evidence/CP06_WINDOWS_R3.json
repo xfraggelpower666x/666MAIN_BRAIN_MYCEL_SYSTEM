@@ -1,0 +1,198 @@
+{
+  "revision": 3,
+  "scope": "CP-06 Windows build and runtime acceptance",
+  "original_r2_head": "4233ad4344d511a39d5b74324f052236f2422871",
+  "backup_branch": "backup/chatpulse-before-cp06-20261216",
+  "candidate_branch": "chatpulse/cp06-acceptance-20261216",
+  "accepted_source_commit": "2e9ff05f9f7c439d113850f1381c46bd1d6e0038",
+  "original_r2_windows": {
+    "run_id": 49907301711,
+    "job_id": 153810538504,
+    "conclusion": "success",
+    "python_tests": 15,
+    "node_tests": 1,
+    "electron_smoke": "PASS",
+    "offline_audio": "PASS",
+    "source_archive": "PASS"
+  },
+  "attempt1": {
+    "commit": "786d9d28240a3330e006cc38ff5dd43c4fdb2a47",
+    "run_id": 49908193978,
+    "job_id": 153813751118,
+    "conclusion": "failure",
+    "failure_step": "Windows bootstrap and both executable builds",
+    "observed_cause": "Bootstrap.ps1:91: Get-FileHash : The term 'Get-FileHash' is not recognized. Windows PowerShell 5.1.",
+    "repair": "SHA256 via .NET stream; prepend PSHOME modules path; disable progress overhead; preserve checksum verification"
+  },
+  "accepted_run": {
+    "run_id": 49909027960,
+    "job_id": 153816772956,
+    "runner": "windows-latest (Windows PowerShell 5.1, x64)",
+    "conclusion": "success",
+    "python_tests": 15,
+    "node_tests": 1,
+    "electron_smoke": "PASS",
+    "offline_audio": "PASS",
+    "archive": "PASS",
+    "bootstrap": "PASS",
+    "portable_build": "PASS",
+    "portable_launch": "PASS",
+    "nsis_build": "PASS",
+    "nsis_install": "PASS",
+    "installed_launch": "PASS",
+    "source_archive_sha256": "a10ad399bb9396cedf2974a74ba78a9857e8f479b64f7cdbc72cb33e7c2bd48e",
+    "binary_hashes_from_runner": [
+      {
+        "file": "CHATPULSE-Portable-1.0.0-x64.exe",
+        "sha256": "b7f2ff6ca8c121baa3b26db1019e8dc983abd129910575b4c876119455c92b91"
+      },
+      {
+        "file": "CHATPULSE-Setup-1.0.0-x64.exe",
+        "sha256": "9304fad4d0f6c37e57a04324a4bfab1d775794aefc40ae1839d506d2729637a7"
+      }
+    ],
+    "packaged_smoke_from_runner_logs": [
+      {
+        "mode": "portable",
+        "sanitizedPath": true,
+        "isolated": {
+          "node": "undefined",
+          "api": "object"
+        },
+        "unique": 2,
+        "occurrences": 3,
+        "dataPlacement": "beside executable",
+        "diagnostics": [
+          {
+            "name": "Python",
+            "ok": true,
+            "version": "3.13.12"
+          },
+          {
+            "name": "yt-dlp",
+            "ok": true,
+            "version": "2026.12.12"
+          },
+          {
+            "name": "ffmpeg",
+            "ok": true,
+            "version": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+          },
+          {
+            "name": "ffprobe",
+            "ok": true,
+            "version": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+          },
+          {
+            "name": "node",
+            "ok": true,
+            "version": "v22.23.5"
+          }
+        ]
+      },
+      {
+        "mode": "installed",
+        "sanitizedPath": true,
+        "isolated": {
+          "node": "undefined",
+          "api": "object"
+        },
+        "unique": 2,
+        "occurrences": 3,
+        "dataPlacement": "isolated user profile",
+        "diagnostics": [
+          {
+            "name": "Python",
+            "ok": true,
+            "version": "3.13.12"
+          },
+          {
+            "name": "yt-dlp",
+            "ok": true,
+            "version": "2026.12.12"
+          },
+          {
+            "name": "ffmpeg",
+            "ok": true,
+            "version": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+          },
+          {
+            "name": "ffprobe",
+            "ok": true,
+            "version": "ffprobe version 9.1-essentials_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers"
+          },
+          {
+            "name": "node",
+            "ok": true,
+            "version": "v22.23.5"
+          }
+        ]
+      }
+    ],
+    "artifacts_metadata_readback": [
+      {
+        "name": "CHATPULSE-windows-executables",
+        "id": 17051151212,
+        "bytes": 337781648,
+        "expires_at": "2027-03-16T21:27:06Z",
+        "digest": "sha256:34715794e47e8557c17ad0a7291548d79f53ad08a649d902d67abb28510bb888",
+        "expired": false
+      },
+      {
+        "name": "CHATPULSE-windows-acceptance-evidence",
+        "id": 17049529287,
+        "bytes": 2772,
+        "expires_at": "2027-03-16T21:27:06Z",
+        "digest": "sha256:624e984c1840e3f8188d44878a9cb7fcc50a13990ea7fa2d68ef5749e6a10eae",
+        "expired": false
+      },
+      {
+        "name": "CHATPULSE-source",
+        "id": 17049154219,
+        "bytes": 89351,
+        "expires_at": "2027-03-16T21:27:06Z",
+        "digest": "sha256:e4ee80a9043c4bd12dd250b7e258d4f0c3627a02bcfb72416897ccd39ad55e78",
+        "expired": false
+      }
+    ]
+  },
+  "direct_candidate_readbacks": 6,
+  "delta": [
+    {
+      "path": "PROJECTS/ChatPulse/Bootstrap.ps1",
+      "old_blob": "3b07f0292f18ca795cc8c98840d0486463eac749",
+      "new_blob": "9d26d2291b67e3fa6b1dff67c85fe0de594f3a80"
+    },
+    {
+      "path": "PROJECTS/ChatPulse/Tools.ps1",
+      "old_blob": "f4c2f18752733ff0b8571d6c4a0475221a7f7641",
+      "new_blob": "9859e3d4a45ae25b8a5447569f380f5637086a0f"
+    },
+    {
+      "path": "PROJECTS/ChatPulse/tests/portable-smoke.cjs",
+      "old_blob": "eefef15504ab29c652bf1977dee925253006cc8b",
+      "new_blob": "c244b2ea85f49571ecc0f5d2b739174c8ea99a39"
+    },
+    {
+      "path": "PROJECTS/ChatPulse/SHA256SUMS.json",
+      "old_blob": "6bb1fe0585f55c131b727aac54f73f7897373102",
+      "new_blob": "48d64c03dd841fbea4827e270a8a767a905be08f"
+    },
+    {
+      "path": ".github/workflows/chatpulse-source-checks.yml",
+      "old_blob": "10320c098362c048a3e2d0ff1ffe8e83fb5a45ec",
+      "new_blob": "0f5712e48370f4fe8f2cc770791c199d4c8153c3"
+    },
+    {
+      "path": "PROJECTS/ChatPulse/scripts/expand.ps1",
+      "old_blob": "18b24eeb1715271f6309670ff1c7592825fe5186",
+      "new_blob": "e4e52e76024b263300691d2278740b3e8479f379"
+    }
+  ],
+  "release": "HOLD",
+  "limits": [
+    "Artifact metadata and runner-computed hashes read back; large binary ZIP not independently downloaded/rehashed here.",
+    "Unsigned binaries; user device not tested; Windows 10 not separately tested; silent NSIS install tested, interactive wizard and uninstall not separately tested.",
+    "Full binary reproducibility across external runtime tool versions and original Hermes archive parity not established."
+  ]
+}

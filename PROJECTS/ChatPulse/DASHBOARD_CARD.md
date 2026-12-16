@@ -1,7 +1,7 @@
 # CHATPULSE | Chat Links to Audio
 
-Software 1.0.0 · Integration revision 2 · PARTIAL · Release HOLD
+Software 1.0.0 · Integration revision 3 · PARTIAL · Release HOLD
 
-Local Electron UI → JSON-lines RPC → Python importer/exporter/queue → yt-dlp / FFmpeg (explicit user action only). Hermes origin reported by owner; original 38 source files preserved in backup history. No original archive comparison yet.
+Local Electron UI → JSON-lines RPC → Python importer/exporter/queue → yt-dlp / FFmpeg. Hermes origin reported by owner; original source preserved in backup history.
 
-Manifest 37/37, source archive 38 entries, Python 15/15, Node 1/1, synthetic MP3 pipeline PASS locally. Windows wheel resolution 3.11–3.14 PASS; actual Windows execution OPEN. Next CP-06; release HOLD. Details: evidence/REPAIR_R2.json and CURRENT_POINTER.json.
+CP-06 Windows CI PASS: 15/15 Python + 1/1 Node, Electron smoke, offline audio, source archive, bootstrap, portable EXE build/start, NSIS build/silent install/installed start. Both package tests used sanitized PATH and verified embedded runtimes. Run 49909027960; executable artifact 17051151212 (expires 2027-03-16). Unsigned; owner PC, Windows 10 and interactive wizard not separately tested. Details: evidence/CP06_WINDOWS_R3.json.

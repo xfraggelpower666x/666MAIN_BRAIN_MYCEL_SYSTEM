@@ -1,23 +1,28 @@
 {
   "status": "PARTIAL",
   "software_version": "1.0.0",
-  "integration_revision": "2",
+  "integration_revision": "3",
   "source_basis": "201db728ee5c5a9b6588d7254ccff7b6a786bef6",
   "original_project_tree": "697d88c333c61fde843e5b73394d0e6b317261ef",
   "original_files": 38,
   "backup_branch": "backup/chatpulse-before-integration-20261216",
   "release": "HOLD",
-  "windows_execution": "OPEN",
-  "next_task": "CP-06",
+  "windows_execution": "VERIFIED_WINDOWS_CI",
+  "next_task": "OWNER_ACCEPTANCE",
   "findings": {
-    "CP-01": "Root CI active; run evidence pending",
+    "CP-01": "PASS R2 and R3 Windows CI",
     "CP-02": "PASS local manifest/source archive",
     "CP-03": "PASS local validation and persistence",
     "CP-04": "PASS scoped URL redaction and source overwrite tests; detailed reports retain private context",
     "CP-05": "Pinned Python packages and npm lock; Windows wheel resolution PASS; full binary reproducibility OPEN",
-    "CP-06": "PARTIAL POSIX descendants regression PASS; Windows bootstrap, GUI and portable not executed"
+    "CP-06": "PASS Windows runner: bootstrap, Electron, portable + NSIS build, portable launch, NSIS installation and installed launch; owner PC and interactive wizard not tested"
   },
   "repair_source_basis": "56ab5f24e23f8cb9c55e87bfccfd23ace8cd25e8",
   "repair_backup_branch": "backup/chatpulse-before-repair-r2-20261216",
-  "repair_evidence": "evidence/REPAIR_R2.json"
+  "repair_evidence": "evidence/REPAIR_R2.json",
+  "cp06_source_basis": "4233ad4344d511a39d5b74324f052236f2422871",
+  "cp06_accepted_commit": "2e9ff05f9f7c439d113850f1381c46bd1d6e0038",
+  "cp06_evidence": "evidence/CP06_WINDOWS_R3.json",
+  "cp06_backup_branch": "backup/chatpulse-before-cp06-20261216",
+  "windows_run_id": 49909027960
 }
