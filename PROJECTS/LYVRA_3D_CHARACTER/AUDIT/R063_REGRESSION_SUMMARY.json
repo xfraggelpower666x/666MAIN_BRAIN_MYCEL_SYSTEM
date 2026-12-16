@@ -1,0 +1,81 @@
+{
+  "stage": "R06.3",
+  "baseCommit": "768debe3a1e780ae556f783b91ba941a31235c34",
+  "integrationBase": "e353431169bd23af3d2f69bcb42c8e701ef7dbb2",
+  "status": "ALL_CANDIDATES_REJECTED",
+  "source": "65de8b6fe1e6ffbfa668d2333b049f791756394f54656323240ba82091a0e211",
+  "method": "Existing positive parent/child pair only; smoothstep axial transition, radius 0.12m; no new influences; original isolated X-axis tests",
+  "baseline": 53970,
+  "results": [
+    {
+      "width": 0.04,
+      "mix": 0.25,
+      "changed": 6785,
+      "score": 56064,
+      "pass": false
+    },
+    {
+      "width": 0.04,
+      "mix": 0.5,
+      "changed": 6785,
+      "score": 57428,
+      "pass": false
+    },
+    {
+      "width": 0.04,
+      "mix": 1,
+      "changed": 6785,
+      "score": 59551,
+      "pass": false
+    },
+    {
+      "width": 0.08,
+      "mix": 0.25,
+      "changed": 14247,
+      "score": 55061,
+      "pass": false
+    },
+    {
+      "width": 0.08,
+      "mix": 0.5,
+      "changed": 14247,
+      "score": 56332,
+      "pass": false
+    },
+    {
+      "width": 0.08,
+      "mix": 1,
+      "changed": 14247,
+      "score": 57829,
+      "pass": false
+    },
+    {
+      "width": 0.12,
+      "mix": 0.25,
+      "changed": 20921,
+      "score": 54653,
+      "pass": false
+    },
+    {
+      "width": 0.12,
+      "mix": 0.5,
+      "changed": 20921,
+      "score": 55378,
+      "pass": false
+    },
+    {
+      "width": 0.12,
+      "mix": 1,
+      "changed": 20921,
+      "score": 56497,
+      "pass": false
+    }
+  ],
+  "posesPerCandidate": 8,
+  "baselineCases": 8,
+  "sourceScriptSHA256": "15f83fdb58ca1f47ee89755a1150300b05421e9985174154baf6e72d121f263d",
+  "localReportSHA256": "00b9ef7e44779d6cee79eefd51471bed8028122f3e9bb7f65e0e884c499674cd",
+  "decision": "No GLB export; original preserved. Investigate actual geometry connectivity and joint placement before further weight sweeps. No visual acceptance.",
+  "current": "HOLD",
+  "remoteBinary": "OPEN"
+}
