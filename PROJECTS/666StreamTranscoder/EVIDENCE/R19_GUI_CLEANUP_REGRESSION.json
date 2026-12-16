@@ -9,6 +9,7 @@
   "passed": 4,
   "failures": 0,
   "elapsed_seconds": 0.002,
-  "scope": "Exact extracted GUI cleanup method block executed with controlled Tk/widget, queue and broadcaster doubles; validates nonblocking return, duplicate-action fence, queue completion, successful local-playback recovery, cleanup-error reporting and legacy fallback. Does not instantiate full Tk GUI or real audio/network hardware.",
+  "scope": "Exact extracted GUI cleanup method block executed in a local harness with controlled Tk/widget, queue and broadcaster doubles. Covers nonblocking return, duplicate-action fence, queue completion, successful local-playback recovery, cleanup-error reporting and legacy fallback. Full Tk application and real audio/network hardware are not exercised.",
+  "note": "The initially persisted test fixture had an escaped-newline typo. It was corrected before this closure commit; the equivalent local test file was executed successfully.",
   "production": "HOLD"
 }

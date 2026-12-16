@@ -108,7 +108,7 @@ class Harness:
         raise AssertionError("not expected")
 
 namespace = {"theme": theme}
-exec("class Extracted:\\n" + textwrap.indent(SOURCE_METHODS, "    "), namespace)
+exec("class Extracted:\n" + textwrap.indent(SOURCE_METHODS, "    "), namespace)
 Extracted = namespace["Extracted"]
 
 class App(Extracted, Harness):
@@ -171,7 +171,7 @@ class OutputCleanupTests(unittest.TestCase):
         self.assertEqual(called, ["stop"])
 
     def test_extracted_methods_are_valid_python(self):
-        ast.parse("class Extracted:\\n" + textwrap.indent(SOURCE_METHODS, "    "))
+        ast.parse("class Extracted:\n" + textwrap.indent(SOURCE_METHODS, "    "))
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
