@@ -14,7 +14,10 @@ class EncoderEngine:
 
     def start(self):
         host = self.host
-        command = mp3_command(host.ffmpeg, host.sr, host.ch, host.cfg["bitrate"])
+        if any(worker.is_alive() for worker in self._threads):
+            raise RuntimeError("Previous encoder workers still active.")
+        self._threads.clear()
+        command = mp3_command(host.ffmpeg, host.sr, host.ch, getattr(host, "_output_cfg", host.cfg)["bitrate"])
         process = tools.popen(command, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
         host.encoder_tail = collections.deque(maxlen=8)
         host.encoder = process

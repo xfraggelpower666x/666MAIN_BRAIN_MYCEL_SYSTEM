@@ -938,9 +938,28 @@ class App:
     # ------------------------------------------------------------------ #
     def toggle(self):
         if self.broadcaster and not self.broadcaster.local_only:
-            self.stop()
+            self.stop_broadcast_output()
         else:
             self.start()
+
+    def stop_broadcast_output(self):
+        b = self.broadcaster
+        if b is None:
+            return
+        if not b._continuity_source:
+            self.stop()
+            return
+        try:
+            b.detach_broadcast()
+        except Exception as exc:
+            self.log("Output cleanup pending: " + str(exc))
+            return
+        if self.scrobbler:
+            scrobbler = self.scrobbler
+            self.scrobbler = None
+            self.in_background(scrobbler.title_changed, None)
+        self.go_btn.configure_button("GO LIVE", theme.GO_GRADIENT)
+        self.set_status("off", "OFF AIR · LOCAL PLAYBACK")
 
     def start_local_source(self):
         if self.broadcaster is not None:
@@ -984,14 +1003,9 @@ class App:
             messagebox.showerror(APP_NAME, str(exc))
 
     def start(self):
-        if self.broadcaster is not None:
-            if not self.broadcaster.local_only:
-                return
-            if not messagebox.askyesno(APP_NAME, "Stop local playback and start broadcasting?"):
-                return
-            self.stop("Local playback stopped before broadcast.")
-            if self.broadcaster is not None:
-                return
+        existing = self.broadcaster
+        if existing is not None and not existing.local_only:
+            return
         try:
             cfg = self.collect()
         except ValueError as e:
@@ -1015,6 +1029,25 @@ class App:
                                                  "tracks)?"):
                 return
         self.save()
+        if existing is not None:
+            if cfg["server_type"] == BUILTIN:
+                if not messagebox.askyesno(APP_NAME, "Built-in server requires restarting the source. Continue?"):
+                    return
+                self.stop("Local playback stopped before built-in broadcast.")
+                if self.broadcaster is not None:
+                    return
+            else:
+                if not messagebox.askyesno(APP_NAME, "Attach external broadcast to current playback?"):
+                    return
+                try:
+                    existing.attach_broadcast(cfg)
+                except Exception as exc:
+                    messagebox.showerror(APP_NAME, str(exc))
+                    return
+                self.go_btn.configure_button("OFF AIR", theme.STOP_GRADIENT)
+                self.last_bytes, self.kbps = (0, time.time()), 0.0
+                self.set_status("connecting", "Connecting broadcast · local playback continues")
+                return
         self.playlist.loop = cfg["loop"]
         cfg["mic_on"] = self.mic_on
         b = Broadcaster(cfg, self.playlist, None)
@@ -1087,7 +1120,7 @@ class App:
             b.set_title(title)
             self.log(f"Stream title set: {title}")
             return
-        cfg = b.cfg
+        cfg = getattr(b, "_output_cfg", b.cfg) if b._continuity_source else b.cfg
         self.in_background(lambda: self.post("log", update_metadata(cfg, title)))
 
     def on_track(self, title):
@@ -1222,6 +1255,9 @@ class App:
                     self.room_url.set(payload or "Getting your link...")
                 elif kind == "listeners":
                     self.listener_count = payload
+                elif kind == "output_failed":
+                    self.log(payload)
+                    self.stop_broadcast_output()
                 elif kind == "fatal":
                     self.set_led("ERROR", "error")
                     self.set_led("RELAY", "error")
@@ -1252,7 +1288,7 @@ class App:
                 self.start()
         elif action == "off_air" and self.broadcaster and not self.broadcaster.local_only:
             if messagebox.askyesno(APP_NAME, "Electron requests OFF AIR. Stop the broadcast?"):
-                self.stop()
+                self.stop_broadcast_output()
         elif action == "skip" and self.broadcaster and self.vars["source"].get() == "queue":
             self.skip()
         elif action == "monitor_play" and self.broadcaster is None:
