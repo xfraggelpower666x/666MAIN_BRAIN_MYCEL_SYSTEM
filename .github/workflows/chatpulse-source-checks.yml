@@ -17,7 +17,7 @@ defaults:
 jobs:
   test:
     runs-on: windows-latest
-    timeout-minutes: 20
+    timeout-minutes: 55
     env:
       PYTHONIOENCODING: utf-8
     steps:
@@ -71,4 +71,61 @@ jobs:
           path: |
             PROJECTS/ChatPulse/release/CHATPULSE-Source-*.zip
             PROJECTS/ChatPulse/release/CHATPULSE-Source-*.zip.sha256
+          if-no-files-found: error
+      - name: Windows bootstrap and both executable builds
+        shell: pwsh
+        run: |
+          .\Build.bat -Action All
+          if ($LASTEXITCODE -ne 0) { throw 'ChatPulse Windows packaging failed' }
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          $portable = "dist/CHATPULSE-Portable-$version-x64.exe"
+          $setup = "dist/CHATPULSE-Setup-$version-x64.exe"
+          foreach ($exe in @($portable, $setup)) {
+            if (-not (Test-Path -LiteralPath $exe -PathType Leaf)) { throw "Missing $exe" }
+            $hash = (Get-FileHash -LiteralPath $exe -Algorithm SHA256).Hash.ToLower()
+            Write-Host "SHA256 $hash $exe"
+          }
+          @(
+            @{ name = (Split-Path $portable -Leaf); sha256 = (Get-FileHash $portable -Algorithm SHA256).Hash.ToLower(); bytes = (Get-Item $portable).Length }
+            @{ name = (Split-Path $setup -Leaf); sha256 = (Get-FileHash $setup -Algorithm SHA256).Hash.ToLower(); bytes = (Get-Item $setup).Length }
+          ) | ConvertTo-Json | Set-Content -Encoding utf8 evidence/windows-binaries.json
+      - name: Portable actual launch with sanitized PATH
+        shell: pwsh
+        run: |
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          node tests/portable-smoke.cjs "dist/CHATPULSE-Portable-$version-x64.exe" portable
+          if ($LASTEXITCODE -ne 0) { throw 'Portable smoke failed' }
+      - name: NSIS silent per-user installation and actual launch
+        shell: pwsh
+        run: |
+          $version = (Get-Content package.json -Raw | ConvertFrom-Json).version
+          $setup = (Resolve-Path "dist/CHATPULSE-Setup-$version-x64.exe").Path
+          $installDir = Join-Path $env:RUNNER_TEMP ("ChatPulse-CP06-" + [guid]::NewGuid().ToString('N'))
+          if ($installDir -match '\s') { throw 'NSIS test destination must not contain whitespace' }
+          $installer = Start-Process -FilePath $setup -ArgumentList @('/S', "/D=$installDir") -Wait -PassThru
+          if ($installer.ExitCode -ne 0) { throw "NSIS install exit $($installer.ExitCode)" }
+          $installed = Join-Path $installDir 'CHATPULSE.exe'
+          if (-not (Test-Path -LiteralPath $installed -PathType Leaf)) { throw 'Installed executable missing' }
+          node tests/portable-smoke.cjs $installed installed
+          if ($LASTEXITCODE -ne 0) { throw 'Installed app smoke failed' }
+          Write-Host 'NSIS installed application launch PASS'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: CHATPULSE-windows-acceptance-evidence
+          path: |
+            PROJECTS/ChatPulse/evidence/smoke-result.json
+            PROJECTS/ChatPulse/evidence/pipeline-result.json
+            PROJECTS/ChatPulse/evidence/windows-binaries.json
+            PROJECTS/ChatPulse/evidence/portable-smoke-result.json
+            PROJECTS/ChatPulse/evidence/installed-smoke-result.json
+            PROJECTS/ChatPulse/.tools/staged-runtime/VERSIONS.json
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CHATPULSE-windows-executables
+          compression-level: 0
+          path: |
+            PROJECTS/ChatPulse/dist/CHATPULSE-Portable-*-x64.exe
+            PROJECTS/ChatPulse/dist/CHATPULSE-Setup-*-x64.exe
           if-no-files-found: error

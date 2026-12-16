@@ -10,7 +10,9 @@ function Perform($Choice){
  if($Choice -eq 'Install'){Setup @();return}
  if($Choice -eq 'Update'){Setup @('-Update');return}
  if($Choice -eq 'Start'){Setup @('-Start');return}
- Setup @()
+ # Paket-Builds dürfen keine fremden PATH-Shims oder dynamisch verlinkten
+ # FFmpeg-Binaries kopieren. Der lokale, hashgeprüfte Build wird verwendet.
+ if($Choice -in @('Portable','Installer','All')){Setup @('-BundleTools')}else{Setup @()}
  $cfg=Get-Content '.tools/runtime.json' -Raw|ConvertFrom-Json
  if($Choice -eq 'Test'){
   Run-Checked $cfg.node @('scripts/test.cjs')

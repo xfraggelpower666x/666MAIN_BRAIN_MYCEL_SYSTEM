@@ -1,4 +1,4 @@
-param([switch]$CheckOnly,[switch]$Update,[switch]$Start,[switch]$Build)
+param([switch]$CheckOnly,[switch]$Update,[switch]$Start,[switch]$Build,[switch]$BundleTools)
 $ErrorActionPreference='Stop'
 Set-Location $PSScriptRoot
 [Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
@@ -84,7 +84,7 @@ if(-not (Test-Path $Venv)){Run $Python @('-m','venv',(Join-Path $PSScriptRoot '.
 Run $Venv @('-m','pip','--version')
 Run $Venv @('-m','pip','install','-r','requirements.txt')
 Run $Venv @('-m','pip','check')
-if(-not $Ffmpeg -or -not $Ffprobe -or ($Update -and $Ffmpeg.StartsWith($Tools))){
+if(-not $Ffmpeg -or -not $Ffprobe -or ($Update -and $Ffmpeg.StartsWith($Tools)) -or ($BundleTools -and (-not (Test-Path "$Tools/ffmpeg/bin/ffmpeg.exe") -or -not (Test-Path "$Tools/ffmpeg/bin/ffprobe.exe")))){
  $zip=Join-Path $Tools 'ffmpeg.zip';$url='https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip'
  Get-File $url $zip
  $sum=(Invoke-WebRequest -UseBasicParsing ($url+'.sha256')).Content.Trim().Split(' ')[0].ToLower()
