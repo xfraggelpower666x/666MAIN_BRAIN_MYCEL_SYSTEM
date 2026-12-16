@@ -1256,7 +1256,10 @@ class App:
                 elif kind == "listeners":
                     self.listener_count = payload
                 elif kind == "output_failed":
-                    self.log(payload)
+                    generation, message = payload
+                    if src is None or generation != src._output_generation or src.local_only:
+                        continue
+                    self.log(message)
                     self.stop_broadcast_output()
                 elif kind == "fatal":
                     self.set_led("ERROR", "error")
