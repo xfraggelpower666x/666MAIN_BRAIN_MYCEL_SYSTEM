@@ -34,6 +34,7 @@ class App:
         self.root = root
         self.events = queue.Queue()            # (kind, payload, source broadcaster or None)
         self.broadcaster = None
+        self._output_cleanup_pending = False
         self.monitor = None
         self.scrobbler = None
         self.level = -120.0
@@ -937,6 +938,8 @@ class App:
     # Broadcasting
     # ------------------------------------------------------------------ #
     def toggle(self):
+        if self._output_cleanup_pending:
+            return
         if self.broadcaster and not self.broadcaster.local_only:
             self.stop_broadcast_output()
         else:
@@ -949,10 +952,26 @@ class App:
         if not b._continuity_source:
             self.stop()
             return
+        if self._output_cleanup_pending:
+            return
+        self._output_cleanup_pending = True
+        self.set_status("off", "OFF AIR requested · releasing broadcast output")
+        def cleanup():
+            error = None
+            try:
+                b.detach_broadcast()
+            except Exception as exc:
+                error = str(exc)
+            self.events.put(("output_cleanup_done", error, b))
         try:
-            b.detach_broadcast()
+            self.in_background(cleanup)
         except Exception as exc:
-            self.log("Output cleanup pending: " + str(exc))
+            self._finish_output_cleanup(str(exc))
+
+    def _finish_output_cleanup(self, error):
+        self._output_cleanup_pending = False
+        if error is not None:
+            self.log("Output cleanup pending: " + error)
             self.set_status("error", "OFF AIR · output cleanup pending; retry OFF AIR")
             return
         if self.scrobbler:
@@ -1004,6 +1023,8 @@ class App:
             messagebox.showerror(APP_NAME, str(exc))
 
     def start(self):
+        if self._output_cleanup_pending:
+            return
         existing = self.broadcaster
         if existing is not None and not existing.local_only:
             return
@@ -1080,6 +1101,9 @@ class App:
         self.log(f"Starting broadcast ({SOURCES[cfg['source']]})")
 
     def stop(self, reason="Broadcast stopped."):
+        if self._output_cleanup_pending:
+            self.log("Broadcast output is releasing; retry stop after cleanup.")
+            return
         if self.monitor is not None:
             try:
                 self.monitor.stop()
@@ -1200,10 +1224,13 @@ class App:
         SetupWizard(self)
 
     def on_close(self):
-        if self.broadcaster is not None and self.broadcaster.local_only:
-            self.stop("Local playback stopped.")
+        if self._output_cleanup_pending:
+            messagebox.showwarning(APP_NAME, "Broadcast output is still releasing. Please retry closing.")
+            return
+        if self.broadcaster is not None:
+            self.stop("Audio source stopped.")
             if self.broadcaster is not None:
-                messagebox.showwarning(APP_NAME, "Local source still stopping. Please retry closing.")
+                messagebox.showwarning(APP_NAME, "Audio source still stopping. Please retry closing.")
                 return
         self._desktop_command.close()
         remove_desktop_status()
@@ -1223,6 +1250,14 @@ class App:
                     if kind == "log":
                         self.log(payload)
                     continue                      # late event from a stopped broadcast
+                if kind == "output_cleanup_done":
+                    self._finish_output_cleanup(payload)
+                    continue
+                if src is not None and src._continuity_source and (self._output_cleanup_pending or src.local_only):
+                    if kind in ("status", "connected", "output_failed"):
+                        continue
+                    if kind == "component" and payload[0] in ("encoder", "server", "relay"):
+                        continue
                 if kind == "log":
                     self.log(payload)
                 elif kind == "status":
@@ -1286,7 +1321,9 @@ class App:
         self.update_stats()
         # Only the existing Tk main thread may execute any signed command.
         action = self._desktop_command.consume()
-        if action == "go_live" and (not self.broadcaster or self.broadcaster.local_only):
+        if self._output_cleanup_pending and action in ("go_live", "off_air"):
+            self.log("Output cleanup in progress; broadcast command deferred by user retry.")
+        elif action == "go_live" and (not self.broadcaster or self.broadcaster.local_only):
             if messagebox.askyesno(APP_NAME, "Electron requests GO LIVE.\n\n"
                                    "Use the source and server settings in this original window?"):
                 self.start()
@@ -1350,6 +1387,9 @@ class App:
     def update_stats(self):
         b = self.broadcaster
         if not b:
+            return
+        if self._output_cleanup_pending:
+            self.stats_lbl.config(text="Releasing broadcast output · local source retained")
             return
         if b.local_only:
             self.stats_lbl.config(text="Local playback · no broadcast connection")
