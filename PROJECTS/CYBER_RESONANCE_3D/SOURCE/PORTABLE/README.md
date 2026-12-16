@@ -1,0 +1,2 @@
+# R06 portable recovery
+V1 portable generator is byte-identical to the archived R06 source (Git blob 17a0ccfbdc7c812fa17f45fd5d6429c8ae96ea33). It fixes the absolute workspace path and restores emissiveStrength 3.0 on pink, cyan and white. V3 is unchanged from the original. V2 and V4 original texts exist; exact trailing-newline recovery and portable copies pending. Reference JPEG and V1 archive are required local inputs, not included in this repository transaction. Run only on isolated copies. No production promotion.
