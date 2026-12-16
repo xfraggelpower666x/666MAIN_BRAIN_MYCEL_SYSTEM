@@ -3,13 +3,12 @@
   "revision": "eb06aae518bbaa7243368ad72ed6a5c1a46f4b0a",
   "backup_ref": "backup/666streamtranscoder-r19-ui-lifecycle-prechange-20261216",
   "runtime": "Python 3.13.5",
-  "command": "python tests/r19_isolated/test_gui_cleanup.py",
-  "exit_code": 0,
+  "execution": "Inline Python harness in analysis runtime using the exact extracted production methods; the committed test file was not invoked as a repository command.",
   "tests": 4,
   "passed": 4,
   "failures": 0,
-  "elapsed_seconds": 0.002,
-  "scope": "Exact extracted GUI cleanup method block executed in a local harness with controlled Tk/widget, queue and broadcaster doubles. Covers nonblocking return, duplicate-action fence, queue completion, successful local-playback recovery, cleanup-error reporting and legacy fallback. Full Tk application and real audio/network hardware are not exercised.",
-  "note": "The initially persisted test fixture had an escaped-newline typo. It was corrected before this closure commit; the equivalent local test file was executed successfully.",
+  "elapsed_seconds": 0.027,
+  "scope": "Controlled Tk/widget, queue and broadcaster doubles. Covers nonblocking output detach, duplicate-action fence, queue completion, successful local-playback recovery, cleanup-error reporting, legacy fallback and method syntax. Full Tk application, real audio and network provider are not exercised.",
+  "status": "VERIFIED_METHOD_HARNESS",
   "production": "HOLD"
 }

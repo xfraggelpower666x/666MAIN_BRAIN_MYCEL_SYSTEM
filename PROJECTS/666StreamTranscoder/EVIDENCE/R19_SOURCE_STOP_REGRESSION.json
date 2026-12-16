@@ -2,13 +2,10 @@
   "schema": "666.streamtranscoder.regression-evidence.v1",
   "revision": "6d7fa67e6db8b72ca1b4fab3d3a5accaea7ebfdf",
   "backup_ref": "backup/666streamtranscoder-r19-source-stop-prechange-20261216",
-  "runtime": "Python 3.13.5",
-  "command": "python tests/r19_isolated/test_source_stop.py",
-  "exit_code": 0,
-  "tests": 5,
-  "passed": 5,
-  "failures": 0,
-  "elapsed_seconds": 0.005,
-  "scope": "Extracted R19 GUI source-stop methods executed with real Python worker threads and controlled source/monitor doubles. Tests cover nonblocking return, queue handoff, successful cleanup, source and monitor failure retention for retry, duplicate-stop fencing and syntax. Full Tk/Electron host and real audio hardware not exercised.",
+  "historical_claimed_tests": 5,
+  "historical_claimed_passed": 5,
+  "verification_status": "SUPERSEDED_UNVERIFIED",
+  "current_acceptance": false,
+  "note": "This earlier isolated test artifact targeted the first R19 source-stop implementation. The implementation was subsequently replaced by the universal per-resource retryable stop context. The prior 5/5 record was created before an independently observable test invocation and is not accepted as current regression evidence. See R19_UNIVERSAL_STOP_REGRESSION.json for the executed current-method regression.",
   "production": "HOLD"
 }

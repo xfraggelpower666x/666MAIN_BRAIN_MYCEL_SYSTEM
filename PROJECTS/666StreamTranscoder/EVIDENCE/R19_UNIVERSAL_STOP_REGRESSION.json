@@ -3,12 +3,12 @@
   "revision": "714b62d3ac11f774843259c52d33600d52763e12",
   "backup_ref": "backup/666streamtranscoder-r19-universal-stop-prechange-20261216",
   "runtime": "Python 3.13.5",
-  "command": "python tests/r19_isolated/test_universal_stop.py",
-  "exit_code": 0,
+  "execution": "Executed inline in Python analysis runtime against the exact production stop/_finish_source_stop method bodies extracted for this patch; the committed fixture file was not invoked as a repository command.",
   "tests": 5,
   "passed": 5,
   "failures": 0,
-  "execution": "Executed in Python analysis runtime against the exact production stop/_finish_source_stop method bodies extracted for this patch.",
+  "elapsed_seconds": 0.043,
   "scope": "Both legacy and continuity broadcaster shutdown return without blocking; queue completion; source and monitor cleanup; independent per-resource failure and retry without repeating successful cleanup; duplicate STOP fencing; syntax. Controlled resource doubles, not real Tk/audio/network hardware.",
+  "status": "VERIFIED_METHOD_HARNESS",
   "production": "HOLD"
 }

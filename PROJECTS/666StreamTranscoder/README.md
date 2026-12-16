@@ -153,3 +153,15 @@ Existing 3DX settings remain compatible. Crossfade, stream gain, monitor gain/de
 ## Licensing
 
 The preserved 3DX source baseline retains its original MIT license and third-party notices. Resin 3 adapter code delegates to existing 3DX primitives; it does not replace or erase their attribution.
+
+
+## R19 asynchronous audio lifecycle
+
+- Broadcast-output detach and complete audio-source shutdown are dispatched to the existing background-worker boundary; the Tk event loop receives completion through the existing event queue.
+- Shutdown now covers both legacy broadcaster instances and R18 continuity-source instances. Source and monitor cleanup outcomes are tracked independently so a successful resource release is not repeated when the other resource fails.
+- Failed cleanup keeps the remaining resource reference and a retryable lifecycle context. New start/attach operations remain fenced until the pending cleanup has completed.
+- The existing PCM engine, playlist, crossfade mixer, output protocol, monitor implementation and Electron IPC contracts are retained.
+- Isolated regression evidence: 4/4 output-detach method harness checks and 5/5 universal source/monitor-stop checks passed in Python 3.13.5 using real Python threads and controlled resource doubles. These are method-level tests, not a full Tk GUI or audio-hardware acceptance.
+- R18 Electron renderer concurrency evidence remains separate: 7/7 JavaScript assertions passed with controlled DOM/IPC doubles; packaged Electron host acceptance remains open.
+- Windows device identity/hotplug, physical WASAPI/VB-CABLE routing, real Shoutcast/Icecast provider acceptance, local Windows portable/installer build and full native GUI acceptance remain open. Production remains HOLD.
+- Reproduce the committed method-level tests from the project root with `python tests/r19_isolated/test_gui_cleanup.py` and `python tests/r19_isolated/test_universal_stop.py` after installing the project's Python runtime. The recorded chat-run evidence used extracted production method bodies and controlled doubles; the committed fixture files have not yet been invoked as repository commands.
