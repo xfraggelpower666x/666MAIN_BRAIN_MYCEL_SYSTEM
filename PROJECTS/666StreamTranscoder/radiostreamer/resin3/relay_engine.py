@@ -28,8 +28,17 @@ class RelayController:
             self.sock = sock
 
     def current(self):
-        with self.lock:
-            return self.sock
+        # Snapshot only: callers must not hold up the source on a blocked send.
+        return self.sock
+
+    def interrupt(self):
+        # Do not acquire the send lock: shutdown must unblock sendall itself.
+        sock = self.sock
+        if sock is not None:
+            try:
+                sock.shutdown(2)
+            except OSError:
+                pass
 
     def send(self, encoded_bytes):
         with self.lock:

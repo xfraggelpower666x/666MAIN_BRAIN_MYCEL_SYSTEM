@@ -953,6 +953,7 @@ class App:
             b.detach_broadcast()
         except Exception as exc:
             self.log("Output cleanup pending: " + str(exc))
+            self.set_status("error", "OFF AIR · output cleanup pending; retry OFF AIR")
             return
         if self.scrobbler:
             scrobbler = self.scrobbler

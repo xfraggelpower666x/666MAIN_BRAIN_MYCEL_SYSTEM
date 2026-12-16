@@ -405,6 +405,7 @@ class Broadcaster:
         self._output_writer = None
         self._output_failure = None
         self._output_generation = 0
+        self._output_state_lock = threading.Lock()
         self.cfg = dict(cfg)
         self.playlist = playlist
         self.emit = emit                          # emit(kind, payload)
@@ -552,10 +553,11 @@ class Broadcaster:
             self.reconnect_policy = self.relay_controller.policy
             self.connection_watch = self.relay_controller.watch
             self._output_cfg = dict(cfg)
-            self._output_generation += 1
-            self._output_stop.clear()
-            self._output_failure = None
-            self._output_queue = queue.Queue(maxsize=40)
+            with self._output_state_lock:
+                self._output_generation += 1
+                self._output_stop = threading.Event()
+                self._output_failure = None
+                self._output_queue = queue.Queue(maxsize=40)
             self.bytes_sent = 0
             self.local_only = False
             try:
@@ -568,16 +570,21 @@ class Broadcaster:
                 self.detach_broadcast()
                 raise
 
-    def _emit_output_failure(self, message):
-        self._output_stop.set()
-        self.emit("output_failed", (self._output_generation, message))
+    def _emit_output_failure(self, message, generation=None):
+        with self._output_state_lock:
+            if generation is not None and generation != self._output_generation:
+                return
+            if self._output_stop.is_set():
+                return
+            self._output_stop.set()
+            generation = self._output_generation
+        self.emit("output_failed", (generation, message))
 
     def _attached_connection(self):
         try:
             self._connection_loop(self._output_stop, self._output_cfg)
         except Exception as exc:
             self._output_failure = str(exc)
-            self._output_stop.set()
             self._emit_output_failure(str(exc))
 
     def _write_attached_pcm(self):
@@ -594,7 +601,6 @@ class Broadcaster:
         except (OSError, ValueError) as exc:
             if not self._output_stop.is_set():
                 self._output_failure = str(exc)
-                self._output_stop.set()
                 self._emit_output_failure("Broadcast encoder stopped; local source retained.")
 
     def detach_broadcast(self):
@@ -602,10 +608,10 @@ class Broadcaster:
         with self._output_lock:
             if not self._continuity_source:
                 raise StreamError("Output-only detach requires a continuity source.")
-            self._output_stop.set()
-            self.local_only = True
-            self._output_queue = None
-            self._output_generation += 1
+            with self._output_state_lock:
+                self._output_stop.set()
+                self._output_queue = None
+                self._output_generation += 1
             # Kill encoder before joining a potentially blocked pipe writer.
             if self.encoder is not None and self.encoder.poll() is None:
                 try:
@@ -614,12 +620,7 @@ class Broadcaster:
                     if self.encoder.poll() is None:
                         raise
             # Interrupt pending socket writes before waiting for encoder readers.
-            sock = self.sock
-            if sock is not None:
-                try:
-                    sock.shutdown(2)
-                except OSError:
-                    pass
+            self.relay_controller.interrupt()
             for worker in (self._output_writer, self._output_worker):
                 if worker is not None and worker.ident is not None:
                     worker.join(timeout=5)
@@ -633,6 +634,7 @@ class Broadcaster:
                 raise StreamError("Encoder cleanup pending.")
             self.encoder = None
             self._output_writer = self._output_worker = None
+            self.local_only = True
             self.connected_since = None
             for component in ("encoder", "server", "relay"):
                 self._component(component, "off", "Local playback only.")
@@ -651,7 +653,8 @@ class Broadcaster:
 
     @property
     def live(self):
-        return not self.local_only and (self.sock is not None or (self.local is not None and self.local.running))
+        return (not self.local_only and not (self._continuity_source and self._output_stop.is_set())
+                and (self.sock is not None or (self.local is not None and self.local.running)))
 
     def set_title(self, title):
         if self.local:
@@ -776,6 +779,8 @@ class Broadcaster:
                 try:
                     sock = self.relay_controller.open()
                 except StreamError as e:
+                    if stop.is_set():
+                        return
                     attempts, retry_delay, exhausted = self.relay_controller.failed(str(e))
                     self.emit("log", f"Connect failed (attempt {attempts}): {e}")
                     self._component("server", "error", str(e))
@@ -806,7 +811,7 @@ class Broadcaster:
         had_socket, retry = self.relay_controller.close(reason or "")
         if not had_socket:
             return
-        if reason and not self.stop_event.is_set():
+        if reason and not self.stop_event.is_set() and not (self._continuity_source and self._output_stop.is_set()):
             attempts, retry_delay, exhausted = retry
             self.emit("log", reason)
             self.emit("status", ("error", f"Connection lost - retrying in {retry_delay}s"))
@@ -948,13 +953,13 @@ class Broadcaster:
         def deliver(chunk):
             pcm = self._with_mic(chunk)
             if self._continuity_source:
-                pending = self._output_queue
-                if pending is not None and not self._output_stop.is_set():
+                with self._output_state_lock:
+                    pending, stop, generation = self._output_queue, self._output_stop, self._output_generation
+                if pending is not None and not stop.is_set():
                     try:
                         pending.put_nowait(pcm)
                     except queue.Full:
-                        self._output_stop.set()
-                        self._emit_output_failure("Broadcast output overloaded; local source retained.")
+                        self._emit_output_failure("Broadcast output overloaded; local source retained.", generation)
             elif stdin is not None:
                 stdin.write(pcm)
         def flush():
