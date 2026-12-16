@@ -1,6 +1,6 @@
 {
   "project_id": "666-DEVELOPMENT-001",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "PARTIAL",
   "release": "HOLD",
   "authority": "PROJECT_LOCAL_INDEX_ONLY",
@@ -8,6 +8,9 @@
   "handoff": "livecircle/HANDOFF.md",
   "rehydration": "rehydration/CONTRACT.md",
   "ui": "ui/index.html",
-  "source_basis": "9c2b5177619a5f137728958b9f0984ad03377be0",
-  "next_task": "D01"
+  "source_basis": "68e9033b78fab5f11f74096620a5f505584a837a",
+  "next_task": "R07",
+  "recovery_handoff": "livecircle/D01_RECOVERY_HANDOFF.md",
+  "sync_evidence": "evidence/U01_SYNC.json",
+  "framework_revision": "4b4180858a959e90b31de519ae60d40c0393c2ee"
 }
