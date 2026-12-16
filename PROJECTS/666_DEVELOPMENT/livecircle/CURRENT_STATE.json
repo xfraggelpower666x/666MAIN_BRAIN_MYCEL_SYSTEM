@@ -1,12 +1,12 @@
 {
   "schema": 1,
   "project_id": "666-DEVELOPMENT-001",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "status": "PARTIAL",
   "release": "HOLD",
-  "source_basis": "d9875d6ac7966af0d4a710ed2d81663cb3d8f539",
-  "registry_sequence": 2,
-  "release_sequence": 0,
+  "source_basis": "1195f286d274c9edeaec0052754a7081c2b4a7d6",
+  "registry_sequence": 3,
+  "release_sequence": 1,
   "last_view": "overview",
   "next_task": "R07",
   "tasks": [
@@ -43,30 +43,30 @@
     {
       "id": "R07",
       "title": "Neun zurückgehaltene Archive prüfen",
-      "status": "OFFEN",
-      "evidence": "evidence/D01_RECOVERY_R01_R06.json"
+      "status": "PARTIAL",
+      "evidence": "evidence/R07_R09_RECOVERY_UPDATE.json"
     },
     {
       "id": "R08",
       "title": "MIRA und SCC native Rehydration und Authority-Abnahme",
-      "status": "OFFEN",
-      "evidence": "evidence/D01_RECOVERY_R01_R06.json"
+      "status": "PARTIAL",
+      "evidence": "evidence/R07_R09_RECOVERY_UPDATE.json"
     },
     {
       "id": "R09",
       "title": "CHATBACKUP R57.2 vollständigen 396-Dateien-Bestand auflösen",
-      "status": "OFFEN",
-      "evidence": "evidence/D01_RECOVERY_R01_R06.json"
+      "status": "PARTIAL",
+      "evidence": "evidence/R07_R09_RECOVERY_UPDATE.json"
     }
   ],
-  "snapshot_status": "SPACE_READBACK_VERIFIED_88_OF_88_AT_BASE",
+  "snapshot_status": "SPACE_READBACK_VERIFIED_92_OF_92",
   "recovery_evidence": "evidence/D01_RECOVERY_R01_R06.json",
   "repair": {
     "A01": "SOURCE_REPAIRED",
     "A02": "SOURCE_REPAIRED",
     "A03": "PARTIAL",
     "A04": "OFFEN",
-    "A05": "READBACK_VERIFIED_UPDATE_OPEN",
+    "A05": "SPACE_SYNC_VERIFIED",
     "A06": "NATIVE_GOVERNANCE_BOUND"
   }
 }

@@ -1,7 +1,7 @@
 {
   "title": "Master Project Registry",
   "page_id": "page_7dd3b1f12e5481918ea207a8c5561017",
-  "sequence": 2,
+  "sequence": 3,
   "url": "https://chatgpt.com/space/page_7dd3b1f12e5481918ea207a8c5561017",
   "blocks": [
     {
@@ -223,6 +223,16 @@
       "id": "ebd429bb-e27b-4048-b8de-6078c287cc18",
       "hash": "9102f275da58d22d569f256a9c01b21100fe087ab60ba0bbd4b3d063c423dc93",
       "markdown": "Keine Produktmutation, kein Release. Native Authority bleibt unverändert. PFS-Migrationsabgleich 0.2 bleibt vollständig erhalten."
+    },
+    {
+      "id": "34c38b94-c790-463a-bd17-a4622fdb8d08",
+      "hash": "e449aee0bc1fe7ae855b7c3da2bd6561f25eeea70db7f38a3d0fdce7e205d025",
+      "markdown": "## Recovery-Fortschreibung R07–R09"
+    },
+    {
+      "id": "308a5639-7a7d-4976-ba36-157938f4d9b1",
+      "hash": "b933b7ae04f78792d6aa1e79741b5262d91721b566d33321c3c026338918af3f",
+      "markdown": "Recovery-Fortschreibung 16.12.2026 · Basis 1195f286d274c9edeaec0052754a7081c2b4a7d6: R07 9/9 historische Archiv-Blob-Bindungen bestätigt; Inhalts-/Datenschutzprüfung offen. R08 MIRA 26/26 Originalblobs, 6/6 Bootstrap-Pfade; SCC 18/18 Manifestblobs, 8/8 Bootstrap-Pfade. Historische Pointer nicht aktiviert, Host-/Geräteabnahme offen. R09 14 Branch-Fundstellen (Pagination offen), 11 R57.2 Dateien im aktuellen Pfad; lokales Vollarchiv 396 Dateien, öffentliche Staging-Menge 325 Inhaltsdateien plus Transfermanifest; keine Freigabe privater Chat-Exporte, Datenbanken oder historischer Archive. Vollständiger Remote-Transfer nicht bestätigt. PFS unverändert; Release HOLD."
     }
   ]
 }

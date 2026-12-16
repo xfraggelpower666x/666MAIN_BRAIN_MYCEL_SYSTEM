@@ -1,7 +1,7 @@
 {
   "title": "Delta-Update & Release Control",
   "page_id": "page_f0425319ef188191b0c298bfb661ba40",
-  "sequence": 0,
+  "sequence": 1,
   "url": "https://chatgpt.com/space/page_f0425319ef188191b0c298bfb661ba40",
   "blocks": [
     {
@@ -223,6 +223,16 @@
       "id": "f9e3513a-5b0c-40d4-b96a-94d480cbfa8c",
       "hash": "f7e4695a65c45d276510d78ee8e93257e3876ff40caf9a5eafeb8a2ed40d21fc",
       "markdown": "**Nächste Arbeitsreihenfolge (redaktioneller Vorschlag):** S4 und exakte native Nachweise lesen → K01/K03 und L01 (Doppelrelease vermeiden) → T01/T02 (R17/R18 trennen) → gezielte Regression/Archivprüfung → Entscheidung je System. ZERO-ZERO-ZERO: keine Produktmutation, Veröffentlichung, Credits oder kostenpflichtige Aktion durch diese Dokumentation."
+    },
+    {
+      "id": "c96ef296-5224-48fa-9950-1329c35ea1f0",
+      "hash": "e449aee0bc1fe7ae855b7c3da2bd6561f25eeea70db7f38a3d0fdce7e205d025",
+      "markdown": "## Recovery-Fortschreibung R07–R09"
+    },
+    {
+      "id": "da74250a-4356-46fe-be1a-abfec34d23f4",
+      "hash": "b933b7ae04f78792d6aa1e79741b5262d91721b566d33321c3c026338918af3f",
+      "markdown": "Recovery-Fortschreibung 16.12.2026 · Basis 1195f286d274c9edeaec0052754a7081c2b4a7d6: R07 9/9 historische Archiv-Blob-Bindungen bestätigt; Inhalts-/Datenschutzprüfung offen. R08 MIRA 26/26 Originalblobs, 6/6 Bootstrap-Pfade; SCC 18/18 Manifestblobs, 8/8 Bootstrap-Pfade. Historische Pointer nicht aktiviert, Host-/Geräteabnahme offen. R09 14 Branch-Fundstellen (Pagination offen), 11 R57.2 Dateien im aktuellen Pfad; lokales Vollarchiv 396 Dateien, öffentliche Staging-Menge 325 Inhaltsdateien plus Transfermanifest; keine Freigabe privater Chat-Exporte, Datenbanken oder historischer Archive. Vollständiger Remote-Transfer nicht bestätigt. PFS unverändert; Release HOLD."
     }
   ]
 }

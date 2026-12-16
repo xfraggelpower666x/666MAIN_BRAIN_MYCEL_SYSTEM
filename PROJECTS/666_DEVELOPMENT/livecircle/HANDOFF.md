@@ -1,3 +1,10 @@
+# Aktiver Handoff — 0.1.3
+
+
+## Recovery-Fortschreibung 0.1.3
+R07 9/9 Archiv-Quellbindungen; Inhalts-/Datenschutzprüfung offen. R08 MIRA 26/26, SCC 18/18 Originalparität; Bootstrap 6/6 und 8/8; keine Authority-Promotion. R09 14 Branch-Fundstellen (Pagination offen), 11 R57.2 Dateien im aktuellen Pfad; lokales Archiv 396, öffentliche Staging-Menge 325 plus Manifest; kein privater Export. Space Registry Sequenz 3, Release Control Sequenz 1; jeweils 44 Originalblöcke erhalten und 2 neue Blöcke gelesen. Details: evidence/R07_R09_RECOVERY_UPDATE.json. R07 bleibt nächste Aufgabe. Release HOLD.
+
+## Historischer Handoff 0.1.2
 # Aktiver Handoff — 0.1.2
 Projekt 666-DEVELOPMENT-001. Basis d9875d6ac7966af0d4a710ed2d81663cb3d8f539. Nächster Schritt R07 gemäß Current State. R08–R09 bleiben offen. Release HOLD. Browser- und native Host-Abnahme sowie Space-Fortschreibung offen; 88/88 Space-Blöcke gegen bisherige Snapshots direkt geprüft.
 

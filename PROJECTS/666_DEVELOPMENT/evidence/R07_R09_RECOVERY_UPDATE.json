@@ -1,0 +1,63 @@
+{
+  "basis": "1195f286d274c9edeaec0052754a7081c2b4a7d6",
+  "backup": "backup/pre-666-development-recovery-1195f28",
+  "R07": {
+    "archive_blob_bindings": 9,
+    "total": 9,
+    "content_privacy": "OFFEN"
+  },
+  "R08": {
+    "MIRA": {
+      "original_blobs": 26,
+      "bootstrap_paths": 6
+    },
+    "SCC": {
+      "manifest_blobs": 18,
+      "bootstrap_paths": 8
+    },
+    "authority_promotion": false,
+    "host": "OFFEN"
+  },
+  "R09": {
+    "branches": [
+      "backup/chatbackup-r55-before-single-menu-20261122",
+      "backup/chatbackup-r55-pre-freeze-20261122",
+      "backup/pre-666chatbackup-20261120",
+      "backup/pre-chatbackup-r52-merge-20261121",
+      "backup/pre-chatbackup-r53-dual-exe-20261121",
+      "backup/pre-chatbackup-r54-navigation-20261121",
+      "candidate/chatbackup-r57-additive-20261126",
+      "feature/chatbackup-archive-intelligence-r5-20261120",
+      "feature/chatbackup-r53-automated-dual-exe-20261121",
+      "feature/chatbackup-r54-index-navigation-20261121",
+      "feature/chatbackup-r55-source-relocation-20261121",
+      "freeze/chatbackup-r55-candidate-20261122",
+      "migration/chatbackup-r1-detach-20261120",
+      "repair/chatbackup-network-hardening-20261120"
+    ],
+    "cursor": "MTQ",
+    "remote_current_path_files": 11,
+    "local_archive_files": 396,
+    "public_staging_content_files": 325,
+    "public_staging_manifest": 1,
+    "privacy": "No private chat exports, databases or unapproved historical archives",
+    "transfer": "PARTIAL"
+  },
+  "space": [
+    {
+      "id": "page_7dd3b1f12e5481918ea207a8c5561017",
+      "sequence": 3,
+      "original_match": 44,
+      "new_blocks": 2,
+      "total": 46
+    },
+    {
+      "id": "page_f0425319ef188191b0c298bfb661ba40",
+      "sequence": 1,
+      "original_match": 44,
+      "new_blocks": 2,
+      "total": 46
+    }
+  ],
+  "release": "HOLD"
+}

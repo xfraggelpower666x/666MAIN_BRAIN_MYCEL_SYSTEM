@@ -98,3 +98,7 @@ Quellenabruf war partiell; keine vollständigen Chat-Transkripte, Originalarchiv
 Bei jeder Fortschreibung alte Evidenz erhalten, neue Revision anhängen, Task-ID und Status aktualisieren, Quelle und Zeit angeben. Abweichende Nachweise nebeneinander führen, nicht still ersetzen. Abgeschlossene Aufgaben erst nach direktem Nachweis abhaken. Diese Page ist das gemeinsame Kontrollregister, nicht der native Systempointer.
 
 **Nächste Arbeitsreihenfolge (redaktioneller Vorschlag):** S4 und exakte native Nachweise lesen → K01/K03 und L01 (Doppelrelease vermeiden) → T01/T02 (R17/R18 trennen) → gezielte Regression/Archivprüfung → Entscheidung je System. ZERO-ZERO-ZERO: keine Produktmutation, Veröffentlichung, Credits oder kostenpflichtige Aktion durch diese Dokumentation.
+
+
+## Recovery-Fortschreibung 0.1.3
+R07 9/9 Archiv-Quellbindungen; Inhalts-/Datenschutzprüfung offen. R08 MIRA 26/26, SCC 18/18 Originalparität; Bootstrap 6/6 und 8/8; keine Authority-Promotion. R09 14 Branch-Fundstellen (Pagination offen), 11 R57.2 Dateien im aktuellen Pfad; lokales Archiv 396, öffentliche Staging-Menge 325 plus Manifest; kein privater Export. Space Registry Sequenz 3, Release Control Sequenz 1; jeweils 44 Originalblöcke erhalten und 2 neue Blöcke gelesen. Details: evidence/R07_R09_RECOVERY_UPDATE.json. R07 bleibt nächste Aufgabe. Release HOLD.
