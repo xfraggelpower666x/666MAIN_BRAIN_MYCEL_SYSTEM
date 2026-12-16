@@ -1,0 +1,11 @@
+{
+  "revision": "3dc5cc3c70932c45d4e02c00b407ae433fdb3544",
+  "command": "python -m unittest -v",
+  "runtime": "Python 3.13.5",
+  "tests": 10,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 6.708,
+  "scope": "local reconstructed isolated suite, synthetic PCM and socket/process doubles; full checkout and hardware not tested",
+  "production": "HOLD"
+}
