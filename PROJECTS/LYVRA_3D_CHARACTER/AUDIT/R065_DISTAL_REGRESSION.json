@@ -1,0 +1,37 @@
+{
+  "stage": "R06.5",
+  "source": "65de8b6fe1e6ffbfa668d2333b049f791756394f54656323240ba82091a0e211",
+  "finding": {
+    "edge": [
+      76255,
+      77459
+    ],
+    "oppositeFootWeights": [
+      0.2736518085002899,
+      0.26271283626556396
+    ]
+  },
+  "baseline": 53970,
+  "candidates": [
+    {
+      "width": 0.015,
+      "changed": 1113,
+      "score": 53784,
+      "pass": false
+    },
+    {
+      "width": 0.035,
+      "changed": 2900,
+      "score": 57350,
+      "pass": false
+    },
+    {
+      "width": 0.07,
+      "changed": 2900,
+      "score": 62254,
+      "pass": false
+    }
+  ],
+  "method": "Continuous bilateral distal weight transition preserving existing influences; eight isolated poses per candidate",
+  "decision": "All rejected strict per-pose gate; no export. Inspect geometry bridge and localized topology repair. Current HOLD."
+}
