@@ -1,0 +1,3 @@
+# R06.4 anatomy diagnosis
+
+Actual R05 indexed mesh has one connected component, zero boundary edges and zero edges with more than two incident triangles. Four isolated 90-degree tests localize most critical edges farther than 0.15 m from pivot. The same worst edge 76255–77459 occurs for both knee tests near floor center. This supports investigating bilateral distal influences and hull connectivity rather than more generic smoothing; it does not prove anatomical misconnection. No geometry or weights mutated. Next: examine exact joint weights at shared distal edge and neighboring vertices; test bounded distal isolation with unchanged R06 regression and visual acceptance separately. Remote binary transfer open; Current HOLD.
