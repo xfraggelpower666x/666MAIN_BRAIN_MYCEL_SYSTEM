@@ -1,17 +1,48 @@
 {
   "display_name": "L.Y.V.R.A. - MP3 MANAGER",
-  "system_id": "666PFS-MP3MANAGER-001",
-  "child_entry_id": "MP3MANAGER-45001",
-  "parent_system_id": "666PFS-CORE-001",
-  "version": "2.32",
-  "version_status": "PFS_REGISTRY_VERSION_NOT_LIVE_AUTHORITY",
-  "autoload": false,
-  "storage_role": "SOURCE_MIRROR_ONLY",
-  "native_authority_unchanged": true,
-  "identity_source": {
-    "repository": "xfraggelpower666x/666PFS_CSM",
-    "commit": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
-    "path": "children/MP3MANAGER-45001/SYSTEM_IDENTITY.md",
-    "blob": "166719595f836dc028758822b3c822451e5cba1a"
+  "project_key": "LYVRA_MP3_MANAGER",
+  "project_authority": "666MAIN_BRAIN",
+  "repository": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+  "branch": "666MAIN_BRAIN",
+  "project_path": "PROJECTS/L.Y.V.R.A._-_MP3_MANAGER/",
+  "current_candidate": "ELECTRON_C09",
+  "current_candidate_status": "SOURCE_ARCHIVE_LOCAL_VERIFIED_GITHUB_SOURCE_TREE_PENDING",
+  "current_source_archive": {
+    "filename": "LYVRA_MP3_MANAGER_ELECTRON_C09_CAUSAL_STUDIOS_SOURCE.zip",
+    "sha256": "3bb48c044052cd1bcce16c6180f3594eb86b93472e51cf8697c298eb0da588ba",
+    "compressed_bytes": 22766145,
+    "zip_entries": 301,
+    "uncompressed_bytes": 23891788,
+    "zip_integrity": "PASS_LOCAL_READBACK",
+    "embedded_manifest": "C09_SHA256_MANIFEST.json",
+    "repository_payload_status": "NOT_YET_UPLOADED"
+  },
+  "reported_test_evidence": {
+    "suite": "C09",
+    "reported_pass": 43,
+    "reported_skip": 5,
+    "reported_fail": 0,
+    "evidence_status": "PRIOR_SESSION_REPORT_NOT_RERUN_DURING_2026_12_16_IMPORT"
+  },
+  "current_authority": {
+    "source_of_truth": "MAIN_BRAIN_PROJECT",
+    "current_storage_authority": "666MAIN_BRAIN/PROJECTS",
+    "pfs_authority": false,
+    "lyvra_runtime_authority": false
+  },
+  "historical_pfs_provenance": {
+    "system_id": "666PFS-MP3MANAGER-001",
+    "child_entry_id": "MP3MANAGER-45001",
+    "parent_system_id": "666PFS-CORE-001",
+    "role": "HISTORICAL_PROVENANCE_ONLY",
+    "current_authority": false,
+    "autoload": false
+  },
+  "preservation": {
+    "original_tkinter": "PRESERVE",
+    "original_restoration_lab": "PRESERVE",
+    "auto_dj_r10_4": "PRESERVE",
+    "sunocleanser": "PRESERVE",
+    "no_cross_system_merge": true
   }
 }
