@@ -1,0 +1,19 @@
+{
+  "project_key": "ChatPulse",
+  "display_name": "CHATPULSE",
+  "software_version": "1.0.0",
+  "integration_revision": "1",
+  "repository": "xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM",
+  "branch": "666MAIN_BRAIN",
+  "project_path": "PROJECTS/ChatPulse/",
+  "authority": "PROJECT_LOCAL",
+  "host_role": "STORAGE_AND_DEVELOPMENT_INDEX",
+  "origin": {
+    "development": "Hermes (owner statement 2026-12-16)",
+    "previous_name": "NEON CHAT AUDIO (README)",
+    "import_commit": "76b4fb380a4518f8612683af0cfc0fc5af2bb5c7",
+    "original_archive_parity": "OPEN"
+  },
+  "no_cross_system_merge": true,
+  "autoload": false
+}

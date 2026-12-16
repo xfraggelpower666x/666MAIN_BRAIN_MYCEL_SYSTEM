@@ -1,0 +1,19 @@
+{
+  "status": "PARTIAL",
+  "software_version": "1.0.0",
+  "integration_revision": "1",
+  "source_basis": "201db728ee5c5a9b6588d7254ccff7b6a786bef6",
+  "original_project_tree": "697d88c333c61fde843e5b73394d0e6b317261ef",
+  "original_files": 38,
+  "backup_branch": "backup/chatpulse-before-integration-20261216",
+  "release": "HOLD",
+  "windows_execution": "OPEN",
+  "next_task": "CP-02",
+  "findings": {
+    "CP-01": "CI root adapter added; execution pending",
+    "CP-02": "Original SHA256 manifest byte parity and packaging regression pending",
+    "CP-03": "Settings validation pending",
+    "CP-04": "Export redaction review pending",
+    "CP-05": "Dependency reproducibility pending"
+  }
+}

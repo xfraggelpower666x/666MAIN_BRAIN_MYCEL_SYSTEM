@@ -1,0 +1,11 @@
+{
+  "basis": "201db728ee5c5a9b6588d7254ccff7b6a786bef6",
+  "backup_verified": true,
+  "source_tree": "697d88c333c61fde843e5b73394d0e6b317261ef",
+  "source_files": 38,
+  "original_archive": "NOT_AVAILABLE",
+  "ci_before": "nested workflow not discoverable as root workflow; no import push runs returned",
+  "ci_after": "root adapter candidate; execution not observed",
+  "tests": "NOT_RUN",
+  "scope": "additive governance and CI adapter only"
+}

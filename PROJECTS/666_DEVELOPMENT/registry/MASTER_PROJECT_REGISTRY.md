@@ -237,3 +237,11 @@ Basis 68e9033b78fab5f11f74096620a5f505584a837a. 227/227 Recovery-Blobs, 2095/209
 
 ## Recovery-Fortschreibung 0.1.3
 R07 9/9 Archiv-Quellbindungen; Inhalts-/Datenschutzprüfung offen. R08 MIRA 26/26, SCC 18/18 Originalparität; Bootstrap 6/6 und 8/8; keine Authority-Promotion. R09 14 Branch-Fundstellen (Pagination offen), 11 R57.2 Dateien im aktuellen Pfad; lokales Archiv 396, öffentliche Staging-Menge 325 plus Manifest; kein privater Export. Space Registry Sequenz 3, Release Control Sequenz 1; jeweils 44 Originalblöcke erhalten und 2 neue Blöcke gelesen. Details: evidence/R07_R09_RECOVERY_UPDATE.json. R07 bleibt nächste Aufgabe. Release HOLD.
+
+## Additiver Discovery-Nachtrag — ChatPulse (16.12.2026)
+
+| PROJECTS-Verzeichnis | PFS Child-ID | Einordnung |
+|---|---|---|
+| ChatPulse | Nicht zugewiesen | Eigenständige Windows-Anwendung 1.0.0; Hermes-Ursprung laut Owner; [Projektpointer](../../ChatPulse/CURRENT_POINTER.json); Integration PARTIAL, Release HOLD |
+
+Basis: `201db728ee5c5a9b6588d7254ccff7b6a786bef6`. Dieser Nachtrag erweitert den nicht-autoritativen Index; historische Inventarzahlen bleiben unverändert. Keine PFS-Mutation oder Autoaktivierung.
