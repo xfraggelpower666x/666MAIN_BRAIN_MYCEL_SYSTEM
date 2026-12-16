@@ -15,26 +15,29 @@ Project root: PROJECTS/L.Y.V.R.A._-_MP3_MANAGER/
 - Uncompressed bytes: 23,891,788
 - ZIP integrity: PASS (unzip -t, no errors)
 - Embedded per-file manifest: C09_SHA256_MANIFEST.json
+- Manifest file count: 300
 
-## Existing C09 test report
-The preceding C09 handoff reported 43 PASS / 5 SKIP / 0 FAIL. These values are retained as prior-session evidence only; the suite was not rerun during this repository correction. The five skipped tests remain open, particularly Restoration/PyWavelets runtime acceptance.
+## Repository metadata correction
+MAIN BRAIN / PROJECTS is the sole current project authority. PFS is historical provenance only. The LYVRA runtime branch is not the storage authority for this project.
 
-## Repository state before this correction
-- Branch HEAD: 76b4fb380a4518f8612683af0cfc0fc5af2bb5c7
-- The project directory contained only five project-control files.
-- The complete 301-entry C09 source archive was not present in the repository.
+## Backup and metadata commit
+- Pre-change backup: backup/mp3-manager-before-c09-mainbrain-20261216
+- Backup HEAD: 76b4fb380a4518f8612683af0cfc0fc5af2bb5c7
+- Metadata commit: 44dd6f35898a6ab1087091900b05f7318f879161
+- Direct GitHub readback of six metadata/handoff files: PASS
 
-## Safety and backup
-- Pre-change backup branch: backup/mp3-manager-before-c09-mainbrain-20261216
-- Backup branch HEAD: 76b4fb380a4518f8612683af0cfc0fc5af2bb5c7
-- Existing project files are preserved and updated additively in this commit.
-- No PFS repository, pointer, or child registry was changed.
-- No LYVRA runtime repository was changed.
+## Guarded source import
+- Script: tools/IMPORT_C09_TO_MAIN_BRAIN.ps1
+- Transfer method: local Git + existing Git Credential Manager
+- Destination: PROJECTS/L.Y.V.R.A._-_MP3_MANAGER/source/C09/
+- Expected source files: 300 plus C09_SHA256_MANIFEST.json
+- Expected starting MAIN-BRAIN HEAD: 44dd6f35898a6ab1087091900b05f7318f879161
+- Expected backup branch: backup/mp3-manager-before-c09-mainbrain-20261216
+- Script status: CREATED; WINDOWS_EXECUTION_AND_REMOTE_READBACK_PENDING
 
-## Remaining required action
-The full C09 source payload has NOT yet been uploaded to GitHub. The intended Klarcode destination is:
-PROJECTS/L.Y.V.R.A._-_MP3_MANAGER/source/C09/
+The script checks archive hash, ZIP structure, every per-file SHA-256, expected remote HEAD, and backup branch before staging. It stages only source/C09, asks for explicit confirmation before pushing, refuses force-push, and performs remote branch/blob readbacks.
 
-Import all 301 entries with their original relative paths. Verify each file against C09_SHA256_MANIFEST.json using provider readback. Only then may the project dashboard mark the C09 source tree as repository-current and C10 development begin from that verified tree.
+## Prior C09 test evidence
+The previous C09 handoff reported 43 PASS / 5 SKIP / 0 FAIL. These values are retained as prior-session evidence only; the suite was not rerun during this repository correction. The five skipped tests remain open, particularly Restoration/PyWavelets runtime acceptance.
 
-STATUS=PARTIAL_METADATA_AND_CONTINUITY_COMMITTED_SOURCE_PAYLOAD_PENDING
+STATUS=PARTIAL_METADATA_COMMITTED_GUARDED_SOURCE_TRANSFER_PREPARED_SOURCE_PAYLOAD_PENDING

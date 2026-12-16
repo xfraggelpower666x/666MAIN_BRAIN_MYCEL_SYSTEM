@@ -19,27 +19,27 @@ Do not route current project work through the LYVRA runtime branch or PFS. PFS i
 - Embedded manifest: C09_SHA256_MANIFEST.json
 - Repository source-tree import: PENDING
 
-The archive is available in the active working container and has passed ZIP integrity verification. This does not mean the 301 source entries have been uploaded to GitHub. The next step is a complete, path-preserving import to:
-PROJECTS/L.Y.V.R.A._-_MP3_MANAGER/source/C09/
+## Local GCM import
+Guarded importer: tools/IMPORT_C09_TO_MAIN_BRAIN.ps1
 
-Verify every imported file against C09_SHA256_MANIFEST.json and perform provider readback before marking the source tree complete.
+Run on Windows:
+powershell -NoProfile -ExecutionPolicy Bypass -File .\tools\IMPORT_C09_TO_MAIN_BRAIN.ps1 -ArchivePath "C:\path\to\LYVRA_MP3_MANAGER_ELECTRON_C09_CAUSAL_STUDIOS_SOURCE.zip"
+
+The script uses the existing Git Credential Manager, verifies the exact archive SHA-256, 301 ZIP entries, uncompressed size, all 300 manifest file hashes, the pre-change backup branch, and expected MAIN-BRAIN HEAD. It stages only source/C09, asks for explicit JA before pushing, performs no force-push, and verifies all 300 source blobs plus the embedded manifest against the remote branch after push.
+
+Expected starting MAIN-BRAIN HEAD:
+44dd6f35898a6ab1087091900b05f7318f879161
+
+Expected pre-change backup:
+backup/mp3-manager-before-c09-mainbrain-20261216
+at 76b4fb380a4518f8612683af0cfc0fc5af2bb5c7
 
 ## Prior test evidence
-The previous C09 handoff reported 43 PASS / 5 SKIP / 0 FAIL. This is historical test evidence and was not rerun as part of the 2026-12-16 repository metadata correction. Preserve the skipped tests as open gates; do not convert SKIP to PASS.
-
-## Continuity and preservation
-- Preserve the original Tkinter application and engines.
-- Preserve the original Restoration Lab 3.0 source and its full capability set.
-- Preserve 666 AUTO-DJ STUDIO R10.4 as a separate original engine.
-- Preserve SunoCleanser and its original processing pipeline.
-- Keep each studio independently usable and connect them through explicit, validated handoffs.
-- Keep per-format quality controls and no-normalization defaults.
-- Electron 45.5.0 is the intended runtime version; Windows host acceptance remains separate until actually executed.
+The previous C09 handoff reported 43 PASS / 5 SKIP / 0 FAIL. This is historical evidence and was not rerun during the 2026-12-16 repository correction. Preserve the skipped tests as open gates.
 
 ## Safe continuation order
-1. Read this file, SYSTEM_IDENTITY.json, SOURCE_MANIFEST.md, and C09_IMPORT_STATUS.md.
-2. Verify the current 666MAIN_BRAIN branch head and project path.
-3. Import the exact C09 source tree without replacing historical files.
-4. Verify all manifest hashes and perform direct GitHub readbacks.
-5. Update project dashboard and evidence only after readback.
-6. Continue C10 only from the verified repository source tree.
+1. Read this file, SYSTEM_IDENTITY.json, SOURCE_MANIFEST.md, C09_IMPORT_STATUS.md.
+2. Run the guarded GCM importer on Windows with the verified C09 ZIP.
+3. Verify REMOTE_READBACK_PASS for 300 source files and the embedded manifest.
+4. Re-read MAIN-BRAIN branch and project tree.
+5. Only then mark the C09 source tree repository-current and continue C10.
