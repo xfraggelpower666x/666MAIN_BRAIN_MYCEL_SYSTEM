@@ -1,0 +1,11 @@
+.venv/
+.tools/
+node_modules/
+release/
+dist/
+evidence/
+.data/
+.test-temp/
+__pycache__/
+*.pyc
+*.log
