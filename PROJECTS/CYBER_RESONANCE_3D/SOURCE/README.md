@@ -1,0 +1,2 @@
+# Original source recovery
+V2 and V4 sources recovered directly from conversation attachments, as returned by the text reader. Original filenames retained. No claim of byte-identical newline representation. Scripts expect GLB inputs in the script directory; do not run in place against protected originals. NumPy required. V1/V3 sources and binary models remain pending. No runtime regression performed in this transaction.

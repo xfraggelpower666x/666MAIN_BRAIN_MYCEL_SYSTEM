@@ -1,0 +1,2 @@
+GLB structural checks: 56 joints, 112235 weighted vertex records, 36590 multi-weight records, max normalization error 1.19e-07, 255 meshes. SHA256 40973a0472ee526c850909960b61142af3f2035a1fe406a1936a4c0de596f393
+Automated approximate weights, not manual weight painting. V1 topology and textures unchanged. No Blender/visual deformation validation, no photorealism claim, no IK or face morphs.
