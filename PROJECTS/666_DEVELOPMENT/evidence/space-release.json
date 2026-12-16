@@ -1,0 +1,228 @@
+{
+  "title": "Delta-Update & Release Control",
+  "page_id": "page_f0425319ef188191b0c298bfb661ba40",
+  "sequence": 0,
+  "url": "https://chatgpt.com/space/page_f0425319ef188191b0c298bfb661ba40",
+  "blocks": [
+    {
+      "id": "50430236-d8b0-4541-a414-f680d07c5c23",
+      "hash": "f1c07e36187de9bf89427c3f04db154e613f666ae2ce03e7d46fd07b2bcad46f",
+      "markdown": "# Delta-Update & Release Control"
+    },
+    {
+      "id": "e0a43250-b5cc-441c-898c-05fb6439c1ea",
+      "hash": "3dc6a7240d3c750fb024c667b1a8853c339fc3fe3fd38a916a734cb23997d1e4",
+      "markdown": "**Stand:** 16.12.2026 · Europe/Berlin · Revision 0.1 · Dokumentationsstatus PARTIAL · Release HOLD"
+    },
+    {
+      "id": "76eda8a7-a852-41ee-a606-473abc94deaf",
+      "hash": "edf6d7d902657c3478363c4e6312252a82166d766bafba5853d70e5672b779c5",
+      "markdown": "Lebendes Kontrollregister für drei getrennte Systeme. Keine operative Release-Autorität, kein Ersatz für native Current Pointer. Historische Freigaben sind keine neue Veröffentlichungserlaubnis."
+    },
+    {
+      "id": "a11ea7b5-4c69-4fac-9b49-4561c9e17fa2",
+      "hash": "93ccf67df0abccb40ad3a1c336c6257a71c76b4448d487e5a137ae611dd87ff1",
+      "markdown": "## 1 — Statuscockpit"
+    },
+    {
+      "id": "e855863d-fd8f-48c8-b020-62f5a6cf01ff",
+      "hash": "dd3fc7a82517acfa9593adc09eea255c69fb45a73da21072124b1005dd529959",
+      "markdown": "| System | Historisch dokumentiert | Aktuell offen / nicht verifiziert | Nächster Schritt |\n|---|---|---|---|\n| KAIRON 0.1.11 | Candidate und Transport gemeldet; 16/16 Readbacks historisch gemeldet | Exakter Commit, SHA256, installierter Release und Host-Receipt nicht direkt gelesen | Originalarchiv und Release-Readback abgleichen |\n| LYVKAI 1.0.7 | Candidate 291813748187e28d8687edd4ec9585f05cfcfa35; 23/23 Struktur-/Schema-Tests laut Chat | Recovery, Verhaltensregression, Release-CAS und Readback nachweisen | Originalrelease und Delta vergleichen |\n| 666StreamTranscoder R17 | Nachfolgender R18-Checkpoint und vier Blob-IDs dokumentiert | R17 exakter Candidate, Testreceipt und Archivstatus fehlen | R17/R18 ancestry und Regression prüfen |"
+    },
+    {
+      "id": "8ed66fa8-d21d-481b-988d-dcd1316cab93",
+      "hash": "fbdaceee228735d173970b0d6675d38279679fe2a3ba62ab86be95f91368a126",
+      "markdown": "**Statuslegende:** VERIFIZIERT = direkter aktueller Nachweis; HISTORISCH DOKUMENTIERT = im Chat gemeldet, nicht neu geprüft; OFFEN = ausstehender Arbeitsschritt; READBACK_PENDING = Zielzustand nicht direkt gelesen; PARTIAL = Quellen oder Nachweise unvollständig; CONFLICT_QUARANTINE = widersprüchliche Zustände nicht zusammenführen. Keine der drei Produktversionen wird durch diese Page freigegeben."
+    },
+    {
+      "id": "f3842a7f-9b2a-4494-98d7-3555f2ab0b30",
+      "hash": "b39849978fc1b1832fd7c21a7c69a490c7c875e43ea6b18cbd5d4f70c6bb0d9d",
+      "markdown": "## 2 — KAIRON 0.1.11"
+    },
+    {
+      "id": "40199ea7-5449-4b11-9959-116876d98b0f",
+      "hash": "3989506e1583836ce83086cbce1c42054747093d38b948975e2340c126560495",
+      "markdown": "**Quelle S1:** „Suno MCP Verbindung“, 14.12.2026, sichtbarer Verlauf und historischer Kontext. Vorherige Version 0.1.10; Candidate 0.1.11 im Private Vault, Commit-Präfix `813603d…`, SHA256-Präfix `c25bab…` historisch überliefert. 16/16 Readbacks und Registry-Closure historisch gemeldet, jedoch kein vollständiger aktueller Receipt vorliegend. Archivname `KAIRON-0.1.11-candidate (1).zip` im Chat genannt; Bytes hier nicht geprüft."
+    },
+    {
+      "id": "95e44268-f5df-405e-ad21-86ab9aa3810d",
+      "hash": "567c26823b98de066b3ecb2e7e6518a8fca389997892692cd356d4866c32c847",
+      "markdown": "- [ ] K01 — Vollständigen Candidate-Commit, Archivpfad und SHA256 direkt aus Private Vault lesen."
+    },
+    {
+      "id": "46387653-4856-4a94-a030-0a12268768c8",
+      "hash": "8edd3d1ab8a9c685efbca15438146bb7a8809c1cc60ce35bde9ce48c0acaef32",
+      "markdown": "- [ ] K02 — Originalarchiv und Transferziel bytegenau prüfen; authentifizierten binären Transfer nur falls tatsächlich noch fehlend reparieren. Keine Neuassemblierung bei identischem Archiv."
+    },
+    {
+      "id": "01b1ad74-c0bd-4277-ae55-0261531fd920",
+      "hash": "0712649579bd27b011efdcbc37952aeefd4345e468bfbd6f4ffc00cf04a2fb3c",
+      "markdown": "- [ ] K03 — Installierten Release, erwartete Release-ID und historischen CAS gegen 0.1.10 prüfen. Wenn 0.1.11 bereits installiert ist, keine erneute Veröffentlichung."
+    },
+    {
+      "id": "eb298d3b-798f-4509-ad1f-9316c2805c9b",
+      "hash": "2af6279e6c06298a530530c7e0331852d410708be00ac96971cec46ced899327",
+      "markdown": "- [ ] K04 — 16/16 Release-Readbacks, entpackte Manifest-/Dateiparität und Registry-Abschluss anhand direkter Receipts belegen."
+    },
+    {
+      "id": "8f8a5bda-5a67-4170-bab4-560c48d30022",
+      "hash": "743a8c36e7a7ce3761a4fff5414d95513a229f3eca328d82e922473222efbd39",
+      "markdown": "- [ ] K05 — Coding-Profi-Kooperationsnachweis an Candidate binden; offene Host-Abnahme separat erfassen."
+    },
+    {
+      "id": "9abb4860-ca07-4fe2-898b-27cceea08d5d",
+      "hash": "cb385ca4c116bf2461e4854e6290eb214bd1d85c72646c4bcd827705486cbed9",
+      "markdown": "## 3 — LYVKAI 1.0.7"
+    },
+    {
+      "id": "7f553470-8f7d-45a0-a108-6ed6f597fe8d",
+      "hash": "243f3110fffa47d5bbd3534d13c3bddc82f55f1bc26c763b741ab6c125f828b4",
+      "markdown": "**Quelle S2:** „Pluginstatus verifizieren“, 15.12.2026. Candidate `291813748187e28d8687edd4ec9585f05cfcfa35` und 23/23 bestandene Struktur-/Schema-Tests ausdrücklich als Ausgangsbasis genannt. Historischer Kontext nennt 18 Skills / 76 Dateien sowie Node-Regression 16/16, deren exakte Release-Bindung noch zu prüfen ist. Originalarchiv `LyvKai MCP.zip` genannt. Metadatenänderung separat von Skill-Release behandeln. Live-Suno-Verbindung am 15.12. historisch bestätigt; installierte Version und GitHub-Current waren in diesem Nachweis READBACK_PENDING."
+    },
+    {
+      "id": "77dd288c-b0d5-4b61-84dd-d0c1d0448a54",
+      "hash": "4eba0e00d0dcbd195b75dc6d00a1a8a428786cde4170793c21ba6db6c0e4b0a2",
+      "markdown": "- [ ] L01 — Produktiven GitHub-Branch `lyvra` und Current Pointer lesen; Candidate und Originalplugin samt Release-ID und Dateiinventar abgleichen."
+    },
+    {
+      "id": "eba44dcc-3278-4b2f-aff5-3a7dcd3476ea",
+      "hash": "89364e766520f0682fa67870d3c96802ea99a92ca096fdaf761f07ab28e450d9",
+      "markdown": "- [ ] L02 — Recovery-Archiv und vollständigen SHA256, Originaldaten und Host-Bindungen prüfen; Backup vor Mutation."
+    },
+    {
+      "id": "01588f9d-5a72-4f8a-8f4e-e346fb44226a",
+      "hash": "36926d58c8625bea2d91fed5cfb369d403e738576969adc7a29d4a63ad1a7a37",
+      "markdown": "- [ ] L03 — Coding-Profi-Originalskill konsultieren; tatsächlichen Kooperationsreceipt und dessen Scope dokumentieren. Keine unabhängige Agent-Ausführung behaupten, wenn nicht nachgewiesen."
+    },
+    {
+      "id": "6c667640-a13b-4d57-9e65-3c3c3c1d3cb7",
+      "hash": "662dada06efe90c8bce03f14df3c540c83d2abef917ca36313e197eac96a2770",
+      "markdown": "- [ ] L04 — Minimalen Delta-Overlay aus geänderten Dateien und notwendigen Manifesten bestimmen. 23/23 Tests erhalten, Verhaltensregression tatsächlich ausführen; Workspace-Zuordnung, Caller-Erkennung, Tagesgrenze Europe/Berlin, Konflikt- und Preflight-Guard prüfen."
+    },
+    {
+      "id": "2a510ca7-7f16-40b0-ba75-e833d5ddfb92",
+      "hash": "8f3b4f73629a91cc91861c866e4442a2b3a47903baefe4a9993f00b1531d6b7b",
+      "markdown": "- [ ] L05 — Aktuellen Release-Readback vor jedem Write prüfen. Veröffentlichung nur mit neuer ausdrücklicher Freigabe und CAS gegen verifizierte Release-ID; danach Dateiinventar, Skill-Inhalte, Metadaten und Release direkt zurücklesen."
+    },
+    {
+      "id": "1dd8fe79-5c81-4413-9369-54f9363dee8c",
+      "hash": "e3f41bfcd266097c130e8573293933972912decb026f47e89c4a4e4a1e89e011",
+      "markdown": "## 4 — 666StreamTranscoder R17 / R18-Abgrenzung"
+    },
+    {
+      "id": "aad214a5-d48b-4cbe-8aee-d21211801bb0",
+      "hash": "ce523cea1cf31aaa52fa624dd9a6ba9dda1dab76182f1312c1db90f3ce51aa56",
+      "markdown": "**Quelle S3:** „Recovery prüfen“, 15.12.2026. Sichtbarer Auftrag betrifft R18 REGRESSION CLOSURE ONLY; daher nicht fälschlich als R17-Candidate ausgeben. R18-Checkpoint `438e84020066c360e29f0834433d41788090f4c2`. Vier gespeicherte Blob-IDs im Auftrag: `765399f2c87af533623566a203033c304e673c96`, `b92d277449a7e61e61bc3e9e47f0f41f5ad5b4e3`, `58c7cf41f604147cefd0f4f02ffd9676c828942a`, `b2a90fc5c7179055c90538f08e8b24e3604581f0`. Diese sind dokumentierte Identifikatoren, keine aktuell gelesenen Git-Objekte. R17-Commit, Archivhash und Testergebnisse fehlen im verfügbaren Ausschnitt."
+    },
+    {
+      "id": "ba6e006f-34f5-424e-8f97-8c441ff5aecf",
+      "hash": "5b80609288d752eb9d42c5961ddc7597787238e67f05e43ab7343e9814915dd4",
+      "markdown": "Repository: [666MAIN_BRAIN_MYCEL_SYSTEM](https://github.com/xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM) · Projektpfad historisch `PROJECTS/666StreamTranscoder`. SOURCE FIRST, Original-3DX-Basis erhalten, 666BUILD_CONTROL erhalten, keine Cloud-EXE-Builds, Production HOLD."
+    },
+    {
+      "id": "665f7a36-3520-4f1e-a4d8-8b4556c1eabc",
+      "hash": "a2b505a1a694714641a6ee361751020189d22673659e28712264825623e41372",
+      "markdown": "- [ ] T01 — Native Projekt-Registry, R17-Handoff, exakten Candidate und R18-Ancestry lesen; vier Blobs tatsächlich auflösen und Pfaden zuordnen."
+    },
+    {
+      "id": "7bb8a662-f37e-4096-89fc-cb8fd36b4c27",
+      "hash": "faaad33140a84b4a0f8572f1bfeeb51d6b77fadcb3781cb12557aa7f9e2f644f",
+      "markdown": "- [ ] T02 — R17-Archiv, SHA256, Dateiinventar, Backup und Testprotokoll aus S4/Repository rekonstruieren; keine neueren Änderungen überschreiben."
+    },
+    {
+      "id": "24bd0eb6-e5fc-47b0-aa3b-47adf69aae96",
+      "hash": "bb1338e170f30ed0d8a8d2cccf261bb1a0309ed20577cbb56f0817c9127c49ef",
+      "markdown": "- [ ] T03 — Coding-Profi konsultieren und R18-Regressionsclosure gezielt prüfen: Output-Attach/Detach, PCM-Kontinuität und Worker-Cleanup. Tatsächliche Tests, Exitcodes und Logs an Revision binden."
+    },
+    {
+      "id": "97af1117-6da3-4476-a39b-10171ef27458",
+      "hash": "60489930f783176fd4221f6f77e48b4f16a0042f5465f7e43b1b72b67f1d0ec5",
+      "markdown": "- [ ] T04 — Klarcode-Delta, lokale Build-Skripte, unveränderte Originaldaten und Build-Control verifizieren; Windows-Hardware/Installer separat als offen führen, solange nicht real getestet."
+    },
+    {
+      "id": "4c7a0a8e-b87f-45f5-817d-85bd9801398f",
+      "hash": "a2d5d3ffc18a8515b275e86e3f0576e4693092c9637d659d49296e93ccb981c9",
+      "markdown": "- [ ] T05 — Kein produktiver Merge, kein Release, keine Pointer-Promotion ohne aktuelle Autorisierung und vollständige Nachweise."
+    },
+    {
+      "id": "057916b5-f74b-4de5-ad6d-538ee660e1a2",
+      "hash": "1cdc1620bee85e3f41d574f7b93ff8384544a365a36414c6352f34bb93d920fd",
+      "markdown": "## 5 — Verbindlicher Release-Gate (alle Systeme)"
+    },
+    {
+      "id": "78867240-a5f0-417b-88ba-fa199fcc174c",
+      "hash": "e71d7d6999ebc1a754aa702e4c114b3df491c052948323aa2f8ff47b679248ea",
+      "markdown": "- [ ] G01 — Auftrag, Scope, Systemidentität, native Authority, Connector und Rechte prüfen; historische Freigaben nicht wiederverwenden."
+    },
+    {
+      "id": "1800c852-bc44-4ccd-a180-99ec7225848b",
+      "hash": "302f16507ef5144a9160cf41d0e670c2477eda4b1ea3288996582932f371f635",
+      "markdown": "- [ ] G02 — Aktuellen Pointer/Release/Ref, Candidate, Lock und CAS-Erwartung direkt lesen; Konflikte quarantänisieren."
+    },
+    {
+      "id": "1d61ff7f-bbd6-4322-8ca9-07b3e620af20",
+      "hash": "5b267d9f3ce8a48a1031314abcfe5acb60c0ba0c9c4ffdd22c286bd2205c01d8",
+      "markdown": "- [ ] G03 — Pre-Change-Backup mit Inventar und SHA256; Originaldaten, IDs, Host-Bindungen, Trigger und Abhängigkeiten erhalten."
+    },
+    {
+      "id": "07ec71d1-ddb6-48f3-8bd0-a576cb5bb133",
+      "hash": "91a085b87a71a4a3789e32940bca9216afe338d53e3c47a89d66ce663df2fbfe",
+      "markdown": "- [ ] G04 — Coding-Profi konsultieren; konkreten Delta-Plan und Kooperationsreceipt erfassen. PATCH-FIRST, keine Vollersetzung oder zweite Engine."
+    },
+    {
+      "id": "ff63023b-ecbe-4808-94bd-9c6765da8afa",
+      "hash": "fbca3c0ee55d2dde4efe15ddf286efdbd24ad2cc764c64b8fe9ed5521596f84e",
+      "markdown": "- [ ] G05 — Nur notwendige Dateien ändern; Original-/Delta-Parität und tatsächliche Regression prüfen. Strukturtests sind keine Host-Verhaltenstests."
+    },
+    {
+      "id": "a0fd1603-7905-4085-a9f7-1ffda75d740e",
+      "hash": "ae509be66b0faeccde61810cff2a3901bc0b38b924937c6db033d8054c66c614",
+      "markdown": "- [ ] G06 — Archiv vollständig prüfen: SHA256, Größe, Pfade, Manifest, keine unbeabsichtigten Löschungen, keine Secrets, Wiederherstellbarkeit."
+    },
+    {
+      "id": "a7ccce32-ff94-42cf-928a-3e48ce1826da",
+      "hash": "8d5f10111caffe5865e28d4184f727493d92e92f3a3737cbc5f2d0501f87f28c",
+      "markdown": "- [ ] G07 — Aktuelle explizite Veröffentlichungsfreigabe einholen; ohne sie HOLD. Bereits installierte identische Releases nicht erneut publizieren."
+    },
+    {
+      "id": "ae3aae55-8464-427f-8cc4-dcd37672a5cd",
+      "hash": "dbf12576eabe895b7d4f78c48d455234f3568ec0c473554df8fd9edf1e661752",
+      "markdown": "- [ ] G08 — Geschützten Write mit CAS ausführen; Release-ID, Dateien, Manifest und Inhalt direkt zurücklesen. Native Pointer zuletzt veröffentlichen; danach keine Mutation im selben Update."
+    },
+    {
+      "id": "5f40ed1d-41d1-42a6-81c6-ecb548900b25",
+      "hash": "e5ce17c82d03a2e623cbce77807cc96b9a5232f968828211e49d29b2e06f9a3e",
+      "markdown": "## 6 — Quellenregister und Evidenzlücken"
+    },
+    {
+      "id": "ea905f1c-5ab0-4538-9179-d7ce28f4f5f3",
+      "hash": "563341474e4c0139a536153fc00a28339c0e1d3cca60c33345a40166f161c902",
+      "markdown": "| ID | Chat | Zugriff / Evidenz |\n|---|---|---|\n| S1 | Suno MCP Verbindung | Ausschnitt vorhanden; historische Candidate-/Transport-Angaben, kein Originalreceipt |\n| S2 | Pluginstatus verifizieren | Ausschnitt vorhanden; exakter Candidate, 23/23 Tests als historischer Auftrag |\n| S3 | Recovery prüfen | Ausschnitt vorhanden; R18-Checkpoint und vier Blob-IDs, kein R17-Originalreceipt |\n| S4 | Chatbackup bestätigen | Nicht eindeutig wiedergefunden; Inhalt nicht behauptet. PRIORITÄT: Originalchat/Backup nachlesen |\n| S5 | @Lyv.Kai. – SUNO – MCP Systemstart | Ergänzende historische Meldung vom 15.12.: Live-Verbindung, Release/Current READBACK_PENDING |"
+    },
+    {
+      "id": "172dc0b9-1d37-4368-8399-82d9560f0446",
+      "hash": "c42917fd71d74766aa9741aa99b191a32edd164c8ecb1263b4576334177c80ed",
+      "markdown": "Quellenabruf war partiell; keine vollständigen Chat-Transkripte, Originalarchive oder GitHub-/Plugin-Host-Readbacks in dieser Dokumentationsrunde. Die historisch gemeldeten Testergebnisse sind keine neu ausgeführten Tests. S4 ist ausdrücklich eine offene Quellenlücke. Vollständige Hashes niemals aus Präfixen rekonstruieren."
+    },
+    {
+      "id": "e9c074ac-9f0d-4114-b0ae-f31450abbb3c",
+      "hash": "0e7901c520a18d6ffbc70f7c5ac47ee5cc5d162ec460a622a1921e3beb9f0334",
+      "markdown": "## 7 — Fortschreibung / Evidence Ledger"
+    },
+    {
+      "id": "115bbfcf-f688-4079-b2d2-254f604f50ea",
+      "hash": "5b962f56f7772573dc3db3543b550b8a783c4c1ebe2a9c2ea9f13513d9c972eb",
+      "markdown": "| Datum / Revision | System / Task-ID | Status | Nachweis (Pfad, Commit, SHA256, Testreceipt) | Nächster Schritt |\n|---|---|---|---|---|\n| 16.12.2026 / 0.1 | Alle / G01 | PARTIAL | Chat-Ausschnitte; keine direkten Produktreadbacks | S4 und native Quellen auflösen |\n| 16.12.2026 / 0.1 | Alle / G07 | HOLD | Keine neue Veröffentlichung autorisiert | Nur lesende Verifikation |"
+    },
+    {
+      "id": "fababf9c-c3a2-46f9-9681-3a4b13b5e0aa",
+      "hash": "7ce620a6d5ca25d70df10a286f27a0ff50f87b16ae69cd3a1c9e0b7f1f1b3feb",
+      "markdown": "Bei jeder Fortschreibung alte Evidenz erhalten, neue Revision anhängen, Task-ID und Status aktualisieren, Quelle und Zeit angeben. Abweichende Nachweise nebeneinander führen, nicht still ersetzen. Abgeschlossene Aufgaben erst nach direktem Nachweis abhaken. Diese Page ist das gemeinsame Kontrollregister, nicht der native Systempointer."
+    },
+    {
+      "id": "f9e3513a-5b0c-40d4-b96a-94d480cbfa8c",
+      "hash": "f7e4695a65c45d276510d78ee8e93257e3876ff40caf9a5eafeb8a2ed40d21fc",
+      "markdown": "**Nächste Arbeitsreihenfolge (redaktioneller Vorschlag):** S4 und exakte native Nachweise lesen → K01/K03 und L01 (Doppelrelease vermeiden) → T01/T02 (R17/R18 trennen) → gezielte Regression/Archivprüfung → Entscheidung je System. ZERO-ZERO-ZERO: keine Produktmutation, Veröffentlichung, Credits oder kostenpflichtige Aktion durch diese Dokumentation."
+    }
+  ]
+}

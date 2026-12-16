@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "project_id": "666-DEVELOPMENT-001",
+  "version": "0.1.0",
+  "status": "PARTIAL",
+  "release": "HOLD",
+  "source_basis": "9c2b5177619a5f137728958b9f0984ad03377be0",
+  "registry_sequence": 2,
+  "release_sequence": 0,
+  "last_view": "overview",
+  "next_task": "D01",
+  "tasks": [
+    {
+      "id": "D01",
+      "title": "PFS-Migration und fehlende MAIN BRAIN Live-Pfade abgleichen",
+      "status": "OFFEN",
+      "evidence": "registry/MASTER_PROJECT_REGISTRY.md"
+    },
+    {
+      "id": "D02",
+      "title": "Nicht-Default-Branches und native App-Identitäten prüfen",
+      "status": "OFFEN",
+      "evidence": "registry/MASTER_PROJECT_REGISTRY.md"
+    },
+    {
+      "id": "D03",
+      "title": "ChatGPT-Projekte und angeheftete Chats erfassen",
+      "status": "BLOCKIERT",
+      "evidence": "registry/MASTER_PROJECT_REGISTRY.md"
+    },
+    {
+      "id": "D04",
+      "title": "Release-Readbacks der drei dokumentierten Systeme",
+      "status": "READBACK_PENDING",
+      "evidence": "registry/RELEASE_CONTROL.md"
+    },
+    {
+      "id": "D05",
+      "title": "Browser-/Chat-Host-Abnahme des neuen UI",
+      "status": "OFFEN",
+      "evidence": "tests/ACCEPTANCE.md"
+    }
+  ]
+}

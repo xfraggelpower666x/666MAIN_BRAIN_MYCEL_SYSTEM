@@ -1,0 +1,2 @@
+# Coding-Profi-Konsultation
+Originalskills gelesen: coding-lyvra, sceeri-architecture-and-design-patterns, sceeri-coding-profi-livecircle, sceeri-intelligent-ui-template, sceeri-visual-intelligent-ui, sceeri-visual-daemon. Anwendung: getrennte Authority, LiveCircle-Checkpoint, sechs lokale Ansichten, evidence-led next step, PATCH-FIRST. Eigenständige Template-Implementierung ohne Python; Originalrenderer-Export und unabhängige Host-Abnahme nicht ausgeführt. Kein separater Agentenlauf behauptet.

@@ -1,0 +1,13 @@
+{
+  "project_id": "666-DEVELOPMENT-001",
+  "version": "0.1.0",
+  "status": "PARTIAL",
+  "release": "HOLD",
+  "authority": "PROJECT_LOCAL_INDEX_ONLY",
+  "state": "livecircle/CURRENT_STATE.json",
+  "handoff": "livecircle/HANDOFF.md",
+  "rehydration": "rehydration/CONTRACT.md",
+  "ui": "ui/index.html",
+  "source_basis": "9c2b5177619a5f137728958b9f0984ad03377be0",
+  "next_task": "D01"
+}

@@ -1,0 +1,2 @@
+# Architektur
+Registry (Projektidentität, Speicherbeziehungen) → Evidence (Quellen/Readbacks) → LiveCircle (offene Arbeit) → Rehydration (frischer Pointer/Scope) → UI (nur Ansicht). Keine neue Execution-Authority und kein Systemmerge. ADR: statisches HTML statt zusätzlicher Engine; nachvollziehbarer Snapshot, keine vorgetäuschte Live-Synchronisation. Bei Sequenzdrift Snapshot neu erzeugen, alte Evidenz erhalten. Rückkehr: Pre-Change-Ref, ausschließlich Projektpfad zurücknehmen; niemals fremden HEAD zurücksetzen.

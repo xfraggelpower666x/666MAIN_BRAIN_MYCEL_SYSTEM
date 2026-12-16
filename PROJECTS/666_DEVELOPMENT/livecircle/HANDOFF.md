@@ -1,0 +1,2 @@
+# Handoff
+Projekt: 666-DEVELOPMENT-001. Basis: 9c2b5177619a5f137728958b9f0984ad03377be0. Scope: Projektinventar und Release-Kontrolle. Letzte belegte Arbeit: Space-Registry 0.3 und Release-Control 0.1 gelesen. Nächster Schritt D01, danach D02/D03/D04/D05. Keine native Produktmutation. Bei neuer Sitzung frischen Projektpointer, aktuellen Commit, Page-Sequenzen und Aufgabenstatus abgleichen. UI-Ansicht ist kein fachlicher Zustand.
