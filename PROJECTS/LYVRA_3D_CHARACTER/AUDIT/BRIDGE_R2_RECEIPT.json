@@ -1,0 +1,23 @@
+{
+  "base": "40e9cb556cad80be76b28d21ebdf4064fee91c45",
+  "previousBase": "291a907f16bf5051e58ccbffba261c0570bf1c36",
+  "reconciliation": {
+    "comparedFiles": 21,
+    "overlap": 0
+  },
+  "artifact": "LYVRA_Bridge_Integration_R2.zip",
+  "sha256": "557b302ff5af700e2908c3e3efd202b449a8fec1a7b508990850d7acf31963b0",
+  "priorLocalTests": {
+    "syntax": "PASS",
+    "preflight": "PASS",
+    "missingPublicApproval": "REJECTED",
+    "localGitByteReadback": "13/13 PASS",
+    "repeat": "PASS",
+    "historyExcluded": "PASS"
+  },
+  "originalsRetained": 22,
+  "publicCandidates": 13,
+  "historyLocalOnly": 9,
+  "remote": "TRANSFER_PENDING",
+  "current": "HOLD"
+}

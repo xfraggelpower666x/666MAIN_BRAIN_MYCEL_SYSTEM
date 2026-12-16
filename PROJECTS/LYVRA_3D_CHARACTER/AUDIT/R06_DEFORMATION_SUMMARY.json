@@ -1,0 +1,98 @@
+{
+  "stage": "R06",
+  "status": "DEFORMATION_DIAGNOSTIC_COMPLETE_REPAIR_OPEN",
+  "source": {
+    "r04": "004bc5bdb716cf266339d995ee3536710ac9fe3b6565a27720dd6bc9af5cd471",
+    "r05": "65de8b6fe1e6ffbfa668d2333b049f791756394f54656323240ba82091a0e211"
+  },
+  "vertices": 154404,
+  "edges": 463206,
+  "bindError": 4.768371586472142e-8,
+  "method": "Node.js isolated local X-axis joint rotation, linear blend skinning, 45/90 degrees per elbow/knee; edge ratios >2 or <0.5; excludes edges below 10 micrometers. No visual acceptance.",
+  "columns": [
+    "joint",
+    "degrees",
+    "R04 stretched",
+    "R05 stretched",
+    "R04 compressed",
+    "R05 compressed",
+    "R05 max ratio"
+  ],
+  "cases": [
+    [
+      "L_Forearm",
+      45,
+      3453,
+      3334,
+      1253,
+      1265,
+      29.39078295617512
+    ],
+    [
+      "L_Forearm",
+      90,
+      8017,
+      7827,
+      2012,
+      2034,
+      54.05632659438185
+    ],
+    [
+      "R_Forearm",
+      45,
+      3342,
+      3188,
+      1291,
+      1292,
+      36.15906182680704
+    ],
+    [
+      "R_Forearm",
+      90,
+      7963,
+      7694,
+      1603,
+      1607,
+      66.52754218779964
+    ],
+    [
+      "L_Shin",
+      45,
+      5106,
+      5106,
+      16,
+      16,
+      36.51834372246432
+    ],
+    [
+      "L_Shin",
+      90,
+      6857,
+      6857,
+      823,
+      824,
+      67.45875319517336
+    ],
+    [
+      "R_Shin",
+      45,
+      5172,
+      5172,
+      54,
+      54,
+      36.51750027424117
+    ],
+    [
+      "R_Shin",
+      90,
+      6857,
+      6857,
+      843,
+      843,
+      67.45810620687169
+    ]
+  ],
+  "decision": "Preserve both binaries. R05 reduces arm edge stretch counts but no improvement in maximum ratios; knee issue persists. No professional deformation acceptance. Source script and full report local only pending transport.",
+  "remoteBinary": "OPEN",
+  "current": "HOLD"
+}

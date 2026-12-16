@@ -57,6 +57,16 @@ def run(report_path=None):
         check("user interface loads", True)
     except Exception as e:
         check("user interface loads", False, repr(e))
+    # Frozen builds must preserve the independent Resin 3 monitor dependencies.
+    # This is an import/PortAudio-library smoke test, not a physical output test.
+    if getattr(sys, "frozen", False):
+        try:
+            import sounddevice as sd
+            import numpy as np
+            sd.get_portaudio_version()
+            check("bundled local monitor dependencies", np.dtype("int16").itemsize == 2)
+        except Exception as e:
+            check("bundled local monitor dependencies", False, repr(e))
     ff = tools.ffmpeg()
     check("ffmpeg found", ff, ff or "missing")
     if ff:
@@ -66,9 +76,14 @@ def run(report_path=None):
     check("yt-dlp found", yt, f"{yt} ({tools.tool_version(yt)})" if yt else "missing")
     devices = tools.list_input_devices(ff)
     lines.append(f"[INFO] input devices: {devices or 'none'}")
+    if sys.platform == "win32":
+        check("Windows capture backend available", capture.available())
     if capture.available():
         loops = capture.list_loopback_devices()
-        check("system audio capture available", loops, f"{len(loops)} output device(s)")
+        if not loops and os.environ.get("STREAMTRANSCODER_PACKAGE_SMOKE") == "1":
+            lines.append("[SKIP] system audio capture: no output devices; physical host acceptance OPEN")
+        else:
+            check("system audio capture available", loops, f"{len(loops)} output device(s)")
     if capture.app_capture_available():
         apps = capture.list_apps()
         lines.append(f"[INFO] one-app capture: {len(apps)} app(s) running: {', '.join(apps) or 'none'}")

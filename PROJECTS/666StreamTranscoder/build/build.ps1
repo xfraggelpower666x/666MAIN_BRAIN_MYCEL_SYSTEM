@@ -26,9 +26,17 @@ Write-Host "Building $appName $version" -ForegroundColor Cyan
 # --- Python environment ------------------------------------------------------
 if (-not (Test-Path .venv\Scripts\python.exe)) {
     $py = Get-Command py -ErrorAction SilentlyContinue
-    if ($py) { & py -3 -m venv .venv } else { & python -m venv .venv }
+    if ($env:STREAMTRANSCODER_BUILD_PYTHON) {
+        & $env:STREAMTRANSCODER_BUILD_PYTHON -m venv .venv
+    } elseif ($py) { & py -3 -m venv .venv } else { & python -m venv .venv }
+    if ($LASTEXITCODE -ne 0) { throw "venv creation failed" }
 }
 $python = Join-Path $root ".venv\Scripts\python.exe"
+if ($env:STREAMTRANSCODER_BUILD_PYTHON) {
+    $expectedVersion = & $env:STREAMTRANSCODER_BUILD_PYTHON -c "import sys; print(sys.version.split()[0])"
+    $actualVersion = & $python -c "import sys; print(sys.version.split()[0])"
+    if ($expectedVersion -ne $actualVersion -or $LASTEXITCODE -ne 0) { throw "Build interpreter mismatch" }
+}
 & $python -m pip install --quiet --disable-pip-version-check -r requirements-build.txt
 if ($LASTEXITCODE -ne 0) { throw "pip install failed" }
 
@@ -83,7 +91,7 @@ $pyiArgs = @("--noconfirm", "--clean", "--windowed", "--name", $appName,
     "--icon", "$root\assets\icon.ico", "--version-file", "$root\build\version_info.txt",
     "--add-data", "$root\assets;assets",
     "--add-binary", "$root\bin\ffmpeg.exe;bin", "--add-binary", "$root\bin\yt-dlp.exe;bin",
-    "--exclude-module", "numpy", "--exclude-module", "PIL")
+    "--exclude-module", "PIL")
 
 & $python -m compileall -q radiostreamer RadioStreamer.py
 if ($LASTEXITCODE -ne 0) { throw "source does not compile" }

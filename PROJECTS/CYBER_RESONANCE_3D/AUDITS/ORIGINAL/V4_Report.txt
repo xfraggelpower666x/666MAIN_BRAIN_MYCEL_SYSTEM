@@ -1,0 +1,4 @@
+V4 structural regression PASS
+Original binary prefix, nodes, skins and materials unchanged. 5 new clips, 2 surface morph prototypes. Normalized quaternions, finite outputs, monotonic times, matching counts, body loop endpoint checks PASS.
+No visual validation, foot contact/IK, anatomical facial topology, or photorealism. Face is a textured patch; no actual blinking or lip sync.
+SHA256 568e7103aa009e2a2877f4dd0504b94bc7f125ccc8d19e7cbd6b1805b0bd11e1

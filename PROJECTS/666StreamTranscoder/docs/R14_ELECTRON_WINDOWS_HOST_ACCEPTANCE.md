@@ -24,3 +24,8 @@ Original 3DX GUI opens as a separate desktop window when explicitly launched. Th
 5. Verify hardware WASAPI IMMDevice hotplug, physical output, VB-CABLE loop prevention, monitoring isolation, Shoutcast/Icecast external provider only with explicit permission.
 6. Reboot/cold start, install path selection, portable isolation, uninstall, and runtime rollback/recovery.
 The included `scripts/R14_WINDOWS_HOST_ACCEPTANCE.ps1` performs only safe file/status inventory; it does not certify these interactive gates.
+
+## R14.1 delivery correction — 2026-12-13
+
+Active build requirements include the existing monitor requirements, and the active PyInstaller build no longer excludes NumPy. Frozen runtime self-test checks sounddevice/PortAudio library and NumPy availability without opening a physical monitor. Historical legacy files remain unchanged.
+The R14 wrapper rejects pre-existing EXEs/checksum files rather than deleting them, requires each requested non-empty versioned artifact, and hashes only those artifacts. Explicit `-ApproveOriginalBuild` permits an isolated noninteractive build; the normal confirmation remains the default. No physical Windows/provider acceptance is inferred from this change.

@@ -1,0 +1,2 @@
+# D01 Recovery handoff
+Source-only additive recovery, no native pointer promotion. Base 6f74ecd7c59f8a99fff7eb02ee3ce8f390775094. R55 and R57.2 remain separate paths for one product. 382/382 prior migration parity and 28/28 identities preserved by full baseline comparison gate. Nine archive blobs remain at immutable source commit; two historical native pointers withheld. R57.2 full remote source and runtime acceptance pending. PFS unchanged. See evidence/D01_RECOVERY_R01_R06.json.

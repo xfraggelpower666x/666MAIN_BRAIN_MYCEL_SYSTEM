@@ -1,0 +1,238 @@
+{
+  "title": "Master Project Registry",
+  "page_id": "page_7dd3b1f12e5481918ea207a8c5561017",
+  "sequence": 3,
+  "url": "https://chatgpt.com/space/page_7dd3b1f12e5481918ea207a8c5561017",
+  "blocks": [
+    {
+      "id": "47ee76e2-1e96-45f2-8612-7704f48a3c9b",
+      "hash": "e74ebce8bd95092c9d22cb2d861de3f8f3bbc28e11f81e8c2f182de72d56fcfa",
+      "markdown": "# Master Project Registry"
+    },
+    {
+      "id": "2a23e261-b187-4103-9fb0-b3f20c1d9ec2",
+      "hash": "96642562f3d6d0e10fac65641641c7af6e9ae12f1b84f78f6f969474464a56e3",
+      "markdown": "Stand 16.12.2026 · Revision 0.3 · PARTIAL · Nicht-autoritativer Entwicklungsindex. Keine Aktivierung, kein Merge, keine Release-Freigabe. Identitäten, Storage, Chat-Arbeitsbereiche, Unterprojekte und Backups getrennt halten. PFS-Migrationsabgleich: MIGRATION_RECONCILIATION_REQUIRED."
+    },
+    {
+      "id": "2fdd7c35-fa9e-4e94-b80d-e89fe07ca092",
+      "hash": "686c325412993fd7e065c19259dd484a8ea08febea98b31fd43e0716a8a45e3a",
+      "markdown": "## Discovery-Nachweis"
+    },
+    {
+      "id": "6625bd91-b9ad-48d1-9df2-8f8b4964ef4b",
+      "hash": "b5324b0e5ea0fa40ce1cad97d970d4e80e3c2c13d608786277d7be7ba5514a32",
+      "markdown": "MAIN BRAIN: rekursiver Tree 291a907f16bf5051e58ccbffba261c0570bf1c36, 2786 Einträge, truncated=false, 44 direkte PROJECTS-Verzeichnisse. 28 gelesene Storage-Mappings. PFS CHILD_INVENTORY: 28 aktive IDs. Quellen: [Git-Tree](https://api.github.com/repos/xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM/git/trees/666MAIN_BRAIN?recursive=1), [Storage-Map](https://github.com/xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM/blob/666MAIN_BRAIN/PROJECTS/PFS_CHILD_STORAGE_MAP.json), [PFS Inventory](https://github.com/xfraggelpower666x/666PFS_CSM/blob/main/children/CHILD_INVENTORY.md). Tree-Sicht ist kein Runtime-Nachweis."
+    },
+    {
+      "id": "1687dddd-b8b1-44f3-9709-43322b0de554",
+      "hash": "b863f91ddab0487b7c8d4db4b3a028e9a677ae225a6224c7dd2448058ab58162",
+      "markdown": "## MAIN BRAIN — vollständiges direktes Ordnerinventar mit erster Unterebene"
+    },
+    {
+      "id": "8b4e4c8a-395c-4482-8e23-c11a5d0da30f",
+      "hash": "db2a657cfe705c90deb13b0d8c647294edc7adc87a02154c4561e1c660409b53",
+      "markdown": "| PROJECTS-Verzeichnis | PFS Child-ID | Unterverzeichnisse | Einordnung |\n|---|---|---|---|\n| 3DX_INFORMATION_AND_COMMAND_INTELLIGENCE_FRAMEWORK | 3DXINFO-23001 | archive-v1.1.0 | Storage-Mapping gelesen |\n| 3DX_UI_SCHRIFT_GENERATOR | 3DXUI-30001 | archive-v1.4.2 | Storage-Mapping gelesen |\n| 3dxchat_tools | OFFEN | Dateien direkt im Ordner | Identität separat prüfen |\n| 666CLS | OFFEN | catalog, continuity, contracts, control, facets, integrations, isolated_candidates, releases, runtime, shared_archive, skills, tests | Identität separat prüfen |\n| 666CURES | CURES-16001 | candidates, recovery | Storage-Mapping gelesen |\n| 666PFS_MASTER_IMAGE_TRANSLATION_FRAMEWORK | MITF-18001 | archive-v1.2.0 | Storage-Mapping gelesen |\n| 666PFS_PLUGIN_BACKUP | PFSPLUGIN-44001 | .codex-plugin, assets, references, skills | Storage-Mapping gelesen |\n| 666SOUNDsDESIGn_DISCORD_SERVER_FRAMEWORK | DISCORD-14001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| 666STREAM_DEPLOYMENT | STREAM-5001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| 666STREAM_STRUCTURE_CONTROL | STREAMCTRL-40001 | archive-2026-10-06 | Storage-Mapping gelesen |\n| 666StreamTranscoder | OFFEN | build, docs, electron-ui, legacy, radiostreamer, scripts, tests, tools | Identität separat prüfen |\n| 666TDI | OFFEN | facets, governance, identity, inbox, livecircle, native, outbox, rehydration, source, transfer, triggers | Identität separat prüfen |\n| 666TRACKDESIGNHUB | TRACKHUB-32001 | archive-v1.11.0 | Storage-Mapping gelesen |\n| 666_AUTO_DJ_STUDIO | OFFEN | app, build, docs, engine, history, legacy, tests | Identität separat prüfen |\n| 666_BINARY_REPOSITORY_BRIDGE_GENERATOR | BRIDGEGEN-43001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| 666_CAUSAL_LINGUISTIC_INTELLIGENCE | CLINT-17001 | archive-v1.0.0 | Storage-Mapping gelesen |\n| 666_CODEFORGE_ALLIANCE | OFFEN | CODING_PROFI_LIVE | Identität separat prüfen |\n| 666_CYBER_BOOTSCREEN_AND_INTRO_TEMPLATE | CYBERINTRO-38001 | candidates | Storage-Mapping gelesen |\n| 666_CYBER_DRIVE_CONTROL | OFFEN | BUILD, docs, r18-legacy, r19-electron, scripts, tests | Identität separat prüfen |\n| 666_CYBER_FREAK_LOVE | CFL-28001 | archive-v1.4.0 | Storage-Mapping gelesen |\n| 666_CYBER_INTRO_WEB_HQ | CYBERINTROHQ-39001 | archive-v1.2.0-delta, runtime | Storage-Mapping gelesen |\n| 666_FULL_LYRICS_INTELLIGENCE | OFFEN | build, docs, electron, engine, renderer, runtime, tests, tools | Identität separat prüfen |\n| 666_ICON_GENERATOR | IG-29001 | archive-v1.2.0-R1 | Storage-Mapping gelesen |\n| 666_IMAGE_TRANSLATION_REBUILD_FRAMEWORK | ITRF-6001 | archive-v1.5.0 | Storage-Mapping gelesen |\n| 666_OFFLINE_CURSOR_GENERATOR_FRAMEWORK | CURSORFRAME-42001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| 666_PHOTOREALISMUS_GENERATOR | PHG-3001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| 666_RESEARCH_MD_DATABASE_ORCHESTRA | OFFEN | reimplementation | Identität separat prüfen |\n| 666_UNIVERSAL_MULTIMEDIA_INTELLIGENCE_PLATFORM | UMIP-4001 | archive-v1.11.1 | Storage-Mapping gelesen |\n| 666_WINDOWS_CURSOR_GENERATOR | CURSORGEN-41001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| CAUSAL_STORY_AND_LYRIC_ORCHESTRA | CSLO-9001 | archive-v1.0.0 | Storage-Mapping gelesen |\n| CHAOS_MASTER_PRO_2_0 | OFFEN | Dateien direkt im Ordner | Identität separat prüfen |\n| CODEFORGE_UNIVERSAL_CODING_AGENT | CODEFORGE-11001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| CYBER_RESONANCE_3D | OFFEN | AUDITS, HANDOFFS, REFERENCES | Identität separat prüfen |\n| ChatGPT_Search_over_all | CSOA-22001 | archive-v4.1.0 | Storage-Mapping gelesen |\n| GLOBAL_TIMEZONE_CONVERSION_FRAMEWORK | GTCF-26001 | archive-v1.2.0 | Storage-Mapping gelesen |\n| INTELLIGENT_MINI_RESEARCH_LEARNING_ADDON | IMRLA-25001 | archive-v1.1.0 | Storage-Mapping gelesen |\n| L.Y.V.R.A._-_MP3_MANAGER | MP3MANAGER-45001 | Dateien direkt im Ordner | Storage-Mapping gelesen |\n| LYVRA_3D_CHARACTER | OFFEN | AUDIT, HANDOFF, HISTORY | Identität separat prüfen |\n| LYVRA_CODING_PROFI | OFFEN | evidence, integration, plugin_source | Identität separat prüfen |\n| LYVRA_Dashboard_Visual_Integration | LYVRADASH-39001 | site-overlay | Storage-Mapping gelesen |\n| LYVRA_FAMILY_MAIL | OFFEN | plugin_source | Identität separat prüfen |\n| LYVRA_MP3_COMMAND_CENTER | OFFEN | docs, electron, renderer, tests, tools | Identität separat prüfen |\n| LYVRA_SUNO_MCP | OFFEN | legacy | Identität separat prüfen |\n| UNIVERSAL_CHAT_CONTINUITY_FRAMEWORK | UCCF-10001 | archive-v1.4.0 | Storage-Mapping gelesen |"
+    },
+    {
+      "id": "977b61bc-796d-4a82-b62f-a91fa3b811e2",
+      "hash": "508aab5fb1b178a12d7394b10c166a416f2a6891c0f12be2c8c426ee2ad53e45",
+      "markdown": "## PFS Storage-Beziehungen (keine neue Authority)"
+    },
+    {
+      "id": "a3e80ec0-f242-41c8-9e58-fa73f8c7e29b",
+      "hash": "b02a2a234139452574fff5c2ea68c53862b56a1a68dd8af4d473546266e11dde",
+      "markdown": "| Child-ID | Native System-ID laut Storage-Map | Storage-Root |\n|---|---|---|\n| MP3MANAGER-45001 | 666PFS-MP3MANAGER-001 | PROJECTS/L.Y.V.R.A._-_MP3_MANAGER |\n| PFSPLUGIN-44001 | 666PFS-PLUGIN-BACKUP-001 | PROJECTS/666PFS_PLUGIN_BACKUP |\n| STREAMCTRL-40001 | 666PFS-666STREAM-STRUCTURE-CONTROL-001 | PROJECTS/666STREAM_STRUCTURE_CONTROL |\n| PHG-3001 | 666-PRG-001 | PROJECTS/666_PHOTOREALISMUS_GENERATOR |\n| UMIP-4001 | 666UMIP-CHILD-001 | PROJECTS/666_UNIVERSAL_MULTIMEDIA_INTELLIGENCE_PLATFORM |\n| STREAM-5001 | 666PFS-666STREAM-DEPLOYMENT-001 | PROJECTS/666STREAM_DEPLOYMENT |\n| ITRF-6001 | 666-ITRF-001 | PROJECTS/666_IMAGE_TRANSLATION_REBUILD_FRAMEWORK |\n| CSLO-9001 | PFS-CSLO-001 | PROJECTS/CAUSAL_STORY_AND_LYRIC_ORCHESTRA |\n| UCCF-10001 | UCCF-CORE-001 | PROJECTS/UNIVERSAL_CHAT_CONTINUITY_FRAMEWORK |\n| CODEFORGE-11001 | PFS-CODEFORGE-UNIVERSAL-001 | PROJECTS/CODEFORGE_UNIVERSAL_CODING_AGENT |\n| DISCORD-14001 | 666PFS-DISCORD-FRAMEWORK-001 | PROJECTS/666SOUNDsDESIGn_DISCORD_SERVER_FRAMEWORK |\n| CURES-16001 | 666PFS-CURES-001 | PROJECTS/666CURES |\n| CLINT-17001 | 666PFS-CLINT-001 | PROJECTS/666_CAUSAL_LINGUISTIC_INTELLIGENCE |\n| MITF-18001 | 666PFS-MITF-001 | PROJECTS/666PFS_MASTER_IMAGE_TRANSLATION_FRAMEWORK |\n| CSOA-22001 | 666PFS-CSOA-001 | PROJECTS/ChatGPT_Search_over_all |\n| 3DXINFO-23001 | 666PFS-3DXINFO-001 | PROJECTS/3DX_INFORMATION_AND_COMMAND_INTELLIGENCE_FRAMEWORK |\n| IMRLA-25001 | 666PFS-IMRLA-001 | PROJECTS/INTELLIGENT_MINI_RESEARCH_LEARNING_ADDON |\n| GTCF-26001 | 666PFS-GTCF-001 | PROJECTS/GLOBAL_TIMEZONE_CONVERSION_FRAMEWORK |\n| CFL-28001 | 666CFL-CORE-001 | PROJECTS/666_CYBER_FREAK_LOVE |\n| IG-29001 | 666PFS-666IG-001 | PROJECTS/666_ICON_GENERATOR |\n| 3DXUI-30001 | 666PFS-3DXUI-001 | PROJECTS/3DX_UI_SCHRIFT_GENERATOR |\n| TRACKHUB-32001 | 666TRACKHUB-001 | PROJECTS/666TRACKDESIGNHUB |\n| CYBERINTRO-38001 | CYBERINTRO-38001 | PROJECTS/666_CYBER_BOOTSCREEN_AND_INTRO_TEMPLATE |\n| CYBERINTROHQ-39001 | CYBERINTROHQ-39001 | PROJECTS/666_CYBER_INTRO_WEB_HQ |\n| LYVRADASH-39001 | LYVRADASH-39001 | PROJECTS/LYVRA_Dashboard_Visual_Integration |\n| CURSORGEN-41001 | 666PFS-CURSORGEN-001 | PROJECTS/666_WINDOWS_CURSOR_GENERATOR |\n| CURSORFRAME-42001 | 666PFS-CURSORFRAME-001 | PROJECTS/666_OFFLINE_CURSOR_GENERATOR_FRAMEWORK |\n| BRIDGEGEN-43001 | 666PFS-BRIDGEGEN-001 | PROJECTS/666_BINARY_REPOSITORY_BRIDGE_GENERATOR |"
+    },
+    {
+      "id": "3f70cf22-0fac-4701-a8df-c8a9ae9fdf40",
+      "hash": "19472311fb2266fe94d87738070176c7413d69b8e6d1ea22784c01245b9faf5c",
+      "markdown": "## Repository-Container (16, direkt gelistete Bestände)"
+    },
+    {
+      "id": "5b5a410d-e4f2-48fa-a8c0-925359731992",
+      "hash": "8c8e26f2a5fcdb69005bafed16a23b64c4eb26c946680ff2d96bf1a83267a42a",
+      "markdown": "| Repository | Default-Branch | Gelesene Bereiche / Rolle |\n|---|---|---|\n| [WebRadio-666SOUNDsDESIGn](https://github.com/xfraggelpower666x/WebRadio-666SOUNDsDESIGn) | WebRadio-666SOUNDsDESIGn | VELUNA, TWITCH, radio-codeforge, workers, Render, Scriptable, windows-app, projects/666-GOVEE-CONTROL, 666STREAM_STRUCTURE_CONTROL |\n| [666RadioBotAI](https://github.com/xfraggelpower666x/666RadioBotAI) | 666RadioBotAI | Arbeiter, Render, Scriptable, Workers, cloudflare, heavencloud |\n| [666-sounds-psytrance-engine](https://github.com/xfraggelpower666x/666-sounds-psytrance-engine) | LYVRA-PSYTRANCE-ENGINE | src, tests |\n| [666LYVRACHARAKTERBOTAI](https://github.com/xfraggelpower666x/666LYVRACHARAKTERBOTAI) | lyvrabot | automation, history, .lyvra-import |\n| [LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture](https://github.com/xfraggelpower666x/LYVRA-Living-Yielding-Vibration-and-Resonance-Architecture) | lyvra | LYVRA_NATIVE_RUNTIME, LYVRA_PET, LYVRA_ROOT_MUSIC_LANGUAGE_SYSTEM, LyvraGPT, WEBLyvra, lyvra-plugin |\n| [LYVRA-PRIVATE-VAULT](https://github.com/xfraggelpower666x/LYVRA-PRIVATE-VAULT) | main | Private Kontinuität, Family Mail/Post, Recovery; kein eigenständiges Produkt |\n| [666CLICPRO](https://github.com/xfraggelpower666x/666CLICPRO) | main | README, .github; weitere Branches offen |\n| [666PFS_CSM](https://github.com/xfraggelpower666x/666PFS_CSM) | main | children, csm, dashboard, governance, registry, recovery, 666pfs-plugin |\n| [666MAIN_BRAIN_MYCEL_SYSTEM](https://github.com/xfraggelpower666x/666MAIN_BRAIN_MYCEL_SYSTEM) | 666MAIN_BRAIN | PROJECTS, siehe separates Inventar |\n| [666SOUNDsDESIGn-APP-DEVELOPMENT](https://github.com/xfraggelpower666x/666SOUNDsDESIGn-APP-DEVELOPMENT) | 666DEV | agents, dashboard, plugin, registry, web, windows-app, projects/demo-linked, projects/demo-monorepo |\n| [chat-with-gpt](https://github.com/xfraggelpower666x/chat-with-gpt) | main | app, server |\n| [chatgpt-codex-plugin-autopilot](https://github.com/xfraggelpower666x/chatgpt-codex-plugin-autopilot) | main | plugins, skills, scripts, submission |\n| [KAIRON-MUSIC-INTELLIGENCE](https://github.com/xfraggelpower666x/KAIRON-MUSIC-INTELLIGENCE) | 666SOUNDsDESIGn | native, facets/semantic_presentation, source, identity, whole |\n| [KAIRON-PRIVATE-VAULT](https://github.com/xfraggelpower666x/KAIRON-PRIVATE-VAULT) | 666SOUNDsDESIGn | plugin, native, transfer, outbox, livecircle, original_snapshot; Private Storage |\n| [CODING-PROFI-DEVELOPER](https://github.com/xfraggelpower666x/CODING-PROFI-DEVELOPER) | 666SOUNDsDESIGn | native-system/CURRENT.json, REGISTRY.json, plugin_source, skills, references |\n| [fxsound-app](https://github.com/xfraggelpower666x/fxsound-app) | main | Installer, audiopassthru, dsp, fxdiag, fxmcp, fxsound, web |"
+    },
+    {
+      "id": "9715d47a-4b4c-4be7-9e48-559c98c129b5",
+      "hash": "15a5729f94bba860152fa02cfce3cf50fe42d4dd41e0a39ceb982bc34a0a6f45",
+      "markdown": "## Native Abgrenzungen und Konflikte"
+    },
+    {
+      "id": "a823e86c-7fc7-4a38-9fac-73ab33cd97d0",
+      "hash": "002add82bbd473c40453772eb7ef5a449e7e81b92470367d6a82793472f40d1e",
+      "markdown": "PFS CHILD_INVENTORY direkt gelesen: ACTIVE_REGISTERED=28, ACTIVE_SET entspricht den 28 Storage-Mappings. Nicht aktive Einträge nicht als neue Projekte zählen. CHATBACKUP-8001, SCC-12001 und MIRA-27001 sind laut Pointer/Inventory ausgegliedert. Ihre dort referenzierten MAIN-BRAIN-Live-Pfade sind im aktuellen rekursiven Tree nicht enthalten: konkrete Konfliktprüfung erforderlich, keine Promotion. LYVRA PET, WEBLyvra, LIGHT, SOUNDWAVE und STREAMCTRL besitzen externe Quellauthority bzw. Preservation-Rollen laut Inventory. PFSPLUGIN-44001 ist Backup/Recovery. CURES R08 ist isolierter Candidate, Originalruntime HOLD. CGF-31001 Quarantäne; UDF-19001, ASMIF-20001, GIFT-21001 Review; CTIO-7001 retired; LYVRA-DOLMETSCHER-13001 historical. URLMD-15001, ISQF-24001 reconciliation required; ARCHEON-20001 HOLD. Diese Aussagen geben gelesene Registry-Angaben wieder, keine erneute Runtime-Abnahme."
+    },
+    {
+      "id": "3a438ffd-abaa-435e-9828-190fc4fc86c2",
+      "hash": "964773837c9ecfe665a7b4104f52e06141bacc663db05fea3c87e916777cbcaa",
+      "markdown": "**Klarstellung 16.12.2026 (Nutzerentscheidung):** Ehemalige PFS-Childs sollen in 666 Development als historische Herkunfts-, Backup- und Recovery-Beziehungen geführt werden, nicht als zusätzliche aktive Projekte. Die Zielstruktur ist MAIN BRAIN / PROJECTS mit eigenständigen Projektidentitäten bzw. weiterhin nachgewiesenen externen nativen Authorities. 666PFS CORE bleibt eigenständig. Die vorstehende Zahl 28 beschreibt ausschließlich den gelesenen PFS-Registry-Zustand, nicht die gewünschte aktive Projektzählung. Der Widerspruch bleibt MIGRATION_RECONCILIATION_REQUIRED; kein automatischer Authority-Wechsel."
+    },
+    {
+      "id": "8f978c41-0c84-4e31-a0d3-9f597fb75a27",
+      "hash": "ff6adc839c4ed067b04e6e0d2d4b0b4e0d284d7279a0a52db7d2cb6128b61557",
+      "markdown": "## ChatGPT-Projekte / angeheftete Chats — Zuordnungsregister"
+    },
+    {
+      "id": "4c1249e3-f5fb-4455-80c4-452b633b4f98",
+      "hash": "169a5f62771b7295d12ee13efc9d288bba0d5f309ee5ef1a1bc95c3f9768ba40",
+      "markdown": "Browserzugriff fehlgeschlagen: originating browser context erforderlich. Keine vollständige Seitenleistenliste verfügbar. Historische Chat-Zuordnungen: Suno MCP Verbindung → KAIRON/LYVKAI; Pluginstatus verifizieren → LYVKAI; Recovery prüfen → 666StreamTranscoder; Chatbackup bestätigen → Chatbackup (Titelbezug, Inhalt offen); 3D Figur erstellen → LYVRA_3D_CHARACTER / CYBER_RESONANCE_3D (Zuordnung zu prüfen); Coding Profi → CODING-PROFI-DEVELOPER; Chaos master → CHAOS_MASTER_PRO_2_0. ChatGPT-Projektcontainer und Pin-Status nicht verifiziert."
+    },
+    {
+      "id": "58413e63-311a-45b9-b31a-48b117bdc4bf",
+      "hash": "5671929ddc7a0a43d483aec8ab89c4ecbd311295cade372986e4e13de448539e",
+      "markdown": "## Nächste Discovery-Aufgaben"
+    },
+    {
+      "id": "aed6fdb9-2891-4153-b992-bf566ac45532",
+      "hash": "ca4f0c81fd8f044d232aaff30e925b752cb25472de02924976ab42d220839a26",
+      "markdown": "- [ ] ChatGPT-Projektliste und angeheftete Chats über tatsächlich verfügbaren Seitenleistenexport erfassen."
+    },
+    {
+      "id": "4e6853e2-2c7b-4025-a980-1aac922177dd",
+      "hash": "3e25d2c5f15fc015f72ad9487640161d4369a45ad5728880b9402e481141821b",
+      "markdown": "- [ ] Alle übrigen Repository-Git-Trees rekursiv lesen, einschließlich Branches mit nativen Current-Pointern; Clone/Fork/Referenz von eigenem Produkt trennen."
+    },
+    {
+      "id": "692dbefb-a665-48ac-b561-b3f7ec390274",
+      "hash": "8f48d60845019250570641b40f034b8d760ee253c332af5895193bbfd0932978",
+      "markdown": "- [ ] MAIN BRAIN abweichende Live-Pfade für MIRA, SCC und Chatbackup über Branch/Commit direkt abgleichen."
+    },
+    {
+      "id": "1509afd3-56d9-416f-9121-423904152c7d",
+      "hash": "d7984d69ef33d4515338df2ff740377b3d7a0890d8ff0e2ed3f04d8f719b8663",
+      "markdown": "- [ ] Native Registry/Current jedes gefundenen Systems lesen, insbesondere TDH Child-Registry; keine Branch-Tokens aus Archivnamen ableiten."
+    },
+    {
+      "id": "bd1e3897-2e7b-463f-bc13-d400436a46dc",
+      "hash": "2c299edd6e63f656338e915042375aa6afbcc54f202449eaaefed5c8a8002b07",
+      "markdown": "- [ ] Pro Identität Alias, System-ID, Authority, Pfad, Branch, Chat, Status, Revision, Test/Release-Receipt und Abhängigkeiten ergänzen. Keine Doppelzählung."
+    },
+    {
+      "id": "7f735d6d-7ba5-4016-862a-15bca4203099",
+      "hash": "8eb752d541b3348080c4b8331ef85d235b34b2f111959b98a1a1edd27815321f",
+      "markdown": "- [ ] Projekt-Pages erst nach eindeutiger Zuordnung anlegen und mit [Delta-Update & Release Control](https://chatgpt.com/space/page_f0425319ef188191b0c298bfb661ba40) verknüpfen."
+    },
+    {
+      "id": "3c915782-36fc-466c-a4b6-2e6ccaa3588e",
+      "hash": "d140255d979cc2e3322802e9f1c19f9b4b8f77aeb58aeb2617b76092f3a6af51",
+      "markdown": "## Fortschreibung"
+    },
+    {
+      "id": "615c3d7a-255d-47a9-ad25-91619831cef7",
+      "hash": "cf369c4fefba804c77fa376fe3dc1b0f0a59a77bd9765ebad8fbdb8ba5616071",
+      "markdown": "Bestand append-only nachvollziehbar fortschreiben: Datum, Quelle, beobachtete Revision, alter/neuer Status, Evidenz, nächste Aufgabe. Nur Space-Dokumentation; keine GitHub- oder Plugin-Mutation."
+    },
+    {
+      "id": "0ace7596-bbbf-4f1f-8dc9-72ff200019c0",
+      "hash": "79989dbf180daa67ece1f59e51ead924d8d53644ba02fa96a78b546bd4aba524",
+      "markdown": "## PFS → MAIN BRAIN: Migrationsabgleich (Revision 0.2)"
+    },
+    {
+      "id": "e71c960a-a314-4d91-a17e-bf870973f63a",
+      "hash": "8533efab115ec21fbfbf50c397d180d96d5318daa4c8b5d799bc21cea81d6a3b",
+      "markdown": "- [ ] PFS-M01 — Alle 28 Storage-Mappings gegen Zielpfade, ursprüngliche Child-IDs und vorhandene Quellrevisionen prüfen."
+    },
+    {
+      "id": "c3184ee1-253a-4aaa-8811-b9245012165b",
+      "hash": "9b838e8b0b57a101230cd8d20d11f8b112ea00546f8384e2e897ebdde0467739",
+      "markdown": "- [ ] PFS-M02 — Originaldateien, Archiv-Hashes, Git-Blob-Parität und Recovery-Nachweise vergleichen; legitime neuere Evolution separat erhalten."
+    },
+    {
+      "id": "649a4cb0-324b-4e63-afb9-55887db5d891",
+      "hash": "44b3781db01cbae25efcc8836d5c07472f84d5142922143e3f878bb5b5a538f8",
+      "markdown": "- [ ] PFS-M03 — Pro Projekt native Registry, Current Pointer, Live-Authority und gegebenenfalls externe Quellrepository-Bindung nachweisen."
+    },
+    {
+      "id": "6634320f-9e4b-4f4f-829a-1d881cedad09",
+      "hash": "badc2bae91568bbaf58d81e6e545037510a74078ebc47544a325f812e0391eac",
+      "markdown": "- [ ] PFS-M04 — Aktive PFS-Registrierungen mit gewünschter History/Recovery-Rolle abgleichen; fehlende oder widersprüchliche Migrationen separat markieren. Keine doppelte Projektzählung."
+    },
+    {
+      "id": "12c0a948-1cfb-43ac-8c1c-67b25d5d2721",
+      "hash": "44258ceccefc093b6ab3eb28e19cfef9838ea41ec1254a5ac1733bffd617b8ba",
+      "markdown": "- [ ] PFS-M05 — MIRA, SCC und CHATBACKUP auf referenzierte Live-Pfade und Branch-/Commit-Abweichungen prüfen."
+    },
+    {
+      "id": "46f55ef3-6701-4981-be27-6a2be146079b",
+      "hash": "785545711892dc322e2cf4df7eec20f11e0933c1b86682e8b5773abe011c7186",
+      "markdown": "- [ ] PFS-M06 — Erst nach vollständigem Nachweis einen separaten, explizit autorisierten nativen Reparaturauftrag vorbereiten. Keine Änderung an PFS oder MAIN BRAIN durch dieses Space-Update."
+    },
+    {
+      "id": "d7f93497-d60d-4d03-a52b-bdc904998d59",
+      "hash": "f8f8f4b5834ce23d365867e60fbd324162ae20aeabcf215a46bffea6e00de138",
+      "markdown": "**Ziel:** Historische Child-Daten vollständig erhalten; keine Löschung, kein Merge, keine automatische Migration oder Aktivierung. Diese Revision dokumentiert die Zielarchitektur und offene Prüfungen, nicht den Abschluss der Migration."
+    },
+    {
+      "id": "71ebaa9b-2088-4b87-a4b1-1e73dfb306c5",
+      "hash": "b9bbe34f47b47a45c0d2aec874ce9f6b009be9dbe6b6d2d33c8eea2b5dba224b",
+      "markdown": "## Recursive Application Discovery — Revision 0.3"
+    },
+    {
+      "id": "873900be-30e5-4f3b-b19b-fcd03b4c8568",
+      "hash": "f1d750a91ef612451274af9c2f49963b35b2c61c316a0d62c34c619d4555bca6",
+      "markdown": "16/16 Default-Branch-Git-Trees gelesen, 27632 Tree-Einträge (Dateien und Verzeichnisse, keine Projektanzahl), sämtliche Antworten truncated=false. Relevante Marker: Package-/Plugin-Manifeste, Wrangler, Render, Build, C++-Projektdateien und Current/Registry. Marker sind Strukturbelege, keine Laufzeitabnahme. Andere Branches, Manifestinhalte und vollständige Identitätsauflösung bleiben offen."
+    },
+    {
+      "id": "2d7e8d2e-776d-4ed0-9c0d-69679245d8e4",
+      "hash": "ac04ef3c316eb5c782c02f260327dd93636c73108838813c710c70b94186a7b2",
+      "markdown": "| Repository | Tree SHA | Einträge |\n|---|---|---|\n| MAIN BRAIN | 291a907f16bf5051e58ccbffba261c0570bf1c36 | 2786 |\n| WebRadio | a59be61f7ccf81de61b228ed5853a1089c15ee2f | 3092 |\n| RadioBotAI | bcdc0c1ecada6cb2a2389a61b1d6f6a946cdf76a | 181 |\n| Psytrance Engine | f8a97ecd928f9ade293a0717f72a111a0e30d439 | 63 |\n| CharacterBotAI | 8fb5a7652fa6d9d15524fe902c0d97ede61de009 | 17 |\n| LYVRA | d6b8494522f234cbaafa2f72a66ed7a94bdea857 | 2002 |\n| LYVRA Vault | 0603b5277d572c83a171b3470bffc98f14bef233 | 521 |\n| CLICPRO | 086d5df1d5b827c2217daeb754e998037b0fcb11 | 4 |\n| PFS | 2f0157f1c09872a3e93db1be39eceef650d41ce5 | 1076 |\n| 666DEV | e1ef4abf5830bcd3ef477543e4a626f0c4835aff | 156 |\n| chat-with-gpt | c75663bf9050735ffe5b8e1fe042db2b1095b47e | 168 |\n| Codex Autopilot | a01ba2d048db98726e58dcccc19e56b9590d5c06 | 109 |\n| KAIRON | dcefdb438135c02f36d05c149cf8993c45231e29 | 127 |\n| KAIRON Vault | 8cba84f4dbd89f2a683c96bfac126c8616699a3d | 852 |\n| Coding Profi | 8b71b0be846f58731bdcae1c38d234d0fc567e2e3f85c8afa65d88e3c662ef84 | 15475 |\n| FXSound | 576eb5d38895af236d7cc6e7fc8fd3f79a3be012 | 1003 |"
+    },
+    {
+      "id": "57e5204e-e127-483c-a9c5-e5552b61d2a1",
+      "hash": "8f7038b4f716ae2c4688f9954b07207fbf9e55857e19c769559f5df91174c398",
+      "markdown": "### Anwendungskandidaten und Dienste — Pfadbelege"
+    },
+    {
+      "id": "4fc9a574-be1d-46c0-841a-27feef1afdf8",
+      "hash": "795141acb0522d318a60ad85810ba8f189cdb92655af22f04546b699b80634d0",
+      "markdown": "| Repository | Anwendung / Komponente | Marker / Pfad | Einordnung |\n|---|---|---|---|\n| WebRadio | SoundwaveStudio 666 PC | windows-app/SoundwaveStudio-666-PC/source-v1.19.3/package.json | App-Kandidat |\n| WebRadio | 666 AUDIO LIGHT WAVE | windows-app/666AUDIO-LIGHT-WAVE/source-v0.1.2-R6/packaging/LightWaveTech.spec | App-Kandidat |\n| WebRadio | Govee Control | projects/666-GOVEE-CONTROL/worker/wrangler.toml | Dienst/App-Kandidat |\n| WebRadio | Stream Structure Control | 666STREAM_STRUCTURE_CONTROL/CURRENT_POINTER.json | Native Identität, Pointerinhalt offen |\n| WebRadio | Alert Service | Render/666SOUNDsDESIGn-Alert-Service-Renderer/render.yaml | Dienst; renderer-resources-Spiegel nicht doppelt zählen |\n| WebRadio | System Auth Worker | external-workers/666-system-auth-worker/wrangler.jsonc | Dienst |\n| WebRadio | System PW Worker | external-workers/666-system-pw-worker/wrangler.jsonc | Dienst |\n| WebRadio | WebRadio Worker | workers/webradio-666soundsdesign-worker/package.json | Dienst |\n| WebRadio | VELUNA, TWITCH, Radio-CodeForge, Cyber Intro | jeweilige Root-Verzeichnisse | Identitäten separat prüfen |\n| RadioBotAI | Arbeiter | Arbeiter/package.json, wrangler.toml | Dienst |\n| RadioBotAI | MyIDJ Stream Admin | Workers/666myidjstreamadmin/wrangler.toml | Dienst |\n| RadioBotAI | RadioBotAI Worker | Workers/666radiobotai/wrangler.toml | Dienst |\n| RadioBotAI | PlayerAlert | Render/666RadioBotAI-PlayerAlert-Render-Backend/render.yaml | Dienst |\n| LYVRA | Native Runtime | LYVRA_NATIVE_RUNTIME/CURRENT_POINTER.json | Native Authority, Inhalt separat prüfen |\n| LYVRA | PET | LYVRA_PET/worker/wrangler.jsonc | App/Dienst |\n| LYVRA | WEBLyvra | WEBLyvra/CURRENT.json | Native Web-Anwendung |\n| LYVRA | Artist Discovery | WEBLyvra/artist-discovery | Facette / App-Identität offen |\n| LYVRA | Family Mail | lyvra-plugin/family-mail/releases/0.9.28/public-source/plugin.json | Plugin-Release-Quelle |\n| LYVRA | Account/ALIVE und Native Plugins | lyvra-plugin/account/releases; lyvra-plugin/native-runtime/releases | getrennte Release-Linien; Live-Version offen |\n| LYVRA | Root Music Language System, LyvraGPT | Root-Verzeichnisse | Identität separat prüfen |\n| KAIRON Vault | KAIRON Plugin | plugin/releases/0.1.11/plugin.json | Release-Datei vorhanden, Host-Readback offen |\n| KAIRON Vault | Windows Studio | original_snapshot/KAIRON/windows_studio/control-center/package.json; electron/package.json | Historie, kein Live-Nachweis |\n| 666DEV | Demo monorepo | projects/demo-monorepo/app/pyproject.toml | Demo, kein eigenes Produktionsprojekt behaupten |\n| 666DEV | Dashboard, Plugin, Windows-App, Web | Root-Verzeichnisse | Komponenten, Identität offen |\n| Coding Profi | Native / Plugin | native-system/CURRENT.json; REGISTRY.json; plugin_source/plugin.json | separate Native-/Plugin-Flächen |\n| Coding Profi | Universal Python Electron Buildkit | NOCH ZU AUDITIEREN/666_UNIVERSAL_PYTHON_ELECTRON_BUILDKIT_R01/electron/package.json | Auditbestand; native Projektzuordnung offen |\n| Coding Profi | ARCHEON, CODEFORGE, Codync, riqor und weitere | NOCH ZU AUDITIEREN | Quell-/Referenzbestände; nicht automatisch aktive eigene Projekte |\n| FXSound | FXSound App | fxsound/Project/FxSound.sln | App-Kandidat, Eigentümerschaft/Origin offen |\n| FXSound | FXMCP | fxmcp/go.mod; build.ps1 | MCP-Komponente |\n| FXSound | FXDiag | fxdiag/fxdiag.sln | Diagnoseanwendung |\n| FXSound | AudioPassthru, DSP, Installer | jeweilige vcxproj/sln | Komponenten; keine Doppelzählung |\n| Chat with GPT | Frontend/Server | app/package.json; server/package.json | zusammengehörige App, Origin offen |\n| Codex Autopilot | Plugin | .codex-plugin/plugin.json; package.json | Plugin, Origin offen |\n| Psytrance Engine | Engine | package.json; manifest.json | Anwendungskandidat |\n| PFS | Core Plugin | 666pfs-plugin/current/source/plugin.json | Native PFS Core, ehemalige Childs nicht erneut zählen |"
+    },
+    {
+      "id": "2437127d-5a9b-43c7-899a-fbda5d2a9211",
+      "hash": "c011c8f5c2c0046fcdcf80ec8106c9f0292ff097908728a419660c902d441e4c",
+      "markdown": "### Discovery-Gates"
+    },
+    {
+      "id": "95276fe5-a48e-4d78-a27a-d35839eb180d",
+      "hash": "29a3deec0b885f449b64201fcc2ff75e5cad7eae898290c73a750a5bfcce9ae4",
+      "markdown": "- [ ] Relevante Nicht-Default-Branches und abweichende Live-Pfade ermitteln (besonders CLICPRO, MAIN BRAIN)."
+    },
+    {
+      "id": "4d652c98-cec0-4ad8-af7d-ff9136bd756a",
+      "hash": "4ecb9adf9a8b6cb804a4cd8353165fff28faacd0bd8ae714662daccb1a2f6194",
+      "markdown": "- [ ] Marker-Inhalte, Projekt-IDs, Produktnamen, Original-/Fork-Herkunft, Versionen, Einstiegspunkte und Deployment-Bindungen lesen."
+    },
+    {
+      "id": "9263b9d4-6a46-4a8b-9c47-0bacc9c9ebfd",
+      "hash": "163fbf5b5898b82a9bf7c44c37dc2254855b859923d2703c0142ccbb92b70fdb",
+      "markdown": "- [ ] MAIN BRAIN tiefere native Child-Registries auflösen, insbesondere TDH; keine Archive zu Live promoten."
+    },
+    {
+      "id": "fe7cd3fa-d3c6-4306-b7ae-cdd40b248f25",
+      "hash": "54e6b96be88a2dac010f9bd2b3180d1c2d2cc46144760534cf2bf1ebf42bfdd4",
+      "markdown": "- [ ] Anwendungs- und Dienstbeziehungen relational in einzelne Projektakten übernehmen, ohne Komponenten/Spiegel/Release-Snapshots doppelt zu zählen."
+    },
+    {
+      "id": "e623db87-1de2-4bbf-a144-96408b0ce805",
+      "hash": "65ba9a129e7d31c1c8b6096cb38c23d73f4d1b5960f1750f0f93d50bb70a252c",
+      "markdown": "- [ ] ChatGPT-Projekte/Pin-Liste separat erfassen; Browserzugriff weiterhin blockiert."
+    },
+    {
+      "id": "ebd429bb-e27b-4048-b8de-6078c287cc18",
+      "hash": "9102f275da58d22d569f256a9c01b21100fe087ab60ba0bbd4b3d063c423dc93",
+      "markdown": "Keine Produktmutation, kein Release. Native Authority bleibt unverändert. PFS-Migrationsabgleich 0.2 bleibt vollständig erhalten."
+    },
+    {
+      "id": "34c38b94-c790-463a-bd17-a4622fdb8d08",
+      "hash": "e449aee0bc1fe7ae855b7c3da2bd6561f25eeea70db7f38a3d0fdce7e205d025",
+      "markdown": "## Recovery-Fortschreibung R07–R09"
+    },
+    {
+      "id": "308a5639-7a7d-4976-ba36-157938f4d9b1",
+      "hash": "b933b7ae04f78792d6aa1e79741b5262d91721b566d33321c3c026338918af3f",
+      "markdown": "Recovery-Fortschreibung 16.12.2026 · Basis 1195f286d274c9edeaec0052754a7081c2b4a7d6: R07 9/9 historische Archiv-Blob-Bindungen bestätigt; Inhalts-/Datenschutzprüfung offen. R08 MIRA 26/26 Originalblobs, 6/6 Bootstrap-Pfade; SCC 18/18 Manifestblobs, 8/8 Bootstrap-Pfade. Historische Pointer nicht aktiviert, Host-/Geräteabnahme offen. R09 14 Branch-Fundstellen (Pagination offen), 11 R57.2 Dateien im aktuellen Pfad; lokales Vollarchiv 396 Dateien, öffentliche Staging-Menge 325 Inhaltsdateien plus Transfermanifest; keine Freigabe privater Chat-Exporte, Datenbanken oder historischer Archive. Vollständiger Remote-Transfer nicht bestätigt. PFS unverändert; Release HOLD."
+    }
+  ]
+}

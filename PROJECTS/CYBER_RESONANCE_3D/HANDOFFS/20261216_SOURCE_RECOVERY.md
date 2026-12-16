@@ -1,0 +1,2 @@
+# Source recovery
+Base 291a907f16bf5051e58ccbffba261c0570bf1c36. Coding Profi engineering and review skills consulted. Two original source texts and two historical reports recovered. Prior manifest retained. Binary transfer and visual acceptance remain blocked; CURRENT HOLD. Next: recover V1/V3 source, verify portable execution on copies, transfer exact model bytes and independently verify SHA256. No publication of private chat backups.

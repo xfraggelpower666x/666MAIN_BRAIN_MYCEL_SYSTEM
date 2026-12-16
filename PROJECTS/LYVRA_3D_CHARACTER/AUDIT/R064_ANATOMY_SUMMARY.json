@@ -1,0 +1,77 @@
+{
+  "stage": "R06.4",
+  "source": "65de8b6fe1e6ffbfa668d2333b049f791756394f54656323240ba82091a0e211",
+  "vertices": 154404,
+  "edges": 463206,
+  "components": 1,
+  "boundaryEdges": 0,
+  "nonmanifoldEdges": 0,
+  "thresholds": {
+    "farMeters": 0.15,
+    "shortMeters": 0.005,
+    "weightDifference": 0.25
+  },
+  "columns": [
+    "joint",
+    "critical",
+    "far",
+    "short",
+    "gradient",
+    "worstEdge",
+    "maxRatio"
+  ],
+  "cases": [
+    [
+      "L_Forearm",
+      9861,
+      9315,
+      7836,
+      154,
+      [
+        116118,
+        116119
+      ],
+      54.056326594381865
+    ],
+    [
+      "R_Forearm",
+      9301,
+      8833,
+      7436,
+      163,
+      [
+        37495,
+        37498
+      ],
+      66.52754218779964
+    ],
+    [
+      "L_Shin",
+      7681,
+      6191,
+      6197,
+      100,
+      [
+        76255,
+        77459
+      ],
+      67.45875319517336
+    ],
+    [
+      "R_Shin",
+      7700,
+      6198,
+      6182,
+      100,
+      [
+        76255,
+        77459
+      ],
+      67.45810620687169
+    ]
+  ],
+  "method": "Indexed connectivity and four isolated 90-degree X-axis subtree LBS poses; Euclidean distance from pivot, not anatomical segmentation.",
+  "finding": "Both knee tests share the same worst edge close to x=0, y=0.01913, z=-0.01758. Investigate bilateral distal influence and visual-hull connectivity; no proof of anatomical misconnection from connectivity alone.",
+  "status": "DIAGNOSTIC_VERIFIED_REPAIR_OPEN",
+  "current": "HOLD"
+}

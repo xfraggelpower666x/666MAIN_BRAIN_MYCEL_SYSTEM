@@ -1,0 +1,24 @@
+{
+  "basis": "68e9033b78fab5f11f74096620a5f505584a837a",
+  "backup": "backup/pre-666-development-u01-20261216-68e9033",
+  "recovery_match": 227,
+  "baseline_match": 2095,
+  "migration_match": 382,
+  "pfs_head": "2f0157f1c09872a3e93db1be39eceef650d41ce5",
+  "skills": [
+    "sceeri-patch-first-delivery",
+    "sceeri-continuity",
+    "sceeri-intelligent-ui-template"
+  ],
+  "tests": [
+    "UI embedded state roundtrip",
+    "registry snapshot unchanged",
+    "release snapshot unchanged",
+    "task IDs unique",
+    "next_task resolves",
+    "recovery view binding",
+    "daemon next_task binding"
+  ],
+  "host_acceptance": "OFFEN",
+  "release": "HOLD"
+}
