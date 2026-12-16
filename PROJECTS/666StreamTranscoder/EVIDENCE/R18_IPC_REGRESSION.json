@@ -1,0 +1,62 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "55ede0173833f38a02389a86e7d6760cd5c30f16",
+  "runtime": {
+    "python": "3.13.5",
+    "node": "22.16.0"
+  },
+  "command": "python tests/r18_isolated/test_ipc.py -v",
+  "exit_code": 0,
+  "tests": 10,
+  "failures": 0,
+  "elapsed_seconds": 0.408,
+  "source_git_blobs": {
+    "electron-ui/command-gate.cjs": "58c7cf41f604147cefd0f4f02ffd9676c828942a",
+    "radiostreamer/resin3/desktop_command.py": "80a43fb749c17e22126a5d1479fe66b4d97a8d11"
+  },
+  "test_blob": "9939bc19ff93d79cb2611fe775d3a5e542ccf2f7",
+  "scope": "Actual Node subprocess and Python bridge with temporary local filesystem, original files verified via git hash-object; local minimal package/config stub only, explicit temp directory; no Electron GUI, status validator, network or audio hardware tested",
+  "results": [
+    {
+      "name": "test_connecting_off_air",
+      "result": "PASS"
+    },
+    {
+      "name": "test_disabled_bridge",
+      "result": "PASS"
+    },
+    {
+      "name": "test_disabled_gate",
+      "result": "PASS"
+    },
+    {
+      "name": "test_duplicate_go_live_denied",
+      "result": "PASS"
+    },
+    {
+      "name": "test_expired",
+      "result": "PASS"
+    },
+    {
+      "name": "test_idle_off_air_denied",
+      "result": "PASS"
+    },
+    {
+      "name": "test_local_skip",
+      "result": "PASS"
+    },
+    {
+      "name": "test_pending_not_overwritten",
+      "result": "PASS"
+    },
+    {
+      "name": "test_replay",
+      "result": "PASS"
+    },
+    {
+      "name": "test_tampered",
+      "result": "PASS"
+    }
+  ],
+  "production": "HOLD"
+}
