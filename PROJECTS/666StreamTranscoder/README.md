@@ -165,3 +165,6 @@ The preserved 3DX source baseline retains its original MIT license and third-par
 - R18 Electron renderer concurrency evidence remains separate: 7/7 JavaScript assertions passed with controlled DOM/IPC doubles; packaged Electron host acceptance remains open.
 - Windows device identity/hotplug, physical WASAPI/VB-CABLE routing, real Shoutcast/Icecast provider acceptance, local Windows portable/installer build and full native GUI acceptance remain open. Production remains HOLD.
 - Reproduce the committed method-level tests from the project root with `python tests/r19_isolated/test_gui_cleanup.py` and `python tests/r19_isolated/test_universal_stop.py` after installing the project's Python runtime. The recorded chat-run evidence used extracted production method bodies and controlled doubles; the committed fixture files have not yet been invoked as repository commands.
+
+
+- R19 retry control: the main control retries unresolved cleanup instead of deadlocking behind the start guard; start/attach remains blocked until all retained resources are released. Close now checks retained monitor cleanup as well as broadcaster shutdown.

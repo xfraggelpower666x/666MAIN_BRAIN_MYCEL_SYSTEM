@@ -36,3 +36,10 @@
 ## Guardrails
 
 SOURCE FIRST; LOCAL BUILD; no Cloud EXE builds; `PROJECTS/666BUILD_CONTROL` unchanged; ZERO-ZERO-ZERO; Production HOLD. No current-pointer or production promotion is performed by this handoff.
+
+
+## Retry-control correction
+
+- A follow-up review found that the first retry guard also blocked the user's next STOP action after a partial cleanup failure. The main control now routes a retained cleanup context back to STOP, while start/attach remains fenced. Window close also refuses to proceed while a monitor-only cleanup remains.
+- Targeted retry-control regression: 3/3 PASS in Python 3.13.5 using real worker threads and controlled resource doubles. The committed fixture is retained for reproduction; the observed run used an inline harness of the extracted methods.
+- Backup: `backup/666streamtranscoder-r19-retry-control-prechange-20261216`.

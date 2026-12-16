@@ -1,0 +1,14 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "461362b7ea6a91699d3ec1619750e0f277be8b35",
+  "backup_ref": "backup/666streamtranscoder-r19-retry-control-prechange-20261216",
+  "runtime": "Python 3.13.5",
+  "execution": "Inline Python harness in analysis runtime against the exact extracted production toggle/stop/retry method bodies; committed fixture has not been invoked as a repository command.",
+  "tests": 3,
+  "passed": 3,
+  "failures": 0,
+  "elapsed_seconds": 0.011,
+  "scope": "Retry after source cleanup failure; retry after monitor cleanup failure without repeating successful source stop; start remains fenced while cleanup context exists. Controlled resource doubles and real Python worker threads, not full Tk/audio hardware.",
+  "status": "VERIFIED_METHOD_HARNESS",
+  "production": "HOLD"
+}
