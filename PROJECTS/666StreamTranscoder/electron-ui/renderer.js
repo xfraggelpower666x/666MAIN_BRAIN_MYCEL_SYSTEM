@@ -33,9 +33,10 @@ const monitorStatus=document.getElementById('monitorStatus');
 let gainDirty=false;
 function setControlState(snapshot) {
   const enabled=!!(snapshot && snapshot.control_enabled);
-  if(goLiveButton)goLiveButton.disabled=!enabled || !!snapshot.on_air;
-  if(offAirButton)offAirButton.disabled=!enabled || !snapshot.on_air;
-  if(skipButton)skipButton.disabled=!enabled || !snapshot.on_air;
+  const requested=enabled && (snapshot.broadcast_requested || snapshot.on_air);
+  if(goLiveButton)goLiveButton.disabled=!enabled || requested;
+  if(offAirButton)offAirButton.disabled=!requested;
+  if(skipButton)skipButton.disabled=!enabled || !(snapshot.on_air || snapshot.local_playback);
   const available=enabled && snapshot.monitor_available===true;
   for(const id of ['monitorPlay','monitorStop','monitorMute','monitorUnmute','monitorApply','monitorGain']) {
     const control=document.getElementById(id); if(control)control.disabled=!available;
@@ -65,7 +66,7 @@ async function refreshReadOnlyStatus() {
     if (!snapshot) return showOffline();
     setControlState(snapshot);
     if (stateBadge) stateBadge.textContent = '● ENGINE STATUS · ' + snapshot.status.toUpperCase();
-    if (broadcastTitle) broadcastTitle.textContent = snapshot.on_air ? 'ON AIR' : snapshot.local_playback ? 'OFF AIR · LOCAL PLAYBACK' : 'OFF AIR';
+    if (broadcastTitle) broadcastTitle.textContent = snapshot.on_air ? 'ON AIR' : snapshot.broadcast_requested ? 'BROADCAST PENDING · OFF AIR' : snapshot.local_playback ? 'OFF AIR · LOCAL PLAYBACK' : 'OFF AIR';
     if (broadcastInfo) broadcastInfo.textContent = snapshot.on_air
       ? 'Status vom laufenden 3DX/Resin-3-Prozess' : 'Python-GUI verbunden, derzeit nicht live';
     if (inputValue) inputValue.textContent = dbText(snapshot.input_dbfs);

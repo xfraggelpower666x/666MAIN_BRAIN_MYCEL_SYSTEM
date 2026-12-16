@@ -10,8 +10,10 @@ function makeCommand(action, status, token, now=Date.now()) {
       !Number.isSafeInteger(status.pid) || status.pid <= 0 ||
       !token || token.pid !== status.pid || typeof token.token !== 'string' ||
       !/^[0-9a-f]{64}$/.test(token.token)) throw new Error('Command session unavailable');
-  if (action === 'go_live' && status.on_air) throw new Error('Already live');
-  if (['off_air','skip'].includes(action) && !status.on_air) throw new Error('Engine not on air');
+  const requested = status.broadcast_requested === true || status.on_air === true;
+  if (action === 'go_live' && requested) throw new Error('Broadcast already requested');
+  if (action === 'off_air' && !requested) throw new Error('No broadcast requested');
+  if (action === 'skip' && !status.on_air && !status.local_playback) throw new Error('No active source');
   if (action.startsWith('monitor_') && status.monitor_available !== true && !(action==='monitor_play' && status.local_play_available===true)) throw new Error('Monitor unavailable');
   const nonce = crypto.randomBytes(16).toString('hex');
   const body = [SCHEMA, status.pid, now, nonce, action].join('|');

@@ -28,7 +28,10 @@ function validateStatus(data, now=Date.now()) {
   if (hasMonitor && (typeof data.monitor_available!=='boolean' || typeof data.monitor_muted!=='boolean' || !Number.isInteger(data.monitor_gain) || data.monitor_gain<0 || data.monitor_gain>100)) return null;
   const hasLocal=['local_play_available','local_playback'].some(k=>Object.prototype.hasOwnProperty.call(data,k));
   if(hasLocal && (typeof data.local_play_available!=='boolean' || typeof data.local_playback!=='boolean' || (data.local_playback && data.on_air) || (data.local_play_available && (data.local_playback || data.on_air || data.monitor_available)))) return null;
+  const hasRequested=Object.prototype.hasOwnProperty.call(data,'broadcast_requested');
+  if(hasRequested && (typeof data.broadcast_requested!=='boolean' || (data.on_air && !data.broadcast_requested) || (data.local_playback && data.broadcast_requested))) return null;
   return {schema:SCHEMA, timestamp_ms:data.timestamp_ms, pid:data.pid,
+    broadcast_requested:hasRequested ? data.broadcast_requested : data.on_air,
     local_play_available:hasLocal && data.local_play_available,
     local_playback:hasLocal && data.local_playback,
     control_enabled:data.control_enabled, status:data.status,
