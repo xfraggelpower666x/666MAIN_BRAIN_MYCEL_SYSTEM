@@ -36,6 +36,7 @@ class App:
         self.broadcaster = None
         self._output_cleanup_pending = False
         self._source_stop_pending = False
+        self._source_stop_context = None
         self.monitor = None
         self.scrobbler = None
         self.level = -120.0
@@ -939,7 +940,7 @@ class App:
     # Broadcasting
     # ------------------------------------------------------------------ #
     def toggle(self):
-        if self._output_cleanup_pending or self._source_stop_pending:
+        if self._output_cleanup_pending or self._source_stop_pending or self._source_stop_context is not None:
             return
         if self.broadcaster and not self.broadcaster.local_only:
             self.stop_broadcast_output()
@@ -947,7 +948,7 @@ class App:
             self.start()
 
     def stop_broadcast_output(self):
-        if self._source_stop_pending:
+        if self._source_stop_pending or self._source_stop_context is not None:
             return
         b = self.broadcaster
         if b is None:
@@ -985,7 +986,7 @@ class App:
         self.set_status("off", "OFF AIR · LOCAL PLAYBACK")
 
     def start_local_source(self):
-        if self._source_stop_pending or self.broadcaster is not None:
+        if self._source_stop_pending or self._source_stop_context is not None or self.broadcaster is not None:
             return
         b = monitor = None
         try:
@@ -1026,7 +1027,7 @@ class App:
             messagebox.showerror(APP_NAME, str(exc))
 
     def start(self):
-        if self._output_cleanup_pending or self._source_stop_pending:
+        if self._output_cleanup_pending or self._source_stop_pending or self._source_stop_context is not None:
             return
         existing = self.broadcaster
         if existing is not None and not existing.local_only:
@@ -1107,61 +1108,59 @@ class App:
         if self._output_cleanup_pending or self._source_stop_pending:
             self.log("Audio resources are releasing; retry stop after cleanup.")
             return
-        b = self.broadcaster
-        if b is not None and getattr(b, "_continuity_source", False):
-            monitor = self.monitor
+        source = self.broadcaster
+        monitor = self.monitor
+        context = self._source_stop_context
+        if context is None or context["source"] is not source or context["monitor"] is not monitor:
+            context = {
+                "source": source,
+                "monitor": monitor,
+                "source_stopped": source is None,
+                "monitor_stopped": monitor is None,
+            }
+            self._source_stop_context = context
+        if source is not None or monitor is not None:
             self._source_stop_pending = True
-            self.set_status("off", "Stopping local audio source · releasing workers")
+            self.set_status("off", "Stopping audio source · releasing workers")
             def cleanup():
-                error = None
-                try:
-                    b.stop()
-                    if monitor is not None:
-                        monitor.stop()
-                except Exception as exc:
-                    error = str(exc)
-                self.events.put(("source_stop_done", error, b))
+                errors = []
+                if not context["source_stopped"]:
+                    try:
+                        context["source"].stop()
+                        context["source_stopped"] = True
+                    except Exception as exc:
+                        errors.append("source: " + str(exc))
+                if not context["monitor_stopped"]:
+                    try:
+                        context["monitor"].stop()
+                        context["monitor_stopped"] = True
+                    except Exception as exc:
+                        errors.append("monitor: " + str(exc))
+                self.events.put(("source_stop_done", {"context": context, "errors": errors}, source))
             try:
                 self.in_background(cleanup)
             except Exception as exc:
-                self._finish_source_stop(str(exc), b)
+                self._finish_source_stop({"context": context, "errors": [str(exc)]}, source)
             return
-        if self.monitor is not None:
-            try:
-                self.monitor.stop()
-            except Exception as exc:
-                self.log("Monitor cleanup failed: " + str(exc))
-            finally:
-                self.monitor = None
-        for led_name in ("SOURCE", "MONITOR", "ENCODER", "SERVER", "RELAY"):
-            self.set_led(led_name, "off")
-        if self.broadcaster:
-            try:
-                self.broadcaster.stop()
-            except StreamError as exc:
-                self.log(str(exc))
-                return
-            self.broadcaster = None
-            self.log(reason)
-        if self.scrobbler:
-            s = self.scrobbler
-            self.in_background(s.title_changed, None)
-            self.scrobbler = None
-        self.go_btn.configure_button("GO LIVE", theme.GO_GRADIENT)
-        self.set_status("off", "OFF AIR")
-        self.stats_lbl.config(text="Press GO LIVE when your music is ready.")
-        self.level = -120.0
-        self.refresh_queue(force=True)
+        self._finish_source_stop({"context": context, "errors": []}, source)
 
-    def _finish_source_stop(self, error, source):
+    def _finish_source_stop(self, result, source):
         self._source_stop_pending = False
-        if error is not None:
-            self.log("Audio source cleanup pending: " + error)
-            self.set_status("error", "Audio source cleanup pending · retry STOP")
+        context = result["context"]
+        errors = result["errors"]
+        if context["source_stopped"] and self.broadcaster is source:
+            self.broadcaster = None
+        if context["monitor_stopped"] and self.monitor is context["monitor"]:
+            self.monitor = None
+        if errors:
+            self.log("Audio source cleanup pending: " + "; ".join(errors))
+            self.set_status("error", "Audio resource cleanup pending · retry STOP")
             return
         if self.broadcaster is source:
             self.broadcaster = None
+        if self.monitor is context["monitor"]:
             self.monitor = None
+        self._source_stop_context = None
         for led_name in ("SOURCE", "MONITOR", "ENCODER", "SERVER", "RELAY"):
             self.set_led(led_name, "off")
         if self.scrobbler:
