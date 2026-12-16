@@ -1,0 +1,10 @@
+{
+  "revision": "e89fb164f4e05994ebdf9fecd604edb07befdcac",
+  "source_blob": "99214199a12fa565e0e4b1cb9d920a6d0772ce79",
+  "runtime": "JavaScript V8 connector execution; original renderer fetched directly",
+  "assertions": 7,
+  "passed": 7,
+  "scope": "DOM and IPC doubles, actual asynchronous renderer execution; no Electron host or Windows hardware",
+  "test_script": "Equivalent Node test authored for reproduction, not independently run",
+  "production": "HOLD"
+}
