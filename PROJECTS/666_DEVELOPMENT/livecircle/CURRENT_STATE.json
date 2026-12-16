@@ -1,20 +1,20 @@
 {
   "schema": 1,
   "project_id": "666-DEVELOPMENT-001",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "status": "PARTIAL",
   "release": "HOLD",
-  "source_basis": "9c2b5177619a5f137728958b9f0984ad03377be0",
+  "source_basis": "68e9033b78fab5f11f74096620a5f505584a837a",
   "registry_sequence": 2,
   "release_sequence": 0,
   "last_view": "overview",
-  "next_task": "D01",
+  "next_task": "R07",
   "tasks": [
     {
       "id": "D01",
-      "title": "PFS-Migration und fehlende MAIN BRAIN Live-Pfade abgleichen",
-      "status": "OFFEN",
-      "evidence": "registry/MASTER_PROJECT_REGISTRY.md"
+      "title": "PFS-Migration: Source-Recovery integriert; Archivparität und Authority offen",
+      "status": "PARTIAL",
+      "evidence": "evidence/D01_RECOVERY_R01_R06.json"
     },
     {
       "id": "D02",
@@ -39,6 +39,26 @@
       "title": "Browser-/Chat-Host-Abnahme des neuen UI",
       "status": "OFFEN",
       "evidence": "tests/ACCEPTANCE.md"
+    },
+    {
+      "id": "R07",
+      "title": "Neun zurückgehaltene Archive prüfen",
+      "status": "OFFEN",
+      "evidence": "evidence/D01_RECOVERY_R01_R06.json"
+    },
+    {
+      "id": "R08",
+      "title": "MIRA und SCC native Rehydration und Authority-Abnahme",
+      "status": "OFFEN",
+      "evidence": "evidence/D01_RECOVERY_R01_R06.json"
+    },
+    {
+      "id": "R09",
+      "title": "CHATBACKUP R57.2 vollständigen 396-Dateien-Bestand auflösen",
+      "status": "OFFEN",
+      "evidence": "evidence/D01_RECOVERY_R01_R06.json"
     }
-  ]
+  ],
+  "snapshot_status": "HISTORICAL_SPACE_SNAPSHOTS",
+  "recovery_evidence": "evidence/D01_RECOVERY_R01_R06.json"
 }
