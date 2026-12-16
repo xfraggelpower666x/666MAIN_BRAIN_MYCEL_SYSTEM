@@ -1,0 +1,19 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "d554564c61ba02353b8ad42c847b4ea3e06ca758",
+  "runtime": "Node.js 22.16.0",
+  "command": "node --test electron-ui/tests/r18-status.test.cjs",
+  "local_execution": "R18_STATUS and R18_GATE pointed to byte-exact local copies; git hash-object matched both originals",
+  "exit_code": 0,
+  "tests": 12,
+  "pass": 12,
+  "fail": 0,
+  "duration_ms": 112.249378,
+  "source_git_blobs": {
+    "electron-ui/status-contract.cjs": "b92d277449a7e61e61bc3e9e47f0f41f5ad5b4e3",
+    "electron-ui/command-gate.cjs": "58c7cf41f604147cefd0f4f02ffd9676c828942a"
+  },
+  "test_blob": "a5238b6d17076cbbbaaedcd63e46db310863c409",
+  "scope": "actual Node test runner; synthetic status and token; no Electron window, Python runtime or hardware exercised in this test",
+  "production": "HOLD"
+}
