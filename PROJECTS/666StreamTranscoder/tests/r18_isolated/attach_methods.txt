@@ -1,0 +1,107 @@
+    def attach_broadcast(self, cfg):
+        """Explicit external output attachment; never resets or starts a source."""
+        with self._output_lock:
+            if not self._continuity_source or self.stop_event.is_set() or not self.local_only:
+                raise StreamError("Local continuity source unavailable.")
+            if self._output_worker is not None or self._output_writer is not None or self.encoder is not None:
+                raise StreamError("Previous output cleanup pending.")
+            if cfg.get("server_type") == "Built-in (this PC)":
+                raise StreamError("Continuous attachment currently supports external servers only.")
+            if not cfg.get("host") or not cfg.get("password"):
+                raise StreamError("Server host and source password required.")
+            # Keep source configuration immutable during the transition.
+            for key in ("source", "samplerate", "channels", "device", "loopback_device", "relay_url", "app_name"):
+                if cfg.get(key) != self.cfg.get(key):
+                    raise StreamError("Source settings changed; stop local playback before changing sources.")
+            self.output_engine = OutputEngine(cfg)
+            self.relay_controller = RelayController(cfg, self.output_engine)
+            self.reconnect_policy = self.relay_controller.policy
+            self.connection_watch = self.relay_controller.watch
+            self._output_cfg = dict(cfg)
+            with self._output_state_lock:
+                self._output_generation += 1
+                self._output_stop = threading.Event()
+                self._output_failure = None
+                self._output_queue = queue.Queue(maxsize=40)
+            self.bytes_sent = 0
+            self.local_only = False
+            try:
+                self._start_encoder()
+                self._output_writer = threading.Thread(target=self._write_attached_pcm, daemon=True)
+                self._output_writer.start()
+                self._output_worker = threading.Thread(target=self._attached_connection, daemon=True)
+                self._output_worker.start()
+            except Exception:
+                self.detach_broadcast()
+                raise
+
+    def _emit_output_failure(self, message, generation=None):
+        with self._output_state_lock:
+            if generation is not None and generation != self._output_generation:
+                return
+            if self._output_stop.is_set():
+                return
+            self._output_stop.set()
+            generation = self._output_generation
+        self.emit("output_failed", (generation, message))
+
+    def _attached_connection(self):
+        try:
+            self._connection_loop(self._output_stop, self._output_cfg)
+        except Exception as exc:
+            self._output_failure = str(exc)
+            self._emit_output_failure(str(exc))
+
+    def _write_attached_pcm(self):
+        process = self.encoder
+        pending = self._output_queue
+        try:
+            while not self._output_stop.is_set():
+                try:
+                    pcm = pending.get(timeout=0.1)
+                except queue.Empty:
+                    continue
+                process.stdin.write(pcm)
+                process.stdin.flush()
+        except (OSError, ValueError) as exc:
+            if not self._output_stop.is_set():
+                self._output_failure = str(exc)
+                self._emit_output_failure("Broadcast encoder stopped; local source retained.")
+
+    def detach_broadcast(self):
+        """Stop only output-owned resources; refuse reattachment until workers exit."""
+        with self._output_lock:
+            if not self._continuity_source:
+                raise StreamError("Output-only detach requires a continuity source.")
+            with self._output_state_lock:
+                self._output_stop.set()
+                self._output_queue = None
+                self._output_generation += 1
+            # Kill encoder before joining a potentially blocked pipe writer.
+            if self.encoder is not None and self.encoder.poll() is None:
+                try:
+                    self.encoder.kill()
+                except OSError:
+                    if self.encoder.poll() is None:
+                        raise
+            # Interrupt pending socket writes before waiting for encoder readers.
+            self.relay_controller.interrupt()
+            for worker in (self._output_writer, self._output_worker):
+                if worker is not None and worker.ident is not None:
+                    worker.join(timeout=5)
+            if any(w is not None and w.is_alive() for w in (self._output_writer, self._output_worker)):
+                raise StreamError("Broadcast output cleanup pending; local playback continues.")
+            self._drop_socket(None)
+            self.encoder_engine.stop()
+            if any(w.is_alive() for w in self.encoder_engine._threads):
+                raise StreamError("Encoder reader cleanup pending.")
+            if self.encoder is not None and self.encoder.poll() is None:
+                raise StreamError("Encoder cleanup pending.")
+            self.encoder = None
+            self._output_writer = self._output_worker = None
+            self.local_only = True
+            self.connected_since = None
+            for component in ("encoder", "server", "relay"):
+                self._component(component, "off", "Local playback only.")
+            self.emit("status", ("off", "OFF AIR · LOCAL PLAYBACK"))
+

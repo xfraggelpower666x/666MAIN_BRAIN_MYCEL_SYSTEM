@@ -1,0 +1,50 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "8d1c74a5ec117a56ef4dbe64ec8afb7f7f0e29e5",
+  "runtime": "Python 3.13.5",
+  "command": "python -m unittest -v test_attach test_cancellation",
+  "exit_code": 0,
+  "elapsed_seconds": 0.431,
+  "source_checks": {
+    "attach": {
+      "length": 5501,
+      "fnv1a": 4135334610
+    }
+  },
+  "results": [
+    {
+      "name": "test_encoder_start_failure",
+      "result": "PASS"
+    },
+    {
+      "name": "test_failed_connection",
+      "result": "PASS"
+    },
+    {
+      "name": "test_repeat",
+      "result": "PASS"
+    },
+    {
+      "name": "test_source_change_denied",
+      "result": "PASS"
+    },
+    {
+      "name": "test_generation_and_duplicate_failure",
+      "result": "PASS"
+    },
+    {
+      "name": "test_interrupt_already_closed",
+      "result": "PASS"
+    },
+    {
+      "name": "test_interrupt_with_send_lock_held",
+      "result": "PASS"
+    },
+    {
+      "name": "test_interrupt_without_socket",
+      "result": "PASS"
+    }
+  ],
+  "scope": "Original isolated attach/detach methods with real worker threads, synthetic PCM injected into output queue, process and relay doubles. Four earlier cancellation tests rerun. No full mixer or hardware test.",
+  "production": "HOLD"
+}
