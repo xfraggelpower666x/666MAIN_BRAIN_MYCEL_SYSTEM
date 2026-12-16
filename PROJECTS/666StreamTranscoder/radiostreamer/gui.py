@@ -940,7 +940,10 @@ class App:
     # Broadcasting
     # ------------------------------------------------------------------ #
     def toggle(self):
-        if self._output_cleanup_pending or self._source_stop_pending or self._source_stop_context is not None:
+        if self._output_cleanup_pending or self._source_stop_pending:
+            return
+        if self._source_stop_context is not None:
+            self.stop()  # retry unfinished resource cleanup; never restart over it
             return
         if self.broadcaster and not self.broadcaster.local_only:
             self.stop_broadcast_output()
@@ -948,7 +951,10 @@ class App:
             self.start()
 
     def stop_broadcast_output(self):
-        if self._source_stop_pending or self._source_stop_context is not None:
+        if self._source_stop_pending:
+            return
+        if self._source_stop_context is not None:
+            self.stop()
             return
         b = self.broadcaster
         if b is None:
@@ -1270,6 +1276,11 @@ class App:
         if self._source_stop_pending:
             messagebox.showwarning(APP_NAME, "Audio source is still stopping. Please retry closing.")
             return
+        if self._source_stop_context is not None or self.monitor is not None:
+            self.stop("Audio source stopped.")
+            if self._source_stop_pending or self._source_stop_context is not None or self.monitor is not None:
+                messagebox.showwarning(APP_NAME, "Audio resource cleanup is still pending. Please retry closing.")
+                return
         if self._output_cleanup_pending:
             messagebox.showwarning(APP_NAME, "Broadcast output is still releasing. Please retry closing.")
             return
