@@ -2,7 +2,6 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
 const crypto = require('node:crypto');
-const yazl = require('yazl');
 
 // Explicit file allowlist: never sweep local chats, fixtures or build tools.
 const sourceFiles = [
@@ -21,24 +20,41 @@ const sourceFiles = [
   'tests/verify_delivery.py', 'tests/verify_pipeline.py'
 ].sort();
 const sha256 = bytes => crypto.createHash('sha256').update(bytes).digest('hex');
+// Git speichert Batch/PowerShell mit LF; Windows-Checkouts verwenden CRLF.
+const canonical = (rel, bytes) => /\.(bat|ps1)$/i.test(rel)
+  ? Buffer.from(bytes.toString('utf8').replace(/\r\n/g, '\n'), 'utf8') : bytes;
 
 async function main() {
   const root = path.resolve(__dirname, '..');
   const version = JSON.parse(await fs.readFile(path.join(root, 'package.json'), 'utf8')).version;
   if (!/^\d+\.\d+\.\d+$/.test(version)) throw Error('Invalid release version');
-  const out = path.join(root, 'release');
-  await fs.mkdir(out, {recursive: true});
-  const zip = new yazl.ZipFile();
   const hashes = {};
-  const options = {mtime: new Date('2026-01-01T00:00:00Z'), mode: 0o100644};
+  const contents = new Map();
   for (const rel of sourceFiles) {
     const source = path.join(root, rel);
     if (!(await fs.lstat(source)).isFile()) throw Error('Not a regular source file: ' + rel);
-    const bytes = await fs.readFile(source);
+    const bytes = canonical(rel, await fs.readFile(source));
     hashes[rel] = sha256(bytes);
-    zip.addBuffer(bytes, 'ChatPulse/' + rel, options);
+    contents.set(rel, bytes);
   }
-  zip.addBuffer(Buffer.from(JSON.stringify(hashes, null, 2) + '\n'), 'ChatPulse/SHA256SUMS.json', options);
+  const manifest = JSON.stringify(hashes, null, 2) + '\n';
+  const manifestPath = path.join(root, 'SHA256SUMS.json');
+  if (process.argv[2] === '--refresh-manifest') {
+    await fs.writeFile(manifestPath, manifest);
+    console.log('Manifest aktualisiert: ' + sourceFiles.length + ' Dateien');
+    return;
+  }
+  const expected = JSON.parse(await fs.readFile(manifestPath, 'utf8'));
+  if (Object.keys(expected).length !== sourceFiles.length || sourceFiles.some(rel => expected[rel] !== hashes[rel]))
+    throw Error('SHA256SUMS.json stimmt nicht mit dem Quellcode überein');
+  if (process.argv[2] === '--verify-manifest') { console.log('Manifest geprüft: ' + sourceFiles.length + ' Dateien'); return; }
+  if (process.argv.length > 2) throw Error('Unbekannte Option');
+  const out = path.join(root, 'release');
+  await fs.mkdir(out, {recursive: true});
+  const zip = new (require('yazl').ZipFile)();
+  const options = {mtime: new Date('2026-01-01T00:00:00Z'), mode: 0o100644};
+  for (const [rel, bytes] of contents) zip.addBuffer(bytes, 'ChatPulse/' + rel, options);
+  zip.addBuffer(Buffer.from(manifest), 'ChatPulse/SHA256SUMS.json', options);
   const name = `CHATPULSE-Source-${version}.zip`;
   const dest = path.join(out, name);
   const complete = new Promise((resolve, reject) => {

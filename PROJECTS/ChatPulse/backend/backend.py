@@ -1,5 +1,5 @@
 """CHATPULSE: local-only JSON-lines backend. No archive extraction."""
-import sys,os,re,json,pathlib,zipfile,codecs,threading,subprocess,shutil,time,urllib.parse,importlib.metadata
+import sys,os,re,json,pathlib,zipfile,codecs,threading,subprocess,shutil,time,urllib.parse,importlib.metadata,signal,tempfile
 MAX_ENTRY=8*1024*1024
 HOSTS={'youtube.com','www.youtube.com','m.youtube.com','music.youtube.com','youtu.be','www.youtu.be','youtube-nocookie.com','www.youtube-nocookie.com'}
 def decode(data):
@@ -80,9 +80,12 @@ def download_command(row,settings):
  ff=tool('ffmpeg');node=tool('node')
  return [sys.executable,'-m','yt_dlp','--ignore-config','--no-playlist','--no-overwrites','--windows-filenames','--no-mtime','--newline','--progress','--progress-template','download:CHATPULSE:%(progress._percent_str)s|%(progress._speed_str)s|%(progress._eta_str)s','--socket-timeout','20','--retries','2','--extractor-retries','2','--ffmpeg-location',str(pathlib.Path(ff).parent) if ff else '', '--js-runtimes','node:'+node,'-x','--audio-format','mp3','--audio-quality',settings['quality']+'K','-P',settings['target'],'-o','%(title).160B [%(id)s].%(ext)s','--',row['url']]
 def kill_tree(proc):
- if proc.poll() is not None:return
- if os.name=='nt':subprocess.run(['taskkill.exe','/PID',str(proc.pid),'/T','/F'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=subprocess.CREATE_NO_WINDOW,timeout=15)
- else:proc.terminate()
+ if os.name=='nt':
+  if proc.poll() is None:subprocess.run(['taskkill.exe','/PID',str(proc.pid),'/T','/F'],stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL,creationflags=subprocess.CREATE_NO_WINDOW,timeout=15)
+ else:
+  # Eigene Prozessgruppe umfasst auch FFmpeg und andere Kindprozesse.
+  try:os.killpg(proc.pid,signal.SIGKILL)
+  except ProcessLookupError:pass
 class Queue:
  def __init__(self,command=None,on_change=None):self.command=command or download_command;self.on_change=on_change or (lambda x:None);self.items=[];self.thread=None;self.process=None;self.stopping=threading.Event();self.lock=threading.RLock()
  def summary(self):
@@ -106,7 +109,7 @@ class Queue:
    try:
     with self.lock:
      if self.stopping.is_set():break
-     self.process=subprocess.Popen(self.command(item,self.settings),stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',shell=False,creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0)
+     self.process=subprocess.Popen(self.command(item,self.settings),stdout=subprocess.PIPE,stderr=subprocess.STDOUT,text=True,encoding='utf-8',errors='replace',shell=False,creationflags=subprocess.CREATE_NO_WINDOW if os.name=='nt' else 0,start_new_session=os.name!='nt')
     for line in self.process.stdout:
      item['log']=(item['log']+line)[-6000:]
      m=re.search(r'CHATPULSE:\s*([\d.]+)%\|([^|]*)\|(.*)',line)
@@ -142,9 +145,18 @@ def __getattr__(name):
   return Service
  raise AttributeError(name)
 def redact(url):
+ # Nur bekannte, formal gültige Wiedergabeparameter sind exportierbar.
  u=urllib.parse.urlsplit(url);pairs=urllib.parse.parse_qsl(u.query,keep_blank_values=True)
- if not any(re.search(r'token|password|session|oauth|api[_-]?key|secret|auth',k,re.I) for k,v in pairs):return url
- return urllib.parse.urlunsplit((u.scheme,u.netloc,u.path,urllib.parse.urlencode([(k,'[REDACTED]' if re.search(r'token|password|session|oauth|api[_-]?key|secret|auth',k,re.I) else v) for k,v in pairs]),u.fragment))
+ patterns={'v':r'[A-Za-z0-9_-]{11}','list':r'[A-Za-z0-9_-]{2,200}','t':r'(?:\d{1,8}|(?:\d{1,5}[hms]){1,3})','start':r'\d{1,8}','end':r'\d{1,8}','index':r'\d{1,6}'}
+ safe=[(k,v if k in patterns and re.fullmatch(patterns[k],v) else '[REDACTED]') for k,v in pairs]
+ # Fragmente können Zugangsdaten enthalten; unbekannte Namen und zusätzliche
+ # Pfadsegmente werden ebenfalls nicht in die Exportdatei übernommen.
+ if u.hostname in ('youtu.be','www.youtu.be'):
+  path='/'+u.path.split('/')[1]
+ elif u.path in ('/watch','/playlist','/embed/videoseries'):path=u.path
+ else:path='/'.join(u.path.split('/')[:3])
+ safe=[(k if k in patterns or re.fullmatch(r'token|password|session|oauth|api[_-]?key|secret|auth',k,re.I) else 'redacted',v) for k,v in safe]
+ return urllib.parse.urlunsplit((u.scheme,u.hostname or '',path,urllib.parse.urlencode(safe),''))
 def markdown_urls(rows):return ''.join(redact(r['sources'][0]['url'])+'\n' for r in rows)
 def escape(s):return re.sub(r'([\[\]<>`*_|])',r'\\\1',str(s)).replace('\n',' ').replace('\r',' ')
 def markdown(rows):

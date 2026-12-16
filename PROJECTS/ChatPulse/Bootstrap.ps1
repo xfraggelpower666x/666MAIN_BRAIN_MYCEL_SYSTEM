@@ -11,7 +11,7 @@ function Find-Python {
  $candidates=@()
  if(Test-Path "$Tools/python/python.exe"){$candidates+="$Tools/python/python.exe"}
  foreach($name in @('python.exe','python3.exe','py.exe')){ $c=Get-Command $name -ErrorAction SilentlyContinue;if($c){$candidates+=$c.Source} }
- foreach($c in $candidates){try{$r=& $c -c 'import sys; sys.exit(1) if not (3,10)<=sys.version_info[:2]<(3,15) else print(sys.executable)' 2>$null;if($LASTEXITCODE -eq 0 -and $r -and (Test-Path $r)){return [string]$r}}catch{}}
+ foreach($c in $candidates){try{$r=& $c -c 'import sys; sys.exit(1) if not (3,11)<=sys.version_info[:2]<(3,15) else print(sys.executable)' 2>$null;if($LASTEXITCODE -eq 0 -and $r -and (Test-Path $r)){return [string]$r}}catch{}}
  return $null
 }
 $Python=Find-Python
@@ -21,7 +21,7 @@ if($Node){$v=& $Node -p 'process.versions.node.match(/\d+/)[0]';if([int]$v -lt 2
 $Ffmpeg=$null;$Ffprobe=$null
 foreach($name in @('ffmpeg','ffprobe')){$found=$null;if(Test-Path "$Tools/ffmpeg/bin/$name.exe"){$found="$Tools/ffmpeg/bin/$name.exe"}else{$c=Get-Command "$name.exe" -ErrorAction SilentlyContinue;if($c){$found=$c.Source}};if($name -eq 'ffmpeg'){$Ffmpeg=$found}else{$Ffprobe=$found}}
 Say "CHATPULSE dependency report (no admin, no global changes)"
-Write-Host "Python base (3.10-3.14): $Python"
+Write-Host "Python base (3.11-3.14): $Python"
 Write-Host "Node (>=22): $Node"
 Write-Host "FFmpeg: $Ffmpeg"
 Write-Host "FFprobe: $Ffprobe"
@@ -37,7 +37,7 @@ if(Test-Path $Venv){& $Venv --version; & $Venv 'scripts/probe.py'}else{Write-Hos
 if(Test-Path 'node_modules/electron/dist/electron.exe'){Write-Host ('Electron: '+(Get-Content 'node_modules/electron/package.json' -Raw|ConvertFrom-Json).version)}else{Write-Host 'Electron: MISSING'}
 try{
  $latest=Invoke-RestMethod -Uri 'https://pypi.org/pypi/yt-dlp/json' -TimeoutSec 12
- Write-Host "Available yt-dlp: $($latest.info.version) (install updates only with -Update)"
+ Write-Host "Available yt-dlp: $($latest.info.version) (project package version pinned in requirements.txt)"
  $releases=Invoke-RestMethod -Uri 'https://nodejs.org/dist/index.json' -TimeoutSec 12
  $lts=$releases|Where-Object {$_.lts -ne $false}|Select-Object -First 1
  Write-Host "Available Node LTS: $($lts.version)"
@@ -71,13 +71,19 @@ if(-not $Node -or ($Update -and $Node.StartsWith($Tools))){
  $Node="$Tools/node/node.exe"
 }
 $env:PATH="$(Split-Path $Node);$env:PATH"
+if(Test-Path $Venv){
+ & $Venv -c 'import sys; sys.exit(0 if (3,11)<=sys.version_info[:2]<(3,15) else 1)'
+ if($LASTEXITCODE -ne 0){
+  # Alte projektlokale Laufzeit erhalten, statt sie still zu löschen.
+  $oldVenv=Join-Path $Tools ('venv-backup-'+[guid]::NewGuid().ToString('N'))
+  Move-Item -LiteralPath (Join-Path $PSScriptRoot '.venv') -Destination $oldVenv
+  Say "Previous incompatible venv preserved: $oldVenv"
+ }
+}
 if(-not (Test-Path $Venv)){Run $Python @('-m','venv',(Join-Path $PSScriptRoot '.venv'))}
 Run $Venv @('-m','pip','--version')
-$haveYt=$false
-& $Venv 'scripts/probe.py' '--check'
-$haveYt=($LASTEXITCODE -eq 0)
-if($Update){Run $Venv @('-m','pip','install','--upgrade','yt-dlp[default]')}
-elseif(-not $haveYt){Run $Venv @('-m','pip','install','yt-dlp[default]')}
+Run $Venv @('-m','pip','install','-r','requirements.txt')
+Run $Venv @('-m','pip','check')
 if(-not $Ffmpeg -or -not $Ffprobe -or ($Update -and $Ffmpeg.StartsWith($Tools))){
  $zip=Join-Path $Tools 'ffmpeg.zip';$url='https://www.gyan.dev/ffmpeg/builds/ffmpeg-release-essentials.zip'
  Get-File $url $zip
@@ -89,8 +95,13 @@ if(-not $Ffmpeg -or -not $Ffprobe -or ($Update -and $Ffmpeg.StartsWith($Tools)))
  $Ffmpeg="$Tools/ffmpeg/bin/ffmpeg.exe";$Ffprobe="$Tools/ffmpeg/bin/ffprobe.exe"
 }
 $npm=Join-Path (Split-Path $Node) 'npm.cmd'
-if($Update){Run $npm @('install','--save-dev','electron@latest','electron-builder@latest','playwright@latest','yazl@latest','--no-audit','--no-fund')}
-elseif(-not (Test-Path 'node_modules/electron/package.json') -or -not (Test-Path 'node_modules/electron-builder/package.json') -or -not (Test-Path 'node_modules/playwright/package.json') -or -not (Test-Path 'node_modules/yazl/package.json')){if(Test-Path 'package-lock.json'){Run $npm @('ci','--no-audit','--no-fund')}else{Run $npm @('install','--no-audit','--no-fund')}}
+$lockHash=(Get-FileHash 'package-lock.json' -Algorithm SHA256).Hash
+$lockStamp=Join-Path $Tools 'npm-lock.sha256'
+$installedHash=if(Test-Path $lockStamp){(Get-Content $lockStamp -Raw).Trim()}else{''}
+if($Update -or $lockHash -ne $installedHash -or -not (Test-Path 'node_modules/electron/package.json') -or -not (Test-Path 'node_modules/electron-builder/package.json') -or -not (Test-Path 'node_modules/playwright/package.json') -or -not (Test-Path 'node_modules/yazl/package.json')){
+ Run $npm @('ci','--no-audit','--no-fund')
+ Set-Content -Encoding ASCII $lockStamp $lockHash
+}
 if(-not (Test-Path 'node_modules/electron/dist/electron.exe')){Run $Node @('node_modules/electron/install.js')}
 @{python=$Venv;node=$Node;ffmpeg=$Ffmpeg;ffprobe=$Ffprobe}|ConvertTo-Json|Set-Content -Encoding UTF8 "$Tools/runtime.json"
 Run $Venv @('-m','unittest','discover','-s','tests','-p','test_*.py')

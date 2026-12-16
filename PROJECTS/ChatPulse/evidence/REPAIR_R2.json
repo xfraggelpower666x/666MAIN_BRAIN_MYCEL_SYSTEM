@@ -1,0 +1,111 @@
+{
+  "revision": 2,
+  "source_basis": "56ab5f24e23f8cb9c55e87bfccfd23ace8cd25e8",
+  "backup_branch": "backup/chatpulse-before-repair-r2-20261216",
+  "source_basis_blob_readback": "45/45",
+  "original_manifest": {
+    "direct_matches": 33,
+    "crlf_matches": 4
+  },
+  "local_tests": {
+    "host": "Linux",
+    "python": "3.12.16",
+    "node": "24.24.0",
+    "npm_install": "npm ci --ignore-scripts: 328 packages",
+    "npm_test": {
+      "python_pass": 15,
+      "javascript_pass": 1
+    },
+    "pip_check": "PASS",
+    "offline_audio": {
+      "status": "PASS",
+      "input": "synthetic sine, loopback only",
+      "codec": "mp3",
+      "bitrate": 192000,
+      "duration_seconds": 1.07102
+    },
+    "source_archive": {
+      "manifest_files": 37,
+      "zip_entries": 38,
+      "sha256": "3688145bcb022b6f095e00addca135ce66ba3448466c79158b37645effa4ca76",
+      "verification": "PASS",
+      "crlf_parity": "PASS",
+      "tamper_rejection": "PASS"
+    },
+    "windows_x64_python_wheel_resolution": [
+      "3.11",
+      "3.12",
+      "3.13",
+      "3.14"
+    ],
+    "windows_python_3_10": "not compatible with yt-dlp-ejs 0.9.0",
+    "windows_runtime": "OPEN",
+    "electron_smoke": "OPEN",
+    "portable_setup": "OPEN"
+  },
+  "issues": {
+    "CP-02": "PASS local manifest/source archive",
+    "CP-03": "PASS local validation and persistence",
+    "CP-04": "PASS scoped URL redaction and source overwrite tests; detailed reports retain private context",
+    "CP-05": "Pinned Python packages and npm lock; Windows wheel resolution PASS; full binary reproducibility OPEN",
+    "CP-06": "PARTIAL POSIX descendants regression PASS; Windows bootstrap, GUI and portable not executed"
+  },
+  "changes": [
+    {
+      "path": "Bootstrap.ps1",
+      "old_sha256": "550dd02fdc11ffe1dc6c5d0c375b418509912612c2d4155b5cf4717317a8df97",
+      "new_sha256": "a94a43040788ff3f7be329d33473754839a29140b99148ddcdbc4cbfd8e107ea"
+    },
+    {
+      "path": "README.md",
+      "old_sha256": "3a5b74a30db0a41ad8d6019cdfa63008ff68805893b1c7a0c51cf870572f8c80",
+      "new_sha256": "6716253f850cc9a97b859155474a40204e9826a39d85464e7f1d0289e9f1d13a"
+    },
+    {
+      "path": "SECURITY.md",
+      "old_sha256": "dcff1d9837d661788a9e7376b74b5081a3ba909b606720c38e1384bf25e0cd4b",
+      "new_sha256": "f387ccb53651395ce99f903cdfe31ca3d736655d9383911f346a0f1bde8abdb6"
+    },
+    {
+      "path": "SHA256SUMS.json",
+      "old_sha256": "a7e5d2a92a5d4b462183a2407d71c95a689fb93e97fa9e8bf779a8e243f96e62",
+      "new_sha256": "d8a4c7c2bd848e68130e6070731ee07025c97e75f0eb792fed548ea3cfb738fd"
+    },
+    {
+      "path": "backend/backend.py",
+      "old_sha256": "19f63259bc083f9a7137afe3c8b4eb9d14cfea0a3a49e9c44e0c7fe73fb9d0b1",
+      "new_sha256": "127dcb2bf1315dfe290ca86029263e428a68311e5907cf27c0d55380754d6b6b"
+    },
+    {
+      "path": "backend/rpc.py",
+      "old_sha256": "d2c66237178cb24de94b5426c030fe747d4bcb3e9664c097e98539474c936a5c",
+      "new_sha256": "c867c39482fb4d609ff53e920f6b839416b72fcbd7e822ddd31f714b6b60b33b"
+    },
+    {
+      "path": "requirements.txt",
+      "old_sha256": "a81006bc232766094b73670624cebd63ca74ce3e98c7ab91aae1bc0d24e58e27",
+      "new_sha256": "15b6b25150611b1d7f882499354925b584d70c9de861ef10ee0b5484000cfe0c"
+    },
+    {
+      "path": "scripts/source-zip.cjs",
+      "old_sha256": "83250630d7124deb34b485b221a3e5550a36f6021136dabbef6fe5b8b3b44773",
+      "new_sha256": "fe337ffbf586e254667e61bca0f1a329ec92c3b3271d1a3fc4aa4513ca50e3a7"
+    },
+    {
+      "path": "scripts/stage-runtime.cjs",
+      "old_sha256": "fc6335e3fa3b582f4606810edbc9c3c4ccee9452d4fafa804fa31bc267dabadf",
+      "new_sha256": "2455efdf291b31ed1e35112188ce3308d452629c4b9722bdc4256c5860d30525"
+    },
+    {
+      "path": "tests/test_backend.py",
+      "old_sha256": "44ccd8d83832e628044d34ee0d595f7c2ce0d10f9e61716b520af7a0cdcd243d",
+      "new_sha256": "0924122239dcf6111f44f7a8e8fefe14c6e65fd103af780ed99d2ebac4c3175f"
+    },
+    {
+      "path": "tests/verify_delivery.py",
+      "old_sha256": "16e8ac9dacfa6727ed2082282470d44158ea881cd74ad638c6da52c83e435bcb",
+      "new_sha256": "c6a7308de327aca63a3ccb3bf22f5936b50e85495872b8be723078b8b8b1a0e3"
+    }
+  ],
+  "release": "HOLD"
+}

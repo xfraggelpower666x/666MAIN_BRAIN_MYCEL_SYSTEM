@@ -1,4 +1,4 @@
-import unittest,sys,tempfile,zipfile,pathlib
+import unittest,sys,tempfile,zipfile,pathlib,os,json
 TEMP_ROOT=pathlib.Path(__file__).resolve().parents[1]/'.test-temp'
 TEMP_ROOT.mkdir(exist_ok=True)
 tempfile.tempdir=str(TEMP_ROOT)
@@ -81,4 +81,58 @@ class CoreTests(unittest.TestCase):
    q.command=lambda r,s:[sys.executable,'-c','pass'];q.retry();q.thread.join(10);self.assertEqual(q.summary()['done'],2);self.assertEqual(q.summary()['failed'],0)
  def test_playlist_only_variants_never_become_fake_video(self):
   rows=backend.parse_texts([{'name':'links.md','text':'https://youtube.com/playlist?list=PLdemo\nhttps://youtube.com/watch?list=PLdemo\nhttps://www.youtube-nocookie.com/embed/videoseries?list=PLdemo'}]);self.assertEqual(len(rows),1);self.assertEqual(rows[0]['kind'],'playlist');self.assertEqual(len(rows[0]['sources']),3);self.assertFalse(rows[0]['downloadable'])
+ def test_invalid_disk_settings_and_unknown_keys(self):
+  with tempfile.TemporaryDirectory() as d:
+   p=pathlib.Path(d)/'settings.json'
+   for value in (None,[],{'quality':'bad'},{'target':'relative'},{'target':42}):
+    p.write_text(json.dumps(value),encoding='utf-8')
+    service=backend.Service(d,lambda x:None)
+    self.assertEqual(service.settings['quality'],'192')
+    self.assertTrue(pathlib.Path(service.settings['target']).is_absolute())
+   p.write_text(json.dumps({'quality':'256','target':d,'extra':'ignored'}),encoding='utf-8-sig')
+   service=backend.Service(d,lambda x:None)
+   self.assertEqual(service.settings,{'quality':'256','target':d})
+   with self.assertRaises(ValueError):service.call('settings',{'quality':'99'})
+   self.assertEqual(service.settings['quality'],'256')
+ def test_failed_settings_write_does_not_change_live_state(self):
+  from unittest.mock import patch
+  with tempfile.TemporaryDirectory() as d:
+   service=backend.Service(d,lambda x:None)
+   with patch('rpc.atomic_text',side_effect=OSError('synthetic')):
+    with self.assertRaises(OSError):service.call('settings',{'quality':'320'})
+   self.assertEqual(service.settings['quality'],'192')
+ def test_export_source_guard_including_hardlink(self):
+  with tempfile.TemporaryDirectory() as d:
+   p=pathlib.Path(d)/'source.md';p.write_text('https://youtu.be/abcdefghijk',encoding='utf-8')
+   s=backend.Service(d,lambda x:None);rows=s.call('import',{'paths':[str(p)]})
+   alias=pathlib.Path(d)/'alias.md';os.link(p,alias)
+   for dest in (p,alias):
+    with self.assertRaises(ValueError):s.call('export',{'path':str(dest),'keys':[rows[0]['key']]})
+   self.assertEqual(p.read_text(encoding='utf-8'),'https://youtu.be/abcdefghijk')
+   other=pathlib.Path(d)/'export.md';other.write_text('old',encoding='utf-8')
+   s.call('export',{'path':str(other),'keys':[rows[0]['key']]})
+   self.assertEqual(other.read_text(encoding='utf-8'),'https://youtu.be/abcdefghijk\n')
+ def test_export_redacts_unknown_names_values_fragments_and_path(self):
+  raw='https://youtu.be/abcdefghijk/private-path?t=3&si=private-value&private-key=other&token=secret#private-fragment'
+  rows=backend.parse_texts([{'name':'x','text':raw}])
+  for result in (backend.markdown_urls(rows),backend.markdown(rows)):
+   for secret in ('private-path','private-value','private-key','other','secret','private-fragment'):self.assertNotIn(secret,result)
+   self.assertIn('abcdefghijk?t=3',result)
+  self.assertEqual(rows[0]['sources'][0]['url'],raw)
+ def test_session_limit_rejected_before_second_import_changes_state(self):
+  from unittest.mock import patch
+  with tempfile.TemporaryDirectory() as d:
+   p=pathlib.Path(d)/'source.md';p.write_text('https://youtu.be/abcdefghijk',encoding='utf-8')
+   s=backend.Service(d,lambda x:None)
+   with patch('rpc.SESSION_LIMIT',40):
+    s.call('import',{'paths':[str(p)]})
+    before=list(s.files)
+    with self.assertRaises(ValueError):s.call('import',{'paths':[str(p)]})
+    self.assertEqual(s.files,before)
+ def test_warning_limit_preserves_total_count(self):
+  with tempfile.TemporaryDirectory() as d:
+   p=pathlib.Path(d)/'source.md';p.write_text('https://youtube.com/watch?v=bad\n'*150,encoding='utf-8')
+   events=[];s=backend.Service(d,events.append);s.call('import',{'paths':[str(p)]})
+   status=next(x['data'] for x in events if x['event']=='importStatus')
+   self.assertEqual(status['warningCount'],150);self.assertEqual(len(status['warnings']),100)
 if __name__=='__main__':unittest.main()

@@ -1,47 +1,73 @@
 
 from backend import *
+SESSION_LIMIT=64*1024*1024
+def validate_settings(p,defaults):
+ if not isinstance(p,dict):raise ValueError('Ungueltige Einstellungen')
+ quality=str(p.get('quality',defaults['quality']));target=p.get('target',defaults['target'])
+ if quality not in ('64','96','128','192','256','320') or not isinstance(target,str) or not pathlib.Path(target).is_absolute() or '\0' in target:raise ValueError('Ungueltige Einstellungen')
+ return {'quality':quality,'target':str(pathlib.Path(target).resolve())}
+def atomic_text(dest,content):
+ # Erst nach vollständigem Schreiben ersetzen, keine halb geschriebenen Dateien.
+ temporary=None
+ try:
+  with tempfile.NamedTemporaryFile(mode='w',encoding='utf-8',dir=dest.parent,prefix='.'+dest.name+'.',delete=False) as stream:
+   temporary=pathlib.Path(stream.name);stream.write(content);stream.flush();os.fsync(stream.fileno())
+  temporary.replace(dest)
+ finally:
+  if temporary is not None:temporary.unlink(missing_ok=True)
 class Service:
  def __init__(self,data,event):
   self.data=pathlib.Path(data);self.data.mkdir(parents=True,exist_ok=True);self.rows=[];self.files=[];self.event=event;self.queue=Queue(on_change=lambda x:event({'event':'queue','data':x}));self.settings={'quality':'192','target':str(pathlib.Path(os.environ.get('CHATPULSE_DOWNLOADS',str(pathlib.Path.home()/'Downloads')))/'CHATPULSE')}
-  try:self.settings.update(json.loads((self.data/'settings.json').read_text(encoding='utf-8')))
-  except (OSError,ValueError):pass
+  self.protected=set()
+  try:self.settings=validate_settings(json.loads((self.data/'settings.json').read_text(encoding='utf-8-sig')),self.settings)
+  except (OSError,ValueError,TypeError,RuntimeError):pass
  def selected(self,keys):
   if not isinstance(keys,list) or len(keys)>100000:raise ValueError('Ungueltige Auswahl')
   wanted=set(keys);return [r for r in self.rows if r['key'] in wanted]
  def call(self,method,p):
   if method=='settings':
+   if not isinstance(p,dict):raise ValueError('Ungueltige Einstellungen')
    if p:
-    quality=str(p.get('quality',self.settings['quality']));target=p.get('target',self.settings['target'])
-    if quality not in ('64','96','128','192','256','320') or not isinstance(target,str) or not pathlib.Path(target).is_absolute():raise ValueError('Ungueltige Einstellungen')
-    self.settings={'quality':quality,'target':str(pathlib.Path(target).resolve())};temp=self.data/'settings.tmp';temp.write_text(json.dumps(self.settings,ensure_ascii=False),encoding='utf-8');temp.replace(self.data/'settings.json')
+    candidate=validate_settings(p,self.settings)
+    atomic_text(self.data/'settings.json',json.dumps(candidate,ensure_ascii=False))
+    self.settings=candidate
    return self.settings
   if method=='import':
    paths=p.get('paths',[])
    if not isinstance(paths,list) or not 1<=len(paths)<=100:raise ValueError('1 bis 100 Dateien pro Import')
-   additions=[]
-   for name in paths:additions.extend(read_import(name))
-   if sum(len(f['text'].encode('utf-8')) for f in self.files+additions)>64*1024*1024:raise ValueError('Sitzungs-Text-Limit 64 MiB')
+   additions=[];remaining=SESSION_LIMIT-sum(len(f['text'].encode('utf-8')) for f in self.files)
+   for name in paths:
+    if not isinstance(name,str):raise ValueError('Ungueltiger Dateipfad')
+    batch=read_import(name,max_total=min(32*1024*1024,remaining))
+    remaining-=sum(len(f['text'].encode('utf-8')) for f in batch)
+    if remaining<0:raise ValueError('Sitzungs-Text-Limit 64 MiB')
+    additions.extend(batch)
    combined=self.files+additions;rows=parse_texts(combined)
    if len(rows)>100000:raise ValueError('Zu viele Links')
+   self.protected.update(pathlib.Path(name).resolve() for name in paths)
    self.files=combined;self.rows=rows;self.event({'event':'rows','data':rows})
-   accepted={(s['file'],s['line'],s['url']) for r in rows for s in r['sources']};warnings=[];ignored=0
+   accepted={(s['file'],s['line'],s['url']) for r in rows for s in r['sources']};warnings=[];ignored=0;warning_count=0
    for f in additions:
     for no,line in enumerate(f['text'].splitlines(),1):
      for m in re.finditer(r'https?://[^\s<>"\u200e\u200f]+',line,re.I):
       url=m.group().rstrip('),.;!?]}`')
       if (f['name'],no,url) not in accepted:
-       if re.search(r'youtu(?:be|\.be)',url,re.I):warnings.append(f['name']+':'+str(no)+' — nicht unterstützter oder beschädigter YouTube-Link')
+       if re.search(r'youtu(?:be|\.be)',url,re.I):
+        warning_count+=1
+        if len(warnings)<100:warnings.append(f['name']+':'+str(no)+' — nicht unterstützter oder beschädigter YouTube-Link')
        else:ignored+=1
-   if not additions:warnings.append('Keine lesbaren Textinhalte im Archiv. Binäre Medien und verschlüsselte crypt-Datenbanken werden nicht entschlüsselt.')
-   self.event({'event':'importStatus','data':{'status':'PARTIAL' if warnings else 'COMPLETE','warnings':warnings[:100],'warningCount':len(warnings),'ignoredOtherUrls':ignored,'textFiles':len(additions)}});return rows
+   if not additions:warnings.append('Keine lesbaren Textinhalte im Archiv. Binäre Medien und verschlüsselte crypt-Datenbanken werden nicht entschlüsselt.');warning_count+=1
+   self.event({'event':'importStatus','data':{'status':'PARTIAL' if warning_count else 'COMPLETE','warnings':warnings,'warningCount':warning_count,'ignoredOtherUrls':ignored,'textFiles':len(additions)}});return rows
   if method=='clear':
    if self.queue.active():raise ValueError('Bitte zuerst Warteschlange stoppen')
    self.files=[];self.rows=[];self.event({'event':'rows','data':[]});return []
   if method=='export':
    dest=pathlib.Path(p['path']).resolve()
    if dest.suffix.lower() not in ('.md','.markdown'):raise ValueError('Markdown-Datei erwartet')
-   if any(str(dest)==str(pathlib.Path(x).resolve()) for x in p.get('protected',[])):raise ValueError('Quelldatei darf nicht ueberschrieben werden')
-   dest.write_text((markdown if p.get('detailed') else markdown_urls)(self.selected(p['keys'])),encoding='utf-8');return str(dest)
+   protected=self.protected|{pathlib.Path(x).resolve() for x in p.get('protected',[])}
+   for source in protected:
+    if dest==source or (dest.exists() and source.exists() and dest.samefile(source)):raise ValueError('Quelldatei darf nicht ueberschrieben werden')
+   atomic_text(dest,(markdown if p.get('detailed') else markdown_urls)(self.selected(p['keys'])));return str(dest)
   if method=='explore':
    folder=pathlib.Path(p.get('path') or self.settings['target']).expanduser().resolve()
    if not p.get('path') and not folder.is_dir():folder=pathlib.Path.home()

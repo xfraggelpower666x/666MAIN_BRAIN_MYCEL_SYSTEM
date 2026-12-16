@@ -17,6 +17,7 @@ with zipfile.ZipFile(source) as archive:
     names = archive.namelist()
     assert len(names) == len(set(names)), 'Duplicate ZIP entries'
     manifest = json.loads(archive.read('ChatPulse/SHA256SUMS.json'))
+    assert manifest == json.loads((root / 'SHA256SUMS.json').read_text(encoding='utf-8'))
     assert set(names) == {'ChatPulse/' + n for n in manifest} | {'ChatPulse/SHA256SUMS.json'}
     assert '.github/workflows/ci.yml' in manifest
     for name, expected in manifest.items():
@@ -26,7 +27,10 @@ with zipfile.ZipFile(source) as archive:
         assert path.suffix.lower() not in forbidden_suffixes, name
         data = archive.read('ChatPulse/' + name)
         assert hashlib.sha256(data).hexdigest() == expected, name
-        assert data == (root / name).read_bytes(), ('Stale source archive', name)
+        checkout = (root / name).read_bytes()
+        if path.suffix.lower() in {'.bat', '.ps1'}:
+            checkout = checkout.replace(b'\r\n', b'\n')
+        assert data == checkout, ('Stale source archive', name)
         for separator in (b'/', bytes([92])):
             private_prefix = b'C:' + separator + b'Users' + separator
             assert private_prefix not in data, name

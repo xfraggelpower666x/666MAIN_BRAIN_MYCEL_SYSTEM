@@ -1,19 +1,23 @@
 {
   "status": "PARTIAL",
   "software_version": "1.0.0",
-  "integration_revision": "1",
+  "integration_revision": "2",
   "source_basis": "201db728ee5c5a9b6588d7254ccff7b6a786bef6",
   "original_project_tree": "697d88c333c61fde843e5b73394d0e6b317261ef",
   "original_files": 38,
   "backup_branch": "backup/chatpulse-before-integration-20261216",
   "release": "HOLD",
   "windows_execution": "OPEN",
-  "next_task": "CP-02",
+  "next_task": "CP-06",
   "findings": {
-    "CP-01": "CI root adapter added; execution pending",
-    "CP-02": "Original SHA256 manifest byte parity and packaging regression pending",
-    "CP-03": "Settings validation pending",
-    "CP-04": "Export redaction review pending",
-    "CP-05": "Dependency reproducibility pending"
-  }
+    "CP-01": "Root CI active; run evidence pending",
+    "CP-02": "PASS local manifest/source archive",
+    "CP-03": "PASS local validation and persistence",
+    "CP-04": "PASS scoped URL redaction and source overwrite tests; detailed reports retain private context",
+    "CP-05": "Pinned Python packages and npm lock; Windows wheel resolution PASS; full binary reproducibility OPEN",
+    "CP-06": "PARTIAL POSIX descendants regression PASS; Windows bootstrap, GUI and portable not executed"
+  },
+  "repair_source_basis": "56ab5f24e23f8cb9c55e87bfccfd23ace8cd25e8",
+  "repair_backup_branch": "backup/chatpulse-before-repair-r2-20261216",
+  "repair_evidence": "evidence/REPAIR_R2.json"
 }
