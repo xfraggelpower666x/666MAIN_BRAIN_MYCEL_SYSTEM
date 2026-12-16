@@ -92,13 +92,12 @@ class LocalMonitor:
 
     @property
     def running(self):
-        with self._lock:
-            return self._stream is not None and not self._stop_pending
+        # Telemetry must not wait for a device driver closing under the lifecycle lock.
+        return self._stream is not None and not self._stop_pending
 
     @property
     def stop_pending(self):
-        with self._lock:
-            return self._stop_pending
+        return self._stop_pending
 
     def start(self):
         with self._lock:

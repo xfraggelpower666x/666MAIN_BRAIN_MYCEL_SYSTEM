@@ -15,6 +15,7 @@ function makeCommand(action, status, token, now=Date.now()) {
   if (action === 'off_air' && !requested) throw new Error('No broadcast requested');
   if (action === 'skip' && !status.on_air && !status.local_playback) throw new Error('No active source');
   if (action.startsWith('monitor_') && status.monitor_available !== true && !(action==='monitor_play' && status.local_play_available===true)) throw new Error('Monitor unavailable');
+  if (action.startsWith('monitor_') && (status.monitor_stop_inflight === true || (status.monitor_stopping === true && action !== 'monitor_stop'))) throw new Error('Monitor cleanup pending');
   const nonce = crypto.randomBytes(16).toString('hex');
   const body = [SCHEMA, status.pid, now, nonce, action].join('|');
   const signature = crypto.createHmac('sha256', Buffer.from(token.token, 'hex'))

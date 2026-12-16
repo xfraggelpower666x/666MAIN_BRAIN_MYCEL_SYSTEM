@@ -873,7 +873,7 @@ class App:
             self.log("Monitor device changed. Press Play monitor after cleanup to use the new output.")
 
     def start_monitor(self):
-        if self._monitor_stop_pending:
+        if self._monitor_stop_pending or self._source_stop_pending or self._source_stop_context is not None:
             messagebox.showwarning(APP_NAME, "Local monitor is still stopping. Please wait.")
             return
         if not self.broadcaster:
@@ -918,7 +918,7 @@ class App:
 
     def stop_monitor(self):
         monitor = self.monitor
-        if monitor is None or self._monitor_stop_pending:
+        if monitor is None or self._monitor_stop_pending or self._source_stop_pending or self._source_stop_context is not None:
             return
         self._monitor_stop_pending = True
         if self.broadcaster:
@@ -1137,7 +1137,7 @@ class App:
         self.log(f"Starting broadcast ({SOURCES[cfg['source']]})")
 
     def stop(self, reason="Broadcast stopped."):
-        if self._output_cleanup_pending or self._source_stop_pending:
+        if self._monitor_stop_pending or self._output_cleanup_pending or self._source_stop_pending:
             self.log("Audio resources are releasing; retry stop after cleanup.")
             return
         source = self.broadcaster
@@ -1413,7 +1413,11 @@ class App:
         self.update_stats()
         # Only the existing Tk main thread may execute any signed command.
         action = self._desktop_command.consume()
-        if self._output_cleanup_pending and action in ("go_live", "off_air"):
+        if action and (self._source_stop_pending or self._source_stop_context is not None):
+            self.log("Audio cleanup pending; retry STOP in the native window.")
+        elif self._monitor_stop_pending and isinstance(action, str) and action.startswith("monitor_"):
+            self.log("Monitor cleanup in progress; command not executed.")
+        elif self._output_cleanup_pending and action in ("go_live", "off_air"):
             self.log("Output cleanup in progress; broadcast command deferred by user retry.")
         elif action == "go_live" and (not self.broadcaster or self.broadcaster.local_only):
             if messagebox.askyesno(APP_NAME, "Electron requests GO LIVE.\n\n"
