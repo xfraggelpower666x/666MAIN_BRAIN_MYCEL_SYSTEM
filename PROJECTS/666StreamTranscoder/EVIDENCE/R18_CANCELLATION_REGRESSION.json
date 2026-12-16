@@ -1,0 +1,43 @@
+{
+  "schema": "666.streamtranscoder.regression-evidence.v1",
+  "revision": "b49fd03fa8b95f17aec0ec4f5b651d7d45982a81",
+  "scope": "isolated exact methods with socket doubles and real threads; not full source regression",
+  "runtime": "Python 3.13.5",
+  "command": "python -m unittest -v test_cancellation",
+  "exit_code": 0,
+  "elapsed_seconds": 0.002,
+  "source_checks": {
+    "engine": {
+      "length": 412,
+      "fnv1a": 3736738395
+    },
+    "relay": {
+      "length": 384,
+      "fnv1a": 2798729773
+    }
+  },
+  "results": [
+    {
+      "name": "test_generation_and_duplicate_failure",
+      "result": "PASS"
+    },
+    {
+      "name": "test_interrupt_already_closed",
+      "result": "PASS"
+    },
+    {
+      "name": "test_interrupt_with_send_lock_held",
+      "result": "PASS"
+    },
+    {
+      "name": "test_interrupt_without_socket",
+      "result": "PASS"
+    }
+  ],
+  "limitations": [
+    "full attach/detach and PCM continuity not yet tested",
+    "no hardware, external server or full GUI tests",
+    "test script local; report only persisted"
+  ],
+  "production": "HOLD"
+}
