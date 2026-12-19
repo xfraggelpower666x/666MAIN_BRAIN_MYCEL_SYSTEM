@@ -1,0 +1,324 @@
+{
+  "stage": "R07.4",
+  "base": {
+    "file": "MODELS/R07/body_limbs_r073.obj",
+    "sha256": "c613edfd4730bd80fc22209b0026f4def5d857de4e85517c9437c5b3a09cbd5a",
+    "vertices": 1220,
+    "quads": 1136
+  },
+  "output": {
+    "file": "MODELS/R07/body_limbs_r074.obj",
+    "sha256": "9d80ed563e3d73631f839560f4ad19cfa971696b99da9800f9d4c027a1c07ab2",
+    "bytes": 122213,
+    "lines": 4611,
+    "vertices": 2306,
+    "quads": 2304,
+    "edges": 4608
+  },
+  "closures": {
+    "pelvis": {
+      "type": "grid_cap",
+      "grid": [
+        12,
+        12
+      ],
+      "boundaryLoop": 48,
+      "reverse": true
+    },
+    "head": {
+      "type": "loft_plus_grid_cap",
+      "sections": 7,
+      "grid": [
+        6,
+        18
+      ],
+      "baseLoop": 48,
+      "baseReverse": true,
+      "capReverse": false,
+      "sectionsData": [
+        [
+          0,
+          1.62,
+          0,
+          0.075,
+          0.07
+        ],
+        [
+          0,
+          1.67,
+          0,
+          0.09,
+          0.09
+        ],
+        [
+          0,
+          1.73,
+          0,
+          0.095,
+          0.1
+        ],
+        [
+          0,
+          1.79,
+          0,
+          0.09,
+          0.1
+        ],
+        [
+          0,
+          1.84,
+          0,
+          0.07,
+          0.085
+        ],
+        [
+          0,
+          1.88,
+          0,
+          0.03,
+          0.045
+        ],
+        [
+          0,
+          1.895,
+          0,
+          0.03,
+          0.045
+        ]
+      ]
+    },
+    "hand_R": {
+      "type": "loft_plus_grid_cap",
+      "sections": 5,
+      "grid": [
+        5,
+        5
+      ],
+      "baseLoop": 20,
+      "baseReverse": true,
+      "capReverse": false,
+      "sectionsData": [
+        [
+          0.345,
+          0.965,
+          0.005,
+          0.045,
+          0.04
+        ],
+        [
+          0.345,
+          0.925,
+          0.005,
+          0.05,
+          0.045
+        ],
+        [
+          0.345,
+          0.885,
+          0.005,
+          0.045,
+          0.038
+        ],
+        [
+          0.345,
+          0.845,
+          0.005,
+          0.03,
+          0.025
+        ],
+        [
+          0.345,
+          0.815,
+          0.005,
+          0.02,
+          0.02
+        ]
+      ]
+    },
+    "hand_L": {
+      "type": "loft_plus_grid_cap",
+      "sections": 5,
+      "grid": [
+        5,
+        5
+      ],
+      "baseLoop": 20,
+      "baseReverse": true,
+      "capReverse": false,
+      "sectionsData": [
+        [
+          -0.345,
+          0.965,
+          0.005,
+          0.045,
+          0.04
+        ],
+        [
+          -0.345,
+          0.925,
+          0.005,
+          0.05,
+          0.045
+        ],
+        [
+          -0.345,
+          0.885,
+          0.005,
+          0.045,
+          0.038
+        ],
+        [
+          -0.345,
+          0.845,
+          0.005,
+          0.03,
+          0.025
+        ],
+        [
+          -0.345,
+          0.815,
+          0.005,
+          0.02,
+          0.02
+        ]
+      ]
+    },
+    "foot_R": {
+      "type": "loft_plus_grid_cap",
+      "sections": 7,
+      "grid": [
+        5,
+        5
+      ],
+      "baseLoop": 20,
+      "baseReverse": true,
+      "capReverse": false,
+      "sectionsData": [
+        [
+          0.14,
+          0.13,
+          -0.06,
+          0.05,
+          0.04
+        ],
+        [
+          0.14,
+          0.1,
+          0,
+          0.058,
+          0.042
+        ],
+        [
+          0.14,
+          0.07,
+          0.06,
+          0.06,
+          0.042
+        ],
+        [
+          0.14,
+          0.05,
+          0.12,
+          0.065,
+          0.045
+        ],
+        [
+          0.14,
+          0.04,
+          0.17,
+          0.055,
+          0.038
+        ],
+        [
+          0.14,
+          0.035,
+          0.21,
+          0.035,
+          0.022
+        ],
+        [
+          0.14,
+          0.035,
+          0.24,
+          0.02,
+          0.015
+        ]
+      ]
+    },
+    "foot_L": {
+      "type": "loft_plus_grid_cap",
+      "sections": 7,
+      "grid": [
+        5,
+        5
+      ],
+      "baseLoop": 20,
+      "baseReverse": true,
+      "capReverse": false,
+      "sectionsData": [
+        [
+          -0.14,
+          0.13,
+          -0.06,
+          0.05,
+          0.04
+        ],
+        [
+          -0.14,
+          0.1,
+          0,
+          0.058,
+          0.042
+        ],
+        [
+          -0.14,
+          0.07,
+          0.06,
+          0.06,
+          0.042
+        ],
+        [
+          -0.14,
+          0.05,
+          0.12,
+          0.065,
+          0.045
+        ],
+        [
+          -0.14,
+          0.04,
+          0.17,
+          0.055,
+          0.038
+        ],
+        [
+          -0.14,
+          0.035,
+          0.21,
+          0.035,
+          0.022
+        ],
+        [
+          -0.14,
+          0.035,
+          0.24,
+          0.02,
+          0.015
+        ]
+      ]
+    }
+  },
+  "checks": {
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "windingMismatches": 0,
+    "connectedComponents": 1,
+    "euler": 2,
+    "allQuads": true,
+    "minTriangleArea": 8.040526414152826e-7,
+    "signedVolume": 0.038835291791550236,
+    "deterministic": true
+  },
+  "status": "structural prototype; visual fit, intersection, UV, skinning and rig pending",
+  "limitations": "parametric extremities and caps; no anatomical retopology, UV, weight painting, skinning, rig, GLB or visual acceptance"
+}

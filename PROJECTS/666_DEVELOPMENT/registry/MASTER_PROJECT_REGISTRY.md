@@ -42,7 +42,7 @@ MAIN BRAIN: rekursiver Tree 291a907f16bf5051e58ccbffba261c0570bf1c36, 2786 Eintr
 | CAUSAL_STORY_AND_LYRIC_ORCHESTRA | CSLO-9001 | archive-v1.0.0 | Storage-Mapping gelesen |
 | CHAOS_MASTER_PRO_2_0 | OFFEN | Dateien direkt im Ordner | Identität separat prüfen |
 | CODEFORGE_UNIVERSAL_CODING_AGENT | CODEFORGE-11001 | Dateien direkt im Ordner | Storage-Mapping gelesen |
-| CYBER_RESONANCE_3D | OFFEN | AUDITS, HANDOFFS, REFERENCES | Identität separat prüfen |
+| KAIRON 3D Charakter Projekt | OFFEN | AUDITS, HANDOFFS, REFERENCES | Früher CYBER_RESONANCE_3D; Identität separat prüfen |
 | ChatGPT_Search_over_all | CSOA-22001 | archive-v4.1.0 | Storage-Mapping gelesen |
 | GLOBAL_TIMEZONE_CONVERSION_FRAMEWORK | GTCF-26001 | archive-v1.2.0 | Storage-Mapping gelesen |
 | INTELLIGENT_MINI_RESEARCH_LEARNING_ADDON | IMRLA-25001 | archive-v1.1.0 | Storage-Mapping gelesen |
@@ -117,7 +117,7 @@ PFS CHILD_INVENTORY direkt gelesen: ACTIVE_REGISTERED=28, ACTIVE_SET entspricht 
 
 ## ChatGPT-Projekte / angeheftete Chats — Zuordnungsregister
 
-Browserzugriff fehlgeschlagen: originating browser context erforderlich. Keine vollständige Seitenleistenliste verfügbar. Historische Chat-Zuordnungen: Suno MCP Verbindung → KAIRON/LYVKAI; Pluginstatus verifizieren → LYVKAI; Recovery prüfen → 666StreamTranscoder; Chatbackup bestätigen → Chatbackup (Titelbezug, Inhalt offen); 3D Figur erstellen → LYVRA_3D_CHARACTER / CYBER_RESONANCE_3D (Zuordnung zu prüfen); Coding Profi → CODING-PROFI-DEVELOPER; Chaos master → CHAOS_MASTER_PRO_2_0. ChatGPT-Projektcontainer und Pin-Status nicht verifiziert.
+Browserzugriff fehlgeschlagen: originating browser context erforderlich. Keine vollständige Seitenleistenliste verfügbar. Historische Chat-Zuordnungen: Suno MCP Verbindung → KAIRON/LYVKAI; Pluginstatus verifizieren → LYVKAI; Recovery prüfen → 666StreamTranscoder; Chatbackup bestätigen → Chatbackup (Titelbezug, Inhalt offen); 3D Figur erstellen → LYVRA_3D_CHARACTER / KAIRON 3D Charakter Projekt (früher CYBER_RESONANCE_3D; Zuordnung zu prüfen); Coding Profi → CODING-PROFI-DEVELOPER; Chaos master → CHAOS_MASTER_PRO_2_0. ChatGPT-Projektcontainer und Pin-Status nicht verifiziert.
 
 ## Nächste Discovery-Aufgaben
 

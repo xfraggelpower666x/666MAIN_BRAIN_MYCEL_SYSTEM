@@ -1,0 +1,46 @@
+{
+  "stage": "R07.2/R07.3 reproducibility",
+  "lineEndings": "LF",
+  "files": {
+    "r072": {
+      "committedSha256": "6f5258793d4af90b2ac635e7f50cba1af0de0dc7f233a0132a0faa950533d1a0",
+      "regeneratedSha256": "6f5258793d4af90b2ac635e7f50cba1af0de0dc7f233a0132a0faa950533d1a0",
+      "bytes": 31884,
+      "lineEndings": "LF"
+    },
+    "r073": {
+      "committedSha256": "c613edfd4730bd80fc22209b0026f4def5d857de4e85517c9437c5b3a09cbd5a",
+      "regeneratedSha256": "c613edfd4730bd80fc22209b0026f4def5d857de4e85517c9437c5b3a09cbd5a",
+      "bytes": 61232,
+      "lineEndings": "LF"
+    }
+  },
+  "r074": {
+    "baseSha256": "c613edfd4730bd80fc22209b0026f4def5d857de4e85517c9437c5b3a09cbd5a",
+    "outputSha256": "9d80ed563e3d73631f839560f4ad19cfa971696b99da9800f9d4c027a1c07ab2",
+    "vertices": 2306,
+    "quads": 2304,
+    "edges": 4608,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "windingMismatches": 0,
+    "components": 1,
+    "euler": 2,
+    "minTriangleArea": 8.040513050000241e-7,
+    "signedVolume": 0.038835291238374384,
+    "deterministic": true
+  },
+  "checks": {
+    "r072RegenerationMatchesCommitted": true,
+    "r073RegenerationMatchesCommitted": true,
+    "r074Deterministic": true,
+    "r074CommittedMatchesFresh": true,
+    "boundaryEdges": 0,
+    "nonManifoldEdges": 0,
+    "windingMismatches": 0,
+    "connectedComponents": 1,
+    "euler": 2
+  },
+  "status": "reproducible structural prototype; no production release",
+  "limitations": "parametric prototypes; no anatomical retopology, UV, skinning, rig, GLB or visual acceptance"
+}
