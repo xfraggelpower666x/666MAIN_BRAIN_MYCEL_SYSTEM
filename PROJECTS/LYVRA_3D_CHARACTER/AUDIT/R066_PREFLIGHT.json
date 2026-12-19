@@ -1,0 +1,113 @@
+{
+  "schema": "LYVRA_R066_PREFLIGHT_V1",
+  "date": "2026-12-19",
+  "status": "PREFLIGHT_COMPLETE_REPAIR_OPEN",
+  "baseline": {
+    "file": "LYVRA_R04_Materials.glb",
+    "sha256": "004bc5bdb716cf266339d995ee3536710ac9fe3b6565a27720dd6bc9af5cd471",
+    "size": 15467488,
+    "role": "newest available native binary; validated R04 stand-in, not R05"
+  },
+  "missing": {
+    "file": "LYVRA_R05_Skinning.glb",
+    "sha256": "65de8b6fe1e6ffbfa668d2333b049f791756394f54656323240ba82091a0e211",
+    "localPresent": false,
+    "repoPresent": false,
+    "effect": "R05 remains the acceptance authority; R04 is used only for R06.6 preflight and negative experiments"
+  },
+  "tool": {
+    "path": "TOOLS/r06_lbs.py",
+    "sha256": "6cf3d8f34ffd34f40ca6e3e5d2007710a7dcc32ed06d940b737a789345a0722c",
+    "validatedAgainst": {
+      "R064_L_Shin_90": {
+        "critical": 7680,
+        "far": 6191,
+        "short": 6196,
+        "worstEdge": [76255, 77459],
+        "maxRatio": 67.4587542590683,
+        "reference": {"critical": 7681, "far": 6191, "short": 6197, "maxRatio": 67.45875319517336}
+      },
+      "R064_R_Shin_90": {
+        "critical": 7700,
+        "far": 6198,
+        "short": 6182,
+        "worstEdge": [76255, 77459],
+        "maxRatio": 67.458107100,
+        "reference": {"critical": 7700, "far": 6198, "short": 6182, "maxRatio": 67.45810620687169}
+      },
+      "R064_L_Forearm_90": {
+        "critical": 10029,
+        "far": 9523,
+        "short": 7972,
+        "worstEdge": [116118, 116119],
+        "maxRatio": 54.056530560,
+        "reference": {"critical": 9861, "far": 9315, "short": 7836, "maxRatio": 54.056326594381865}
+      },
+      "R064_R_Forearm_90": {
+        "critical": 9566,
+        "far": 9117,
+        "short": 7623,
+        "worstEdge": [37495, 37498],
+        "maxRatio": 66.527717463,
+        "reference": {"critical": 9301, "far": 8833, "short": 7436, "maxRatio": 66.52754218779964}
+      }
+    }
+  },
+  "baselineEightPoses": [
+    {"joint": "L_Forearm", "degrees": 45, "critical": 4706, "far": 4693, "short": 3958, "gradient": 0, "worstEdge": [116118, 116119], "maxRatio": 29.390891886},
+    {"joint": "L_Forearm", "degrees": 90, "critical": 10029, "far": 9523, "short": 7972, "gradient": 0, "worstEdge": [116118, 116119], "maxRatio": 54.056530560},
+    {"joint": "R_Forearm", "degrees": 45, "critical": 4633, "far": 4618, "short": 4023, "gradient": 0, "worstEdge": [37495, 37498], "maxRatio": 36.159155724},
+    {"joint": "R_Forearm", "degrees": 90, "critical": 9566, "far": 9117, "short": 7623, "gradient": 0, "worstEdge": [37495, 37498], "maxRatio": 66.527717463},
+    {"joint": "L_Shin", "degrees": 45, "critical": 5122, "far": 4865, "short": 4120, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 36.518344332},
+    {"joint": "L_Shin", "degrees": 90, "critical": 7680, "far": 6191, "short": 6196, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 67.458754259},
+    {"joint": "R_Shin", "degrees": 45, "critical": 5226, "far": 4928, "short": 4170, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 36.517500723},
+    {"joint": "R_Shin", "degrees": 90, "critical": 7700, "far": 6198, "short": 6182, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 67.458107100}
+  ],
+  "reproducedFinding": {
+    "worstEdge": [76255, 77459],
+    "restLength": 0.004499116580246139,
+    "deformedLength": 0.30350479976972405,
+    "maxRatio": 67.4587542590683,
+    "vertex76255": {
+      "position": [-0.0020682, 0.01913094, -0.01758289],
+      "joints": ["R_Foot", "L_Foot", "R_Shin", "R_Toes"],
+      "weights": [0.37703222, 0.27365181, 0.18749484, 0.16182111]
+    },
+    "vertex77459": {
+      "position": [0.00243092, 0.01912965, -0.01758507],
+      "joints": ["L_Foot", "R_Foot", "L_Shin", "L_Toes"],
+      "weights": [0.38288468, 0.26271284, 0.19024166, 0.16416082]
+    },
+    "oppositeFootWeights": [0.2736518085002899, 0.26271283626556396],
+    "bridgeVerticesWithBothFootWeightsAbove0_1": 339
+  },
+  "negativeExperiments": [
+    {
+      "name": "opposite_foot_weight_redistribution",
+      "description": "Reduce the opposite-foot influence on 76255/77459 and redistribute to the same-side foot/shin; rest pose preserved.",
+      "range": "a=0.02..0.30",
+      "result": "maxRatio worsens from 67.459 to 73.277..154.744; worst edge unchanged; no export"
+    },
+    {
+      "name": "static_corrective_bones_two_vertices",
+      "description": "Add two static corrective bones with matrices solved to preserve the rest pose; replace one influence per bridge vertex.",
+      "best": {"maxRatio": 66.920, "worstEdge": [76256, 77460], "restPoseMaxError": 8.6e-08},
+      "result": "marginal 0.8 percent reduction; worst edge shifts to the adjacent bridge pair; no export"
+    },
+    {
+      "name": "static_corrective_bones_full_bridge",
+      "description": "Add one static corrective bone per bridge vertex (339 vertices) with rest-pose-solved matrices.",
+      "best": {"maxRatio": 59.288, "critical": 7627, "far": 6138, "restPoseMaxError": 8.6e-08},
+      "result": "about 12 percent max-ratio reduction; conservative weights leave the bridge flexible; high static weights create new worst edges near [79900,81104] with ratios to 173.682; no export"
+    }
+  ],
+  "conclusion": "Weight-only redistribution and static corrective simulations do not pass a strict per-pose gate. The ankle/foot bridge requires topology or regional geometry repair. No GLB was exported or modified. R05 remains missing; R04 is a validated stand-in only.",
+  "gate": {
+    "restPoseMaxError": "< 0.00025 m",
+    "worstEdgeMaxRatio": "<= 2.0 for the primary gate, or <= 10.0 only with explicit written exception",
+    "regression": "no increase in critical/far/short/gradient counts versus the R04 baseline outside the repaired patch",
+    "newEdges": "no new ratio > 2 or < 0.5 outside the repaired patch",
+    "visualAcceptance": "separate; not claimed by this preflight",
+    "promotion": "none until R05 is restored and the candidate passes on the exact R05 binary"
+  }
+}
