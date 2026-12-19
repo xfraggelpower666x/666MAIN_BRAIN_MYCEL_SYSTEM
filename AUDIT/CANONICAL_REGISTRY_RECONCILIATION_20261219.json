@@ -1,0 +1,57 @@
+{
+  "schema": "mainbrain.canonical-registry-reconciliation.1",
+  "base_candidate": "c26973bfad605320ebd03381ef8167c282faca23",
+  "previous_ci": {
+    "head": "c26973bfad605320ebd03381ef8167c282faca23",
+    "passed": 89,
+    "runs": [
+      49131775078,
+      49131775041
+    ]
+  },
+  "current_plugin": {
+    "plugin_id": "plugins_6aeecd97365081918f3813165617c17c",
+    "version": "0.3.2",
+    "current_release_id": "pluginrel_6b022ac2cc108191b8eb774cac39c172",
+    "scoped_release_id": "ScopedPluginRelease_e66805d4431881919c40df4f3a67d3d9",
+    "created_at": "2026-11-21T23:35:30.797266Z",
+    "id_mapping_evidence": "same plugin, version, created_at and is_current=true across current metadata/archive and release-list endpoints",
+    "package_files": 296,
+    "source_skills": 146,
+    "host_discovery": 146,
+    "native_text_parity": 9,
+    "binding_reference": "references/native-runtime-binding.md",
+    "binding_readback": "PASS"
+  },
+  "historical_versions": [
+    "0.1.0",
+    "0.2.0",
+    "0.2.2"
+  ],
+  "harmonized_paths": [
+    "HOST/PLUGIN_CURRENT.md",
+    "SYSTEM/CURRENT_STATE.md",
+    "RUNTIME/RUNTIME_REGISTRY.json"
+  ],
+  "final_completion_gate": {
+    "current_pointer_publication": "OPEN_AND_FORBIDDEN_IN_THIS_UPDATE",
+    "fresh_chat_ten_case_matrix": "PENDING",
+    "full_296_file_content_parity": "NOT_TESTED",
+    "server_side_branch_protection": "NOT_REVALIDATED_IN_THIS_UPDATE",
+    "owner_handoffs": "PREPARED_NOT_TRANSMITTED",
+    "migration_state": "IN_PROGRESS_UNTIL_FINAL_COMPLETION_GATE",
+    "repo_first_auth": false,
+    "drive_role": "MIGRATION_SOURCE_RECOVERY"
+  },
+  "owner_handoffs": [
+    "RADIO WAVE",
+    "MP3 Manager",
+    "Restoration Lab",
+    "BATCH / Batch",
+    "666TDH",
+    "ChatBackup"
+  ],
+  "production_hold": true,
+  "foreign_mutation": false,
+  "projects_tree": "0a6d160e094dff73dfc0c86991c9f9f6c27a3766"
+}
