@@ -23,62 +23,224 @@
         "critical": 7680,
         "far": 6191,
         "short": 6196,
-        "worstEdge": [76255, 77459],
+        "worstEdge": [
+          76255,
+          77459
+        ],
         "maxRatio": 67.4587542590683,
-        "reference": {"critical": 7681, "far": 6191, "short": 6197, "maxRatio": 67.45875319517336}
+        "reference": {
+          "critical": 7681,
+          "far": 6191,
+          "short": 6197,
+          "maxRatio": 67.45875319517336
+        }
       },
       "R064_R_Shin_90": {
         "critical": 7700,
         "far": 6198,
         "short": 6182,
-        "worstEdge": [76255, 77459],
-        "maxRatio": 67.458107100,
-        "reference": {"critical": 7700, "far": 6198, "short": 6182, "maxRatio": 67.45810620687169}
+        "worstEdge": [
+          76255,
+          77459
+        ],
+        "maxRatio": 67.4581071,
+        "reference": {
+          "critical": 7700,
+          "far": 6198,
+          "short": 6182,
+          "maxRatio": 67.45810620687169
+        }
       },
       "R064_L_Forearm_90": {
         "critical": 10029,
         "far": 9523,
         "short": 7972,
-        "worstEdge": [116118, 116119],
-        "maxRatio": 54.056530560,
-        "reference": {"critical": 9861, "far": 9315, "short": 7836, "maxRatio": 54.056326594381865}
+        "worstEdge": [
+          116118,
+          116119
+        ],
+        "maxRatio": 54.05653056,
+        "reference": {
+          "critical": 9861,
+          "far": 9315,
+          "short": 7836,
+          "maxRatio": 54.056326594381865
+        }
       },
       "R064_R_Forearm_90": {
         "critical": 9566,
         "far": 9117,
         "short": 7623,
-        "worstEdge": [37495, 37498],
+        "worstEdge": [
+          37495,
+          37498
+        ],
         "maxRatio": 66.527717463,
-        "reference": {"critical": 9301, "far": 8833, "short": 7436, "maxRatio": 66.52754218779964}
+        "reference": {
+          "critical": 9301,
+          "far": 8833,
+          "short": 7436,
+          "maxRatio": 66.52754218779964
+        }
       }
     }
   },
   "baselineEightPoses": [
-    {"joint": "L_Forearm", "degrees": 45, "critical": 4706, "far": 4693, "short": 3958, "gradient": 0, "worstEdge": [116118, 116119], "maxRatio": 29.390891886},
-    {"joint": "L_Forearm", "degrees": 90, "critical": 10029, "far": 9523, "short": 7972, "gradient": 0, "worstEdge": [116118, 116119], "maxRatio": 54.056530560},
-    {"joint": "R_Forearm", "degrees": 45, "critical": 4633, "far": 4618, "short": 4023, "gradient": 0, "worstEdge": [37495, 37498], "maxRatio": 36.159155724},
-    {"joint": "R_Forearm", "degrees": 90, "critical": 9566, "far": 9117, "short": 7623, "gradient": 0, "worstEdge": [37495, 37498], "maxRatio": 66.527717463},
-    {"joint": "L_Shin", "degrees": 45, "critical": 5122, "far": 4865, "short": 4120, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 36.518344332},
-    {"joint": "L_Shin", "degrees": 90, "critical": 7680, "far": 6191, "short": 6196, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 67.458754259},
-    {"joint": "R_Shin", "degrees": 45, "critical": 5226, "far": 4928, "short": 4170, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 36.517500723},
-    {"joint": "R_Shin", "degrees": 90, "critical": 7700, "far": 6198, "short": 6182, "gradient": 0, "worstEdge": [76255, 77459], "maxRatio": 67.458107100}
+    {
+      "joint": "L_Forearm",
+      "degrees": 45,
+      "critical": 4706,
+      "far": 4693,
+      "short": 3958,
+      "gradient": 0,
+      "worstEdge": [
+        116118,
+        116119
+      ],
+      "maxRatio": 29.390891886
+    },
+    {
+      "joint": "L_Forearm",
+      "degrees": 90,
+      "critical": 10029,
+      "far": 9523,
+      "short": 7972,
+      "gradient": 0,
+      "worstEdge": [
+        116118,
+        116119
+      ],
+      "maxRatio": 54.05653056
+    },
+    {
+      "joint": "R_Forearm",
+      "degrees": 45,
+      "critical": 4633,
+      "far": 4618,
+      "short": 4023,
+      "gradient": 0,
+      "worstEdge": [
+        37495,
+        37498
+      ],
+      "maxRatio": 36.159155724
+    },
+    {
+      "joint": "R_Forearm",
+      "degrees": 90,
+      "critical": 9566,
+      "far": 9117,
+      "short": 7623,
+      "gradient": 0,
+      "worstEdge": [
+        37495,
+        37498
+      ],
+      "maxRatio": 66.527717463
+    },
+    {
+      "joint": "L_Shin",
+      "degrees": 45,
+      "critical": 5122,
+      "far": 4865,
+      "short": 4120,
+      "gradient": 0,
+      "worstEdge": [
+        76255,
+        77459
+      ],
+      "maxRatio": 36.518344332
+    },
+    {
+      "joint": "L_Shin",
+      "degrees": 90,
+      "critical": 7680,
+      "far": 6191,
+      "short": 6196,
+      "gradient": 0,
+      "worstEdge": [
+        76255,
+        77459
+      ],
+      "maxRatio": 67.458754259
+    },
+    {
+      "joint": "R_Shin",
+      "degrees": 45,
+      "critical": 5226,
+      "far": 4928,
+      "short": 4170,
+      "gradient": 0,
+      "worstEdge": [
+        76255,
+        77459
+      ],
+      "maxRatio": 36.517500723
+    },
+    {
+      "joint": "R_Shin",
+      "degrees": 90,
+      "critical": 7700,
+      "far": 6198,
+      "short": 6182,
+      "gradient": 0,
+      "worstEdge": [
+        76255,
+        77459
+      ],
+      "maxRatio": 67.4581071
+    }
   ],
   "reproducedFinding": {
-    "worstEdge": [76255, 77459],
+    "worstEdge": [
+      76255,
+      77459
+    ],
     "restLength": 0.004499116580246139,
     "deformedLength": 0.30350479976972405,
     "maxRatio": 67.4587542590683,
     "vertex76255": {
-      "position": [-0.0020682, 0.01913094, -0.01758289],
-      "joints": ["R_Foot", "L_Foot", "R_Shin", "R_Toes"],
-      "weights": [0.37703222, 0.27365181, 0.18749484, 0.16182111]
+      "position": [
+        -0.0020682,
+        0.01913094,
+        -0.01758289
+      ],
+      "joints": [
+        "R_Foot",
+        "L_Foot",
+        "R_Shin",
+        "R_Toes"
+      ],
+      "weights": [
+        0.37703222,
+        0.27365181,
+        0.18749484,
+        0.16182111
+      ]
     },
     "vertex77459": {
-      "position": [0.00243092, 0.01912965, -0.01758507],
-      "joints": ["L_Foot", "R_Foot", "L_Shin", "L_Toes"],
-      "weights": [0.38288468, 0.26271284, 0.19024166, 0.16416082]
+      "position": [
+        0.00243092,
+        0.01912965,
+        -0.01758507
+      ],
+      "joints": [
+        "L_Foot",
+        "R_Foot",
+        "L_Shin",
+        "L_Toes"
+      ],
+      "weights": [
+        0.38288468,
+        0.26271284,
+        0.19024166,
+        0.16416082
+      ]
     },
-    "oppositeFootWeights": [0.2736518085002899, 0.26271283626556396],
+    "oppositeFootWeights": [
+      0.2736518085002899,
+      0.26271283626556396
+    ],
     "bridgeVerticesWithBothFootWeightsAbove0_1": 339
   },
   "negativeExperiments": [
@@ -91,13 +253,25 @@
     {
       "name": "static_corrective_bones_two_vertices",
       "description": "Add two static corrective bones with matrices solved to preserve the rest pose; replace one influence per bridge vertex.",
-      "best": {"maxRatio": 66.920, "worstEdge": [76256, 77460], "restPoseMaxError": 8.6e-08},
+      "best": {
+        "maxRatio": 66.92,
+        "worstEdge": [
+          76256,
+          77460
+        ],
+        "restPoseMaxError": 8.6e-08
+      },
       "result": "marginal 0.8 percent reduction; worst edge shifts to the adjacent bridge pair; no export"
     },
     {
       "name": "static_corrective_bones_full_bridge",
       "description": "Add one static corrective bone per bridge vertex (339 vertices) with rest-pose-solved matrices.",
-      "best": {"maxRatio": 59.288, "critical": 7627, "far": 6138, "restPoseMaxError": 8.6e-08},
+      "best": {
+        "maxRatio": 59.288,
+        "critical": 7627,
+        "far": 6138,
+        "restPoseMaxError": 8.6e-08
+      },
       "result": "about 12 percent max-ratio reduction; conservative weights leave the bridge flexible; high static weights create new worst edges near [79900,81104] with ratios to 173.682; no export"
     }
   ],
@@ -109,5 +283,19 @@
     "newEdges": "no new ratio > 2 or < 0.5 outside the repaired patch",
     "visualAcceptance": "separate; not claimed by this preflight",
     "promotion": "none until R05 is restored and the candidate passes on the exact R05 binary"
+  },
+  "topologyProbe": {
+    "operation": "edge_collapse_76255_77459",
+    "edges": 463203,
+    "critical": 7677,
+    "far": 6188,
+    "short": 6191,
+    "worstEdge": [
+      76256,
+      77460
+    ],
+    "maxRatio": 66.919842,
+    "averageMergeRestPoseMaxError": 0.00225,
+    "result": "single-edge collapse shifts the worst edge to the adjacent bridge pair; not sufficient; regional bridge topology repair required"
   }
 }
